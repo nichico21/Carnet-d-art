@@ -1,0 +1,15 @@
+{
+  "id": "musee-carnavalet",
+  "nom": "musée Carnavalet",
+  "ville": "Paris",
+  "pays": "France",
+  "adresse": "23 rue de Sévigné, 75003 Paris, France",
+  "siteUrl": "https://carnavalet.paris.fr",
+  "imageUrl": "https://lesinvalides.com/wp-content/uploads/2026/06/Musee-carnavalet-1.png",
+  "wikidataId": "Q640447",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Carnavalet",
+  "anneeCreation": 1880,
+  "surfaceM2": 10000,
+  "latitude": 48.85738,
+  "longitude": 2.36275
+}

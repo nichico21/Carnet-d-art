@@ -1,0 +1,14 @@
+{
+  "id": "centre-national-d-art-et-de-culture-georges-pompidou",
+  "nom": "Centre Pompidou",
+  "ville": "Paris",
+  "pays": "France",
+  "adresse": "Place Georges-Pompidou, 75004 Paris",
+  "siteUrl": "https://centrepompidou.fr",
+  "imageUrl": "https://www.franceguide.info/fr/wp-content/uploads/sites/20/paris-centre-pompidou.jpg",
+  "wikidataId": "Q178065",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Centre_national_d'art_et_de_culture_Georges-Pompidou",
+  "anneeCreation": 1977,
+  "latitude": 48.86064,
+  "longitude": 2.35225
+}

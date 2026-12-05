@@ -1,0 +1,14 @@
+{
+  "id": "musee-bonnat-helleu",
+  "nom": "musée Bonnat-Helleu",
+  "ville": "Bayonne",
+  "pays": "France",
+  "adresse": "5, rue Jacques-Laffitte, 64100 Bayonne",
+  "siteUrl": "https://mbh.bayonne.fr",
+  "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy6Fmv3nasgnWAZb_CZ5xGnae-aP5ifNVaKOMOZZpK-A&s=10",
+  "wikidataId": "Q2620702",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Bonnat-Helleu",
+  "anneeCreation": 1897,
+  "latitude": 43.4922,
+  "longitude": -1.4722
+}

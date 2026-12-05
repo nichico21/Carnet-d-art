@@ -1,0 +1,13 @@
+{
+  "id": "musee-des-beaux-arts-de-carcassonne",
+  "nom": "musée des Beaux-Arts de Carcassonne",
+  "ville": "Carcassonne",
+  "pays": "France",
+  "siteUrl": "https://www.carcassonne.org",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beaux-Arts%20de%20Carcassonne%20-%20Fa%C3%A7ade.jpg?width=1200",
+  "wikidataId": "Q3330195",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Carcassonne",
+  "anneeCreation": 1856,
+  "latitude": 43.2125,
+  "longitude": 2.35527
+}

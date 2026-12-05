@@ -1,0 +1,14 @@
+{
+  "id": "musee-fabre",
+  "nom": "Musée Fabre",
+  "ville": "Montpellier",
+  "pays": "France",
+  "adresse": "39, boulevard Bonne Nouvelle, 34000 Montpellier",
+  "siteUrl": "https://www.museefabre.fr",
+  "imageUrl": "https://mus3ums.com/media-resize/1600/museums/images/full/fe/6e/fe6e10fe93ca4f0ab28d319d98e61a11.jpg.webp",
+  "wikidataId": "Q1519002",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Fabre",
+  "anneeCreation": 1825,
+  "latitude": 43.61174,
+  "longitude": 3.88019
+}

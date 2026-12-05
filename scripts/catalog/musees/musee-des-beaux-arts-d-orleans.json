@@ -1,0 +1,13 @@
+{
+  "id": "musee-des-beaux-arts-d-orleans",
+  "nom": "musée des Beaux-Arts d'Orléans",
+  "ville": "Orléans",
+  "pays": "France",
+  "siteUrl": "https://museesorleans.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orl%C3%A9ans%20mus%C3%A9e%20des%20Beaux-Arts%202.jpg?width=1200",
+  "wikidataId": "Q3330194",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_d'Orl%C3%A9ans",
+  "anneeCreation": 1797,
+  "latitude": 47.9025,
+  "longitude": 1.90944
+}

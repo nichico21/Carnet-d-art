@@ -1,0 +1,14 @@
+{
+  "id": "musee-gustave-moreau",
+  "nom": "Musée Gustave Moreau",
+  "ville": "Paris",
+  "pays": "France",
+  "siteUrl": "https://www.musee-moreau.fr",
+  "imageUrl": "https://mus3ums.com/media-resize/1600/museums/images/full/fa/39/fa39e90f22f74190921ed22169c2e4f6.jpg.webp",
+  "wikidataId": "Q2296362",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Gustave-Moreau",
+  "anneeCreation": 1903,
+  "nombreObjets": 14000,
+  "latitude": 48.878,
+  "longitude": 2.33436
+}

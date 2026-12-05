@@ -97,6 +97,7 @@ export function versContenuVeille(fiche, ctx, publies = new Set(), avertir = () 
     ...(fiche.themesLies && fiche.themesLies.length > 0 ? { themesLies: fiche.themesLies } : {}),
     ...publiables,
     statut: fiche.statut,
+        ...(fiche.rubrique ? { rubrique: fiche.rubrique } : {}),
   };
 }
 

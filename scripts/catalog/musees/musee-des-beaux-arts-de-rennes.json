@@ -1,0 +1,13 @@
+{
+  "id": "musee-des-beaux-arts-de-rennes",
+  "nom": "musée des Beaux-Arts de Rennes",
+  "ville": "Rennes",
+  "pays": "France",
+  "siteUrl": "https://mba.rennes.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rennes-ancien%20Palais%20Universitaire-Mus%C3%A9e%20des%20beaux%20arts.JPG?width=1200",
+  "wikidataId": "Q3098373",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Rennes",
+  "anneeCreation": 1794,
+  "latitude": 48.10944,
+  "longitude": -1.675
+}

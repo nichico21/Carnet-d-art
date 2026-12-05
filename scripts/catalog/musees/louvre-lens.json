@@ -1,0 +1,14 @@
+{
+  "id": "louvre-lens",
+  "nom": "Louvre-Lens",
+  "ville": "Lens",
+  "pays": "France",
+  "adresse": "Carreau de la fosse 9 delle Miniere di Lens",
+  "siteUrl": "https://www.louvrelens.fr",
+  "imageUrl": "https://mysweetescape.fr/wp-content/uploads/2019/01/galerie-temps-louvre-lens-5.jpg",
+  "wikidataId": "Q405543",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Louvre-Lens",
+  "anneeCreation": 2010,
+  "latitude": 50.43056,
+  "longitude": 2.80333
+}

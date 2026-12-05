@@ -1,0 +1,14 @@
+{
+  "id": "musee-des-beaux-arts-de-dijon",
+  "nom": "musée des Beaux-Arts de Dijon",
+  "ville": "Dijon",
+  "pays": "France",
+  "adresse": "Palais des États de Bourgogne, place de la Libération, 21000 Dijon, 21033 Dijon",
+  "siteUrl": "https://beaux-arts.dijon.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon%20-%20Musee%20des%20Beaux%20arts.jpg?width=1200",
+  "wikidataId": "Q1955739",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Dijon",
+  "anneeCreation": 1787,
+  "latitude": 47.3216,
+  "longitude": 5.04267
+}

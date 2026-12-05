@@ -1,0 +1,13 @@
+{
+  "id": "musee-du-petit-palais",
+  "nom": "musée du Petit Palais",
+  "ville": "Avignon",
+  "pays": "France",
+  "siteUrl": "https://www.petit-palais.org",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Avignon%2C%20Mus%C3%A9e%20du%20Petit%20Palais%20(28839943528).jpg?width=1200",
+  "wikidataId": "Q1664416",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Petit_Palais_(Avignon)",
+  "anneeCreation": 1976,
+  "latitude": 43.95264,
+  "longitude": 4.80639
+}

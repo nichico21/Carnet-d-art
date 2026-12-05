@@ -1,0 +1,13 @@
+{
+  "id": "musee-de-l-histoire-de-france",
+  "nom": "musée de l’Histoire de France",
+  "ville": "Versailles",
+  "pays": "France",
+  "siteUrl": "https://www.museehistoiredefrance.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Versailles%20Ch%C3%A2teau%20de%20Versailles%20Innen%20Galerie%20des%20Batailles%2002.jpg?width=1200",
+  "wikidataId": "Q3329787",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l'Histoire_de_France_(Versailles)",
+  "anneeCreation": 1837,
+  "latitude": 48.8044,
+  "longitude": 2.12197
+}

@@ -1,0 +1,13 @@
+{
+  "id": "musee-de-l-armee",
+  "nom": "musée de l'Armée",
+  "ville": "Paris",
+  "pays": "France",
+  "siteUrl": "https://www.musee-armee.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20de%20l'Arm%C3%A9e%2C%20Paris%204%20May%202019.jpg?width=1200",
+  "wikidataId": "Q1996069",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l'Arm%C3%A9e_(Paris)",
+  "anneeCreation": 1905,
+  "latitude": 48.85694,
+  "longitude": 2.31278
+}

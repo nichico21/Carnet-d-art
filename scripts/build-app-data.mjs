@@ -38,7 +38,8 @@ function versArtwork(fiche) {
     ...(fiche.description_formelle ? { description: fiche.description_formelle } : {}),
     ...(fiche.contexte_creation ? { contexteCreation: fiche.contexte_creation } : {}),
     ...(fiche.anecdote ? { anecdote: fiche.anecdote } : {}),
-    ...(fiche.pourquoi_ca_compte ? { pourquoiCaCompte: fiche.pourquoi_ca_compte } : {}),
+        ...(fiche.pourquoi_ca_compte ? { pourquoiCaCompte: fiche.pourquoi_ca_compte } : {}),
+    ...(Array.isArray(fiche.sources) && fiche.sources.length > 0 ? { sources: fiche.sources } : {}),
     ...(fiche.contenuSensible ? { contenuSensible: true } : {}),
     statut: fiche.statut,
   };

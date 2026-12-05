@@ -1,0 +1,14 @@
+{
+  "id": "musee-des-beaux-arts-de-rouen",
+  "nom": "musée des Beaux-Arts de Rouen",
+  "ville": "Rouen",
+  "pays": "France",
+  "adresse": "esplanade Marcel-Duchamp",
+  "siteUrl": "https://mbarouen.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rouen%2C%20Mus%C3%A9e%20des%20Beaux-Arts.jpg?width=1200",
+  "wikidataId": "Q3086934",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Rouen",
+  "anneeCreation": 1801,
+  "latitude": 49.44472,
+  "longitude": 1.09472
+}

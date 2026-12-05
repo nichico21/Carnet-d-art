@@ -1,0 +1,13 @@
+{
+  "id": "musee-des-beaux-arts-de-marseille",
+  "nom": "musée des Beaux-Arts de Marseille",
+  "ville": "Marseille",
+  "pays": "France",
+  "siteUrl": "https://musees.marseille.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marseille%20Palais%20Longchamp%20At%20Night%20JD%2022052007.jpg?width=1200",
+  "wikidataId": "Q83013",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Marseille",
+  "anneeCreation": 1801,
+  "latitude": 43.30441,
+  "longitude": 5.39387
+}

@@ -1,0 +1,14 @@
+{
+  "id": "musee-d-art-moderne-andre-malraux",
+  "nom": "musée d'art moderne André-Malraux",
+  "ville": "Le Havre",
+  "pays": "France",
+  "adresse": "2 boulevard Clemenceau 76600 Le Havre",
+  "siteUrl": "https://www.muma-lehavre.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20havre%20musee%20int.jpg?width=1200",
+  "wikidataId": "Q3329541",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d'Art_moderne_Andr%C3%A9-Malraux",
+  "anneeCreation": 1961,
+  "latitude": 49.48504,
+  "longitude": 0.10262
+}

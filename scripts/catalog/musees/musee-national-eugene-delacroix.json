@@ -1,0 +1,14 @@
+{
+  "id": "musee-national-eugene-delacroix",
+  "nom": "musée national Eugène-Delacroix",
+  "ville": "Paris",
+  "pays": "France",
+  "adresse": "6 rue de Furstenberg, 75006 Paris, France",
+  "siteUrl": "https://www.musee-delacroix.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Delacroix%2C%20Paris%2029%20May%202017%20001.jpg?width=1200",
+  "wikidataId": "Q1782606",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_Eug%C3%A8ne-Delacroix",
+  "anneeCreation": 1971,
+  "latitude": 48.8546,
+  "longitude": 2.3354
+}

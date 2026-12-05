@@ -1,6 +1,7 @@
 {
   "id": "musee-d-orsay",
   "nom": "Musée d'Orsay",
+  "wikidataId":"Q23402",
   "ville": "Paris",
   "pays": "France",
   "adresse": "Esplanade Valéry Giscard d'Estaing, 75007 Paris",

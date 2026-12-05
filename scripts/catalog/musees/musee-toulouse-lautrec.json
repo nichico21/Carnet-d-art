@@ -1,0 +1,14 @@
+{
+  "id": "musee-toulouse-lautrec",
+  "nom": "musée Toulouse-Lautrec",
+  "ville": "Albi",
+  "pays": "France",
+  "adresse": "Palais de la Berbie, Place Sainte Cécile, Albi, 81003 Albi",
+  "siteUrl": "https://musee-toulouse-lautrec.com",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/(Albi)%20Entr%C3%A9e%20du%20Mus%C3%A9e%20Toulouse-Lautrec%20sur%20la%20place%20sainte%20C%C3%A9cile.jpg?width=1200",
+  "wikidataId": "Q2538129",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Toulouse-Lautrec",
+  "anneeCreation": 1922,
+  "latitude": 43.92917,
+  "longitude": 2.14306
+}

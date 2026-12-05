@@ -1,0 +1,14 @@
+{
+  "id": "grand-palais",
+  "nom": "Grand Palais",
+  "ville": "Champs-Élysées",
+  "pays": "France",
+  "adresse": "3, avenue du Général-Eisenhower, 75008 Paris",
+  "siteUrl": "https://www.grandpalais.fr",
+  "imageUrl": "https://media.timeout.com/images/106294967/750/422/image.jpg",
+  "wikidataId": "Q457318",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Grand_Palais_(Paris)",
+  "anneeCreation": 1900,
+  "latitude": 48.86611,
+  "longitude": 2.3125
+}

@@ -1,0 +1,14 @@
+{
+  "id": "musee-d-arts-de-nantes",
+  "nom": "Musée d'Arts de Nantes",
+  "ville": "Nantes",
+  "pays": "France",
+  "adresse": "Rue Georges-Clemenceau 10, 44000 Nantes",
+  "siteUrl": "https://museedartsdenantes.nantesmetropole.fr",
+  "imageUrl": "https://www.levoyageanantes.fr/wp-content/uploads/2016/01/2023_08_31_Coll_Visite_Cc_082-768x1152.jpg",
+  "wikidataId": "Q1783956",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d'Arts_de_Nantes",
+  "anneeCreation": 1801,
+  "latitude": 47.21944,
+  "longitude": -1.54722
+}

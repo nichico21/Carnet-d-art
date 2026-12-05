@@ -151,6 +151,7 @@
       "vocabulaire": "etiquetage",
       "obligatoire": false,
       "source": "systeme"
-    }
+    },
+    { "nom": "rubrique", "type": "vocabulaire", "vocabulaire": "rubriques_veille", "obligatoire": false, "source": "curation" }
   ]
 }

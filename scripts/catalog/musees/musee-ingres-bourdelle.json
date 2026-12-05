@@ -1,0 +1,13 @@
+{
+  "id": "musee-ingres-bourdelle",
+  "nom": "musée Ingres-Bourdelle",
+  "ville": "Montauban",
+  "pays": "France",
+  "siteUrl": "https://museeingresbourdelle.com",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Montauban%20-%20Le%20Mus%C3%A9e%20Ingres.jpg?width=1200",
+  "wikidataId": "Q2843748",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Ingres-Bourdelle",
+  "anneeCreation": 1854,
+  "latitude": 44.01694,
+  "longitude": 1.35167
+}

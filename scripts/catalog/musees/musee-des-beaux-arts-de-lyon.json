@@ -1,0 +1,15 @@
+{
+  "id": "musee-des-beaux-arts-de-lyon",
+  "nom": "Musée des Beaux-Arts de Lyon",
+  "ville": "Lyon",
+  "pays": "France",
+  "adresse": "20, place des Terreaux, 69001 Lyon",
+  "siteUrl": "https://www.mba-lyon.fr",
+  "imageUrl": "https://erasmusplace.com/wp-content/uploads/2025/07/musee-des-beaux-arts-lyon-statue-gallery.jpg.webp",
+  "wikidataId": "Q511",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Lyon",
+  "anneeCreation": 1801,
+  "nombreObjets": 72673,
+  "latitude": 45.76694,
+  "longitude": 4.83361
+}

@@ -1,0 +1,14 @@
+{
+  "id": "musee-goya",
+  "nom": "musée Goya",
+  "ville": "Castres",
+  "pays": "France",
+  "adresse": "Rue Hôtel de Ville, B.P. 406",
+  "siteUrl": "https://www.museegoya.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/(Castres)%20Fa%C3%A7ade%20du%20mus%C3%A9e%20Goya%20vu%20de%20la%20cour%20int%C3%A9rieure.jpg?width=1200",
+  "wikidataId": "Q246821",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Goya",
+  "anneeCreation": 1840,
+  "latitude": 43.6036,
+  "longitude": 2.2417
+}

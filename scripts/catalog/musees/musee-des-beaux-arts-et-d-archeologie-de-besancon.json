@@ -1,0 +1,14 @@
+{
+  "id": "musee-des-beaux-arts-et-d-archeologie-de-besancon",
+  "nom": "musée des Beaux-Arts et d'Archéologie de Besançon",
+  "ville": "Besançon",
+  "pays": "France",
+  "adresse": "1, place de la Révolution, 25000 Besançon",
+  "siteUrl": "https://www.mbaa.besancon.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Besan%C3%A7on%2C%20le%20mus%C3%A9e%20des%20Beaux-Arts%20et%20d'Arch%C3%A9ologie%20(2).jpg?width=1200",
+  "wikidataId": "Q1324926",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_et_d'Arch%C3%A9ologie_de_Besan%C3%A7on",
+  "anneeCreation": 1694,
+  "latitude": 47.24028,
+  "longitude": 6.02306
+}

@@ -1,0 +1,13 @@
+{
+  "id": "musee-des-beaux-arts-de-brest",
+  "nom": "musée des Beaux-Arts de Brest",
+  "ville": "Brest",
+  "pays": "France",
+  "siteUrl": "https://musee.brest.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Beaux-Arts%20Brest.JPG?width=1200",
+  "wikidataId": "Q3330192",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Brest",
+  "anneeCreation": 1968,
+  "latitude": 48.3852,
+  "longitude": -4.49002
+}

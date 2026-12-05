@@ -1,0 +1,13 @@
+{
+  "id": "musee-rodin",
+  "nom": "musée Rodin",
+  "ville": "Paris",
+  "pays": "France",
+  "siteUrl": "https://www.musee-rodin.fr",
+  "imageUrl": "https://media.vogue.fr/photos/5f6496a2abf9f61f3cd65b7d/2:3/w_1920,c_limit/GettyImages-521737126.jpg",
+  "wikidataId": "Q650519",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Rodin",
+  "anneeCreation": 1916,
+  "latitude": 48.85536,
+  "longitude": 2.31582
+}

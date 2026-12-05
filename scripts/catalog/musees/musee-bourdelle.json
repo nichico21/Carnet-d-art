@@ -1,0 +1,14 @@
+{
+  "id": "musee-bourdelle",
+  "nom": "musée Bourdelle",
+  "ville": "Necker",
+  "pays": "France",
+  "adresse": "18, rue Antoine Bourdelle, 75015 Necker",
+  "siteUrl": "https://www.bourdelle.paris.fr",
+  "imageUrl": "https://parisjetaime.com/data/layout_image/45363_Mus%C3%A9e-Bourdelle--Hall-des-Pl%C3%A2tres-%C2%A9NicolasBorel_square_1-1_xl.jpg?ver=1746540172",
+  "wikidataId": "Q2715373",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Bourdelle",
+  "anneeCreation": 1949,
+  "latitude": 48.84306,
+  "longitude": 2.31833
+}

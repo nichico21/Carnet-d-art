@@ -1,0 +1,15 @@
+{
+  "id": "musee-de-l-orangerie",
+  "nom": "Musée de l'Orangerie",
+  "ville": "Paris",
+  "pays": "France",
+  "adresse": "Jardin des Tuileries, Place de la Concorde, 75001 Paris",
+  "siteUrl": "https://www.musee-orangerie.fr",
+  "imageUrl": "https://mus3ums.com/media-resize/1600/museums/images/full/43/21/4321a89ff6d94f8187f89932395127b3.jpg.webp",
+  "wikidataId": "Q726781",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l'Orangerie",
+  "anneeCreation": 1927,
+  "surfaceM2": 6300,
+  "latitude": 48.86385,
+  "longitude": 2.32254
+}

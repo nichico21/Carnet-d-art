@@ -1,0 +1,14 @@
+{
+  "id": "musee-des-beaux-arts-de-mulhouse",
+  "nom": "musée des Beaux-Arts de Mulhouse",
+  "ville": "Mulhouse",
+  "pays": "France",
+  "adresse": "place G.-Tell,-4, 68100 Mulhouse",
+  "siteUrl": "https://www.musees-mulhouse.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20des%20beaux-arts%20de%20Mulhouse%20(5).jpg?width=1200",
+  "wikidataId": "Q3330211",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Mulhouse",
+  "anneeCreation": 1864,
+  "latitude": 47.74583,
+  "longitude": 7.33847
+}

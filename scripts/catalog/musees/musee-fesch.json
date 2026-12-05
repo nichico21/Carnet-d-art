@@ -1,0 +1,14 @@
+{
+  "id": "musee-fesch",
+  "nom": "musée Fesch",
+  "ville": "Ajaccio",
+  "pays": "France",
+  "adresse": "50-52, rue cardinal Fesch, 20000 Ajaccio",
+  "siteUrl": "https://www.musee-fesch.com",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ajaccio-Palais%20Fesch.jpg?width=1200",
+  "wikidataId": "Q2483597",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Fesch",
+  "anneeCreation": 1850,
+  "latitude": 41.92167,
+  "longitude": 8.73833
+}

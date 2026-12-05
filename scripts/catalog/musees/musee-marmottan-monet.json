@@ -1,0 +1,14 @@
+{
+  "id": "musee-marmottan-monet",
+  "nom": "Musée Marmottan Monet",
+  "ville": "Paris",
+  "pays": "France",
+  "adresse": "2 rue Louis-Boilly, 75016 Paris, France",
+  "siteUrl": "https://www.marmottan.fr",
+  "imageUrl": "https://mus3ums.com/media-resize/1600/museums/images/full/e4/59/e4597fb92d884adc9291f8cc8c50201b.jpg.webp",
+  "wikidataId": "Q1327886",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Marmottan_Monet",
+  "anneeCreation": 1934,
+  "latitude": 48.85928,
+  "longitude": 2.26738
+}

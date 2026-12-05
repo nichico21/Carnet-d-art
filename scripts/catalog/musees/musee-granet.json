@@ -1,0 +1,14 @@
+{
+  "id": "musee-granet",
+  "nom": "musée Granet",
+  "ville": "Aix-en-Provence",
+  "pays": "France",
+  "adresse": "Place Saint-Jean-de-Malte, 13100 Aix-en-Provence",
+  "siteUrl": "https://www.museegranet-aixenprovence.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aix%20en%20Provence-FR-13-musee%20Granet-a1.jpg?width=1200",
+  "wikidataId": "Q965780",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Granet",
+  "anneeCreation": 1838,
+  "latitude": 43.52535,
+  "longitude": 5.45295
+}

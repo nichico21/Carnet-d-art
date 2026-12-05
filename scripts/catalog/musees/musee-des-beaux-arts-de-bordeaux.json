@@ -1,0 +1,14 @@
+{
+  "id": "musee-des-beaux-arts-de-bordeaux",
+  "nom": "musée des Beaux-Arts de Bordeaux",
+  "ville": "Bordeaux",
+  "pays": "France",
+  "adresse": "20, cours d'Albret; 33000 Bordeaux",
+  "siteUrl": "https://www.musba-bordeaux.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beaux%20arts%20bordeaux.jpg?width=1200",
+  "wikidataId": "Q954222",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Bordeaux",
+  "anneeCreation": 1801,
+  "latitude": 44.8374,
+  "longitude": -0.581
+}

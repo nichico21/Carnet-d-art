@@ -1,0 +1,13 @@
+{
+  "id": "petit-palais",
+  "nom": "Petit Palais",
+  "ville": "Paris",
+  "pays": "France",
+  "siteUrl": "https://www.petitpalais.paris.fr",
+  "imageUrl": "https://cdn.sortiraparis.com/images/1001/101580/865859-petit-palais-collection-permanente-fresque.jpg",
+  "wikidataId": "Q820892",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Petit_Palais",
+  "anneeCreation": 1902,
+  "latitude": 48.86603,
+  "longitude": 2.31456
+}

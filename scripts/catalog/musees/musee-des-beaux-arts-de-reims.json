@@ -1,0 +1,13 @@
+{
+  "id": "musee-des-beaux-arts-de-reims",
+  "nom": "musée des Beaux-Arts de Reims",
+  "ville": "Reims",
+  "pays": "France",
+  "siteUrl": "https://musees-reims.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20des%20beaux%20arts%20024.JPG?width=1200",
+  "wikidataId": "Q3330225",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Reims",
+  "anneeCreation": 1794,
+  "latitude": 49.2533,
+  "longitude": 4.0309
+}

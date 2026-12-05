@@ -1,0 +1,13 @@
+{
+  "id": "musee-des-arts-decoratifs",
+  "nom": "musée des Arts décoratifs",
+  "ville": "Paris",
+  "pays": "France",
+  "siteUrl": "https://madparis.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20des%20Arts%20D%C3%A9coratifs%202009%20001.jpg?width=1200",
+  "wikidataId": "Q1319378",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Arts_d%C3%A9coratifs_(Paris)",
+  "anneeCreation": 1905,
+  "latitude": 48.86303,
+  "longitude": 2.33372
+}

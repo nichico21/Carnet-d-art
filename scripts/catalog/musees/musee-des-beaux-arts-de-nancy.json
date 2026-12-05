@@ -1,0 +1,13 @@
+{
+  "id": "musee-des-beaux-arts-de-nancy",
+  "nom": "musée des Beaux-Arts de Nancy",
+  "ville": "Nancy",
+  "pays": "France",
+  "siteUrl": "https://mban.nancy.fr",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nancy%20-%20Musee%20des%20Beaux%20Arts.jpg?width=1200",
+  "wikidataId": "Q428765",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Nancy",
+  "anneeCreation": 1793,
+  "latitude": 48.69346,
+  "longitude": 6.18234
+}

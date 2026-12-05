@@ -1,0 +1,302 @@
+# Validées — musée d'Orsay (2026-12-05)
+Q3751961 # L'Homme blessé — Gustave Courbet
+Q3794124 # Le Jardin de l'artiste à Giverny — Claude Monet
+Q17491284 # Égalité devant la mort — William Bouguereau
+Q17491886 # La Charrette. Route sous la neige à Honfleur — Claude Monet
+Q18203240 # Bergère avec son troupeau — Jean-François Millet
+Q18922918 # Le Déjeuner — Claude Monet
+Q7142987 # Louis Pasteur — Albert Edelfelt
+Q3795192 # Le Pont de Maincy — Paul Cézanne
+Q17491463 # Femme nue au chien — Gustave Courbet
+Q17492252 # La Roue de la Fortune — Edward Burne-Jones
+Q17492870 # Le Comte Robert de Montesquiou — Giovanni Boldini
+Q28110219 # Partie de bateau — Gustave Caillebotte
+Q3753366 # Fritillaires couronne imperiale dans un vase de cuivre — Vincent van Gogh
+Q3756782 # Gabrielle à la rose — Auguste Renoir
+Q3778533 # La Guerre — Henri Rousseau
+Q17492459 # La Vérité — Jules Lefebvre
+Q17492643 # La Famille Schuffenecker — Paul Gauguin
+Q17494570 # Œillets et clématite dans un vase de cristal — Édouard Manet
+Q17495469 # Retour de la pêche : halage de la barque — Joaquín Sorolla
+Q17496121 # Voiliers à Argenteuil — Gustave Caillebotte
+Q3794019 # Le Foyer de la danse à l'Opéra de la rue Le Peletier — Edgar Degas
+Q17491344 # Esclave d'amour et Lumière des yeux : Abd-el-Gheram et Nouriel-Aîn : légende arabe — Étienne Dinet
+Q17491954 # La Falaise d'Étretat après l'orage — Gustave Courbet
+Q17493279 # Le Quai Saint-Michel et Notre-Dame — Maximilien Luce
+Q17491050 # Chevaux arabes se battant dans une écurie — Eugène Delacroix
+Q17491336 # Entrée du village de Voisins — Camille Pissarro
+Q17491391 # Evening — James Tissot
+Q17491395 # Exécution sans jugement sous les rois maures de Grenade — Henri Regnault
+Q17491778 # Jeune Femme en toilette de bal — Berthe Morisot
+Q17493749 # Les Muses — Maurice Denis
+Q17494035 # Madame Louis Joachim Gaudibert — Claude Monet
+Q17495491 # Richard Wagner — Auguste Renoir
+Q17496028 # Une matinée, la danse des nymphes — Camille Corot
+Q19831164 # Une séance du jury de peinture — Henri Gervex
+Q3791331 # Les Dindons — Claude Monet
+Q3793016 # Le Bassin d'Argenteuil — Claude Monet
+Q3795191 # Le Pont du chemin de fer à Argenteuil — Claude Monet
+Q64491318 # Vieil homme devant des tombeaux d'enfants — Osman Hamdi Bey
+Q105160399 # Portrait de Jean Daurelle — Gustave Caillebotte
+Q124645628 # Thamar — Alexandre Cabanel
+Q17491389 # Ève bretonne — Paul Sérusier
+Q17491488 # Femmes au puits — Paul Signac
+Q17491572 # Galatée — Gustave Moreau
+Q17491581 # Gelée blanche — Camille Pissarro
+Q17491659 # Hésiode et la Muse — Gustave Moreau
+Q17491836 # Julie Manet — Auguste Renoir
+Q17491938 # La Dame en blanc — Marie Bracquemond
+Q17492049 # La Lutte bretonne — Paul Sérusier
+Q17492795 # Le Chat blanc — Pierre Bonnard
+Q17492835 # Le Chevalier aux fleurs — Georges-Antoine Rochegrosse
+Q17493359 # Le Siège de Paris (1870-1871) — Ernest Meissonier
+Q17493783 # Les Roulottes, campement de bohémiens aux environs d'Arles — Vincent van Gogh
+Q17493809 # Les Villas à Bordighera — Claude Monet
+Q17494334 # Mort de Francesca de Rimini et de Paolo Malatesta — Alexandre Cabanel
+Q17496038 # Une rue de Paris en mai 1871 — Maximilien Luce
+Q17496122 # L'Entrée du port de Roscoff — Théo Van Rysselberghe
+Q23639892 # L'Afrique — Eugène Delaplanche
+Q3766165 # Jeune femme à la voilette — Auguste Renoir
+Q50132529 # Indigène Aruimi : souvenir de voyage de l'expédition Stanley — Herbert Ward
+Q60874296 # Femme des colonies — Charles Cordier
+Q63248146 # Homme du Soudan en costume algérien — Charles Cordier
+Q64491288 # Le Paradis perdu — Alexandre Cabanel
+Q95369002 # Femme d'Afrique centrale — Herbert Ward
+Q17492872 # Le Congrès de Paris en 1856 — Édouard Louis Dubufe
+Q17495930 # Trois Femmes aux ombrelles — Marie Bracquemond
+Q105160401 # Arbre en fleurs — Gustave Caillebotte
+Q107137473 # Le Salon de 1874 — Camille-Léopold Cabaillot-Lassalle
+Q115048484 # Portrait de Mme G. L. — Gustave Le Gray
+Q119628936 # Les Soleils, jardin du Petit Gennevilliers — Gustave Caillebotte
+Q123338628 # Roger Boutet de Monvel au molosse — Bernard Boutet de Monvel
+Q123478086 # Baigneuses aux nénuphars — Émile Bernard
+Q123862904 # Le Nageur — Gustave Caillebotte
+Q123985174 # Sur la falaise de Dieppe — Claude Monet
+Q136029539 # Portrait de George Rodier — Jacques-Émile Blanche
+Q136029544 # Cueillette — Anna Boch
+Q136029552 # Portrait de Sarah Hammond — John Everett Millais
+Q137908549 # Préparatifs pour un bal costumé — Otto Scholderer
+Q140167427 # Portrait de Victor Segalen — George-Daniel de Monfreid
+Q141156627 # La Maison du Pen-Du — Charles Filiger
+Q17491350 # Et l'or de leur corps — Paul Gauguin
+Q17491415 # Femme à l'ombrelle — Paul Signac
+Q17491652 # Portrait de Henry Davison — Louise Catherine Breslau
+Q17491653 # Héraclès détruit les oiseaux de Stymphale — Edgard Maxence
+Q17491728 # Jane Avril dansant — Henri de Toulouse-Lautrec
+Q17491760 # Jeu de volant — Maurice Denis
+Q17491840 # Jupiter et Antiope — Jean-Auguste-Dominique Ingres
+Q17491848 # La Barque pendant l'inondation, Port-Marly — Alfred Sisley
+Q17491894 # La Chevelure — Henri-Edmond Cross
+Q17491959 # La Famille Halévy — Jacques-Émile Blanche
+Q17492123 # La Mosquée — Auguste Renoir
+Q17492552 # L'Air du soir — Henri-Edmond Cross
+Q17492628 # L'Assaut — William Bouguereau
+Q17492685 # L'Averse — Paul Sérusier
+Q17492720 # Le Ballon — Pierre Puvis de Chavannes
+Q17492877 # Le Convalescent — Carolus-Duran
+Q17493115 # Le Paradis — Maurice Denis
+Q17493132 # Le Pavé de Chailly — Claude Monet
+Q17493154 # Le Pigeon — Pierre Puvis de Chavannes
+Q17493299 # Le Repas — Paul Gauguin
+Q17493344 # Le Sahara — Gustave Guillaumet
+Q17493347 # Le Salon aux trois lampes, rue Saint-Florentin — Édouard Vuillard
+Q17493569 # Les Alyscamps — Paul Gauguin
+Q17493574 # Les Andelys, la berge — Paul Signac
+Q17493601 # Les Bretonnes aux ombrelles — Émile Bernard
+Q17493706 # Les Femmes gauloises : épisode de l'invasion romaine — Auguste-Barthélemy Glaize
+Q17493728 # Les Îles d'Or — Henri-Edmond Cross
+Q17493736 # Les Laveuses à la Laïta — Paul Sérusier
+Q17493856 # L'Homme à la barre — Théo Van Rysselberghe
+Q17493858 # L'Homme à la ceinture de cuir. Portrait de l'artiste — Gustave Courbet
+Q17494014 # Portrait de Madame Henri-Edmond Cross — Henri-Edmond Cross
+Q17494052 # Madame Rimsky Korsakov — Franz Xaver Winterhalter
+Q17494068 # Madeleine au Bois d'Amour — Émile Bernard
+Q17494293 # Moisson au bord de la mer — Émile Bernard
+Q17494319 # La Montagne Sainte-Victoire — Paul Cézanne
+Q17494438 # Nature morte au tiroir ouvert — Paul Cézanne
+Q17494534 # Nuit d'été — Winslow Homer
+Q17494536 # Nuit d'été à Aagaardstrand — Edvard Munch
+Q17494575 # Ombres portées — Émile Friant
+Q17494727 # Paysage aux arbres verts — Maurice Denis
+Q17494945 # Pélerins allant à La Mecque — Léon Belly
+Q17494958 # Persée — Joseph Blanc
+Q17495204 # Portrait de l'artiste — Gustave Caillebotte
+Q17495264 # Portrait de Madame M. — Henri Rousseau
+Q17495292 # Portrait de Marcel Proust — Jacques-Émile Blanche
+Q17495316 # Portrait de Paul Ranson en tenue nabique — Paul Sérusier
+Q17495461 # Rencontre de Faust et de Marguerite — James Tissot
+Q17495466 # Répétition du "Joueur de flûte" et de la "Femme de Diomède" chez le prince Napoléon — Gustave Boulanger
+Q17495619 # Service divin au bord de la mer — Albert Edelfelt
+Q17495668 # Sommeil de Caliban — Odilon Redon
+Q17496146 # Vue de la gare du Luxembourg à Bruxelles — Henry Ottmann
+Q18543956 # La Chambre de Van Gogh à Arles — Vincent van Gogh
+Q19861902 # La Nuit — Jean-Léon Gérôme
+Q19968967 # La Pâleur du véritable amour — Eleanor Fortescue-Brickdale
+Q26221124 # L'Arlésienne — Vincent van Gogh
+Q43283476 # Femmes à la source — Paul Sérusier
+Q50132405 # Pan et oursons — Emmanuel Frémiet
+Q64410004 # Scène de l’inquisition en Espagne — Gabriel Ferrier
+Q64491301 # Sarpédon — Henri-Léopold Lévy
+Q64491314 # Le Bal de l'Opéra — Henri Gervex
+Q64494967 # Tétraèdres — Paul Sérusier
+Q17495108 # Portrait de Berthe Morisot à l'éventail — Édouard Manet
+Q22115548 # La Bergère rentrant des moutons — Camille Pissarro
+Q106233048 # Corinthe — Jean-Léon Gérôme
+Q110589850 # Les Nubiens — Louis-Ernest Barrias
+Q17494592 # Ouled Naîl — Étienne Dinet
+Q17492718 # Le Ballon
+Q17494286 # Misia à sa coiffeuse
+Q116262645 # Ulysse et Nausicaa — Jean Alfred Marioton
+Q119096447 # Madame la Mort — Paul Gauguin
+Q120837035 # La Commune — Henri-Léopold Lévy
+Q123338551 # Le Pardon — Émile Bernard
+Q123411837 # Portrait de William Molard — Paul Gauguin
+Q136029553 # Misère — Fernand Pelez
+Q17490762 # Au cabaret — Émile Bernard
+Q17491060 # Chioggia — Ettore Tito
+Q17491231 # Deux Paysannes italiennes et un enfant — Jean-Léon Gérôme
+Q17491287 # Église de Knocke — Camille Pissarro
+Q17491300 # Émile Verhaeren — Théo Van Rysselberghe
+Q17491334 # Entrée du port de La Rochelle — Paul Signac
+Q17491347 # Espagnol — Antoine Vollon
+Q17491455 # Femme étendant du linge — Camille Pissarro
+Q17494548 # Nymphe enlevée par un faune — Alexandre Cabanel
+Q17495022 # Plante verte dans une urne — Odilon Redon
+Q17491560 # La Foulaison du blé en Camargue — Rosa Bonheur
+Q110234071 # David" — Antonin Mercié
+Q17490764 # Dans un café — Gustave Caillebotte
+Q17492856 # Le Citron — Édouard Manet
+Q17495243 # Portrait de Madame Cézanne — Paul Cézanne
+Q17495330 # Victor Hugo — Léon Bonnat
+Q17495554 # Saint Sébastien — Jean-Jacques Henner
+Q17495621 # Siècle d'Auguste : Naissance de N.S. Jésus Christ — Jean-Léon Gérôme
+Q3791135 # Les Peupliers — Paul Cézanne
+Q17491872 # La Carmencita
+Q139565064 # Dante rencontre Matilda — Albert Maignan
+Q17492411 # La Toussaint — Émile Friant
+Q17492880 # Le Coq blanc — Kawamura Kiyoo
+Q17492983 # Le Héron aux ailes déployées — Alfred Sisley
+Q17493118 # Le Pardon de Notre-Dame-des-Portes à Châteauneuf-du-Faou — Paul Sérusier
+Q17493172 # Le Poète et la sirène — Gustave Moreau
+Q17493295 # Le Regard — Odilon Redon
+Q17493544 # L'Entrée du port de Marseille — Paul Signac
+Q17494877 # Paysage, baie méditerranéenne, vue d'Agay — Albert Marquet
+Q17495199 # Autoportrait à l'ami Daniel — Paul Gauguin
+Q17495219 # Portrait de l'artiste à l'âge de dix-huit ans — Maurice Denis
+Q17495270 # Portrait de madame Paul Bérard — Auguste Renoir
+Q17495545 # Saint Georges aux rochers rouges — Maurice Denis
+Q17495909 # Tranche de saumon — Jean Siméon Chardin
+Q64214027 # Le Baiser de la muse, d'après Frillié — Paul Cézanne
+Q105444311 # Petite danseuse de quatorze ans — Edgar Degas
+Q17491047 # Cheval gris au vert — Rosa Bonheur
+Q61022727 # La Vierge adorant l'hostie — Jean-Auguste-Dominique Ingres
+Q119354875 # L'Aveugle et le Paralytique — Jean Turcan
+Q131438265 # Portrait de Madame Redon — Odilon Redon
+Q136748257 # Portrait du peintre Rosa Bonheur aux côtés d'un bovidé — Édouard Louis Dubufe
+Q142094160 # La Montagne Sainte-Victoire — Paul Cézanne
+Q17491252 # Dix études de bélier — Rosa Bonheur
+Q17491405 # Fantasmagorie — Odilon Redon
+Q17491425 # Femme au bain — René-Xavier Prinet
+
+# Écartées
+Q3793237 # Le Canal du Loing
+Q17493677 # Les Deux Sœurs
+Q17492697 # Le Bain
+Q17493962 # Madame Charles Max
+Q17496081 # Vénus à Paphos
+Q17493029 # Le Marchand de tortues
+Q17495459 # Remise de chevreuils au ruisseau de Plaisir-Fontaine
+Q23639890 # Rhinocéros
+Q29018504 # L'Implorante
+Q17492307 # La Seine à Port-Marly, le lavoir
+Q18168653 # Le Cheval à la herse
+Q64491271 # La Danse au Moulin-Rouge
+Q64491272 # La Danse mauresque
+Q24555700 # L'Homme au nez cassé
+Q3713993 # Femmes à la terrasse d'un café le soir
+Q117708478 # Le Chapeau rouge
+Q124078112 # Trois Filles dans la neige
+Q138502918 # Boulevard vu d'en haut
+Q141106824 # Portrait aux cheveux bouclés, pull marin
+Q141693098 # Deux Jeunes Filles sur une banquette
+Q17491841 # Justine Dieulh
+Q17491852 # La Barrière fleurie
+Q17492017 # La Guinguette à Montmartre
+Q17492039 # La Légende bretonne
+Q17492419 # La Truite
+Q17492757 # Le Boxeur
+Q17492789 # Le Champ de blé d'or et de sarrasin
+Q17493147 # Le Peintre Thaulow et ses enfants
+Q17493462 # Le Violoncelliste Pilet
+Q17493513 # L'Enfance de Sixte-Quint
+Q17495002 # Pierre-Joseph Proudhon
+Q17495162 # Portrait de la baronne Nathaniel de Rothschild, née Charlotte de Rothschild
+Q17495368 # Portrait du marquis et de la marquise de Miramon et de leurs enfants
+Q17495398 # Mon oncle et mes deux cousines
+Q17495423 # Printemps. Pruniers en fleurs
+Q17495555 # Saint Sébastien martyr
+Q17495962 # Ulysse Butin
+Q3766158 # Le Petit paysan en bleu
+Q17492292 # La Seine à Argenteuil
+Q123985850 # Enfant avec un masque
+Q105444106 # Credo
+Q105681813 # Fontaine murale : L’Histoire de l’eau
+Q133572560 # Le Christ vert
+Q133878839 # La dévideuse
+Q139080978 # La Femme au voile
+Q142088249 # Deux Danseuses
+Q142089331 # Chasse aux lions (esquisse)
+Q17491137 # Cour de ferme en Normandie
+Q17491155 # Crispin et Scapin
+Q17491240 # Diane
+Q17491249 # Diligence à Louveciennes
+Q17491430 # Femme au jabot blanc
+Q17491449 # Femme demi-nue couchée : la rose
+Q17491927 # La Courtisane
+Q137872118 # La France impériale protégeant l'Agriculture et les Sciences
+Q107105112 # Vue d'Ornans
+Q17492818 # Le Chemin des Petits-Prés à By. Temps d'orage
+Q17493756 # Les Paysans de Flagey revenant de la foire
+Q17495246 # Madame Colonna Romano
+Q17492470 # Portrait de Mme la Vicomtesse de Saint Périer (Marie Jeanne de Kergorlay)
+Q17493914 # Louis de Fourcaud
+Q17495301 # Portrait de monsieur Alexandre Natanson
+Q17491057 # Chez soi ou Intimité
+Q17491366 # Les Blanchisseuses
+Q17491677 # Portrait d'Igor Stravinsky
+Q17491842 # Kew Green
+Q17492128 # La Mystérieuse
+Q17492278 # La Salle à manger au Cannet
+Q17492296 # La Seine à Bougival
+Q17492837 # Le Chevreuil chassé aux écoutes, printemps
+Q17493184 # Le Pont Boieldieu à Rouen, soleil couchant, temps brumeux
+Q17493795 # Les Toits, Saint-Cirq Lapopie (Lot)
+Q17493804 # Les Trois Fileuses
+Q17493923 # Louise Riesener
+Q17494055 # Portrait de madame Stephen Pichon
+Q17494191 # Marine, soleil couchant
+Q17494265 # La Sœur aînée
+Q17494785 # Paysage de Cagnes
+Q17494979 # Petite Bretonne assise
+Q17495098 # Portrait d'Antonin Proust
+Q17495435 # Promenade, sous-bois
+Q17495958 # Trouville, la sortie du port
+Q17496022 # Une fantasia. Algérie
+Q17496162 # Vue du Cannet
+Q18191157 # Harde de cerfs écoutant le rapproché
+Q122385962 # Héraklès tue les oiseaux du lac Stymphale
+Q17491109 # Concierge
+Q18191165 # Le Marchand de masques
+Q105160403 # Paysage à Argenteuil
+Q106703023 # La Porte de Tolède
+Q111651597 # Les Comédiens
+Q128788833 # Buste de Jean-Pierre Cortot
+Q138340439 # La Mort et le fossoyeur
+Q138456713 # Antar
+Q138571937 # Tête de jeune femme arabe
+Q140481588 # Les Deux Amis
+Q17491356 # Étretat, la Manneporte, reflets sur l'eau
+Q17491431 # Femme au miroir
+Q17494458 # Nature morte aux pommes et aux amandes
+Q138611590 # Tête de jeune fille arabe et étude de mains croisées
+Q139378709 # Le juif errant

@@ -19,7 +19,9 @@ interface CarnetState {
   expositionsFavorites: Record<string, boolean>;
   artistesFavoris: Record<string, boolean>;
   veilleEnregistres: Record<string, boolean>;
-  veilleDerniereConsultationId: string | null;
+    veilleConsommes: Record<string, boolean>;
+    veilleDerniereConsultationId: string | null;
+  datesAjout: Record<string, number>;
   jeux: JeuxState;
 }
 
@@ -31,6 +33,7 @@ interface CarnetContextValue extends CarnetState {
   toggleExpositionFavori: (expositionId: string) => void;
   toggleArtisteFavori: (artisteId: string) => void;
   toggleVeilleEnregistre: (contenuId: string) => void;
+    toggleVeilleConsomme: (contenuId: string) => void;
   setVeilleDerniereConsultation: (contenuId: string) => void;
   enregistrerPartie: (jeuId: string, score: number, xpGagne: number) => void;
 }
@@ -53,7 +56,9 @@ export function CarnetProvider({ children }: { children: React.ReactNode }) {
     expositionsFavorites: {},
     artistesFavoris: {},
     veilleEnregistres: {},
-    veilleDerniereConsultationId: null,
+        veilleConsommes: {},
+        veilleDerniereConsultationId: null,
+    datesAjout: {},
     jeux: JEUX_PAR_DEFAUT,
   });
   const [pret, setPret] = useState(false);
@@ -84,11 +89,16 @@ export function CarnetProvider({ children }: { children: React.ReactNode }) {
       pret,
       setNote: (artworkId, note) =>
         setState((prev) => ({ ...prev, notes: { ...prev.notes, [artworkId]: note } })),
-      toggleFavori: (artworkId) =>
-        setState((prev) => ({
-          ...prev,
-          favoris: { ...prev.favoris, [artworkId]: !prev.favoris[artworkId] },
-        })),
+            toggleFavori: (artworkId) =>
+        setState((prev) => {
+          const devientFavori = !prev.favoris[artworkId];
+          return {
+            ...prev,
+            favoris: { ...prev.favoris, [artworkId]: devientFavori },
+            // on retient quand l'œuvre a été ajoutée (pour « Dernières œuvres ajoutées » du profil)
+            datesAjout: devientFavori ? { ...prev.datesAjout, [artworkId]: Date.now() } : prev.datesAjout,
+          };
+        }),
       setExpositionNote: (expositionId, note) =>
         setState((prev) => ({
           ...prev,
@@ -115,7 +125,15 @@ export function CarnetProvider({ children }: { children: React.ReactNode }) {
             [contenuId]: !prev.veilleEnregistres[contenuId],
           },
         })),
-      setVeilleDerniereConsultation: (contenuId) =>
+            toggleVeilleConsomme: (contenuId) =>
+        setState((prev) => ({
+          ...prev,
+          veilleConsommes: {
+            ...prev.veilleConsommes,
+            [contenuId]: !prev.veilleConsommes[contenuId],
+          },
+        })),
+        setVeilleDerniereConsultation: (contenuId) =>
         setState((prev) => ({ ...prev, veilleDerniereConsultationId: contenuId })),
       enregistrerPartie: (jeuId, score, xpGagne) =>
         setState((prev) => {

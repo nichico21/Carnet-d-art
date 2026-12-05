@@ -11,7 +11,7 @@ import { Musee } from '../types/musee';
 import { ArtisteDetail } from '../components/artistes/ArtisteDetail';
 import { ArtistesView } from '../components/artistes/ArtistesView';
 import { ArtworkDetail } from '../components/ArtworkDetail';
-import { Bloc, construireBlocs, GridBlock } from '../components/ArtworkGrid';
+import { ECART_GRILLE, MARGE_LISTE, Rangee, RangeeOeuvres, useRangees } from '../components/RangeeOeuvres';
 import { CategoryList } from '../components/CategoryList';
 import { FilterBar, FiltresActifs } from '../components/FilterBar';
 import { MuseeDetail } from '../components/musees/MuseeDetail';
@@ -19,6 +19,7 @@ import { MuseesView } from '../components/musees/MuseesView';
 import { TriOeuvres } from '../components/TriOeuvres';
 import { correspondEpoque, trierEpoques } from '../oeuvres/epoque';
 import { OrdreOeuvres, trierParAnnee } from '../oeuvres/tri';
+import { FiltreCatalogue, consommerFiltreEnAttente, ecouterFiltreCatalogue } from '../store/filtreCatalogue';
 import { colors } from '../theme/colors';
 import { useCarnet } from '../store/CarnetContext';
 import { fonts } from '../theme/typography';
@@ -44,7 +45,7 @@ export function CatalogueScreen() {
   const [vue, setVue] = useState<(typeof VUES)[number]>('Œuvres');
   const [filtres, setFiltres] = useState<FiltresActifs>({});
   const [ordre, setOrdre] = useState<OrdreOeuvres>('aleatoire');
-  const liste = useRef<FlatList<Bloc>>(null);
+    const liste = useRef<FlatList<Rangee>>(null);
   // les époques de la liste de filtres sont classées du plus ancien siècle au plus récent
   const facettes = useMemo(() => ({ ...FACETTES, epoques: trierEpoques(FACETTES.epoques) }), []);
   const { notes, favoris, setNote, toggleFavori } = useCarnet();
@@ -72,7 +73,19 @@ export function CatalogueScreen() {
 
   // « Aléatoire » garde la liste mélangée ci-dessus ; les deux autres ordres sont chronologiques
   const affichees = useMemo(() => (ordre === 'aleatoire' ? data : trierParAnnee(data, ordre)), [data, ordre]);
-  const blocs = useMemo(() => construireBlocs(affichees), [affichees]);
+      const rangees = useRangees(affichees);
+
+  // Une fiche d'œuvre peut demander d'ouvrir le catalogue filtré sur un artiste ou un musée
+  useEffect(() => {
+    const appliquer = (filtre: FiltreCatalogue) => {
+      setSousOnglet('Catalogue');
+      setVue('Œuvres');
+      setFiltres(filtre);
+    };
+    const enAttente = consommerFiltreEnAttente();
+    if (enAttente) appliquer(enAttente);
+    return ecouterFiltreCatalogue(appliquer);
+  }, []);
 
   const changerOrdre = (o: OrdreOeuvres) => {
     setOrdre(o);
@@ -114,13 +127,13 @@ export function CatalogueScreen() {
         ) : (
           <FlatList
             ref={liste}
-            data={blocs}
-            keyExtractor={(b) => b.key}
-            renderItem={({ item }) => <GridBlock bloc={item} onPressItem={setSelected} />}
+                        data={rangees}
+            keyExtractor={(r) => r.key}
+            renderItem={({ item }) => <RangeeOeuvres rangee={item} ecart={ECART_GRILLE} onPressItem={setSelected} />}
             contentContainerStyle={styles.list}
-            initialNumToRender={3}
-            maxToRenderPerBatch={2}
-            windowSize={5}
+            initialNumToRender={6}
+            maxToRenderPerBatch={4}
+            windowSize={7}
             removeClippedSubviews
           />
         )
@@ -230,5 +243,5 @@ const styles = StyleSheet.create({
   vueTextActive: { color: colors.accent },
   vueUnderline: { height: 2, backgroundColor: colors.accent, marginTop: 8, borderRadius: 1 },
   vide: { fontFamily: fonts.ui, fontSize: 14, color: colors.textSecondary, textAlign: 'center', marginTop: 40, paddingHorizontal: 32 },
-  list: { paddingHorizontal: 20, paddingBottom: 24 },
+    list: { paddingHorizontal: MARGE_LISTE, paddingBottom: 24 },
 });

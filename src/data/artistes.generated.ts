@@ -118,8 +118,10 @@ export const ARTISTES: Artiste[] = [
       "Q16038630",
       "Q17490847",
       "Q17490962",
+      "Q17491848",
       "Q17491997",
       "Q17492331",
+      "Q17492983",
       "Q20266151",
       "Q2381965",
       "Q2838937",
@@ -134,11 +136,11 @@ export const ARTISTES: Artiste[] = [
       "Q3875097",
       "Q3955422"
     ],
-    "nombreOeuvres": 18,
+    "nombreOeuvres": 20,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 16
+        "nombre": 18
       },
       {
         "id": "art-institute-of-chicago",
@@ -208,7 +210,11 @@ export const ARTISTES: Artiste[] = [
       "Q17491097",
       "Q17491783",
       "Q17491790",
+      "Q17491836",
+      "Q17492123",
       "Q17492951",
+      "Q17495270",
+      "Q17495491",
       "Q20267498",
       "Q20267500",
       "Q20267511",
@@ -219,6 +225,8 @@ export const ARTISTES: Artiste[] = [
       "Q3211900",
       "Q3633456",
       "Q3682520",
+      "Q3756782",
+      "Q3766165",
       "Q3795766",
       "Q3808227",
       "Q3821171",
@@ -237,11 +245,11 @@ export const ARTISTES: Artiste[] = [
       "Q630121",
       "Q683274"
     ],
-    "nombreOeuvres": 43,
+    "nombreOeuvres": 49,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 33
+        "nombre": 39
       },
       {
         "id": "art-institute-of-chicago",
@@ -307,17 +315,22 @@ export const ARTISTES: Artiste[] = [
       "Q17491044",
       "Q17491090",
       "Q17491279",
+      "Q17491287",
+      "Q17491336",
+      "Q17491455",
+      "Q17491581",
       "Q17492055",
       "Q17492323",
       "Q20088061",
+      "Q22115548",
       "Q2843906",
       "Q8192229"
     ],
-    "nombreOeuvres": 13,
+    "nombreOeuvres": 18,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 12
+        "nombre": 17
       },
       {
         "id": "art-institute-of-chicago",
@@ -376,6 +389,7 @@ export const ARTISTES: Artiste[] = [
       "Q1167912",
       "Q11826533",
       "Q1212084",
+      "Q123985174",
       "Q1451508",
       "Q15974183",
       "Q17436678",
@@ -388,12 +402,17 @@ export const ARTISTES: Artiste[] = [
       "Q17491064",
       "Q17491280",
       "Q17491281",
+      "Q17491886",
       "Q17492002",
       "Q17492319",
       "Q17492321",
       "Q17492333",
       "Q17492904",
       "Q17492954",
+      "Q17493132",
+      "Q17493809",
+      "Q17494035",
+      "Q18922918",
       "Q20266369",
       "Q20266903",
       "Q20267583",
@@ -409,6 +428,10 @@ export const ARTISTES: Artiste[] = [
       "Q3231771",
       "Q3236083",
       "Q3454959",
+      "Q3791331",
+      "Q3793016",
+      "Q3794124",
+      "Q3795191",
       "Q3820704",
       "Q3820705",
       "Q3820706",
@@ -423,11 +446,11 @@ export const ARTISTES: Artiste[] = [
       "Q4429116",
       "Q7723379"
     ],
-    "nombreOeuvres": 51,
+    "nombreOeuvres": 61,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 43
+        "nombre": 53
       },
       {
         "id": "art-institute-of-chicago",
@@ -472,6 +495,7 @@ export const ARTISTES: Artiste[] = [
     "anneeNaissance": 1834,
     "anneeDeces": 1917,
     "oeuvresIds": [
+      "Q105444311",
       "Q1125919",
       "Q1239950",
       "Q17490745",
@@ -494,6 +518,7 @@ export const ARTISTES: Artiste[] = [
       "Q3713907",
       "Q3713909",
       "Q3713911",
+      "Q3794019",
       "Q3807752",
       "Q3819661",
       "Q3821820",
@@ -511,11 +536,11 @@ export const ARTISTES: Artiste[] = [
       "Q3955081",
       "Q5753517"
     ],
-    "nombreOeuvres": 38,
+    "nombreOeuvres": 40,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 33
+        "nombre": 35
       },
       {
         "id": "art-institute-of-chicago",
@@ -584,6 +609,9 @@ export const ARTISTES: Artiste[] = [
       "Q17490851",
       "Q17490865",
       "Q17490935",
+      "Q17492856",
+      "Q17494570",
+      "Q17495108",
       "Q210277",
       "Q2481954",
       "Q2529703",
@@ -601,11 +629,11 @@ export const ARTISTES: Artiste[] = [
       "Q775407",
       "Q942276"
     ],
-    "nombreOeuvres": 30,
+    "nombreOeuvres": 33,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 27
+        "nombre": 30
       },
       {
         "id": "art-institute-of-chicago",
@@ -670,13 +698,14 @@ export const ARTISTES: Artiste[] = [
       "Q17492896",
       "Q17492920",
       "Q17492922",
+      "Q17493347",
       "Q20266332"
     ],
-    "nombreOeuvres": 12,
+    "nombreOeuvres": 13,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 11
+        "nombre": 12
       },
       {
         "id": "art-institute-of-chicago",
@@ -883,6 +912,7 @@ export const ARTISTES: Artiste[] = [
     "anneeNaissance": 1840,
     "anneeDeces": 1916,
     "oeuvresIds": [
+      "Q131438265",
       "Q17490719",
       "Q17490724",
       "Q17490792",
@@ -891,16 +921,20 @@ export const ARTISTES: Artiste[] = [
       "Q17490915",
       "Q17490979",
       "Q17491385",
+      "Q17491405",
       "Q17492069",
+      "Q17493295",
+      "Q17495022",
+      "Q17495668",
       "Q20261224",
       "Q20262365",
       "Q3236211"
     ],
-    "nombreOeuvres": 12,
+    "nombreOeuvres": 17,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 10
+        "nombre": 15
       },
       {
         "id": "art-institute-of-chicago",
@@ -947,6 +981,7 @@ export const ARTISTES: Artiste[] = [
     "anneeDeces": 1906,
     "oeuvresIds": [
       "Q1165042",
+      "Q142094160",
       "Q17490706",
       "Q17490813",
       "Q17490823",
@@ -957,6 +992,9 @@ export const ARTISTES: Artiste[] = [
       "Q17491074",
       "Q17491165",
       "Q17491972",
+      "Q17494319",
+      "Q17494438",
+      "Q17495243",
       "Q1884998",
       "Q2656755",
       "Q2962671",
@@ -966,6 +1004,8 @@ export const ARTISTES: Artiste[] = [
       "Q3632882",
       "Q3632883",
       "Q3694813",
+      "Q3791135",
+      "Q3795192",
       "Q3818018",
       "Q3820951",
       "Q3821651",
@@ -978,15 +1018,16 @@ export const ARTISTES: Artiste[] = [
       "Q3983798",
       "Q4024897",
       "Q614986",
+      "Q64214027",
       "Q7232274",
       "Q9183696",
       "Q955670"
     ],
-    "nombreOeuvres": 35,
+    "nombreOeuvres": 42,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 33
+        "nombre": 40
       },
       {
         "id": "art-institute-of-chicago",
@@ -1047,9 +1088,16 @@ export const ARTISTES: Artiste[] = [
     "anneeNaissance": 1848,
     "anneeDeces": 1903,
     "oeuvresIds": [
+      "Q119096447",
       "Q11918682",
+      "Q123411837",
       "Q1422666",
+      "Q17491350",
       "Q17491976",
+      "Q17492643",
+      "Q17493299",
+      "Q17493569",
+      "Q17495199",
       "Q19894296",
       "Q20266356",
       "Q2872722",
@@ -1062,11 +1110,11 @@ export const ARTISTES: Artiste[] = [
       "Q9162690",
       "Q930535"
     ],
-    "nombreOeuvres": 14,
+    "nombreOeuvres": 21,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 11
+        "nombre": 18
       },
       {
         "id": "art-institute-of-chicago",
@@ -1123,17 +1171,18 @@ export const ARTISTES: Artiste[] = [
       "Q17492360",
       "Q17492369",
       "Q17492394",
+      "Q17492795",
       "Q17492885",
       "Q17492969",
       "Q2842418",
       "Q3819310",
       "Q3821557"
     ],
-    "nombreOeuvres": 14,
+    "nombreOeuvres": 15,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 14
+        "nombre": 15
       }
     ]
   },
@@ -1254,14 +1303,18 @@ export const ARTISTES: Artiste[] = [
       "Q1213917",
       "Q1464531",
       "Q17491222",
+      "Q17493783",
+      "Q18543956",
       "Q18713076",
       "Q20265518",
       "Q20266924",
       "Q2269047",
+      "Q26221124",
       "Q3399385",
       "Q3630735",
       "Q3661863",
       "Q3703013",
+      "Q3753366",
       "Q3847052",
       "Q3933507",
       "Q5287337",
@@ -1269,11 +1322,11 @@ export const ARTISTES: Artiste[] = [
       "Q9162657",
       "Q9332868"
     ],
-    "nombreOeuvres": 19,
+    "nombreOeuvres": 23,
     "musees": [
       {
         "id": "musee-d-orsay",
-        "nombre": 14
+        "nombre": 18
       },
       {
         "id": "art-institute-of-chicago",

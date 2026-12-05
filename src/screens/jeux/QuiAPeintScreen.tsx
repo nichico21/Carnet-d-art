@@ -8,7 +8,9 @@ import { ARTWORKS } from '../../data/artworks.generated';
 import { Artwork } from '../../types/artwork';
 import { ArtworkCover } from '../../components/ArtworkCover';
 import { ArtworkDetail } from '../../components/ArtworkDetail';
-import { genererQuestionsQuiAPeint, QuestionQuiAPeint } from '../../games/questions';
+import { oeuvresJouables, QuestionQuiAPeint } from '../../games/questions';
+import { anneesArtistes, genererQuestionsReglees } from '../../games/reglages';
+import { useReglagesQuiAPeint } from '../../store/reglagesJeux';
 import { useCarnet } from '../../store/CarnetContext';
 import { colors } from '../../theme/colors';
 import { fonts } from '../../theme/typography';
@@ -19,13 +21,18 @@ export function QuiAPeintScreen() {
   const navigation = useNavigation();
   const { notes, favoris, setNote, toggleFavori, enregistrerPartie } = useCarnet();
 
-  const questions = useMemo(() => genererQuestionsQuiAPeint(ARTWORKS, 10), []);
+  const { reglages, pret } = useReglagesQuiAPeint();
+  // Les questions sont tirées une seule fois, dès que les réglages sont lus.
+  const questions = useMemo(() => (pret ? genererQuestionsReglees(ARTWORKS, reglages, 10) : []), [pret]);
+  const annees = useMemo(() => anneesArtistes(oeuvresJouables(ARTWORKS)), []);
   const [index, setIndex] = useState(0);
   const [selection, setSelection] = useState<number | null>(null);
   const [score, setScore] = useState(0);
   const [resultats, setResultats] = useState<boolean[]>([]);
   const [termine, setTermine] = useState(false);
   const [enregistre, setEnregistre] = useState(false);
+  // Numéro de la question dont on a affiché le titre et la date de l'œuvre (rien d'affiché à la question suivante).
+  const [infoIndex, setInfoIndex] = useState<number | null>(null);
 
 const [artworkOuvert, setArtworkOuvert] = useState<Artwork | null>(null);
 
@@ -37,6 +44,8 @@ useEffect(() => {
   }
 }, [selection, index, questions]);
 
+
+  if (!pret) return <SafeAreaView edges={['top']} style={styles.container} />;
 
   if (questions.length === 0) {
     return (
@@ -50,7 +59,7 @@ useEffect(() => {
         </View>
         <View style={styles.videBloc}>
           <Text style={styles.videTexte}>
-            Pas encore assez d'œuvres avec artiste identifié pour lancer ce jeu.
+            Pas assez d'œuvres avec ces réglages pour lancer ce jeu : élargissez la sélection.
           </Text>
         </View>
       </SafeAreaView>
@@ -172,6 +181,25 @@ useEffect(() => {
       <ScrollView contentContainerStyle={styles.scrollContent} showsVerticalScrollIndicator={false}>
         <View style={styles.image}>
           <ArtworkCover artwork={question.artwork} width={800} contentFit="contain" />
+          {infoIndex === index ? (
+            <View style={styles.voile} pointerEvents="none">
+              <Text style={styles.voileTitre} numberOfLines={5}>
+                {question.artwork.titre}
+              </Text>
+              {question.artwork.annee ? <Text style={styles.voileDate}>{question.artwork.annee}</Text> : null}
+            </View>
+          ) : (
+            <View style={styles.pastilleInfo} pointerEvents="none">
+              <Ionicons name="information-circle-outline" size={18} color="#FFFFFF" />
+            </View>
+          )}
+          {/* Zone tactile posée par-dessus l'image : elle reçoit l'appui quoi que fasse l'image en dessous. */}
+          <Pressable
+            style={StyleSheet.absoluteFill}
+            onPress={() => setInfoIndex(infoIndex === index ? null : index)}
+            accessibilityRole="button"
+            accessibilityLabel="Afficher ou masquer le titre et la date de l'œuvre"
+          />
         </View>
 
         <Text style={styles.question}>Qui a peint cette œuvre ?</Text>
@@ -197,6 +225,9 @@ useEffect(() => {
               >
                 <Text style={styleTexte} numberOfLines={2}>
                   {option}
+                  {reglages.indices && annees[option] ? (
+                    <Text style={[styles.optionDates, revele ? styles.optionDatesRevele : null]}>{`  ${annees[option]}`}</Text>
+                  ) : null}
                 </Text>
                 {selection !== null && estCorrecte && (
                   <Ionicons name="checkmark-circle" size={18} color={colors.surface} />
@@ -271,6 +302,12 @@ const styles = StyleSheet.create({
   optionFausse: { backgroundColor: colors.negative, borderColor: colors.negative },
   optionTexte: { flex: 1, fontFamily: fonts.uiMedium, fontSize: 15, color: colors.textPrimary },
   optionTexteRevele: { color: colors.surface },
+  optionDates: { fontFamily: fonts.ui, fontSize: 12.5, color: colors.textSecondary },
+  optionDatesRevele: { color: 'rgba(255,255,255,0.85)' },
+  voile: { position: 'absolute', top: 0, bottom: 0, left: 0, right: 0, backgroundColor: 'rgba(10,8,6,0.72)', alignItems: 'center', justifyContent: 'center', paddingHorizontal: 24 },
+  voileTitre: { fontFamily: fonts.display, fontSize: 24, lineHeight: 28, color: '#FFFFFF', textAlign: 'center' },
+  voileDate: { fontFamily: fonts.uiMedium, fontSize: 15, color: 'rgba(255,255,255,0.85)', marginTop: 8 },
+  pastilleInfo: { position: 'absolute', right: 8, bottom: 8, width: 28, height: 28, borderRadius: 14, backgroundColor: 'rgba(10,8,6,0.55)', alignItems: 'center', justifyContent: 'center' },
   boutonZone: {
     paddingHorizontal: 20,
     paddingTop: 10,

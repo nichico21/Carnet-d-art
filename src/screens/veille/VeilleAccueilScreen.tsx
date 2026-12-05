@@ -1,232 +1,179 @@
-import React, { useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Animated, Easing, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { Image } from 'expo-image';
 import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { CONTENUS_VEILLE, DERNIERS_AJOUTS } from '../../data/veille.generated';
-import { TYPE_VEILLE_LABELS, ContenuVeille } from '../../types/veille';
-import { SelectionCard } from '../../components/veille/SelectionCard';
+import { ContenuVeille } from '../../types/veille';
+import { BandeauVeille } from '../../components/veille/BandeauVeille';
 import { ContenuDetail } from '../../components/veille/ContenuDetail';
+import { GaletsRubriques } from '../../components/veille/GaletsRubriques';
+import { OngletDerniersAjouts } from '../../components/veille/OngletDerniersAjouts';
+import { OngletPlusConsultes } from '../../components/veille/OngletPlusConsultes';
 import { useCarnet } from '../../store/CarnetContext';
+import { CategorieEnregistree, compterEnregistres, compterParRubrique, selectionBandeau } from '../../veille/rubriques';
 import { colors } from '../../theme/colors';
 import { fonts } from '../../theme/typography';
 import { ExploreStackParamList } from '../../navigation/ExploreStack';
 
 const ONGLETS = ['Pour vous', 'Derniers ajouts', 'Les plus consultés'] as const;
+type Onglet = (typeof ONGLETS)[number];
+
+// Durées de la transition entre onglets (en millisecondes) : le contenu s'efface vite, puis le nouveau apparaît en glissant.
+const SORTIE = 0;
+const ENTREE = 230;
+const GLISSEMENT = 10;
+const GLISSEMENT_TRAIT = 150;
+
+type Mesure = { x: number; largeur: number } | undefined;
 
 export function VeilleAccueilScreen() {
   const navigation = useNavigation<NativeStackNavigationProp<ExploreStackParamList>>();
-  const { veilleEnregistres, veilleDerniereConsultationId, setVeilleDerniereConsultation } = useCarnet();
+  const { veilleEnregistres, setVeilleDerniereConsultation } = useCarnet();
   const [selectionne, setSelectionne] = useState<ContenuVeille | null>(null);
+
+  // L'onglet choisi (qui commande le trait rouge) et l'onglet dont le contenu est affiché : ils diffèrent le temps de l'effacement.
+  const [ongletActif, setOngletActif] = useState<Onglet>('Pour vous');
+  const [ongletAffiche, setOngletAffiche] = useState<Onglet>('Pour vous');
+  const opacite = useRef(new Animated.Value(1)).current;
+  const decalage = useRef(new Animated.Value(0)).current;
+  const jeton = useRef(0);
 
   function ouvrir(contenu: ContenuVeille) {
     setVeilleDerniereConsultation(contenu.id);
     setSelectionne(contenu);
   }
 
-  const derniereConsultation =
-    CONTENUS_VEILLE.find((c) => c.id === veilleDerniereConsultationId) ?? null;
+  function changerOnglet(nouveau: Onglet) {
+    if (nouveau === ongletActif) return;
+    const direction = ONGLETS.indexOf(nouveau) > ONGLETS.indexOf(ongletActif) ? 1 : -1;
+    const ce = ++jeton.current; // un appui plus récent annule la transition en cours
+    opacite.stopAnimation();
+    decalage.stopAnimation();
+    setOngletActif(nouveau);
+    Animated.timing(opacite, { toValue: 0, duration: SORTIE, useNativeDriver: true }).start(() => {
+      if (jeton.current !== ce) return;
+      setOngletAffiche(nouveau);
+      decalage.setValue(direction * GLISSEMENT);
+      Animated.parallel([
+        Animated.timing(opacite, { toValue: 1, duration: ENTREE, useNativeDriver: true }),
+        Animated.timing(decalage, { toValue: 0, duration: ENTREE, easing: Easing.out(Easing.cubic), useNativeDriver: true }),
+      ]).start();
+    });
+  }
 
-  const compteursEnregistres = useMemo(() => {
-    const enregistres = CONTENUS_VEILLE.filter((c) => veilleEnregistres[c.id]);
-    const aLire = enregistres.filter((c) => c.type === 'article' || c.type === 'expo').length;
-    const aEcouter = enregistres.filter((c) => c.type === 'podcast').length;
-    const aRegarder = enregistres.filter((c) => c.type === 'documentaire' || c.type === 'video').length;
-    return { aLire, aEcouter, aRegarder };
-  }, [veilleEnregistres]);
+  // Le trait rouge sous l'onglet actif glisse d'un onglet à l'autre (il se place sans animation la première fois).
+  const [mesures, setMesures] = useState<Mesure[]>(ONGLETS.map(() => undefined));
+  const gauche = useRef(new Animated.Value(0)).current;
+  const largeurTrait = useRef(new Animated.Value(0)).current;
+  const traitPlace = useRef(false);
+
+  useEffect(() => {
+    const m = mesures[ONGLETS.indexOf(ongletActif)];
+    if (!m) return;
+    if (!traitPlace.current) {
+      gauche.setValue(m.x);
+      largeurTrait.setValue(m.largeur);
+      traitPlace.current = true;
+      return;
+    }
+    Animated.parallel([
+      Animated.timing(gauche, { toValue: m.x, duration: GLISSEMENT_TRAIT, easing: Easing.out(Easing.cubic), useNativeDriver: false }),
+      Animated.timing(largeurTrait, { toValue: m.largeur, duration: GLISSEMENT_TRAIT, easing: Easing.out(Easing.cubic), useNativeDriver: false }),
+    ]).start();
+  }, [ongletActif, mesures, gauche, largeurTrait]);
+
+  const bandeau = useMemo(() => selectionBandeau(DERNIERS_AJOUTS, 5), []);
+  const rubriques = useMemo(() => compterParRubrique(CONTENUS_VEILLE), []);
+  const enregistres = useMemo(() => compterEnregistres(CONTENUS_VEILLE, veilleEnregistres), [veilleEnregistres]);
+
+  const voirEnregistres = (categorie: CategorieEnregistree) => navigation.navigate('ListeContenus', { mode: 'enregistres', categorie });
 
   return (
     <SafeAreaView edges={['top']} style={styles.container}>
-      <ScrollView showsVerticalScrollIndicator={false}>
-        <View style={styles.headerRow}>
-          <View>
-            <Text style={styles.titre}>Veille culturelle</Text>
-            <Text style={styles.sousTitre}>
-              Votre sélection personnalisée pour nourrir votre curiosité.
-            </Text>
-          </View>
-          <Ionicons name="notifications-outline" size={22} color={colors.textPrimary} />
-        </View>
+      <View style={styles.headerRow}>
+        <Text style={styles.titre}>Veille culturelle</Text>
+        <Ionicons name="notifications-outline" size={22} color={colors.textPrimary} />
+      </View>
 
-        <View style={styles.ongletsRow}>
-          {ONGLETS.map((o) => {
-            const active = o === 'Pour vous';
-            return (
-              <Pressable
-                key={o}
-                style={styles.ongletItem}
-                onPress={() => {
-                  if (o === 'Derniers ajouts') navigation.navigate('DerniersAjouts');
-                  if (o === 'Les plus consultés') navigation.navigate('PlusConsultes');
-                }}
-              >
-                <Text style={[styles.ongletText, active && styles.ongletTextActive]}>{o}</Text>
-                {active && <View style={styles.ongletUnderline} />}
-              </Pressable>
-            );
-          })}
-        </View>
+      <View style={styles.ongletsRow}>
+        {ONGLETS.map((o, i) => (
+          <Pressable
+            key={o}
+            style={styles.ongletItem}
+            onPress={() => changerOnglet(o)}
+            onLayout={(e: { nativeEvent: { layout: { x: number; width: number } } }) => {
+              const { x, width } = e.nativeEvent.layout;
+              setMesures((avant) => {
+                if (avant[i]?.x === x && avant[i]?.largeur === width) return avant;
+                const copie = [...avant];
+                copie[i] = { x, largeur: width };
+                return copie;
+              });
+            }}
+          >
+            <Text style={[styles.ongletText, o === ongletActif && styles.ongletTextActive]}>{o}</Text>
+          </Pressable>
+        ))}
+        <Animated.View pointerEvents="none" style={[styles.trait, { left: gauche, width: largeurTrait }]} />
+      </View>
 
-        <Section title="Sélection pour vous">
-          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.hScroll}>
-            {DERNIERS_AJOUTS.slice(0, 5).map((c) => (
-              <SelectionCard key={c.id} contenu={c} onPress={() => ouvrir(c)} />
-            ))}
+      <Animated.View style={[styles.contenu, { opacity: opacite, transform: [{ translateX: decalage }] }]}>
+        {ongletAffiche === 'Pour vous' ? (
+          <ScrollView showsVerticalScrollIndicator={false}>
+            {bandeau.length > 0 ? <BandeauVeille contenus={bandeau} onOuvrir={ouvrir} /> : null}
+
+            <View style={styles.galets}>
+              <GaletsRubriques compteurs={rubriques} onPress={(rubrique) => navigation.navigate('ListeContenus', { mode: 'rubrique', rubrique })} />
+            </View>
+
+            <View style={styles.section}>
+              <Text style={styles.sectionTitle}>Vos contenus enregistrés</Text>
+              <View style={styles.tilesRow}>
+                <Tile icon="book-outline" label="À lire" value={enregistres.aLire} onPress={() => voirEnregistres('aLire')} />
+                <Tile icon="headset-outline" label="À écouter" value={enregistres.aEcouter} onPress={() => voirEnregistres('aEcouter')} />
+                <Tile icon="videocam-outline" label="À regarder" value={enregistres.aRegarder} onPress={() => voirEnregistres('aRegarder')} />
+              </View>
+            </View>
           </ScrollView>
-        </Section>
-
-        {derniereConsultation && (
-          <Section title="Reprendre vos contenus" noAction>
-            <Pressable style={styles.reprendreCard} onPress={() => ouvrir(derniereConsultation)}>
-              <View style={styles.reprendreThumb}>
-                {derniereConsultation.imageUrl ? (
-                  <Image
-                    source={{ uri: derniereConsultation.imageUrl }}
-                    style={StyleSheet.absoluteFill}
-                    contentFit="cover"
-                  />
-                ) : (
-                  <View style={[StyleSheet.absoluteFill, { backgroundColor: colors.border }]} />
-                )}
-              </View>
-              <View style={styles.reprendreBody}>
-                <Text style={styles.reprendreType}>
-                  {TYPE_VEILLE_LABELS[derniereConsultation.type].toUpperCase()}
-                </Text>
-                <Text style={styles.reprendreTitre} numberOfLines={2}>
-                  {derniereConsultation.titre}
-                </Text>
-              </View>
-              <Ionicons name="play-circle" size={28} color={colors.accent} />
-            </Pressable>
-          </Section>
+        ) : ongletAffiche === 'Derniers ajouts' ? (
+          <OngletDerniersAjouts onOuvrir={ouvrir} />
+        ) : (
+          <OngletPlusConsultes onOuvrir={ouvrir} />
         )}
+      </Animated.View>
 
-        <Section title="Vos contenus enregistrés" noAction>
-          <View style={styles.tilesRow}>
-            <Tile icon="book-outline" label="À lire" value={compteursEnregistres.aLire} />
-            <Tile icon="headset-outline" label="À écouter" value={compteursEnregistres.aEcouter} />
-            <Tile icon="videocam-outline" label="À regarder" value={compteursEnregistres.aRegarder} />
-          </View>
-        </Section>
-      </ScrollView>
       <ContenuDetail contenu={selectionne} onClose={() => setSelectionne(null)} />
     </SafeAreaView>
   );
 }
 
-function Section({
-  title,
-  noAction,
-  children,
-}: {
-  title: string;
-  noAction?: boolean;
-  children: React.ReactNode;
-}) {
+function Tile({ icon, label, value, onPress }: { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; value: number; onPress: () => void }) {
   return (
-    <View style={styles.section}>
-      <View style={styles.sectionHeader}>
-        <Text style={styles.sectionTitle}>{title}</Text>
-        {!noAction && <Text style={styles.voirTout}>Voir tout</Text>}
-      </View>
-      {children}
-    </View>
-  );
-}
-
-function Tile({
-  icon,
-  label,
-  value,
-}: {
-  icon: React.ComponentProps<typeof Ionicons>['name'];
-  label: string;
-  value: number;
-}) {
-  return (
-    <View style={styles.tile}>
+    <Pressable style={styles.tile} onPress={onPress} accessibilityRole="button" accessibilityLabel={`${label} : ${value}`}>
       <Ionicons name={icon} size={20} color={colors.accent} />
       <Text style={styles.tileValue}>{value}</Text>
       <Text style={styles.tileLabel}>{label}</Text>
-    </View>
+    </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background },
-  headerRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'flex-start',
-    paddingHorizontal: 20,
-    paddingTop: 8,
-  },
+  headerRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', paddingHorizontal: 20, paddingTop: 8 },
   titre: { fontFamily: fonts.display, fontSize: 34, color: colors.textPrimary },
-  sousTitre: {
-    fontFamily: fonts.displayRegular,
-    fontSize: 17,
-    color: colors.textSecondary,
-    marginTop: 4,
-    maxWidth: 260,
-  },
-  ongletsRow: {
-    flexDirection: 'row',
-    gap: 20,
-    paddingHorizontal: 20,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.border,
-    marginTop: 18,
-    marginBottom: 14,
-  },
-  ongletItem: { paddingBottom: 10 },
+  ongletsRow: { flexDirection: 'row', gap: 20, paddingHorizontal: 20, borderBottomWidth: 1, borderBottomColor: colors.border, marginTop: 14 },
+  ongletItem: { paddingBottom: 12 },
   ongletText: { fontFamily: fonts.display, fontSize: 18, color: colors.textSecondary },
   ongletTextActive: { color: colors.accent },
-  ongletUnderline: { height: 2, backgroundColor: colors.accent, marginTop: 8, borderRadius: 1 },
-  section: { marginTop: 10, paddingLeft: 20 },
-  sectionHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    paddingRight: 20,
-    marginBottom: 12,
-  },
-  sectionTitle: { fontFamily: fonts.display, fontSize: 24, color: colors.textPrimary },
-  voirTout: { fontFamily: fonts.uiMedium, fontSize: 12, color: colors.accent },
-  hScroll: { marginRight: -20 },
-  reprendreCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: colors.surface,
-    borderWidth: 1,
-    borderColor: colors.border,
-    borderRadius: 14,
-    padding: 10,
-    marginRight: 20,
-    gap: 12,
-  },
-  reprendreThumb: { width: 52, height: 52, borderRadius: 10, overflow: 'hidden' },
-  reprendreBody: { flex: 1 },
-  reprendreType: {
-    fontFamily: fonts.uiSemiBold,
-    fontSize: 10,
-    color: colors.textSecondary,
-    letterSpacing: 0.4,
-  },
-  reprendreTitre: { fontFamily: fonts.display, fontSize: 17, color: colors.textPrimary, marginTop: 2 },
-  tilesRow: { flexDirection: 'row', gap: 10, paddingRight: 20, paddingBottom: 20 },
-  tile: {
-    flex: 1,
-    backgroundColor: colors.surface,
-    borderWidth: 1,
-    borderColor: colors.border,
-    borderRadius: 14,
-    paddingVertical: 16,
-    alignItems: 'center',
-    gap: 4,
-  },
+  trait: { position: 'absolute', bottom: 0, height: 2, borderRadius: 1, backgroundColor: colors.accent },
+  contenu: { flex: 1 },
+  galets: { marginTop: 12 },
+  section: { marginTop: 26, paddingHorizontal: 20 },
+  sectionTitle: { fontFamily: fonts.display, fontSize: 24, color: colors.textPrimary, marginBottom: 12 },
+  tilesRow: { flexDirection: 'row', gap: 10, paddingBottom: 28 },
+  tile: { flex: 1, backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border, borderRadius: 14, paddingVertical: 16, alignItems: 'center', gap: 4 },
   tileValue: { fontFamily: fonts.display, fontSize: 20, color: colors.textPrimary },
   tileLabel: { fontFamily: fonts.ui, fontSize: 11, color: colors.textSecondary },
 });

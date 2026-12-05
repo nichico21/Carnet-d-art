@@ -1,268 +1,177 @@
 import React, { useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
-import { Ionicons } from '@expo/vector-icons';
-import { useNavigation } from '@react-navigation/native';
+import { ScrollView, StatusBar, StyleSheet, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useIsFocused, useNavigation } from '@react-navigation/native';
+import { ACCROCHES_OEUVRES, OEUVRES_CHOISIES } from '../accueil/selection';
+import { expoAMettreEnAvant, veillePourAccueil } from '../accueil/accueil';
+import { construireBandeau, DiapoBandeau } from '../accueil/bandeau';
+import { oeuvresPourVignettes } from '../accueil/vignettes';
+import { ArtworkDetail } from '../components/ArtworkDetail';
+import { ExpositionCard } from '../components/ExpositionCard';
+import { ArtisteDetail } from '../components/artistes/ArtisteDetail';
+import { BandeauDuJour, RECOUVREMENT_FEUILLE } from '../components/accueil/BandeauDuJour';
+import { CarteOeuvre } from '../components/accueil/CarteOeuvre';
+import { CarteVeille } from '../components/accueil/CarteVeille';
+import { EnteteSection } from '../components/accueil/EnteteSection';
+import { ContenuDetail } from '../components/veille/ContenuDetail';
+import { ARTISTES } from '../data/artistes.generated';
 import { ARTWORKS } from '../data/artworks.generated';
 import { EXPOSITIONS } from '../data/expositions.generated';
-import { PARCE_QUE_VOUS_AIMEZ } from '../data/accueil';
-import { NouveauteCard } from '../components/accueil/NouveauteCard';
-import { ExpositionCard } from '../components/ExpositionCard';
+import { JEUX } from '../data/jeux';
+import { DERNIERS_AJOUTS } from '../data/veille.generated';
 import { expositionALaUne } from '../expositions/alaune';
 import { jourISO } from '../games/progression';
 import { useCarnet } from '../store/CarnetContext';
+import { Artiste } from '../types/artiste';
+import { Artwork } from '../types/artwork';
+import { ContenuVeille } from '../types/veille';
 import { colors } from '../theme/colors';
-import { ArtworkCover } from '../components/ArtworkCover';
 
-const ONGLETS = ['Pour vous', 'Artistes', 'Mouvements', 'Thèmes'];
+/** Hauteur du bandeau sous la barre d'état du téléphone. */
+const HAUTEUR_BANDEAU = 455;
 
 export function AccueilScreen() {
   const navigation = useNavigation();
-  const { expositionsFavorites, toggleExpositionFavori } = useCarnet();
-  const [onglet, setOnglet] = useState('Pour vous');
-  const [favoriSelection, setFavoriSelection] = useState(false);
+  const estAffiche = useIsFocused();
+  const insets = useSafeAreaInsets();
+    const { notes, favoris, setNote, toggleFavori, expositionsFavorites, toggleExpositionFavori, setVeilleDerniereConsultation } = useCarnet();
+  const [oeuvreOuverte, setOeuvreOuverte] = useState<Artwork | null>(null);
+  const [artisteOuvert, setArtisteOuvert] = useState<Artiste | null>(null);
+  const [contenuOuvert, setContenuOuvert] = useState<ContenuVeille | null>(null);
+  const [bandeauPasse, setBandeauPasse] = useState(false);
 
-  // Tirée au hasard à chaque ouverture de l'application, puis conservée pendant la session.
-  const expoALaUne = useMemo(() => expositionALaUne(EXPOSITIONS, jourISO()), []);
+  const aller = navigation.navigate as (nom: string, params?: object) => void;
+  const jour = jourISO();
 
-  const artworksValides = ARTWORKS.filter((a) => a.statut === 'valide' && a.imageUrl);
-  const selection = artworksValides[0] ?? ARTWORKS[0];
-  const nouveautes = artworksValides.slice(1, 4);
+  // Dans une fenêtre Android, la valeur de la bibliothèque peut être trop petite :
+  // on prend le plus grand de deux nombres (la sienne et la hauteur de la barre d'état).
+  const haut = Math.max(insets.top, StatusBar.currentHeight ?? 0);
+  const hauteurBandeau = haut + HAUTEUR_BANDEAU;
 
-  return (
-    <SafeAreaView edges={['top']} style={styles.container}>
-      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.content}>
-        <View style={styles.headerRow}>
-          <View>
-            <Text style={styles.titre}>Accueil</Text>
-            <Text style={styles.sousTitre}>Découvrez, apprenez, inspirez-vous.</Text>
-          </View>
-          <Ionicons name="notifications-outline" size={22} color={colors.textPrimary} />
-        </View>
-
-        <View style={styles.ongletsRow}>
-          {ONGLETS.map((o) => (
-            <Text
-              key={o}
-              onPress={() => setOnglet(o)}
-              style={[styles.onglet, onglet === o && styles.ongletActif]}
-            >
-              {o}
-            </Text>
-          ))}
-        </View>
-
-        {onglet !== 'Pour vous' ? (
-          <Text style={styles.bientotDisponible}>Bientôt disponible.</Text>
-        ) : (
-          <>
-            <Section title="Sélection pour vous" action="Pourquoi ces œuvres ?" />
-            <View style={styles.heroCard}>
-              <View style={styles.heroCover}>
-                <ArtworkCover artwork={selection} />
-                <Pressable
-                  style={styles.heroHeart}
-                  onPress={() => setFavoriSelection((v) => !v)}
-                  hitSlop={6}
-                >
-                  <Ionicons
-                    name={favoriSelection ? 'heart' : 'heart-outline'}
-                    size={16}
-                    color={favoriSelection ? colors.negative : colors.textPrimary}
-                  />
-                </Pressable>
-              </View>
-              <Text style={styles.heroTitre}>{selection.titre}</Text>
-              <Text style={styles.heroArtiste}>
-                {selection.artiste}, {selection.annee}
-              </Text>
-            </View>
-
-            <View style={styles.parceQueSection}>
-              <Text style={styles.parceQueTitre}>Parce que vous aimez...</Text>
-              <View style={styles.pillsRow}>
-                {PARCE_QUE_VOUS_AIMEZ.map((label) => (
-                  <View key={label} style={styles.pill}>
-                    <Text style={styles.pillText}>{label}</Text>
-                  </View>
-                ))}
-              </View>
-            </View>
-
-            <Section title="Nouveautés" action="Voir tout" />
-            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.hScroll}>
-              {nouveautes.map((a) => (
-                <NouveauteCard key={a.id} artwork={a} />
-              ))}
-            </ScrollView>
-
-            {expoALaUne ? (
-              <>
-                <Section
-                  title="Expositions à ne pas manquer"
-                  action="Voir tout"
-                  onPressAction={() => navigation.navigate('Expositions' as never)}
-                />
-                <ExpositionCard
-                  exposition={expoALaUne}
-                  statut="a_laffiche"
-                  favori={expositionsFavorites[expoALaUne.id] ?? false}
-                  onToggleFavori={() => toggleExpositionFavori(expoALaUne.id)}
-                  onPress={() =>
-                    (navigation.navigate as (name: string, params?: object) => void)('Expositions', {
-                      expositionId: expoALaUne.id,
-                    })
-                  }
-                />
-              </>
-            ) : null}
-          </>
-        )}
-      </ScrollView>
-    </SafeAreaView>
+  // Le bandeau : l'œuvre, l'artiste et le jeu du jour (stables pour la journée)
+  const diapos = useMemo(
+    () => construireBandeau({ oeuvres: ARTWORKS, artistes: ARTISTES, jeux: JEUX, jour, choisies: OEUVRES_CHOISIES, accroches: ACCROCHES_OEUVRES }),
+    [jour],
   );
-}
+  // « Découvrez de nouveaux horizons » : des œuvres de format presque carré, hors celle du bandeau
+  const vignettes = useMemo(
+    () => oeuvresPourVignettes(ARTWORKS, jour, { exclure: diapos.flatMap((d) => (d.action.type === 'oeuvre' ? [d.action.oeuvre.id] : [])) }),
+    [jour, diapos],
+  );
+  const veille = useMemo(() => veillePourAccueil(DERNIERS_AJOUTS, 6), []);
+  // Tirée au hasard à chaque ouverture de l'application, puis conservée pendant la session ;
+  // s'il n'y a aucune exposition en cours, la prochaine à venir.
+  const expoChoisie = useMemo(() => expoAMettreEnAvant(EXPOSITIONS, jourISO(), expositionALaUne(EXPOSITIONS, jourISO())), []);
 
-function Section({
-  title,
-  action,
-  onPressAction,
-}: {
-  title: string;
-  action: string;
-  onPressAction?: () => void;
-}) {
+  const avecBandeau = diapos.length > 0;
+
+  const ouvrirDiapo = (diapo: DiapoBandeau) => {
+    const action = diapo.action;
+    if (action.type === 'oeuvre') setOeuvreOuverte(action.oeuvre);
+    else if (action.type === 'artiste') setArtisteOuvert(action.artiste);
+    else aller('Jeux', { screen: action.ecran });
+  };
+
+    // Une carte de la Veille ouvre la fiche du contenu, comme dans l'onglet Explorer
+  const ouvrirContenu = (contenu: ContenuVeille) => {
+    setVeilleDerniereConsultation(contenu.id);
+    setContenuOuvert(contenu);
+  };
+
+  // Quand la feuille ivoire atteint la barre d'état : icônes sombres, et un fond plein derrière elles
+  const surDefilement = (e: { nativeEvent: { contentOffset: { y: number } } }) => {
+    const passe = e.nativeEvent.contentOffset.y > hauteurBandeau - RECOUVREMENT_FEUILLE - haut - 8;
+    setBandeauPasse((avant) => (avant === passe ? avant : passe));
+  };
+
   return (
-    <View style={styles.sectionHeader}>
-      <Text style={styles.sectionTitle}>{title}</Text>
-      <Text style={styles.sectionAction} onPress={onPressAction}>
-        {action}
-      </Text>
+    <View style={styles.container}>
+      {estAffiche ? <StatusBar translucent backgroundColor="transparent" barStyle={avecBandeau && !bandeauPasse ? 'light-content' : 'dark-content'} /> : null}
+
+      <ScrollView showsVerticalScrollIndicator={false} removeClippedSubviews={false} onScroll={surDefilement} scrollEventThrottle={16} contentContainerStyle={styles.contenu}>
+        {avecBandeau ? (
+          <BandeauDuJour diapos={diapos} haut={haut} hauteur={hauteurBandeau} onOuvrir={ouvrirDiapo} />
+        ) : null}
+
+        <View collapsable={false} style={[styles.feuille, avecBandeau ? null : { marginTop: 0, paddingTop: haut + 8 }]}>
+          {vignettes.length > 0 ? (
+            <View collapsable={false}>
+              <EnteteSection titre="Découvrez de nouveaux horizons" onVoirTout={() => aller('Carnet')} />
+              <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.rangeeFixe} contentContainerStyle={styles.rangee}>
+                {vignettes.map((o) => (
+                  <CarteOeuvre key={o.id} oeuvre={o} onPress={() => setOeuvreOuverte(o)} />
+                ))}
+              </ScrollView>
+            </View>
+          ) : null}
+
+          {veille.length > 0 ? (
+            <View collapsable={false}>
+              <EnteteSection titre="Derniers ajouts de la Veille culturelle" onVoirTout={() => aller('Explorer')} />
+              <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.rangeeFixe} contentContainerStyle={styles.rangee}>
+                {veille.map((c) => (
+                  <CarteVeille key={c.id} contenu={c} onPress={() => ouvrirContenu(c)} />
+                ))}
+              </ScrollView>
+            </View>
+          ) : null}
+
+          {expoChoisie ? (
+            <View collapsable={false}>
+              <EnteteSection titre="Les expos à ne pas rater" onVoirTout={() => aller('Expositions')} />
+              <View style={styles.carteExpo}>
+                <ExpositionCard
+                  exposition={expoChoisie.exposition}
+                  statut={expoChoisie.aVenir ? 'a_venir' : 'a_laffiche'}
+                  favori={expositionsFavorites[expoChoisie.exposition.id] ?? false}
+                  onToggleFavori={() => toggleExpositionFavori(expoChoisie.exposition.id)}
+                  onPress={() => aller('Expositions', { expositionId: expoChoisie.exposition.id })}
+                />
+              </View>
+            </View>
+          ) : null}
+        </View>
+      </ScrollView>
+
+      {bandeauPasse ? <View pointerEvents="none" style={[styles.fondBarreEtat, { height: haut }]} /> : null}
+
+            <ContenuDetail contenu={contenuOuvert} onClose={() => setContenuOuvert(null)} />
+
+      <ArtworkDetail
+        artwork={oeuvreOuverte}
+        onClose={() => setOeuvreOuverte(null)}
+        note={oeuvreOuverte ? notes[oeuvreOuverte.id] ?? 0 : 0}
+        onChangeNote={(note) => oeuvreOuverte && setNote(oeuvreOuverte.id, note)}
+        favori={oeuvreOuverte ? favoris[oeuvreOuverte.id] ?? false : false}
+        onToggleFavori={() => oeuvreOuverte && toggleFavori(oeuvreOuverte.id)}
+        onNavigateTab={(tab) => {
+          setOeuvreOuverte(null);
+          navigation.navigate(tab as never);
+        }}
+        onOuvrirBoutique={(artworkId) => {
+          setOeuvreOuverte(null);
+          aller('Boutique', { artworkId });
+        }}
+      />
+
+      <ArtisteDetail
+        artiste={artisteOuvert}
+        onClose={() => setArtisteOuvert(null)}
+        onOuvrirExposition={(expositionId) => {
+          setArtisteOuvert(null);
+          aller('Expositions', { expositionId });
+        }}
+      />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: colors.background,
-  },
-  content: {
-    paddingHorizontal: 20,
-    paddingTop: 12,
-    paddingBottom: 32,
-  },
-  headerRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'flex-start',
-  },
-  titre: {
-    fontSize: 24,
-    fontWeight: '700',
-    color: colors.textPrimary,
-  },
-  sousTitre: {
-    fontSize: 13,
-    color: colors.textSecondary,
-    marginTop: 4,
-  },
-  ongletsRow: {
-    flexDirection: 'row',
-    gap: 18,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.border,
-    marginTop: 16,
-  },
-  onglet: {
-    fontSize: 13,
-    fontWeight: '600',
-    color: colors.textSecondary,
-    paddingBottom: 10,
-  },
-  ongletActif: {
-    color: colors.accent,
-    borderBottomWidth: 2,
-    borderBottomColor: colors.accent,
-  },
-  bientotDisponible: {
-    fontSize: 13,
-    color: colors.textSecondary,
-    textAlign: 'center',
-    marginTop: 40,
-  },
-  sectionHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginTop: 22,
-    marginBottom: 12,
-  },
-  sectionTitle: {
-    fontSize: 15,
-    fontWeight: '700',
-    color: colors.textPrimary,
-  },
-  sectionAction: {
-    fontSize: 12,
-    fontWeight: '600',
-    color: colors.accent,
-  },
-  heroCard: {},
-  heroCover: {
-    flexDirection: 'row',
-    height: 170,
-    borderRadius: 16,
-    overflow: 'hidden',
-  },
-  heroHeart: {
-    position: 'absolute',
-    top: 10,
-    right: 10,
-    width: 30,
-    height: 30,
-    borderRadius: 15,
-    backgroundColor: 'rgba(255,255,255,0.9)',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  heroTitre: {
-    fontSize: 16,
-    fontWeight: '700',
-    color: colors.textPrimary,
-    marginTop: 10,
-  },
-  heroArtiste: {
-    fontSize: 13,
-    color: colors.textSecondary,
-    marginTop: 2,
-  },
-  parceQueSection: {
-    marginTop: 22,
-  },
-  parceQueTitre: {
-    fontSize: 15,
-    fontWeight: '700',
-    color: colors.textPrimary,
-    marginBottom: 10,
-  },
-  pillsRow: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 8,
-  },
-  pill: {
-    paddingHorizontal: 12,
-    paddingVertical: 7,
-    borderRadius: 999,
-    backgroundColor: colors.accentSoft,
-  },
-  pillText: {
-    fontSize: 12,
-    fontWeight: '600',
-    color: colors.accent,
-  },
-  hScroll: {
-    marginRight: -20,
-  },
+  container: { flex: 1, backgroundColor: colors.background },
+  contenu: { paddingBottom: 24 },
+  feuille: { marginTop: -RECOUVREMENT_FEUILLE, paddingTop: 4, paddingBottom: 12, borderTopLeftRadius: 28, borderTopRightRadius: 28, backgroundColor: colors.background },
+  rangeeFixe: { flexGrow: 0 },
+  carteExpo: { paddingHorizontal: 20 },
+  rangee: { paddingHorizontal: 20, gap: 12, alignItems: 'flex-start' },
+  fondBarreEtat: { position: 'absolute', top: 0, left: 0, right: 0, backgroundColor: colors.background },
 });

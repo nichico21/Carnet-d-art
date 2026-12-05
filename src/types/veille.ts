@@ -34,6 +34,7 @@ export interface ContenuVeille {
   motsCles?: string[];
   oeuvresLiees?: string[];
   statut?: StatutVeille;
+    rubrique?: string;
     artistes?: string[];
   mouvements?: string[];
   epoques?: string[];

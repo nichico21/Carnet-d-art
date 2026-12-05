@@ -14,6 +14,10 @@ import { formaterPeriode, statutExposition } from '../expositions/dates';
 import { artistesDeLExposition, oeuvresLieesDeLExposition } from '../expositions/oeuvres';
 import { jourISO } from '../games/progression';
 import { useCarnet } from '../store/CarnetContext';
+import { useVisites } from '../store/visites';
+import { visiteEnCours } from '../visites/visites';
+import { VisiteModal } from './visite/VisiteModal';
+import { NouvelleVisite } from './visite/NouvelleVisite';
 import { colors } from '../theme/colors';
 import { fonts } from '../theme/typography';
 
@@ -35,7 +39,10 @@ export function ExpositionDetail({ exposition, onClose, note, onChangeNote }: Pr
   const { expositionsFavorites, toggleExpositionFavori, notes, favoris, setNote, toggleFavori } =
     useCarnet();
   const [artworkOuvert, setArtworkOuvert] = useState<Artwork | null>(null);
-  const [artisteSelectionne, setArtisteSelectionne] = useState<string | null>(null);
+    const [artisteSelectionne, setArtisteSelectionne] = useState<string | null>(null);
+  const { visites, actions: actionsVisites } = useVisites();
+    const [visiteOuverte, setVisiteOuverte] = useState<string | null>(null);
+  const [choixDate, setChoixDate] = useState(false);
 
   const expositionId = exposition?.id;
   useEffect(() => {
@@ -61,7 +68,16 @@ export function ExpositionDetail({ exposition, onClose, note, onChangeNote }: Pr
     ? `${exposition.adresse}, ${exposition.ville}`
     : exposition.ville;
   const tags = [exposition.type, ...exposition.epoques, ...exposition.mouvements];
-  const artisteActif = artistes.find((a) => a.nom === artisteSelectionne);
+    const artisteActif = artistes.find((a) => a.nom === artisteSelectionne);
+  const visiteEnCoursExposition = visiteEnCours(visites, exposition.id);
+    const commencerVisite = async (date?: string) => {
+    const visite = await actionsVisites.demarrer(
+      { id: exposition.id, titre: exposition.titre, lieu: exposition.lieu, ville: exposition.ville, imageUrl: exposition.imageUrl },
+            oeuvresLiees.map((a) => a.id),
+      date,
+    );
+    setVisiteOuverte(visite.id);
+  };
 
   return (
     <Modal visible animationType="slide" onRequestClose={onClose}>
@@ -138,6 +154,11 @@ export function ExpositionDetail({ exposition, onClose, note, onChangeNote }: Pr
               <Text style={styles.boutonPrincipalTexte}>
                 {termine ? "Voir la page de l'exposition" : 'Réserver un billet'}
               </Text>
+            </Pressable>
+
+                        <Pressable style={styles.boutonVisite} onPress={() => (visiteEnCoursExposition ? void commencerVisite() : setChoixDate(true))} accessibilityRole="button">
+              <Ionicons name="walk-outline" size={16} color={colors.accent} />
+              <Text style={styles.boutonVisiteTexte}>{visiteEnCoursExposition ? 'Reprendre ma visite' : 'Commencer ma visite'}</Text>
             </Pressable>
 
             <Text style={styles.sectionTitre}>À propos</Text>
@@ -239,8 +260,21 @@ export function ExpositionDetail({ exposition, onClose, note, onChangeNote }: Pr
             (navigation.navigate as (name: string, params?: object) => void)('Boutique', {
               artworkId,
             });
+                    }}
+        />
+
+                <NouvelleVisite
+          visible={choixDate}
+          mode="exposition"
+          exposition={exposition.titre}
+          onFermer={() => setChoixDate(false)}
+          onConfirmer={(choix) => {
+            setChoixDate(false);
+            void commencerVisite(choix.date);
           }}
         />
+
+        <VisiteModal idVisite={visiteOuverte} onClose={() => setVisiteOuverte(null)} onFermerTout={onClose} />
       </View>
     </Modal>
   );
@@ -289,7 +323,20 @@ const styles = StyleSheet.create({
     height: 48,
     marginTop: 22,
   },
-  boutonPrincipalTexte: { fontFamily: fonts.uiSemiBold, fontSize: 15, color: colors.surface },
+    boutonPrincipalTexte: { fontFamily: fonts.uiSemiBold, fontSize: 15, color: colors.surface },
+  boutonVisite: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    marginTop: 10,
+    height: 48,
+    borderRadius: 28,
+    borderWidth: 1,
+    borderColor: colors.accent,
+    backgroundColor: colors.surface,
+  },
+  boutonVisiteTexte: { fontFamily: fonts.uiSemiBold, fontSize: 15, color: colors.accent },
 
   sectionTitre: { fontFamily: fonts.display, fontSize: 22, color: colors.textPrimary, marginTop: 28, marginBottom: 10 },
   sectionSous: { fontFamily: fonts.ui, fontSize: 12.5, color: colors.textSecondary, marginTop: -6, marginBottom: 10 },

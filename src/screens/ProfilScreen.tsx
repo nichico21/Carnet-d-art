@@ -1,439 +1,249 @@
-import React, { useState } from 'react';
-import { ScrollView, StyleSheet, Text, View, Pressable } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
-import { LinearGradient } from 'expo-linear-gradient';
+import React, { useMemo, useState } from 'react';
+import { ScrollView, StatusBar, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { PROFIL_COURANT } from '../data/profile';
+import { useIsFocused, useNavigation } from '@react-navigation/native';
+import { indexerOeuvres } from '../artistes/artistes';
+import { ArtworkDetail } from '../components/ArtworkDetail';
+import { RECOUVREMENT_FEUILLE } from '../components/accueil/BandeauDuJour';
+import { EnteteSection } from '../components/accueil/EnteteSection';
+import { ArtisteDetail } from '../components/artistes/ArtisteDetail';
+import { RangeeArtistes, RangeeOeuvres, RangeeVilles, RubriqueVide, TuilesContenus } from '../components/profil/BlocsProfil';
+import { OngletsProfil, OngletProfil } from '../components/profil/OngletsProfil';
+import { CouvertureProfil, HAUTEUR_COUVERTURE, IdentiteProfil } from '../components/profil/EnteteProfil';
+import { ProfilEdition } from '../components/profil/ProfilEdition';
+import { ARTISTES } from '../data/artistes.generated';
 import { ARTWORKS } from '../data/artworks.generated';
+import { CONTENUS_VEILLE } from '../data/veille.generated';
+import { jourISO } from '../games/progression';
+import { construireProfilVue, libellesProfil } from '../profil/profil';
+import { useCarnet } from '../store/CarnetContext';
+import { useProfilLocal } from '../store/profilStore';
+import { useVisites } from '../store/visites';
+import { HistoriqueVisites } from '../components/profil/HistoriqueVisites';
+import { AnalyseGouts } from '../components/profil/AnalyseGouts';
+import { ContenusProfil } from '../components/profil/ContenusProfil';
+import { repartirContenus } from '../veille/contenusProfil';
+import { VisiteModal } from '../components/visite/VisiteModal';
+import { NouvelleVisite } from '../components/visite/NouvelleVisite';
+import { CollectionsProfil } from '../components/profil/CollectionsProfil';
+import { CollectionModal } from '../components/collections/CollectionModal';
+import { useCollections } from '../store/collections';
+import { Artiste } from '../types/artiste';
+import { Artwork } from '../types/artwork';
 import { colors } from '../theme/colors';
-import { ArtworkCover } from '../components/ArtworkCover';
+import { ActualitesProfil } from '../components/profil/ActualitesProfil';
+import { ResumeCarnet } from '../components/profil/ResumeCarnet';
+import { useCouvertureAffichee } from '../store/couvertureStore';
 
+type IdOnglet = 'gouts' | 'visites' | 'contenus' | 'collections' | 'actualites' | 'contributions';
 
-const ONGLETS = ['Aperçu', 'Carnet', 'Expositions', 'Collections', 'Activité'];
-
-function initiales(nom: string) {
-  return nom
-    .split(' ')
-    .filter((p) => /^[A-ZÀ-Ý]/.test(p))
-    .map((p) => p[0])
-    .join('')
-    .slice(0, 2);
-}
-
-function MiniStars({ note }: { note: number }) {
-  const stars = [1, 2, 3, 4, 5].map((n) => {
-    if (note >= n) return 'star';
-    if (note >= n - 0.5) return 'star-half';
-    return 'star-outline';
-  });
-  return (
-    <View style={styles.miniStarsRow}>
-      {stars.map((name, i) => (
-        <Ionicons key={i} name={name as any} size={11} color={colors.accent} />
-      ))}
-    </View>
-  );
-}
+const ONGLETS: OngletProfil<IdOnglet>[] = [
+  { id: 'gouts', libelle: 'Mes goûts' },
+  { id: 'visites', libelle: 'Mes visites' },
+  { id: 'contenus', libelle: 'Mes contenus' },
+  { id: 'collections', libelle: 'Mes collections' },
+  { id: 'actualites', libelle: 'Mes actualités' },
+  { id: 'contributions', libelle: 'Mes contributions' },
+];
+// sur le profil de quelqu'un d'autre, seuls ces onglets ont du sens
+const ONGLETS_PUBLICS: IdOnglet[] = ['gouts', 'contenus', 'actualites'];
 
 export function ProfilScreen() {
+  const navigation = useNavigation();
+  const estAffiche = useIsFocused();
   const insets = useSafeAreaInsets();
-  const [onglet, setOnglet] = useState('Aperçu');
-  const profil = PROFIL_COURANT;
+  const carnet = useCarnet();
+  const { infos, photo, enregistrerInfos, definirPhoto } = useProfilLocal();
+  const [oeuvreOuverte, setOeuvreOuverte] = useState<Artwork | null>(null);
+  const [artisteOuvert, setArtisteOuvert] = useState<Artiste | null>(null);
+    const [edition, setEdition] = useState(false);
+    const { visites, actions: actionsVisites } = useVisites();
+  const [choixDate, setChoixDate] = useState(false);
+  const [visiteOuverte, setVisiteOuverte] = useState<string | null>(null);
+  const [couverturePassee, setCouverturePassee] = useState(false);
+  const [onglet, setOnglet] = useState<IdOnglet>('gouts');
+    const couvertureAffichee = useCouvertureAffichee();
+  const { collections } = useCollections();
+  const [collectionOuverte, setCollectionOuverte] = useState<string | null>(null);
+
+  const aller = navigation.navigate as (nom: string, params?: object) => void;
+
+  // Dans une fenêtre Android, la valeur de la bibliothèque peut être trop petite :
+  // on prend le plus grand de deux nombres (la sienne et la hauteur de la barre d'état).
+  const haut = Math.max(insets.top, StatusBar.currentHeight ?? 0);
+  const hauteurCouverture = haut + HAUTEUR_COUVERTURE;
+
+  const parId = useMemo(() => indexerOeuvres(ARTWORKS), []);
+  // la date d'ajout n'existe que si le carnet l'enregistre (voir CarnetContext) ; sans elle, les mieux notées passent en premier
+  const datesAjout = (carnet as { datesAjout?: Record<string, number> }).datesAjout;
+  const vue = useMemo(
+    () =>
+      construireProfilVue({
+        infos,
+        photo,
+        oeuvres: ARTWORKS,
+        artistes: ARTISTES,
+        contenusVeille: CONTENUS_VEILLE,
+        favoris: carnet.favoris,
+        notes: carnet.notes,
+        datesAjout,
+        artistesFavoris: carnet.artistesFavoris,
+        expositionsFavorites: carnet.expositionsFavorites,
+        veilleEnregistres: carnet.veilleEnregistres,
+        jeux: carnet.jeux,
+        aujourdhui: jourISO(),
+      }),
+    [infos, photo, carnet.favoris, carnet.notes, datesAjout, carnet.artistesFavoris, carnet.expositionsFavorites, carnet.veilleEnregistres, carnet.jeux],
+  );
+  const libelles = libellesProfil(vue.estMoi);
+    // les œuvres enregistrées dans le carnet : la matière de l'analyse des goûts
+    const repartitionContenus = useMemo(() => repartirContenus(CONTENUS_VEILLE, carnet.veilleEnregistres, carnet.veilleConsommes ?? {}), [carnet.veilleEnregistres, carnet.veilleConsommes]);
+    const oeuvresEnregistrees = useMemo(() => ARTWORKS.filter((a) => carnet.favoris[a.id]), [carnet.favoris]);
+  const onglets = vue.estMoi ? ONGLETS : ONGLETS.filter((o) => ONGLETS_PUBLICS.includes(o.id));
+
+  // Quand la feuille ivoire atteint la barre d'état : icônes sombres, et un fond plein derrière elles
+  const surDefilement = (e: { nativeEvent: { contentOffset: { y: number } } }) => {
+    const passe = e.nativeEvent.contentOffset.y > hauteurCouverture - RECOUVREMENT_FEUILLE - haut - 8;
+    setCouverturePassee((avant) => (avant === passe ? avant : passe));
+  };
 
   return (
     <View style={styles.container}>
-      <ScrollView bounces={false}>
-        <View style={styles.hero}>
-          <LinearGradient
-            colors={profil.couvertureCouleurs as any}
-            start={{ x: 0, y: 0 }}
-            end={{ x: 1, y: 1 }}
-            style={StyleSheet.absoluteFill}
-          />
-          <View style={[styles.heroTopBar, { paddingTop: insets.top + 8 }]}>
-            <View style={styles.iconButton}>
-              <Ionicons name="arrow-back" size={20} color="#FFFFFF" />
-            </View>
-            <View style={styles.heroTopBarRight}>
-              <View style={styles.iconButton}>
-                <Ionicons name="notifications-outline" size={19} color="#FFFFFF" />
+      {estAffiche ? <StatusBar translucent backgroundColor="transparent" barStyle={couverturePassee ? 'dark-content' : 'light-content'} /> : null}
+
+      <ScrollView showsVerticalScrollIndicator={false} removeClippedSubviews={false} onScroll={surDefilement} scrollEventThrottle={16} contentContainerStyle={styles.contenu}>
+                <CouvertureProfil vue={vue} haut={haut} onModifier={() => setEdition(true)} couverture={couvertureAffichee} />
+
+        <View collapsable={false} style={styles.feuille}>
+          <IdentiteProfil vue={vue} onModifier={() => setEdition(true)} />
+
+          
+
+          <OngletsProfil onglets={onglets} actif={onglet} onChoisir={setOnglet} />
+
+                    {onglet === 'gouts' ? (
+            <View collapsable={false}>
+                            <View style={styles.apercu}>
+                <ResumeCarnet oeuvres={oeuvresEnregistrees} datesAjout={datesAjout ?? {}} onOuvrirOeuvre={setOeuvreOuverte} />
+                <AnalyseGouts oeuvres={oeuvresEnregistrees} />
               </View>
-              <View style={styles.iconButton}>
-                <Ionicons name="ellipsis-horizontal" size={19} color="#FFFFFF" />
-              </View>
+
+              <EnteteSection titre={libelles.oeuvres} onVoirTout={() => aller('Carnet')} />
+              {vue.oeuvresRecentes.length > 0 ? (
+                <RangeeOeuvres oeuvres={vue.oeuvresRecentes} onPress={setOeuvreOuverte} />
+              ) : (
+                <RubriqueVide texte="Les œuvres que tu ajoutes à tes favoris apparaîtront ici." />
+              )}
+
+              <EnteteSection titre={libelles.artistes} />
+              {vue.artistesFavoris.length > 0 ? (
+                <RangeeArtistes artistes={vue.artistesFavoris} parId={parId} onPress={setArtisteOuvert} />
+              ) : (
+                <RubriqueVide texte="Touche le cœur sur la page d'un artiste pour le retrouver ici." />
+              )}
+
+              <EnteteSection titre={libelles.villes} />
+              {vue.villesDeCoeur.length > 0 ? (
+                <RangeeVilles villes={vue.villesDeCoeur} enPlus={vue.villesEnPlus} />
+              ) : (
+                <RubriqueVide texte="Les villes de tes œuvres favorites apparaîtront ici." />
+              )}
             </View>
-          </View>
+          ) : null}
+
+          {onglet === 'visites' && vue.estMoi ? (
+            <View collapsable={false} style={styles.apercu}>
+                            <HistoriqueVisites visites={visites} onOuvrir={setVisiteOuverte} onNouvelle={() => setChoixDate(true)} />
+            </View>
+          ) : null}
+
+                    {onglet === 'contenus' ? (
+            <View collapsable={false}>
+              <EnteteSection titre="À faire" onVoirTout={() => aller('Explorer')} />
+              <ContenusProfil repartition={repartitionContenus} onBasculerConsomme={carnet.toggleVeilleConsomme} />
+            </View>
+          ) : null}
+
+                    {onglet === 'collections' ? (
+            <View style={styles.apercu}>
+              <CollectionsProfil collections={collections} onOuvrir={setCollectionOuverte} />
+            </View>
+          ) : null}
+
+                    {onglet === 'actualites' ? (
+            <View style={styles.apercu}>
+              <ActualitesProfil visites={visites} onOuvrirOeuvre={setOeuvreOuverte} onOuvrirVisite={setVisiteOuverte} />
+            </View>
+          ) : null}
+
+          {onglet === 'contributions' ? (
+            <View style={styles.apercu}>
+              <RubriqueVide texte="Bientôt, toutes tes contributions (commentaires sur les œuvres, avis sur les visites) seront réunies ici." />
+            </View>
+          ) : null}
         </View>
-
-        <View style={styles.headerBlock}>
-          <View style={styles.avatar}>
-            <Text style={styles.avatarText}>{initiales(profil.nom)}</Text>
-          </View>
-          <View style={styles.nameRow}>
-            <Text style={styles.nom}>{profil.nom}</Text>
-            {profil.verifie && (
-              <Ionicons name="checkmark-circle" size={18} color={colors.accent} />
-            )}
-          </View>
-          <View style={styles.lieuRow}>
-            <Ionicons name="location-outline" size={13} color={colors.textSecondary} />
-            <Text style={styles.lieu}>
-              {profil.ville}, {profil.pays}
-            </Text>
-          </View>
-        </View>
-
-        <View style={styles.statsRow}>
-          <Stat label="œuvres" value={profil.stats.oeuvres} />
-          <Stat label="expositions" value={profil.stats.expositions} />
-          <Stat label="villes" value={profil.stats.villes} />
-          <Stat label="abonnés" value={profil.stats.abonnes} />
-          <Stat label="abonnements" value={profil.stats.abonnements} />
-        </View>
-
-        <Text style={styles.bio}>{profil.bio}</Text>
-
-        <View style={styles.ongletsRow}>
-          {ONGLETS.map((o) => (
-            <Pressable key={o} onPress={() => setOnglet(o)} style={styles.ongletItem}>
-              <Text style={[styles.ongletText, onglet === o && styles.ongletTextActive]}>
-                {o}
-              </Text>
-              {onglet === o && <View style={styles.ongletUnderline} />}
-            </Pressable>
-          ))}
-        </View>
-
-        {onglet !== 'Aperçu' ? (
-          <Text style={styles.bientotDisponible}>Bientôt disponible.</Text>
-        ) : (
-          <>
-            <Section title="Ses artistes favoris">
-              <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-                {profil.artistesFavoris.map((a) => (
-                  <View key={a.nom} style={styles.artisteItem}>
-                    <View style={[styles.artisteAvatar, { backgroundColor: a.couleur }]}>
-                      <Text style={styles.artisteAvatarText}>{initiales(a.nom)}</Text>
-                    </View>
-                    <Text style={styles.artisteNom} numberOfLines={1}>
-                      {a.nom}
-                    </Text>
-                  </View>
-                ))}
-              </ScrollView>
-            </Section>
-
-            <Section title="Dernières œuvres ajoutées">
-              <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-                {profil.dernieresOeuvres.map(({ artworkId, note }) => {
-                  const oeuvre = ARTWORKS.find((a) => a.id === artworkId);
-                  if (!oeuvre) return null;
-                  return (
-                    <View key={artworkId} style={styles.oeuvreCard}>
-                      <View style={styles.oeuvreCover}>
-                        <ArtworkCover artwork={oeuvre} />
-                        <View style={styles.oeuvreHeart}>
-                          <Ionicons name="heart-outline" size={14} color={colors.textPrimary} />
-                        </View>
-                      </View>
-                      <MiniStars note={note} />
-                      <Text style={styles.oeuvreTitre} numberOfLines={1}>
-                        {oeuvre.titre}, {oeuvre.annee}
-                      </Text>
-                      <Text style={styles.oeuvreArtiste} numberOfLines={1}>
-                        {oeuvre.artiste}
-                      </Text>
-                      <Text style={styles.oeuvreLieu} numberOfLines={1}>
-                        {oeuvre.lieuConservation}
-                      </Text>
-                    </View>
-                  );
-                })}
-              </ScrollView>
-            </Section>
-
-            <Section title="Dernières expositions visitées">
-              <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-                {profil.dernieresExpositions.map((e) => (
-                  <View key={e.id} style={styles.expoCard}>
-                    <View style={[styles.expoCover, { backgroundColor: e.couleur }]} />
-                    <Text style={styles.expoTitre} numberOfLines={2}>
-                      {e.titre}
-                    </Text>
-                    <Text style={styles.expoLieu} numberOfLines={1}>
-                      {e.lieu}
-                    </Text>
-                    <Text style={styles.expoDate}>{e.date}</Text>
-                  </View>
-                ))}
-              </ScrollView>
-            </Section>
-          </>
-        )}
       </ScrollView>
+
+      {couverturePassee ? <View pointerEvents="none" style={[styles.fondBarreEtat, { height: haut }]} /> : null}
+
+      <CollectionModal idCollection={collectionOuverte} onClose={() => setCollectionOuverte(null)} onOuvrirOeuvre={setOeuvreOuverte} />
+
+      <ArtworkDetail
+        artwork={oeuvreOuverte}
+        onClose={() => setOeuvreOuverte(null)}
+        note={oeuvreOuverte ? carnet.notes[oeuvreOuverte.id] ?? 0 : 0}
+        onChangeNote={(note) => oeuvreOuverte && carnet.setNote(oeuvreOuverte.id, note)}
+        favori={oeuvreOuverte ? carnet.favoris[oeuvreOuverte.id] ?? false : false}
+        onToggleFavori={() => oeuvreOuverte && carnet.toggleFavori(oeuvreOuverte.id)}
+        onNavigateTab={(tab) => {
+          setOeuvreOuverte(null);
+          navigation.navigate(tab as never);
+        }}
+        onOuvrirBoutique={(artworkId) => {
+          setOeuvreOuverte(null);
+          aller('Boutique', { artworkId });
+        }}
+      />
+
+      <ArtisteDetail
+        artiste={artisteOuvert}
+        onClose={() => setArtisteOuvert(null)}
+        onOuvrirExposition={(expositionId) => {
+          setArtisteOuvert(null);
+          aller('Accueil', { screen: 'Expositions', params: { expositionId } });
+        }}
+      />
+
+                  <NouvelleVisite
+        visible={choixDate}
+        mode="libre"
+        onFermer={() => setChoixDate(false)}
+        onConfirmer={(choix) => {
+          setChoixDate(false);
+          void actionsVisites.demarrerLibre(choix).then((v) => setVisiteOuverte(v.id));
+        }}
+      />
+
+      <VisiteModal idVisite={visiteOuverte} onClose={() => setVisiteOuverte(null)} />
+
+      <ProfilEdition
+        visible={edition}
+        infos={infos}
+        photo={photo}
+        onFermer={() => setEdition(false)}
+        onEnregistrer={(nouvellesInfos, nouvellePhoto) => {
+          enregistrerInfos(nouvellesInfos);
+          if (nouvellePhoto !== photo) definirPhoto(nouvellePhoto);
+        }}
+      />
     </View>
   );
 }
-
-function Stat({ label, value }: { label: string; value: number }) {
-  return (
-    <View style={styles.stat}>
-      <Text style={styles.statValue}>{value}</Text>
-      <Text style={styles.statLabel}>{label}</Text>
-    </View>
-  );
-}
-
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <View style={styles.section}>
-      <View style={styles.sectionHeader}>
-        <Text style={styles.sectionTitle}>{title}</Text>
-        <Text style={styles.voirTout}>Voir tout</Text>
-      </View>
-      {children}
-    </View>
-  );
-}
-
-const AVATAR_SIZE = 84;
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: colors.background,
-  },
-  hero: {
-    height: 220,
-  },
-  heroTopBar: {
-    position: 'absolute',
-    top: 0,
-    left: 0,
-    right: 0,
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    paddingHorizontal: 12,
-  },
-  heroTopBarRight: {
-    flexDirection: 'row',
-    gap: 8,
-  },
-  iconButton: {
-    width: 36,
-    height: 36,
-    borderRadius: 18,
-    backgroundColor: 'rgba(0,0,0,0.35)',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  headerBlock: {
-    paddingHorizontal: 20,
-    marginTop: -AVATAR_SIZE / 2,
-  },
-  avatar: {
-    width: AVATAR_SIZE,
-    height: AVATAR_SIZE,
-    borderRadius: AVATAR_SIZE / 2,
-    backgroundColor: colors.accent,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderWidth: 4,
-    borderColor: colors.background,
-  },
-  avatarText: {
-    color: '#FFFFFF',
-    fontSize: 26,
-    fontWeight: '700',
-  },
-  nameRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-    marginTop: 10,
-  },
-  nom: {
-    fontSize: 22,
-    fontWeight: '700',
-    color: colors.textPrimary,
-  },
-  lieuRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 4,
-    marginTop: 4,
-  },
-  lieu: {
-    fontSize: 13,
-    color: colors.textSecondary,
-  },
-  statsRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    paddingHorizontal: 20,
-    marginTop: 20,
-  },
-  stat: {
-    alignItems: 'center',
-  },
-  statValue: {
-    fontSize: 16,
-    fontWeight: '700',
-    color: colors.textPrimary,
-  },
-  statLabel: {
-    fontSize: 11,
-    color: colors.textSecondary,
-    marginTop: 2,
-  },
-  bio: {
-    fontSize: 13,
-    color: colors.textPrimary,
-    paddingHorizontal: 20,
-    marginTop: 14,
-    lineHeight: 18,
-  },
-  ongletsRow: {
-    flexDirection: 'row',
-    borderBottomWidth: 1,
-    borderBottomColor: colors.border,
-    marginTop: 18,
-    paddingHorizontal: 20,
-    gap: 18,
-  },
-  ongletItem: {
-    paddingBottom: 10,
-  },
-  ongletText: {
-    fontSize: 13,
-    color: colors.textSecondary,
-    fontWeight: '600',
-  },
-  ongletTextActive: {
-    color: colors.accent,
-  },
-  ongletUnderline: {
-    height: 2,
-    backgroundColor: colors.accent,
-    marginTop: 8,
-    borderRadius: 1,
-  },
-  bientotDisponible: {
-    textAlign: 'center',
-    color: colors.textSecondary,
-    fontSize: 14,
-    paddingVertical: 40,
-  },
-  section: {
-    paddingTop: 20,
-    paddingLeft: 20,
-  },
-  sectionHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    paddingRight: 20,
-    marginBottom: 12,
-  },
-  sectionTitle: {
-    fontSize: 15,
-    fontWeight: '700',
-    color: colors.textPrimary,
-  },
-  voirTout: {
-    fontSize: 12,
-    fontWeight: '600',
-    color: colors.accent,
-  },
-  artisteItem: {
-    alignItems: 'center',
-    width: 76,
-    marginRight: 12,
-  },
-  artisteAvatar: {
-    width: 60,
-    height: 60,
-    borderRadius: 30,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  artisteAvatarText: {
-    color: '#FFFFFF',
-    fontSize: 16,
-    fontWeight: '700',
-  },
-  artisteNom: {
-    fontSize: 11,
-    color: colors.textPrimary,
-    textAlign: 'center',
-    marginTop: 6,
-  },
-  oeuvreCard: {
-    width: 140,
-    marginRight: 12,
-  },
-  oeuvreCover: {
-    height: 110,
-    borderRadius: 12,
-    overflow: 'hidden',
-  },
-  oeuvreSwatch: {
-    flex: 1,
-  },
-  oeuvreHeart: {
-    position: 'absolute',
-    top: 6,
-    right: 6,
-    width: 24,
-    height: 24,
-    borderRadius: 12,
-    backgroundColor: 'rgba(255,255,255,0.9)',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  miniStarsRow: {
-    flexDirection: 'row',
-    marginTop: 6,
-  },
-  oeuvreTitre: {
-    fontSize: 12,
-    fontWeight: '600',
-    color: colors.textPrimary,
-    marginTop: 4,
-  },
-  oeuvreArtiste: {
-    fontSize: 11,
-    color: colors.textSecondary,
-    marginTop: 1,
-  },
-  oeuvreLieu: {
-    fontSize: 10,
-    color: colors.textSecondary,
-    marginTop: 1,
-  },
-  expoCard: {
-    width: 130,
-    marginRight: 12,
-    paddingBottom: 20,
-  },
-  expoCover: {
-    height: 90,
-    borderRadius: 12,
-  },
-  expoTitre: {
-    fontSize: 12,
-    fontWeight: '600',
-    color: colors.textPrimary,
-    marginTop: 6,
-  },
-  expoLieu: {
-    fontSize: 11,
-    color: colors.textSecondary,
-    marginTop: 1,
-  },
-  expoDate: {
-    fontSize: 10,
-    color: colors.textSecondary,
-    marginTop: 1,
-  },
+  container: { flex: 1, backgroundColor: colors.background },
+  contenu: { paddingBottom: 24 },
+  apercu: { paddingTop: 12 },
+  feuille: { marginTop: -RECOUVREMENT_FEUILLE, paddingBottom: 12, borderTopLeftRadius: 28, borderTopRightRadius: 28, backgroundColor: colors.background },
+  fondBarreEtat: { position: 'absolute', top: 0, left: 0, right: 0, backgroundColor: colors.background },
 });

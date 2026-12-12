@@ -11,8 +11,10 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Fauvisme",
+  "themes": [
+    "Natures mortes et vanités"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,28 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Fauvisme",
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Orange",
+      "Noir",
+      "Brun / Terre"
+    ],
+    "facture": "Touche visible",
+    "composition": "Centrée",
+    "densite": "Épurée",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Modérée"
+    }
+  },
+  "qualifieLe": "2026-12-12"
 }

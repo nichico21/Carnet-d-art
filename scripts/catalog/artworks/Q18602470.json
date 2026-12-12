@@ -7,8 +7,12 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Romantisme",
+  "themes": [
+    "Paysage",
+    "Hiver",
+    "Neige"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +43,32 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Romantisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Contrastée",
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Gris",
+      "Brun / Terre"
+    ],
+    "densite": "Épurée",
+    "composition": "Centrée",
+    "facture": "Lisse",
+    "figuration": "Réaliste",
+    "emotions": {
+      "intensite": "Calme",
+      "types": [
+        "Calme",
+        "Tristesse"
+      ],
+      "valence": "Neutre"
+    }
+  },
+  "qualifieLe": "2026-12-12"
 }

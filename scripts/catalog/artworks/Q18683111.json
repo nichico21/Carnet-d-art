@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Ecole vénitienne",
+  "themes": [
+    "Vierge à l'Enfant"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,34 @@
         "poids": 0.07
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Ecole vénitienne",
+    "Renaissance à Venise"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Jaune / Or",
+      "Vert"
+    ],
+    "densite": "Mesurée",
+    "composition": "Centrée",
+    "facture": "Lisse",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme",
+      "types": [
+        "Sérénité",
+        "Calme"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-12"
 }

@@ -7,8 +7,10 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Réalisme",
+  "themes": [
+    "Nu"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,27 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Réalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Jaune / Or"
+    ],
+    "densite": "Épurée",
+    "composition": "Centrée",
+    "facture": "Lisse",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme"
+    }
+  },
+  "qualifieLe": "2026-12-12"
 }

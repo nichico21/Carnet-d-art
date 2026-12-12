@@ -11,7 +11,7 @@
   "pays": "France",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Symbolisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,32 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Gris",
+      "Violet"
+    ],
+    "figuration": "Décoratif",
+    "facture": "Lisse",
+    "composition": "Centrée",
+    "densite": "Mesurée",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme",
+      "types": [
+        "Sérénité"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-12"
 }

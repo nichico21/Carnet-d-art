@@ -9863,6 +9863,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18020355",
+    "titre": "Fumée d'ambre gris",
+    "artiste": "Artiste inconnu",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Fum%C3%A9e%20d%27ambre%20gris%20%28Smoke%20of%20Ambergris%29%20-%201955.15%20-%20Clark%20Art%20Institute.tiff",
+    "technique": "peinture à l'huile",
+    "dimensions": "139.1 × 90.6 cm",
+    "lieuConservation": "Clark Art Institute",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1813497",
     "titre": "Diptyque de Wilton",
     "artiste": "Artiste inconnu",
@@ -14287,6 +14302,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20810035",
+    "titre": "Dans le jardin du Luxembourg",
+    "artiste": "Artiste inconnu",
+    "annee": "1879",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%2C%20American%20%28active%20London%2C%20Florence%2C%20and%20Paris%29%20-%20In%20the%20Luxembourg%20Gardens%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "657.61 × 924.56 cm",
+    "lieuConservation": "Philadelphia Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20856047",
     "titre": "Les ruines de Huis près de Haarlem",
     "artiste": "Jacob van Ruisdael",
@@ -14417,6 +14447,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q22063694",
+    "titre": "Dans le jardin du Luxembourg",
+    "artiste": "Martha Stettler",
+    "annee": "1945",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martha%20Stettler%20Dans%20le%20Jardin%20du%20Luxembourg.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71.8 × 92.1 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -14572,6 +14617,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2317837",
+    "titre": "Le Cauchemar",
+    "artiste": "Johann Heinrich Füssli",
+    "annee": "1781",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Henry%20Fuseli%20-%20The%20Nightmare.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "101 × 127 cm",
+    "lieuConservation": "Detroit Institute of Arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2318325",
     "titre": "Salomé avec la tête de saint Jean-Baptiste",
     "artiste": "Le Caravage",
@@ -14582,6 +14642,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2335560",
+    "titre": "Le Pont de l'Europe",
+    "artiste": "Gustave Caillebotte",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caillebotte-PontdeL%27Europe-Geneva.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "125 × 181 cm",
+    "lieuConservation": "Petit Palais / Musée d'art moderne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -14992,6 +15067,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2664039",
+    "titre": "Madame X",
+    "artiste": "Artiste inconnu",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sargent%20MadameX.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "2432 × 1438 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2665048",
     "titre": "Dante et Virgille en Enfer",
     "artiste": "William Bouguereau",
@@ -15018,6 +15108,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q26836142",
+    "titre": "Sur le pont de l'Europe",
+    "artiste": "Gustave Caillebotte",
+    "annee": "1870",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27On%20the%20Pont%20de%20l%E2%80%99Europe%27%2C%20oil%20on%20canvas%20painting%20by%20Gustave%20Caillebotte%2C%201876-77%2C%20Kimbell%20Art%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "105.7 × 130.8 cm",
+    "lieuConservation": "musée d'Art Kimbell",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -15289,6 +15394,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28769001",
+    "titre": "Le Docteur Pozzi chez lui",
+    "artiste": "Artiste inconnu",
+    "annee": "1881",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pozzi%2C%20Samuel%20-%20Par%20Sargent.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "201.6 × 102.2 cm",
+    "lieuConservation": "musée Hammer",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -16187,6 +16307,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "152 × 230 cm",
     "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q328523",
+    "titre": "Impression, Soleil levant",
+    "artiste": "Claude Monet",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet%20-%20Impression%2C%20Sunrise.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48 × 63 cm",
+    "lieuConservation": "Musée Marmottan Monet",
     "ville": "Paris",
     "pays": "France",
     "mouvement": "Non déterminé",
@@ -19287,6 +19422,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q61893796",
+    "titre": "Le Cauchemar",
+    "artiste": "Johann Heinrich Füssli",
+    "annee": "1791",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Nightmare%20%281790-1791%29%20-%20Johann%20Heinrich%20F%C3%BCssli.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "95 × 75 cm",
+    "lieuConservation": "maison de Goethe",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6251620",
     "titre": "Les Baigneuses",
     "artiste": "Auguste Renoir",
@@ -19387,6 +19537,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q644106",
+    "titre": "Les Filles d'Edward Darley Boit",
+    "artiste": "Artiste inconnu",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "221.93 × 222.57 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -20106,11 +20271,15 @@ export const FACETTES = {
   "artistes": [
     {
       "valeur": "Claude Monet",
-      "nombre": 62
+      "nombre": 63
     },
     {
       "valeur": "Auguste Renoir",
       "nombre": 49
+    },
+    {
+      "valeur": "Artiste inconnu",
+      "nombre": 44
     },
     {
       "valeur": "Paul Cézanne",
@@ -20119,10 +20288,6 @@ export const FACETTES = {
     {
       "valeur": "Edgar Degas",
       "nombre": 40
-    },
-    {
-      "valeur": "Artiste inconnu",
-      "nombre": 39
     },
     {
       "valeur": "Édouard Manet",
@@ -20157,6 +20322,10 @@ export const FACETTES = {
       "nombre": 16
     },
     {
+      "valeur": "Gustave Caillebotte",
+      "nombre": 15
+    },
+    {
       "valeur": "Émile Bernard",
       "nombre": 15
     },
@@ -20171,10 +20340,6 @@ export const FACETTES = {
     {
       "valeur": "Albrecht Dürer",
       "nombre": 15
-    },
-    {
-      "valeur": "Gustave Caillebotte",
-      "nombre": 13
     },
     {
       "valeur": "Jean-Léon Gérôme",
@@ -20774,6 +20939,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Johannes Vermeer",
+      "nombre": 2
+    },
+    {
+      "valeur": "Johann Heinrich Füssli",
       "nombre": 2
     },
     {
@@ -21733,6 +21902,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Martha Stettler",
+      "nombre": 1
+    },
+    {
       "valeur": "Nélie Jacquemart",
       "nombre": 1
     },
@@ -21955,6 +22128,50 @@ export const FACETTES = {
       "nombre": 7
     },
     {
+      "valeur": "Clark Art Institute",
+      "nombre": 1
+    },
+    {
+      "valeur": "Philadelphia Museum of Art",
+      "nombre": 1
+    },
+    {
+      "valeur": "À compléter",
+      "nombre": 1
+    },
+    {
+      "valeur": "Detroit Institute of Arts",
+      "nombre": 1
+    },
+    {
+      "valeur": "Petit Palais / Musée d'art moderne",
+      "nombre": 1
+    },
+    {
+      "valeur": "Metropolitan Museum of Art",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée d'Art Kimbell",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Hammer",
+      "nombre": 1
+    },
+    {
+      "valeur": "Musée Marmottan Monet",
+      "nombre": 1
+    },
+    {
+      "valeur": "maison de Goethe",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Boston",
+      "nombre": 1
+    },
+    {
       "valeur": "Lenbachhaus",
       "nombre": 1
     }
@@ -21962,7 +22179,7 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 1336
+      "nombre": 1347
     },
     {
       "valeur": "Impressionnisme",
@@ -22030,11 +22247,11 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 819
+      "nombre": 827
     },
     {
       "valeur": "XXe siècle",
-      "nombre": 145
+      "nombre": 146
     },
     {
       "valeur": "XVIe siècle",
@@ -22050,7 +22267,7 @@ export const FACETTES = {
     },
     {
       "valeur": "XVIIIe siècle",
-      "nombre": 52
+      "nombre": 54
     },
     {
       "valeur": "XIVe siècle",

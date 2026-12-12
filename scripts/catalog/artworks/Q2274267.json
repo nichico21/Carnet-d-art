@@ -17,5 +17,31 @@
   "id": "Q2274267",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "149.4 × 168 cm"
+  "dimensions": "149.4 × 168 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.119,
+    "luminosite": 34,
+    "contraste": 33,
+    "saturation": 34,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.46
+      },
+      {
+        "nom": "bleu",
+        "poids": 0.2
+      },
+      {
+        "nom": "gris",
+        "poids": 0.17
+      },
+      {
+        "nom": "noir",
+        "poids": 0.07
+      }
+    ]
+  }
 }

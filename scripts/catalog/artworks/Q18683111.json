@@ -17,5 +17,31 @@
   "id": "Q18683111",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "50.2 × 66.5 cm"
+  "dimensions": "50.2 × 66.5 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.344,
+    "luminosite": 27,
+    "contraste": 34,
+    "saturation": 53,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.35
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.23
+      },
+      {
+        "nom": "noir",
+        "poids": 0.22
+      },
+      {
+        "nom": "orange",
+        "poids": 0.07
+      }
+    ]
+  }
 }

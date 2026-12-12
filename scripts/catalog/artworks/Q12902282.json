@@ -17,5 +17,27 @@
   "id": "Q12902282",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "171 × 258 cm"
+  "dimensions": "171 × 258 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.515,
+    "luminosite": 27,
+    "contraste": 29,
+    "saturation": 47,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.71
+      },
+      {
+        "nom": "noir",
+        "poids": 0.14
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.12
+      }
+    ]
+  }
 }

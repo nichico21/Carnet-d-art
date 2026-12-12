@@ -17,5 +17,31 @@
   "id": "Q2984952",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "89 × 109.2 cm"
+  "dimensions": "89 × 109.2 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.199,
+    "luminosite": 29,
+    "contraste": 43,
+    "saturation": 57,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.46
+      },
+      {
+        "nom": "noir",
+        "poids": 0.15
+      },
+      {
+        "nom": "orange",
+        "poids": 0.14
+      },
+      {
+        "nom": "violet",
+        "poids": 0.1
+      }
+    ]
+  }
 }

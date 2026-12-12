@@ -17,5 +17,27 @@
   "id": "Q18602470",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "32.5 × 45 cm"
+  "dimensions": "32.5 × 45 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.389,
+    "luminosite": 45,
+    "contraste": 32,
+    "saturation": 10,
+    "dominante": "gris",
+    "couleurs": [
+      {
+        "nom": "gris",
+        "poids": 0.66
+      },
+      {
+        "nom": "marron",
+        "poids": 0.18
+      },
+      {
+        "nom": "rouge",
+        "poids": 0.08
+      }
+    ]
+  }
 }

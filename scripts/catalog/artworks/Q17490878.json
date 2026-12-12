@@ -17,5 +17,31 @@
   "id": "Q17490878",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "260 × 400 cm"
+  "dimensions": "260 × 400 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.488,
+    "luminosite": 39,
+    "contraste": 54,
+    "saturation": 20,
+    "dominante": "noir",
+    "couleurs": [
+      {
+        "nom": "noir",
+        "poids": 0.33
+      },
+      {
+        "nom": "bleu",
+        "poids": 0.32
+      },
+      {
+        "nom": "gris",
+        "poids": 0.17
+      },
+      {
+        "nom": "blanc",
+        "poids": 0.07
+      }
+    ]
+  }
 }

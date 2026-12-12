@@ -17,5 +17,27 @@
   "id": "Q17281106",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "130 × 195 cm"
+  "dimensions": "130 × 195 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.506,
+    "luminosite": 41,
+    "contraste": 45,
+    "saturation": 40,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.67
+      },
+      {
+        "nom": "noir",
+        "poids": 0.12
+      },
+      {
+        "nom": "rouge",
+        "poids": 0.05
+      }
+    ]
+  }
 }

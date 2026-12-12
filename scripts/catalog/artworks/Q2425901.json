@@ -17,5 +17,31 @@
   "id": "Q2425901",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "72.4 × 41.9 cm"
+  "dimensions": "72.4 × 41.9 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.568,
+    "luminosite": 51,
+    "contraste": 31,
+    "saturation": 26,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.33
+      },
+      {
+        "nom": "gris",
+        "poids": 0.32
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.17
+      },
+      {
+        "nom": "bleu",
+        "poids": 0.09
+      }
+    ]
+  }
 }

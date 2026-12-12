@@ -17,5 +17,31 @@
   "id": "Q334138",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "46 × 55 cm"
+  "dimensions": "46 × 55 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.208,
+    "luminosite": 45,
+    "contraste": 37,
+    "saturation": 41,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.7
+      },
+      {
+        "nom": "noir",
+        "poids": 0.12
+      },
+      {
+        "nom": "orange",
+        "poids": 0.08
+      },
+      {
+        "nom": "gris",
+        "poids": 0.08
+      }
+    ]
+  }
 }

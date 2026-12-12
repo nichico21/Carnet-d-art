@@ -17,5 +17,23 @@
   "id": "Q17490885",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "24 × 33.8 cm"
+  "dimensions": "24 × 33.8 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.393,
+    "luminosite": 54,
+    "contraste": 42,
+    "saturation": 45,
+    "dominante": "jaune",
+    "couleurs": [
+      {
+        "nom": "jaune",
+        "poids": 0.54
+      },
+      {
+        "nom": "marron",
+        "poids": 0.41
+      }
+    ]
+  }
 }

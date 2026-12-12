@@ -8,6 +8,7 @@
  *   node scripts/analyser-images.mjs --limite 20     → seulement 20 fiches (pour essayer)
  *   node scripts/analyser-images.mjs --refaire       → recalcule aussi les fiches déjà analysées
  *   node scripts/analyser-images.mjs --essai         → montre ce qui serait fait, sans rien écrire
+ *   node scripts/analyser-images.mjs --lot test1     → seulement les œuvres du lot scripts/qualif/test1.lot.txt
  *
  * Il se relance sans risque : on peut l'interrompre (Ctrl+C) et le reprendre plus tard.
  * Prérequis, une seule fois :  npm install --save-dev sharp
@@ -17,6 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { VERSION_ANALYSE, analyserPixels, rapport, urlMiniature } from './lib-analyse.mjs';
+import { lireLot } from './lib-qualif.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -24,6 +26,8 @@ const option = (nom) => { const i = args.indexOf(nom); return i >= 0 ? args[i + 
 const DOSSIER = option('--dossier') ?? path.join(__dirname, 'catalog', 'artworks');
 const LIMITE = option('--limite') ? Number(option('--limite')) : Infinity;
 const REFAIRE = args.includes('--refaire');
+const NOM_LOT = option('--lot');
+const LOT = NOM_LOT ? new Set(lireLot(fs.readFileSync(path.join(__dirname, 'qualif', `${NOM_LOT}.lot.txt`), 'utf-8'))) : null;
 const ESSAI = args.includes('--essai');
 const SIMULTANES = 3;
 const PAUSE_ENTRE_APPELS_MS = Number(process.env.ANALYSE_PAUSE_MS ?? 250);
@@ -77,6 +81,7 @@ const fichiers = fs.readdirSync(DOSSIER).filter((f) => f.endsWith('.json'));
 const aFaire = [];
 for (const f of fichiers) {
   if (aFaire.length >= LIMITE) break;
+  if (LOT && !LOT.has(f.slice(0, -5))) continue;
   const chemin = path.join(DOSSIER, f);
   try {
     const brut = fs.readFileSync(chemin, 'utf-8');

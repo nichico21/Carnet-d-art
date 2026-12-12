@@ -24,11 +24,11 @@ test('verifierCaracteristiques : conforme, absent, partiel', () => {
   assert.deepEqual(verifierCaracteristiques({ temperature: 'Chaude', palette: ['Rouge', 'Noir'], emotions: { valence: 'Positive', types: ['Joie'] } }, DEF), []);
 });
 test('verifierCaracteristiques : erreurs', () => {
-  const p = verifierCaracteristiques({ temperature: 'Tiède', palette: ['Rouge', 'Rouge', 'Bleu', 'Vert'], luminosite: ['Sombre'], emotions: { valence: 'Joyeuse', types: 'Joie' }, bidule: 1 }, DEF);
+  const p = verifierCaracteristiques({ temperature: 'Tiède', palette: ['Rouge', 'Rouge', 'Bleu', 'Vert'], luminosite: ['Sombre', 'Claire / Plein jour', 'Nocturne'], emotions: { valence: 'Joyeuse', types: 'Joie' }, bidule: 1 }, DEF);
   assert.ok(p.includes('temperature : « Tiède » n\'est pas dans la liste'));
   assert.ok(p.includes('palette : valeur en double'));
   assert.ok(p.includes('palette : 4 valeurs, 3 au plus'));
-  assert.ok(p.includes('luminosite : une seule valeur attendue (texte)'));
+  assert.ok(p.includes('luminosite : 3 valeurs, 2 au plus'));
   assert.ok(p.includes('emotions.valence : « Joyeuse » n\'est pas dans la liste'));
   assert.ok(p.includes('emotions.types : une liste attendue'));
   assert.ok(p.includes('champ inconnu : « bidule »'));
@@ -44,14 +44,17 @@ test('proposer : température', () => {
   assert.equal(proposer(a(50, 10, [['rouge', 0.3], ['bleu', 0.3]])).temperature, 'Équilibrée');
   assert.equal(proposer(a(50, 10, [['gris', 0.8], ['rouge', 0.06]])).temperature, 'Équilibrée'); // presque sans couleur
 });
-test('proposer : luminosité', () => {
-  assert.equal(proposer(a(15, 10, [['marron', 0.6], ['noir', 0.3]]), 'Portrait').luminosite, 'Sombre');
-  assert.equal(proposer(a(15, 10, [['bleu', 0.6], ['noir', 0.3]]), 'Paysage').luminosite, 'Nocturne');
-  assert.equal(proposer(a(15, 10, [['marron', 0.6], ['noir', 0.3]]), 'Clair de lune').luminosite, 'Nocturne');
-  assert.equal(proposer(a(75, 10, [['jaune', 0.5]])).luminosite, 'Claire / Plein jour');
-  assert.equal(proposer(a(45, 35, [['rouge', 0.4]])).luminosite, 'Contrastée');
-  assert.equal(proposer(a(45, 15, [['rouge', 0.4]])).luminosite, 'Moyenne / Diffuse');
-  assert.equal(proposer(a(45, undefined, [['rouge', 0.4]])).luminosite, 'Moyenne / Diffuse'); // ancienne analyse sans contraste
+test('proposer : luminosité (une ou deux valeurs)', () => {
+  assert.deepEqual(proposer(a(15, 10, [['marron', 0.6], ['noir', 0.3]]), 'Portrait').luminosite, ['Sombre']);
+  assert.deepEqual(proposer(a(15, 10, [['bleu', 0.6], ['noir', 0.3]]), 'Paysage').luminosite, ['Nocturne']);
+  assert.deepEqual(proposer(a(15, 10, [['marron', 0.6], ['noir', 0.3]]), 'Clair de lune').luminosite, ['Nocturne']);
+  assert.deepEqual(proposer(a(15, 40, [['bleu', 0.6], ['noir', 0.3]]), 'Paysage').luminosite, ['Nocturne']); // nocturne + contrasté : on garde Nocturne seul
+  assert.deepEqual(proposer(a(75, 10, [['jaune', 0.5]])).luminosite, ['Claire / Plein jour']);
+  assert.deepEqual(proposer(a(75, 40, [['jaune', 0.5]])).luminosite, ['Claire / Plein jour', 'Contrastée']);
+  assert.deepEqual(proposer(a(25, 45, [['marron', 0.6]])).luminosite, ['Sombre', 'Contrastée']);
+  assert.deepEqual(proposer(a(45, 35, [['rouge', 0.4]])).luminosite, ['Contrastée']);
+  assert.deepEqual(proposer(a(45, 15, [['rouge', 0.4]])).luminosite, ['Moyenne / Diffuse']);
+  assert.deepEqual(proposer(a(45, undefined, [['rouge', 0.4]])).luminosite, ['Moyenne / Diffuse']); // ancienne analyse sans contraste
 });
 test('proposer : palette (3 au plus, seuil, repli sur la couleur principale)', () => {
   assert.deepEqual(proposer(a(50, 10, [['marron', 0.3], ['jaune', 0.25], ['noir', 0.25], ['vert', 0.15]])).palette, ['Brun / Terre', 'Jaune / Or', 'Noir']);

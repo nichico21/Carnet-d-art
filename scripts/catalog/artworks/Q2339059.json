@@ -17,5 +17,27 @@
   "id": "Q2339059",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "91 × 121.8 cm"
+  "dimensions": "91 × 121.8 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.34,
+    "luminosite": 56,
+    "contraste": 30,
+    "saturation": 25,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.8
+      },
+      {
+        "nom": "gris",
+        "poids": 0.11
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.08
+      }
+    ]
+  }
 }

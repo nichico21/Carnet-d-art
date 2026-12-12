@@ -17,5 +17,27 @@
   "id": "Q3937716",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "85.5 × 66.5 cm"
+  "dimensions": "85.5 × 66.5 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.776,
+    "luminosite": 23,
+    "contraste": 51,
+    "saturation": 22,
+    "dominante": "noir",
+    "couleurs": [
+      {
+        "nom": "noir",
+        "poids": 0.5
+      },
+      {
+        "nom": "marron",
+        "poids": 0.35
+      },
+      {
+        "nom": "gris",
+        "poids": 0.06
+      }
+    ]
+  }
 }

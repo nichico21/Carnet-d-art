@@ -7,6 +7,7 @@
  *   node scripts/proposer-mouvements.mjs --appliquer     → inscrit dans les fiches les propositions de confiance « haute »
  *                                                          (mouvement indiqué sur l'œuvre elle-même, sans ambiguïté)
  *   node scripts/proposer-mouvements.mjs --toutes        → reprend aussi les œuvres qui ont déjà un mouvement
+ *   node scripts/proposer-mouvements.mjs --lot test1     → seulement les œuvres du lot scripts/qualif/test1.lot.txt
  *
  * Résultat détaillé : scripts/output/propositions-mouvements.json (à valider ensuite sur ton téléphone).
  * Les mouvements Wikidata que ta liste ne connaît pas sont listés à la fin : ajoute-les à
@@ -17,6 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { anneeDe, anneeWikidata, construireTable, proposerMouvement } from './lib-mouvements.mjs';
+import { lireLot } from './lib-qualif.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CATALOG = path.join(__dirname, 'catalog');
@@ -97,6 +99,8 @@ async function main() {
   const limite = iLim >= 0 ? Number(args[iLim + 1]) : Infinity;
   const appliquer = args.includes('--appliquer');
   const toutes = args.includes('--toutes');
+  const iLot = args.indexOf('--lot');
+  const lot = iLot >= 0 ? new Set(lireLot(fs.readFileSync(path.join(__dirname, 'qualif', `${args[iLot + 1]}.lot.txt`), 'utf-8'))) : null;
   const dossier = path.join(CATALOG, 'artworks');
   const lireJson = (...p) => JSON.parse(fs.readFileSync(path.join(CATALOG, ...p), 'utf-8'));
   const table = construireTable(lireJson('registres', 'mouvements_wikidata.json'), lireJson('vocabularies', 'mouvements.json'));
@@ -105,6 +109,7 @@ async function main() {
   const cibles = [];
   for (const nom of fs.readdirSync(dossier).filter((f) => /^Q\d+\.json$/.test(f))) {
     if (cibles.length >= limite) break;
+    if (lot && !lot.has(nom.slice(0, -5))) continue;
     const chemin = path.join(dossier, nom);
     const brut = fs.readFileSync(chemin, 'utf-8');
     let fiche;

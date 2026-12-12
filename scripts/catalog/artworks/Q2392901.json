@@ -17,5 +17,23 @@
   "id": "Q2392901",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "27 × 19 cm"
+  "dimensions": "27 × 19 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.727,
+    "luminosite": 8,
+    "contraste": 16,
+    "saturation": 49,
+    "dominante": "noir",
+    "couleurs": [
+      {
+        "nom": "noir",
+        "poids": 0.73
+      },
+      {
+        "nom": "marron",
+        "poids": 0.24
+      }
+    ]
+  }
 }

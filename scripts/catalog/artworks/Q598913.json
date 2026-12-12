@@ -17,5 +17,31 @@
   "id": "Q598913",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "283.3 × 167.3 cm"
+  "dimensions": "283.3 × 167.3 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.599,
+    "luminosite": 44,
+    "contraste": 53,
+    "saturation": 38,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.34
+      },
+      {
+        "nom": "bleu",
+        "poids": 0.29
+      },
+      {
+        "nom": "noir",
+        "poids": 0.08
+      },
+      {
+        "nom": "blanc",
+        "poids": 0.07
+      }
+    ]
+  }
 }

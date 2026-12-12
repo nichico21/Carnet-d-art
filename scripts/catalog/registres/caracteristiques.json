@@ -1,7 +1,7 @@
 {
   "champs": [
     { "cle": "temperature", "libelle": "Température", "choix": "unique", "valeurs": ["Chaude", "Froide", "Équilibrée"] },
-    { "cle": "luminosite", "libelle": "Luminosité", "choix": "unique", "valeurs": ["Sombre", "Contrastée", "Moyenne / Diffuse", "Claire / Plein jour", "Nocturne"] },
+    { "cle": "luminosite", "libelle": "Luminosité", "choix": "multiple", "max": 2, "valeurs": ["Sombre", "Contrastée", "Moyenne / Diffuse", "Claire / Plein jour", "Nocturne"] },
     { "cle": "palette", "libelle": "Palette", "choix": "multiple", "max": 3, "valeurs": ["Rouge", "Orange", "Jaune / Or", "Vert", "Bleu", "Violet", "Rose", "Brun / Terre", "Noir", "Blanc", "Gris"] },
     { "cle": "densite", "libelle": "Densité", "choix": "unique", "valeurs": ["Épurée", "Foisonnante", "Mesurée"] },
     { "cle": "composition", "libelle": "Composition", "choix": "unique", "valeurs": ["Géométrique", "Centrée", "Dynamique"] },

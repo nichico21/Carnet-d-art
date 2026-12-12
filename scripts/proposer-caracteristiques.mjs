@@ -54,5 +54,5 @@ for (const f of choisies) {
   const a = f.analyse, p = proposer(a, f.titre);
   console.log(`${f.titre} — ${f.artiste ?? '?'}  [${f.id}]`);
   console.log(`   mesures : luminosité ${a.luminosite}, contraste ${a.contraste}, saturation ${a.saturation}, couleurs ${a.couleurs.map((c) => `${c.nom} ${Math.round(c.poids * 100)}%`).join(', ')}`);
-  console.log(`   propose : ${p.temperature} · ${p.luminosite} · ${p.palette.join(', ')}\n`);
+  console.log(`   propose : ${p.temperature} · ${p.luminosite.join(' + ')} · ${p.palette.join(', ')}\n`);
 }

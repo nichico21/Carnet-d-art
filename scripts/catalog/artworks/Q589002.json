@@ -17,5 +17,23 @@
   "id": "Q589002",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "51.2 × 68.3 cm"
+  "dimensions": "51.2 × 68.3 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.756,
+    "luminosite": 50,
+    "contraste": 27,
+    "saturation": 25,
+    "dominante": "bleu",
+    "couleurs": [
+      {
+        "nom": "bleu",
+        "poids": 0.8
+      },
+      {
+        "nom": "vert",
+        "poids": 0.19
+      }
+    ]
+  }
 }

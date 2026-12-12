@@ -17,5 +17,31 @@
   "id": "Q15877622",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "98 × 128.5 cm"
+  "dimensions": "98 × 128.5 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.337,
+    "luminosite": 42,
+    "contraste": 42,
+    "saturation": 18,
+    "dominante": "bleu",
+    "couleurs": [
+      {
+        "nom": "bleu",
+        "poids": 0.37
+      },
+      {
+        "nom": "gris",
+        "poids": 0.36
+      },
+      {
+        "nom": "marron",
+        "poids": 0.12
+      },
+      {
+        "nom": "noir",
+        "poids": 0.09
+      }
+    ]
+  }
 }

@@ -17,5 +17,31 @@
   "id": "Q1213917",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "94 × 74 cm"
+  "dimensions": "94 × 74 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.775,
+    "luminosite": 43,
+    "contraste": 40,
+    "saturation": 41,
+    "dominante": "bleu",
+    "couleurs": [
+      {
+        "nom": "bleu",
+        "poids": 0.55
+      },
+      {
+        "nom": "marron",
+        "poids": 0.13
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.12
+      },
+      {
+        "nom": "gris",
+        "poids": 0.11
+      }
+    ]
+  }
 }

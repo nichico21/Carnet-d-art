@@ -17,5 +17,19 @@
   "id": "Q3012259",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "325 × 259 cm"
+  "dimensions": "325 × 259 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.82,
+    "luminosite": 37,
+    "contraste": 21,
+    "saturation": 52,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.97
+      }
+    ]
+  }
 }

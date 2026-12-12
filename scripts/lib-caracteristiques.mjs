@@ -72,7 +72,7 @@ const MOTS_NUIT = /\b(nuit|nocturne|clair de lune|lune|étoilée?s?)\b/i;
 /**
  * @param analyse le champ « analyse » d'une fiche (voir analyser-images.mjs, version 2)
  * @param titre   titre de l'œuvre, utilisé seulement pour repérer une scène de nuit
- * @returns {{temperature?:string, luminosite?:string, palette?:string[]}} uniquement les propositions possibles
+ * @returns {{temperature?:string, luminosite?:string[], palette?:string[]}} uniquement les propositions possibles
  */
 export function proposer(analyse, titre = '') {
   if (!analyse || !Array.isArray(analyse.couleurs) || typeof analyse.luminosite !== 'number') return {};
@@ -89,11 +89,14 @@ export function proposer(analyse, titre = '') {
   const L = analyse.luminosite;
   const C = typeof analyse.contraste === 'number' ? analyse.contraste : 0;
   const bleutee = chaud + froid >= SEUILS.chromatiqueMin && froid / (chaud + froid) >= 0.6;
-  if (L < SEUILS.nocturne && (bleutee || MOTS_NUIT.test(titre))) out.luminosite = 'Nocturne';
-  else if (L < SEUILS.sombre) out.luminosite = 'Sombre';
-  else if (L >= SEUILS.claire) out.luminosite = 'Claire / Plein jour';
-  else if (C >= SEUILS.contraste) out.luminosite = 'Contrastée';
-  else out.luminosite = 'Moyenne / Diffuse';
+  // Jusqu'à deux valeurs : la luminosité d'ensemble, puis « Contrastée » si les écarts clair/sombre sont forts.
+  let base = null;
+  if (L < SEUILS.nocturne && (bleutee || MOTS_NUIT.test(titre))) base = 'Nocturne';
+  else if (L < SEUILS.sombre) base = 'Sombre';
+  else if (L >= SEUILS.claire) base = 'Claire / Plein jour';
+  const lum = base ? [base] : [];
+  if (C >= SEUILS.contraste && base !== 'Nocturne') lum.push('Contrastée');
+  out.luminosite = lum.length ? lum : ['Moyenne / Diffuse'];
 
   out.palette = analyse.couleurs
     .filter((c) => PALETTE_DEPUIS_ANALYSE[c.nom] && c.poids >= (NEUTRES.includes(c.nom) ? SEUILS.neutreMin : SEUILS.paletteMin))

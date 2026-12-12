@@ -17,5 +17,27 @@
   "id": "Q18688340",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "186.6 × 188.5 cm"
+  "dimensions": "186.6 × 188.5 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1,
+    "luminosite": 36,
+    "contraste": 35,
+    "saturation": 32,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.72
+      },
+      {
+        "nom": "gris",
+        "poids": 0.15
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.06
+      }
+    ]
+  }
 }

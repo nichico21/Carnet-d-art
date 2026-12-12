@@ -17,5 +17,31 @@
   "id": "Q16038630",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "38 × 46.5 cm"
+  "dimensions": "38 × 46.5 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.229,
+    "luminosite": 47,
+    "contraste": 40,
+    "saturation": 15,
+    "dominante": "bleu",
+    "couleurs": [
+      {
+        "nom": "bleu",
+        "poids": 0.42
+      },
+      {
+        "nom": "gris",
+        "poids": 0.33
+      },
+      {
+        "nom": "marron",
+        "poids": 0.13
+      },
+      {
+        "nom": "noir",
+        "poids": 0.05
+      }
+    ]
+  }
 }

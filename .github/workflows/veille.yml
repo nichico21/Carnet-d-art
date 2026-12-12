@@ -51,7 +51,7 @@ jobs:
             echo "Rien à enregistrer."
           else
             git commit -m "Veille ajoutée depuis le ticket #${{ github.event.issue.number }}"
-            git pull --rebase origin "${BRANCHE}"
+            git pull --rebase --autostash origin "${BRANCHE}"
             git push origin "HEAD:${BRANCHE}"
             # Un commit fait par l'action ne déclenche pas toujours la publication du site : on la demande.
             gh api --method POST "/repos/${{ github.repository }}/pages/builds" >/dev/null || echo "Publication Pages non demandée (ignoré)"

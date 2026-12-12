@@ -9,6 +9,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pages: write
 
 env:
   BRANCHE: claude/dazzling-einstein-jt77mm
@@ -40,16 +41,20 @@ jobs:
 
       - name: Enregistrer sur la branche
         if: steps.appliquer.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/catalog/artworks scripts/qualif src/data
+          git add scripts/catalog/artworks scripts/qualif src/data/artworks.generated.ts docs/data
           if git diff --cached --quiet; then
             echo "Rien à enregistrer."
           else
             git commit -m "Qualifications appliquées depuis le ticket #${{ github.event.issue.number }}"
-            git pull --rebase origin "${BRANCHE}"
+            git pull --rebase --autostash origin "${BRANCHE}"
             git push origin "HEAD:${BRANCHE}"
+            # Un commit fait par l'action ne déclenche pas toujours la publication du site : on la demande.
+            gh api --method POST "/repos/${{ github.repository }}/pages/builds" >/dev/null || echo "Publication Pages non demandée (ignoré)"
           fi
 
       - name: Répondre dans le ticket et le fermer

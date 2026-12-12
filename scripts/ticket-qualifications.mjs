@@ -50,6 +50,10 @@ if (a.status !== 0) fin(texte + '\n\n✕ L\'application a échoué, rien n\'est 
 if (ecrites > 0) {
   const b = lancer('build-app-data.mjs');
   if (b.status !== 0) texte += '\n\n⚠ Les fiches sont à jour, mais build-app-data a échoué :\n' + (b.stdout + b.stderr).trim().split('\n').slice(-8).join('\n');
-  else texte += '\n\n✓ Données de l\'appli régénérées.';
+  else {
+    texte += '\n\n✓ Données de l\'appli régénérées.';
+    const p = lancer('publier-donnees.mjs');
+    texte += p.status === 0 ? '\n✓ Données publiées pour l\'appli (docs/data).' : '\n⚠ Publication des données impossible :\n' + (p.stdout + p.stderr).trim().split('\n').slice(-4).join('\n');
+  }
 }
 fin(texte, true);

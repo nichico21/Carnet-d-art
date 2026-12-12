@@ -1,0 +1,73 @@
+name: Ajouter des œuvres
+
+# Se déclenche quand tu ouvres un ticket « Oeuvre » depuis la page « Nouvelle œuvre ».
+# Ce fichier doit être sur la branche par défaut (main) ; le travail est fait sur la branche de développement.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+env:
+  BRANCHE: claude/dazzling-einstein-jt77mm
+
+jobs:
+  ajouter:
+    # Uniquement les tickets créés par le propriétaire du dépôt, avec le bon titre.
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Oeuvre')
+    runs-on: ubuntu-latest
+    concurrency:
+      group: depot-ecriture
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.BRANCHE }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Ajouter des œuvres du ticket
+        id: appliquer
+        env:
+          TITRE: ${{ github.event.issue.title }}
+          CORPS: ${{ github.event.issue.body }}
+          RAPPORT: ${{ runner.temp }}/rapport.txt
+          ARTISTES_SANS_RESEAU: '1'
+        run: node scripts/ticket-oeuvre.mjs
+
+      - name: Enregistrer sur la branche
+        if: steps.appliquer.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Seulement ces fichiers : les brouillons d'artistes et de musées que build-app-data crée sur le serveur ne sont pas enregistrés.
+          git add scripts/catalog/artworks src/data/artworks.generated.ts docs/data
+          if git diff --cached --quiet; then
+            echo "Rien à enregistrer."
+          else
+            git commit -m "Œuvres ajoutées depuis le ticket #${{ github.event.issue.number }}"
+            git pull --rebase --autostash origin "${BRANCHE}"
+            git push origin "HEAD:${BRANCHE}"
+            # Un commit fait par l'action ne déclenche pas toujours la publication du site : on la demande.
+            gh api --method POST "/repos/${{ github.repository }}/pages/builds" >/dev/null || echo "Publication Pages non demandée (ignoré)"
+          fi
+
+      - name: Répondre dans le ticket et le fermer
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          if [ -f "${{ runner.temp }}/rapport.txt" ]; then
+            gh issue comment "$NUMERO" --repo "${{ github.repository }}" --body-file "${{ runner.temp }}/rapport.txt"
+          else
+            gh issue comment "$NUMERO" --repo "${{ github.repository }}" --body "L'action a rencontré une erreur avant d'écrire son compte rendu. Voir l'onglet Actions."
+          fi
+          gh issue close "$NUMERO" --repo "${{ github.repository }}"

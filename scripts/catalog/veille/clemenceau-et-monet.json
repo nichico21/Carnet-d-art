@@ -1,0 +1,35 @@
+{
+  "id": "clemenceau-et-monet",
+  "titre": "Clemenceau et Monet",
+  "type": "podcast",
+  "source": "France Culture",
+  "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/clemenceau-et-monet-8074619",
+  "imageUrl": "https://www.radiofrance.fr/pikapi/images/7a8269cf-e9c6-41cb-a03e-71889bad30ec/1200x680",
+  "duree": null,
+  "datePublication": "2017-11-14",
+  "dateAjout": "2026-12-12",
+  "compteurConsultations": 0,
+  "themesLies": [],
+  "statut": "valide",
+  "pays": [
+    "France"
+  ],
+  "lieux": [],
+  "description": "Même au plus fort de la guerre, Clemenceau ne cessa jamais de visiter son vieil ami Monet à Giverny. Il l’avait connu dès les années 1860. En 1895, il avait publié un grand article sur sa série Les Cathédrales. Dans les années du conflit mondial, il l’encouragea à poursuivre la série, plus ample encore, des Nymphéas.",
+  "motsCles": [],
+  "oeuvresLiees": [],
+  "artistes": [
+    "Claude Monet"
+  ],
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "epoques": [],
+  "disciplines": [],
+  "museesIds": [],
+  "sourceId": null,
+  "guid": null,
+  "acces": null,
+  "etiquetagePar": "manuel",
+  "rubrique": "Artistes"
+}

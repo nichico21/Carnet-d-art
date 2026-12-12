@@ -266,19 +266,23 @@ footer .valider { flex:1; }
     }).catch(function (e) { if (mon !== enCours) return; zone.textContent = ''; zone.appendChild(el('p', 'aide', 'Wikidata ne répond pas (' + e.message + '). Réessaie dans un instant.')); });
   }
 
-  function requetePeintures(qid) {
+  function requetePeintures(qid, max) {
     return 'SELECT ?item ?itemLabel ?image ?collectionLabel ?inception ?sitelinks WHERE { '
-      + '?item wdt:P170 wd:' + qid + '. ?item wdt:P31/wdt:P279* wd:Q3305213. ?item wdt:P18 ?image. '
-      + 'OPTIONAL { ?item wdt:P195 ?collection. } OPTIONAL { ?item wdt:P571 ?inception. } OPTIONAL { ?item wikibase:sitelinks ?sitelinks. } '
-      + 'SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". } } LIMIT 1500';
+      + '{ SELECT ?item ?sitelinks WHERE { ?item wdt:P170 wd:' + qid + '. ?item wdt:P31 wd:Q3305213. ?item wdt:P18 ?img. ?item wikibase:sitelinks ?sitelinks. } ORDER BY DESC(?sitelinks) LIMIT ' + max + ' } '
+      + '?item wdt:P18 ?image. OPTIONAL { ?item wdt:P195 ?collection. } OPTIONAL { ?item wdt:P571 ?inception. } '
+      + 'SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". } }';
+  }
+
+  function interroger(qid, max) {
+    return fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(requetePeintures(qid, max))).then(function (r) {
+      if (!r.ok) throw new Error('Wikidata : réponse ' + r.status); return r.json();
+    });
   }
 
   function voirPeintures(qid, nom) {
     var zone = document.getElementById('resultats'); zone.textContent = '';
     var mon = ++enCours; zone.appendChild(el('p', 'aide', 'Recherche des peintures de ' + nom + '…'));
-    fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(requetePeintures(qid))).then(function (r) {
-      if (!r.ok) throw new Error('Wikidata : réponse ' + r.status); return r.json();
-    }).then(function (r) {
+    interroger(qid, 200).catch(function () { return interroger(qid, 60); }).then(function (r) {
       if (mon !== enCours) return;
       var vus = {}; var liste = [];
       (r.results.bindings || []).forEach(function (b) {
@@ -300,7 +304,7 @@ footer .valider { flex:1; }
   function dessinerPeintures() {
     var zone = document.getElementById('resultats'); zone.textContent = '';
     var nouvelles = peintures.filter(function (o) { return !deja[o.q]; });
-    zone.appendChild(el('p', 'bilan', artisteCourant + ' : ' + peintures.length + ' peinture(s) avec image sur Wikidata, ' + (peintures.length - nouvelles.length) + ' déjà dans ton catalogue.'));
+    zone.appendChild(el('p', 'bilan', artisteCourant + ' : ' + peintures.length + ' peinture(s) les plus célèbres avec image sur Wikidata, ' + (peintures.length - nouvelles.length) + ' déjà dans ton catalogue.'));
     if (!peintures.length) return;
     var montrees = peintures.slice(0, affiche);
     var ajoutables = montrees.filter(function (o) { return !deja[o.q] && !dansListe(o.q); });

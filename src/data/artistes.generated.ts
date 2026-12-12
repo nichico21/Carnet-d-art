@@ -412,6 +412,7 @@ export const ARTISTES: Artiste[] = [
       "Q17493132",
       "Q17493809",
       "Q17494035",
+      "Q17627520",
       "Q18922918",
       "Q20266369",
       "Q20266903",
@@ -446,7 +447,7 @@ export const ARTISTES: Artiste[] = [
       "Q4429116",
       "Q7723379"
     ],
-    "nombreOeuvres": 61,
+    "nombreOeuvres": 62,
     "musees": [
       {
         "id": "musee-d-orsay",
@@ -455,6 +456,10 @@ export const ARTISTES: Artiste[] = [
       {
         "id": "art-institute-of-chicago",
         "nombre": 8
+      },
+      {
+        "id": "musee-d-arts-de-nantes",
+        "nombre": 1
       }
     ]
   },

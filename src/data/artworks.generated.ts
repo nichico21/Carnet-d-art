@@ -35,6 +35,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q10316722",
+    "titre": "Le Déluge",
+    "artiste": "Léon-François Comerre",
+    "annee": "1911",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20d%C3%A9luge%20-%20mus%C3%A9e%20de%20beaux%20arts%20de%20Nantes%2020091017.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "345 × 448 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q10346982",
     "titre": "Rocks at Port-Goulphar, Belle-Île",
     "artiste": "Claude Monet",
@@ -211,6 +227,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q107526701",
+    "titre": "Le devin Tirésias se métamorphosant en femme",
+    "artiste": "Pietro della Vecchia",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro%20della%20Vecchia%20-%20Tiresias%20transformed%20into%20a%20woman.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "107 × 142 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q107739456",
+    "titre": "Naufrage du 3 mats \"Emily\" en 1823",
+    "artiste": "Eugène Isabey",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NantesMAIsabey.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "200 × 345 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q10871494",
     "titre": "Les Deux Baigneuses",
     "artiste": "William Bouguereau",
@@ -272,6 +318,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q109969400",
+    "titre": "Pifferaro",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1856",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pifferaro%20%281856%29%20-%20Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20%28Nantes%20Museum%20of%20Arts%2C%20988%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "18 × 12.7 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q109992760",
+    "titre": "Deux baigneuses, costume de Saint-Donatien",
+    "artiste": "Léopold Robert",
+    "annee": "1827",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Deux%20baigneuses%2C%20costume%20de%20Saint-Donatien%20%281827%29%20-%20L%C3%A9opold%20Robert%20%28Nantes%20Museum%20of%20Arts%2C%201153%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "55 × 44 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q110234071",
     "titre": "David\"",
     "artiste": "Antonin Mercié",
@@ -294,6 +370,65 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "580 × 280 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q110715143",
+    "titre": "Vénus demandant à Vulcain des armes pour Enée.",
+    "artiste": "Charles de La Fosse",
+    "annee": "1694",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20de%20La%20Fosse%20001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "179 × 152 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q111104433",
+    "titre": "Adam et Eve",
+    "artiste": "Claude Marie Dubufe",
+    "annee": "1827",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NantesMADubufeAdamEve.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "307 × 250 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q111108937",
+    "titre": "La Science",
+    "artiste": "Hippolyte Berteaux",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NantesMABerteauxScience%201.jpg",
+    "dimensions": "73 × 153 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q111108962",
+    "titre": "Le Paradis perdu",
+    "artiste": "Claude Marie Dubufe",
+    "annee": "1827",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NantesMADubufeParadis.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "307 × 250 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -406,6 +541,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q111987262",
+    "titre": "La Femme de l'artiste, Louise Vernet, sur son lit de mort",
+    "artiste": "Paul Delaroche",
+    "annee": "1846",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NantesMADelarocheLouiseVernet.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62.2 × 75 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q112056919",
+    "titre": "Vue de la plaine de Thèbes (Haute-Egypte)",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1857",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerome%20la%20plaine%20de%20th%C3%A8bes%20en%20haute%20egypte%2074.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 131 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q112056928",
+    "titre": "Portrait du Révérend Père Bichet",
+    "artiste": "James Tissot",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bichet%2C%20Georges%20%28Tissot%2C%201885%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "87 × 117 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1125919",
     "titre": "Après le bain, femme nue s'essuyant la nuque",
     "artiste": "Edgar Degas",
@@ -496,6 +676,95 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q115104021",
+    "titre": "Vers le bas",
+    "artiste": "Vassily Kandinsky",
+    "annee": "1929",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Herunter%20476%20-%20Wassily%20Kandinsky.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "49.5 × 49.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115108100",
+    "titre": "Paysage aux piqueux",
+    "artiste": "Jacques Fouquières",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20Fouquier%20-%20Landscape%20with%20hunters.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "118 × 119 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115108162",
+    "titre": "Landscape with Hunters",
+    "artiste": "Jan Brueghel l'Ancien",
+    "annee": "1594",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Brueghel%20%28I%29%20-%20Landscape%20with%20Hunters%20-%20WGA03562.jpg",
+    "technique": "cuivre",
+    "dimensions": "24 × 36 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115108209",
+    "titre": "L'Homme au gant",
+    "artiste": "Joos van Cleve",
+    "annee": "1532",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cleve%20-%20L%27Homme%20au%20gant%2C%20vers%201532%2C%20580.jpg",
+    "dimensions": "64.5 × 53 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115108220",
+    "titre": "David Triomphant",
+    "artiste": "Jules-Élie Delaunay",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Triomphant%201874.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "147.2 × 114.3 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115114463",
+    "titre": "Abraham lavant les pieds des trois anges",
+    "artiste": "Jules-Élie Delaunay",
+    "annee": "1854",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Delaunay%201854%20Nantes.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "114 × 146 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q115356343",
     "titre": "Portrait du graveur Jean-Georges Wille",
     "artiste": "Jean-Baptiste Greuze",
@@ -508,6 +777,127 @@ export const ARTWORKS: Artwork[] = [
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115669029",
+    "titre": "Le souper d'Emmaüs",
+    "artiste": "Claude-Guy Hallé",
+    "annee": "1718",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude-Guy%20Hall%C3%A9%20-%20Le%20souper%20d%27Emma%C3%BCs%20-%20628%20-%20Nantes%20Museum%20of%20Arts.jpg",
+    "technique": "toile",
+    "dimensions": "250 × 170 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115676601",
+    "titre": "Saint Jean-Baptiste",
+    "artiste": "Guido Reni",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Jean-Baptiste%2C%20par%20Guido%20Reni.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "157 × 113 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115766910",
+    "titre": "Au jardin d'Andalousie",
+    "artiste": "Clémentine-Hélène Dufau",
+    "annee": "1906",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cl%C3%A9mentine%20H%C3%A9l%C3%A8ne%20Dufau%20-%20Au%20jardin%20d%27Andalousie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "200.5 × 202.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115766915",
+    "titre": "Portrait de Georges Barbier",
+    "artiste": "Clémentine-Hélène Dufau",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cl%C3%A9mentine%20H%C3%A9l%C3%A8ne%20Dufau%20-%20Portrait%20de%20Georges%20Barbier.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65.8 × 57.3 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115773920",
+    "titre": "Vue près de Tivoli",
+    "artiste": "Prosper Barbot",
+    "annee": "1833",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20near%20Tivoli%20%281833%29%2C%20by%20Prosper%20Barbot%20%28Nantes%20Museum%20of%20Arts%2C%20798%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100.2 × 76 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115773946",
+    "titre": "Young girl carrying flowers (festa dell'inflorenta)",
+    "artiste": "Félix-Joseph Barrias",
+    "annee": "1846",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Young%20girl%20carrying%20flowers%20%28festa%20dell%27inflorenta%29%20%28Rome%2C%201846%29%2C%20by%20F%C3%A9lix-Joseph%20Barrias%20%28Nantes%20Museum%20of%20Arts%2C%20800%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "137.5 × 97.9 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115775448",
+    "titre": "Les Frivoles",
+    "artiste": "Jacqueline Marval",
+    "annee": "1914",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacqueline%20Marval%20-%20Les%20Frivoles.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "110.2 × 116 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115943056",
+    "titre": "Les Baigneuses",
+    "artiste": "Suzanne Valadon",
+    "annee": "1923",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Barcelona%29%20Les%20baigneuses%20%281923%29%20Suzanne%20Valadon%20-%20Mus%C3%A9e%20d%27arts%20de%20Nantes.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "116.4 × 89 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -930,6 +1320,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q120987716",
+    "titre": "Éruption du Vésuve et vue de Portici",
+    "artiste": "Pierre-Jacques Volaire",
+    "annee": "1767",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89ruption%20du%20V%C3%A9suve%20et%20vue%20de%20Portici.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130.7 × 227.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q121011253",
+    "titre": "Le Gaulage des pommes",
+    "artiste": "Émile Bernard",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Gaulage%20des%20pommes%2C%20par%20%C3%89mile%20Bernard.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "115 × 50 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1212084",
     "titre": "Le Pont d'Argenteuil",
     "artiste": "Claude Monet",
@@ -1006,6 +1426,50 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q121358632",
+    "titre": "Judith",
+    "artiste": "Virginia Vezzi",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Virginia%20Vezzi%20-%20Judith.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "97.8 × 74.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q121365773",
+    "titre": "La Table au soleil",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1911",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sidaner%2C%20le%20table%20d%27automne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65.5 × 81.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q121365824",
+    "titre": "Soir de mai",
+    "artiste": "Henri Le Sidaner",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidaner%20Soir%20de%20Printemps.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60 × 73.2 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1213917",
     "titre": "L'Église d'Auvers-sur-Oise",
     "artiste": "Vincent van Gogh",
@@ -1015,6 +1479,36 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "94 × 74 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q121403400",
+    "titre": "La Brodeuse",
+    "artiste": "Paul Sérusier",
+    "annee": "1926",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Brodeuse%2C%20par%20Paul%20S%C3%A9rusier.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54.5 × 76.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q121403898",
+    "titre": "Soir de septembre",
+    "artiste": "Maurice Denis",
+    "annee": "1911",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Soir%20de%20septembre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 180 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -1051,6 +1545,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q121504274",
+    "titre": "Le Café du commerce",
+    "artiste": "Jean Émile Laboureur",
+    "annee": "1913",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Caf%C3%A9%20du%20commerce.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "114.5 × 146.4 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q121504324",
+    "titre": "Le Roulis transatlantique",
+    "artiste": "Jean Émile Laboureur",
+    "annee": "1907",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Roulis%20transatlantique.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "55 × 55.6 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1215604",
     "titre": "La Source",
     "artiste": "Jean-Auguste-Dominique Ingres",
@@ -1067,6 +1591,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q12163386",
+    "titre": "Charlotte Corday",
+    "artiste": "Paul Baudry",
+    "annee": "1860",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Baudry%20-%20Charlotte%20Corday%20-%20c%201860%20-%20Nantes%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "203 × 154 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q122459501",
     "titre": "Porträt des Nicolas Beaujon (1718-1786)",
     "artiste": "Louis-Michel van Loo",
@@ -1076,6 +1616,155 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "144 × 110 cm",
     "lieuConservation": "musée Jacquemart-André",
     "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680818",
+    "titre": "Le Sommeil",
+    "artiste": "Alphonse Eugène Félix Lecadre",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sommeil%20%281872%29%20Alphonse%20Eug%C3%A8ne%20F%C3%A9lix%20Lecadre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130.5 × 195.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680860",
+    "titre": "La porte verte",
+    "artiste": "Henri Martin",
+    "annee": "1913",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20d%27arts%20de%20Nantes%20-%20218%20-%20Henri%20Martin%2C%20La%20porte%20verte%2C%201913.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "80.5 × 131 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680867",
+    "titre": "Agar chassée par Abraham",
+    "artiste": "Horace Vernet",
+    "annee": "1837",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/H%20Vernet%201837%20Agar%20chass%C3%A9e%20par%20Abraham.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "82 × 65.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680871",
+    "titre": "Le 18 Brumaire, la salle des Cinq-Cents à Saint-Cloud",
+    "artiste": "Jacques Sablet",
+    "annee": "1799",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20salle%20des%20cinq-cent%20%C3%A0%20Saint-Cloud%20les%20soir%20du%2018%20brumaire%20an%20VIII.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "47.5 × 65 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680879",
+    "titre": "Lutte de taureaux",
+    "artiste": "Jacques Raymond Brascassat",
+    "annee": "1837",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Raymond%20Brascassat%20-%20Un%20combat%20de%20taureau.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "150.3 × 196.4 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680896",
+    "titre": "Vue du village et du pont de Crevola, sur la route du Simplon à Domodossola",
+    "artiste": "Jean-Charles-Joseph Rémond",
+    "annee": "1832",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Charles%20Joseph%20R%C3%A9mond%20-%20Village%20et%20pont%20de%20Crevola%20sur%20la%20route%20du%20Simplon%20%C3%A0%20Domodossola%20%281832%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "156 × 195 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680968",
+    "titre": "La Moisson",
+    "artiste": "Paul Sérusier",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Moisson%2C%20par%20Paul%20S%C3%A9rusier.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 46 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680976",
+    "titre": "Le port du Havre",
+    "artiste": "Raoul Dufy",
+    "annee": "1906",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dufy%2C%20Le%20port%20du%20Havre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60.7 × 73.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680981",
+    "titre": "La Paix",
+    "artiste": "Simon Vouet",
+    "annee": "1640",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vouet%20-%20La%20Paix%2C%20vers%201630%20-%201640%2C%20736.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "162.5 × 128.7 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122680993",
+    "titre": "L'Éventail de grand-mère",
+    "artiste": "Virginie Géo-Rémy",
+    "annee": "1887",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Virginie%20G%C3%A9o-R%C3%A9my%2C%20L%27%C3%A9ventail%20de%20grand-m%C3%A8re%2C%201886.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "72 × 59 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -1286,6 +1975,21 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "1.8 × 2.48 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q125952630",
+    "titre": "Sainte Catherine d'Alexandrie",
+    "artiste": "Angelo Caroselli",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelo%20Caroselli%20%28Attr.%29%20-%20St%20Catherine%20of%20Alexandria.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "63 × 48 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -1607,6 +2311,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q138816276",
+    "titre": "Nature morte aux pommes et citrons",
+    "artiste": "Émile Bernard",
+    "annee": "1889",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emile%20Bernard%20Nature%20morte%20aux%20pommes%20et%20citrons%201889%20Nantes%20mus%C3%A9e%20des%20beaux-arts.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "50.2 × 61.1 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q139565064",
     "titre": "Dante rencontre Matilda",
     "artiste": "Albert Maignan",
@@ -1631,6 +2350,21 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "65 × 51 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q140520854",
+    "titre": "L'Âme de la forêt",
+    "artiste": "Edgard Maxence",
+    "annee": "1898",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Maxence%2C%201898%20-%20L%27%C3%82me%20de%20la%20for%C3%AAt.jpg",
+    "technique": "tempera",
+    "dimensions": "87.2 × 79.9 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -1667,6 +2401,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q141258003",
+    "titre": "Lady Frances Balfour",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Frances%20Balfour%2C%20par%20Edward%20Burne-Jones.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "70.2 × 39.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q14127232",
     "titre": "Labourage nivernais",
     "artiste": "Rosa Bonheur",
@@ -1691,6 +2440,20 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "530 × 440 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q141697044",
+    "titre": "Portrait de Madame de Senonnes par Ingres",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Nantes%29%20Portrait%20de%20Madame%20de%20Senonnes%20par%20Ingres%20-%20Mus%C3%A9e%20d%27Arts%20de%20Nantes.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106 × 84 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -6864,6 +7627,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17492730",
+    "titre": "Le Bataillon carré. 1815",
+    "artiste": "Alexandre Protais",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lune%20Grand%20Palais%20-%20Soir%20de%20Waterloo%20-%20Protais%20-%20without%20border.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "172 × 253 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17492795",
     "titre": "Le Chat blanc",
     "artiste": "Pierre Bonnard",
@@ -8451,6 +9229,409 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17627439",
+    "titre": "Chasse au loup en forêt",
+    "artiste": "Jean-Baptiste Oudry",
+    "annee": "1748",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste%20Oudry%20-%20Chasse%20au%20loup%20en%20for%C3%AAt%20%281748%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "113.2 × 148 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627440",
+    "titre": "Déroute des Germains après la bataille de Tolbiac",
+    "artiste": "Évariste-Vital Luminais",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Evariste-Vital%20Luminais%20-%20D%C3%A9route%20des%20Germains%20apr%C3%A8s%20la%20bataille%20de%20Tolbiac.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 195 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627449",
+    "titre": "Ixion précipité dans les enfers",
+    "artiste": "Jules-Élie Delaunay",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JulesElieDelaunayIxionPrecipiteDansLesEnfers.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "114 × 147 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627451",
+    "titre": "Jeune Fille de Capri",
+    "artiste": "Jean Benner",
+    "annee": "1906",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeune%20fille%20de%20Capri%20%28Benner%2C%201906%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "55 × 46 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627464",
+    "titre": "Jeune Fille",
+    "artiste": "Hippolyte Flandrin",
+    "annee": "1840",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LaFlorentine.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60 × 51 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627466",
+    "titre": "La Pêche miraculeuse",
+    "artiste": "Henri-Pierre Picou",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Picou%2C%20Henri%20Pierre%20-%20La%20P%C3%AAche%20miraculeuse%20-%2019th%20century.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "122 × 163 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627478",
+    "titre": "Le Chemin de Riccio près d'Albano",
+    "artiste": "Artiste inconnu",
+    "annee": "1750",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adriaen%20van%20der%20Kabel%20-%20Le%20Chemin%20de%20Riccio%20pr%C3%A8s%20d%27Albano.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71.3 × 95.6 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627481",
+    "titre": "Le Christ portant sa croix",
+    "artiste": "Andrea Solari",
+    "annee": "1513",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Solario%2C%20Andrea-Christ%20portant%20sa%20croix-1513-Nantes.jpg",
+    "technique": "papier",
+    "dimensions": "45.5 × 34 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627487",
+    "titre": "Le Kaïd, chef marocain",
+    "artiste": "Eugène Delacroix",
+    "annee": "1837",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Ferdinand%20Victor%20Delacroix%20028.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 126 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627495",
+    "titre": "Le Pape Formose et Étienne VII",
+    "artiste": "Jean-Paul Laurens",
+    "annee": "1870",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Paul%20Laurens%20Le%20Pape%20Formose%20et%20Etienne%20VI%201870.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100 × 152 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627498",
+    "titre": "Le Prisonnier",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1861",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20-%20Le%20Prisonnier.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "45 × 78 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627500",
+    "titre": "Le Reniement de saint Pierre",
+    "artiste": "Georges de La Tour",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20de%20La%20Tour%20061.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "120 × 161 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627502",
+    "titre": "Un échevin et sa femme",
+    "artiste": "Artiste inconnu",
+    "annee": "1538",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marinus%20van%20Reymerswale%20007.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79 × 112.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627503",
+    "titre": "Portrait de Madame Louis Cézard",
+    "artiste": "Paul Baudry",
+    "annee": "1871",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baudry%20paul%20ritratto%20della%20signora%20cezard.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "78.5 × 65.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627504",
+    "titre": "Portrait de Madame Félix Crucy",
+    "artiste": "Auguste-Hyacinthe Debay",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madame%20F%C3%A9lix%20Crucy.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100 × 81.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627512",
+    "titre": "Le Marché aux chevaux",
+    "artiste": "Évariste-Vital Luminais",
+    "annee": "1861",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Evariste-Vital%20Luminais%20-%20March%C3%A9%20aux%20chevaux.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "281 × 506 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627514",
+    "titre": "Portrait de la mère du peintre",
+    "artiste": "Jules-Élie Delaunay",
+    "annee": "1869",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A8re%20de%20l%27artiste%2C%20par%20Elie%20Delaunay.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 65 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627515",
+    "titre": "Nature morte au gibier",
+    "artiste": "T. Mather",
+    "annee": "1671",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/T.%20Mather%20001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 82.1 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627519",
+    "titre": "Nature morte aux poissons",
+    "artiste": "T. Mather",
+    "annee": "1671",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/T.%20Mather%20002.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "66.5 × 82.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627520",
+    "titre": "Les Nymphéas à Giverny",
+    "artiste": "Claude Monet",
+    "annee": "1917",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Nymph%C3%A9as%20%C3%A0%20Giverny%2C%20par%20Claude%20Monet.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100.3 × 200.5 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627543",
+    "titre": "Portrait de Luisa Vertova Agosti",
+    "artiste": "Giovanni Battista Moroni",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Moroni%20-%20Portrait%20de%20Luisa%20Vertova%20Agosti%2C%20vers%201560%2C%20Inv.%20112.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52.3 × 50.2 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627555",
+    "titre": "Psyché",
+    "artiste": "Hélène Luminais",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Evariste-Vital%20Luminais%20-%20Psych%C3%A9.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52 × 82 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627560",
+    "titre": "Salomé",
+    "artiste": "Jean Benner",
+    "annee": "1907",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salome%20Jean%20Benner%20c1899.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "118 × 80 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627562",
+    "titre": "Tête de femme coiffée de cornes de bélier",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1853",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20-%20Head%20of%20a%20Woman.png",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627563",
+    "titre": "Ulysse et les Sirènes",
+    "artiste": "Victor Mottez",
+    "annee": "1848",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/44%20-Mus%C3%A9e%20d%27Art%20de%20Nantes%20-%20Ulysse%20et%20les%20sir%C3%A8nes%20-%20Victor%20Mottez%20-%20Joconde07430004040.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "125 × 182 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627591",
+    "titre": "Diane chasseresse",
+    "artiste": "Orazio Gentileschi",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diane%20Chasseresse%20%28Gentileschi%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "215 × 135 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17627618",
+    "titre": "Vue de Constantinople",
+    "artiste": "Fabius Brest",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fabius%20Brest.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "51 × 75 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17638206",
     "titre": "Nature morte avec un panier de fruits et une botte d'asperges",
     "artiste": "Louise Moillon",
@@ -8490,6 +9671,21 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "102 × 146.5 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17739206",
+    "titre": "Retour du bal",
+    "artiste": "Alfred Roll",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred-Philippe%20Roll%20-%20Apres%20le%20bal.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "205 × 122 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -10308,6 +11504,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18705518",
+    "titre": "Trame noire",
+    "artiste": "Vassily Kandinsky",
+    "annee": "1922",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Trame%20noire%20%28Schwarzer%20Raster%29%20Vassily%20Kandinsky%20%281922%29%20Mus%C3%A9e%20d%27Arts%20de%20Nantes%20F%C3%A9vrier%202024%20%28sans%20cadre%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "96 × 106 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18709542",
     "titre": "Paysage avec deux peupliers",
     "artiste": "Vassily Kandinsky",
@@ -10676,6 +11887,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20022565",
+    "titre": "La Madeleine pénitente",
+    "artiste": "Paul Baudry",
+    "annee": "1858",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Penitent%20Magdalene%20Baudry.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98.3 × 146 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -13586,6 +14813,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2561558",
+    "titre": "Les Cribleuses de blé",
+    "artiste": "Gustave Courbet",
+    "annee": "1854",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Courbet%20014.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "131 × 167 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2568551",
     "titre": "La Danse",
     "artiste": "William Bouguereau",
@@ -14758,6 +16000,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3226018",
+    "titre": "Le Prophète David",
+    "artiste": "Le Pérugin",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro%20Perugino%20cat48b.jpg",
+    "technique": "bois",
+    "dimensions": "45 × 36 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3226347",
+    "titre": "Le Repas chez Simon",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1656",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20repas%20chez%20Simon%20de%20Philippe%20de%20Champaigne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "292 × 399 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3226360",
     "titre": "Le Repos au bord d'un ruisseau. Lisière de bois",
     "artiste": "Alfred Sisley",
@@ -14917,6 +16189,21 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "54 × 65 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3292681",
+    "titre": "Portrait de Madame de Senonnes",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1814",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Nantes%29%20Portrait%20de%20Madame%20de%20Senonnes%20par%20Ingres%20-%20Mus%C3%A9e%20d%27Arts%20de%20Nantes.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106 × 84 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -17894,6 +19181,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q60577281",
+    "titre": "Portrait d'homme, dit de Soranzo",
+    "artiste": "Le Tintoret",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Portrait%20d%27homme%2C%20dit%20de%20Soranzo.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59.5 × 51.4 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q60874296",
     "titre": "Femme des colonies",
     "artiste": "Charles Cordier",
@@ -18479,6 +19781,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q87765748",
+    "titre": "L'Adoration des bergers",
+    "artiste": "Matthias Stom",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerard%20van%20Honthorst%20%E2%80%94%20Adoration%20of%20the%20Shepherds.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "146.8 × 113.8 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q88483146",
     "titre": "Portrait d'homme",
     "artiste": "Antoine van Dyck",
@@ -18599,6 +19916,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q9335245",
+    "titre": "L'Apparition de l'ange à Joseph",
+    "artiste": "Georges de La Tour",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20de%20La%20Tour%20022.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "93 × 82.2 cm",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q9355684",
     "titre": "Tarquin et Lucrèce",
     "artiste": "Le Tintoret",
@@ -18625,6 +19957,19 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q94998267",
+    "titre": "Le Foyer",
+    "artiste": "Louis Welden Hawkins",
+    "annee": "1899",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Foyer.jpg",
+    "lieuConservation": "Musée d'Arts de Nantes",
+    "ville": "Nantes",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -18745,7 +20090,7 @@ export const FACETTES = {
   "artistes": [
     {
       "valeur": "Claude Monet",
-      "nombre": 61
+      "nombre": 62
     },
     {
       "valeur": "Auguste Renoir",
@@ -18761,7 +20106,7 @@ export const FACETTES = {
     },
     {
       "valeur": "Artiste inconnu",
-      "nombre": 37
+      "nombre": 39
     },
     {
       "valeur": "Édouard Manet",
@@ -18793,6 +20138,14 @@ export const FACETTES = {
     },
     {
       "valeur": "Gustave Courbet",
+      "nombre": 16
+    },
+    {
+      "valeur": "Émile Bernard",
+      "nombre": 15
+    },
+    {
+      "valeur": "Paul Sérusier",
       "nombre": 15
     },
     {
@@ -18808,19 +20161,15 @@ export const FACETTES = {
       "nombre": 13
     },
     {
+      "valeur": "Jean-Léon Gérôme",
+      "nombre": 13
+    },
+    {
       "valeur": "Titien",
       "nombre": 13
     },
     {
-      "valeur": "Émile Bernard",
-      "nombre": 13
-    },
-    {
       "valeur": "Édouard Vuillard",
-      "nombre": 13
-    },
-    {
-      "valeur": "Paul Sérusier",
       "nombre": 13
     },
     {
@@ -18829,15 +20178,11 @@ export const FACETTES = {
     },
     {
       "valeur": "Maurice Denis",
-      "nombre": 10
+      "nombre": 11
     },
     {
       "valeur": "Giovanni Battista Moroni",
-      "nombre": 10
-    },
-    {
-      "valeur": "Jean-Léon Gérôme",
-      "nombre": 9
+      "nombre": 11
     },
     {
       "valeur": "Pierre Puvis de Chavannes",
@@ -18880,6 +20225,10 @@ export const FACETTES = {
       "nombre": 7
     },
     {
+      "valeur": "Jean-Auguste-Dominique Ingres",
+      "nombre": 7
+    },
+    {
       "valeur": "Raphaël",
       "nombre": 7
     },
@@ -18896,7 +20245,19 @@ export const FACETTES = {
       "nombre": 6
     },
     {
+      "valeur": "James Tissot",
+      "nombre": 6
+    },
+    {
+      "valeur": "Vassily Kandinsky",
+      "nombre": 6
+    },
+    {
       "valeur": "Sandro Botticelli",
+      "nombre": 6
+    },
+    {
+      "valeur": "Le Pérugin",
       "nombre": 6
     },
     {
@@ -18940,7 +20301,7 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "Le Pérugin",
+      "valeur": "Jules-Élie Delaunay",
       "nombre": 5
     },
     {
@@ -18948,7 +20309,7 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "Jean-Auguste-Dominique Ingres",
+      "valeur": "Paul Baudry",
       "nombre": 5
     },
     {
@@ -18960,7 +20321,7 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "James Tissot",
+      "valeur": "Eugène Delacroix",
       "nombre": 5
     },
     {
@@ -18984,6 +20345,10 @@ export const FACETTES = {
       "nombre": 5
     },
     {
+      "valeur": "Henri Le Sidaner",
+      "nombre": 4
+    },
+    {
       "valeur": "Jean Siméon Chardin",
       "nombre": 4
     },
@@ -19000,10 +20365,6 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "Eugène Delacroix",
-      "nombre": 4
-    },
-    {
       "valeur": "Jean-Charles Cazin",
       "nombre": 4
     },
@@ -19016,7 +20377,7 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "Vassily Kandinsky",
+      "valeur": "Le Tintoret",
       "nombre": 4
     },
     {
@@ -19048,7 +20409,15 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Edward Burne-Jones",
+      "nombre": 3
+    },
+    {
       "valeur": "Armand Guillaumin",
+      "nombre": 3
+    },
+    {
+      "valeur": "Jean-Paul Laurens",
       "nombre": 3
     },
     {
@@ -19092,10 +20461,6 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "Le Tintoret",
-      "nombre": 3
-    },
-    {
       "valeur": "Lorenzo Lotto",
       "nombre": 3
     },
@@ -19124,6 +20489,18 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Claude Marie Dubufe",
+      "nombre": 2
+    },
+    {
+      "valeur": "Paul Delaroche",
+      "nombre": 2
+    },
+    {
+      "valeur": "Clémentine-Hélène Dufau",
+      "nombre": 2
+    },
+    {
       "valeur": "Franz Xaver Winterhalter",
       "nombre": 2
     },
@@ -19133,6 +20510,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Michel-Ange Buronarroti",
+      "nombre": 2
+    },
+    {
+      "valeur": "Jean Émile Laboureur",
       "nombre": 2
     },
     {
@@ -19156,11 +20537,11 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Arthur Hughes",
+      "valeur": "Edgard Maxence",
       "nombre": 2
     },
     {
-      "valeur": "Jean-Paul Laurens",
+      "valeur": "Arthur Hughes",
       "nombre": 2
     },
     {
@@ -19189,10 +20570,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Antoine Guillemet",
-      "nombre": 2
-    },
-    {
-      "valeur": "Paul Baudry",
       "nombre": 2
     },
     {
@@ -19244,15 +20621,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Edward Burne-Jones",
-      "nombre": 2
-    },
-    {
       "valeur": "Norbert Gœneutte",
-      "nombre": 2
-    },
-    {
-      "valeur": "Henri Le Sidaner",
       "nombre": 2
     },
     {
@@ -19281,6 +20650,22 @@ export const FACETTES = {
     },
     {
       "valeur": "Henry Scott Tuke",
+      "nombre": 2
+    },
+    {
+      "valeur": "Évariste-Vital Luminais",
+      "nombre": 2
+    },
+    {
+      "valeur": "Jean Benner",
+      "nombre": 2
+    },
+    {
+      "valeur": "Georges de La Tour",
+      "nombre": 2
+    },
+    {
+      "valeur": "T. Mather",
       "nombre": 2
     },
     {
@@ -19424,6 +20809,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Léon-François Comerre",
+      "nombre": 1
+    },
+    {
       "valeur": "Amadeo de Souza-Cardoso",
       "nombre": 1
     },
@@ -19432,11 +20821,67 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Pietro della Vecchia",
+      "nombre": 1
+    },
+    {
+      "valeur": "Eugène Isabey",
+      "nombre": 1
+    },
+    {
+      "valeur": "Léopold Robert",
+      "nombre": 1
+    },
+    {
+      "valeur": "Charles de La Fosse",
+      "nombre": 1
+    },
+    {
+      "valeur": "Hippolyte Berteaux",
+      "nombre": 1
+    },
+    {
       "valeur": "Gustave Le Gray",
       "nombre": 1
     },
     {
+      "valeur": "Jacques Fouquières",
+      "nombre": 1
+    },
+    {
+      "valeur": "Jan Brueghel l'Ancien",
+      "nombre": 1
+    },
+    {
+      "valeur": "Joos van Cleve",
+      "nombre": 1
+    },
+    {
       "valeur": "Jean-Baptiste Greuze",
+      "nombre": 1
+    },
+    {
+      "valeur": "Claude-Guy Hallé",
+      "nombre": 1
+    },
+    {
+      "valeur": "Guido Reni",
+      "nombre": 1
+    },
+    {
+      "valeur": "Prosper Barbot",
+      "nombre": 1
+    },
+    {
+      "valeur": "Félix-Joseph Barrias",
+      "nombre": 1
+    },
+    {
+      "valeur": "Jacqueline Marval",
+      "nombre": 1
+    },
+    {
+      "valeur": "Suzanne Valadon",
       "nombre": 1
     },
     {
@@ -19468,11 +20913,51 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Paul Delaroche",
+      "valeur": "Pierre-Jacques Volaire",
+      "nombre": 1
+    },
+    {
+      "valeur": "Virginia Vezzi",
       "nombre": 1
     },
     {
       "valeur": "Louis-Michel van Loo",
+      "nombre": 1
+    },
+    {
+      "valeur": "Alphonse Eugène Félix Lecadre",
+      "nombre": 1
+    },
+    {
+      "valeur": "Henri Martin",
+      "nombre": 1
+    },
+    {
+      "valeur": "Horace Vernet",
+      "nombre": 1
+    },
+    {
+      "valeur": "Jacques Sablet",
+      "nombre": 1
+    },
+    {
+      "valeur": "Jacques Raymond Brascassat",
+      "nombre": 1
+    },
+    {
+      "valeur": "Jean-Charles-Joseph Rémond",
+      "nombre": 1
+    },
+    {
+      "valeur": "Raoul Dufy",
+      "nombre": 1
+    },
+    {
+      "valeur": "Simon Vouet",
+      "nombre": 1
+    },
+    {
+      "valeur": "Virginie Géo-Rémy",
       "nombre": 1
     },
     {
@@ -19481,6 +20966,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Alesso Baldovinetti",
+      "nombre": 1
+    },
+    {
+      "valeur": "Angelo Caroselli",
       "nombre": 1
     },
     {
@@ -19704,10 +21193,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Edgard Maxence",
-      "nombre": 1
-    },
-    {
       "valeur": "Edmond Aman-Jean",
       "nombre": 1
     },
@@ -19784,6 +21269,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Alexandre Protais",
+      "nombre": 1
+    },
+    {
       "valeur": "Georges-Antoine Rochegrosse",
       "nombre": 1
     },
@@ -19840,7 +21329,47 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Jean-Baptiste Oudry",
+      "nombre": 1
+    },
+    {
+      "valeur": "Hippolyte Flandrin",
+      "nombre": 1
+    },
+    {
+      "valeur": "Henri-Pierre Picou",
+      "nombre": 1
+    },
+    {
+      "valeur": "Andrea Solari",
+      "nombre": 1
+    },
+    {
+      "valeur": "Auguste-Hyacinthe Debay",
+      "nombre": 1
+    },
+    {
+      "valeur": "Hélène Luminais",
+      "nombre": 1
+    },
+    {
+      "valeur": "Victor Mottez",
+      "nombre": 1
+    },
+    {
+      "valeur": "Orazio Gentileschi",
+      "nombre": 1
+    },
+    {
+      "valeur": "Fabius Brest",
+      "nombre": 1
+    },
+    {
       "valeur": "Louise Moillon",
+      "nombre": 1
+    },
+    {
+      "valeur": "Alfred Roll",
       "nombre": 1
     },
     {
@@ -20068,10 +21597,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Jules-Élie Delaunay",
-      "nombre": 1
-    },
-    {
       "valeur": "Franz Ludwig Catel",
       "nombre": 1
     },
@@ -20252,6 +21777,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Philippe de Champaigne",
+      "nombre": 1
+    },
+    {
       "valeur": "Eugène Burnand",
       "nombre": 1
     },
@@ -20374,6 +21903,14 @@ export const FACETTES = {
     {
       "valeur": "Herbert Draper",
       "nombre": 1
+    },
+    {
+      "valeur": "Matthias Stom",
+      "nombre": 1
+    },
+    {
+      "valeur": "Louis Welden Hawkins",
+      "nombre": 1
     }
   ],
   "musees": [
@@ -20388,6 +21925,10 @@ export const FACETTES = {
     {
       "valeur": "Art Institute of Chicago",
       "nombre": 250
+    },
+    {
+      "valeur": "Musée d'Arts de Nantes",
+      "nombre": 90
     },
     {
       "valeur": "musée Jacquemart-André",
@@ -20405,26 +21946,26 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 1255
+      "nombre": 1345
     }
   ],
   "genres": [],
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 776
+      "nombre": 819
     },
     {
       "valeur": "XXe siècle",
-      "nombre": 129
+      "nombre": 145
     },
     {
       "valeur": "XVIe siècle",
-      "nombre": 126
+      "nombre": 133
     },
     {
       "valeur": "XVIIe siècle",
-      "nombre": 89
+      "nombre": 103
     },
     {
       "valeur": "XVe siècle",
@@ -20432,7 +21973,7 @@ export const FACETTES = {
     },
     {
       "valeur": "XVIIIe siècle",
-      "nombre": 47
+      "nombre": 52
     },
     {
       "valeur": "XIVe siècle",

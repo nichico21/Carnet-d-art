@@ -318,6 +318,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q109587407",
+    "titre": "Gardens of the Generalife",
+    "artiste": "Santiago Rusiñol",
+    "annee": "1909",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Santiago%20Rusi%C3%B1ol%20-%20Gardens%20of%20the%20Generalife%20-%20Google%20Art%20Project%20%288AF4AAxKEZmchg%29.jpg",
+    "dimensions": "107 × 87 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q109969400",
     "titre": "Pifferaro",
     "artiste": "Jean-Léon Gérôme",
@@ -1861,6 +1875,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1237863",
+    "titre": "Pollice verso",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Leon%20Gerome%20Pollice%20Verso.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Phoenix Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q123862904",
     "titre": "Le Nageur",
     "artiste": "Gustave Caillebotte",
@@ -2091,6 +2119,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q130354834",
+    "titre": "Le muezzin",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20-%20Le%20muezzin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "40.5 × 29.5 cm",
+    "lieuConservation": "Shafik Gabr Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q13107489",
     "titre": "Moisson",
     "artiste": "Charles-François Daubigny",
@@ -2116,6 +2159,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q133814886",
+    "titre": "Tiger Observing Cranes",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tigre%20observant%20des%20grues%20gerome%20538%205.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "81.3 × 64.1 cm",
+    "lieuConservation": "National Museum of Wildlife Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134355785",
+    "titre": "Markos Botsaris",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marku%20Buchari.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "70.2 × 54.6 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/e0c459f2cfdad0f18e14fb7e474d9af3",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -2306,6 +2379,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Jacquemart-André",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q138634847",
+    "titre": "Portrait de Charles Garnier",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1877",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20-%20Portrait%20de%20Charles%20Garnier.jpg",
+    "technique": "panneau de bois",
+    "dimensions": "27 × 21.8 cm",
+    "lieuConservation": "bibliothèque-musée de l'Opéra",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -3149,6 +3237,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17096334",
+    "titre": "Marché romain aux esclaves",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Leon%20Gerome%20Selling%20Slaves%20in%20Rome.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "64.1 × 56.9 cm",
+    "lieuConservation": "Walters Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17152781",
     "titre": "Le reniement de saint Pierre",
     "artiste": "Hendrick ter Brugghen",
@@ -3221,6 +3325,38 @@ export const ARTWORKS: Artwork[] = [
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17300273",
+    "titre": "Lady Godiva",
+    "artiste": "John Collier",
+    "annee": "1897",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Collier%20-%20Lady%20Godiva%20-%20c%201898%20-%20Herbert%20Art%20Gallery%20and%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "142.2 × 183 cm",
+    "lieuConservation": "Herbert Art Gallery and Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17305070",
+    "titre": "Pygmalion et Galatée",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pygmalion%20and%20Galatea%20MET%20DT1969.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "88.9 × 68.6 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -11591,6 +11727,52 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18720658",
+    "titre": "Le Roi Candaule",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1859",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20-%20El%20rey%20Candaules.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "67.3 × 99 cm",
+    "lieuConservation": "musée d'Art de Ponce",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18748901",
+    "titre": "Dernières prières des martyrs chrétiens",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1883",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Christian%20Martyrs%27%20Last%20Prayer%20GA%26C.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "87.9 × 150.1 cm",
+    "lieuConservation": "Walters Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18749621",
+    "titre": "La Mort de César",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1859",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20-%20The%20Death%20of%20Caesar%20-%20Walters%2037884.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "85.5 × 145.5 cm",
+    "lieuConservation": "Walters Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1884998",
     "titre": "Portrait de l'artiste au fond rose",
     "artiste": "Paul Cézanne",
@@ -11782,6 +11964,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19861716",
+    "titre": "Bachi Bouzouk noir",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1869",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9r%C3%B4me-Black%20Bashi-Bazouk-c.%201869.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "80.6 × 66 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19861832",
     "titre": "Portrait d'une femme",
     "artiste": "Jean-Léon Gérôme",
@@ -11794,6 +11991,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "États-Unis",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19861886",
+    "titre": "La Grande Piscine de Brousse",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20grande%20piscine%20de%20brousse.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "70 × 100.5 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -11868,6 +12081,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19905195",
+    "titre": "Prière à la mosquée",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1871",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Prayer%20in%20the%20Mosque.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "88.9 × 74.9 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -14332,6 +14560,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20891420",
+    "titre": "Marchand de tapis au Caire",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1887",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20-%20The%20Carpet%20Merchant%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "86.04 × 68.74 cm",
+    "lieuConservation": "Minneapolis Institute of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q210277",
     "titre": "La Musique aux Tuileries",
     "artiste": "Édouard Manet",
@@ -14762,6 +15005,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23935139",
+    "titre": "Blue Courtyard",
+    "artiste": "Santiago Rusiñol",
+    "annee": "1913",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Santiago%20Rusi%C3%B1ol%20-%20Blue%20Courtyard.%20Arenys%20de%20Munt%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "78 × 95 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q24022705",
+    "titre": "Marronniers en fleurs",
+    "artiste": "Vincent van Gogh",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Bl%C3%BChende%20Kastanienb%C3%A4ume1.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "63 × 50.5 cm",
+    "lieuConservation": "musée Kröller-Müller",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -15279,6 +15552,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28095023",
+    "titre": "Tigre à l'affût",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20-%20Tiger%20on%20the%20Watch%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "63.5 × 90.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de Houston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28110219",
     "titre": "Partie de bateau",
     "artiste": "Gustave Caillebotte",
@@ -15414,6 +15702,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28802885",
+    "titre": "Le Mur de Salomon, dit aussi Le mur des lamentations",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/J.L.%20Gerome%20-%20The%20Wailing%20Wall%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73 × 59.5 cm",
+    "lieuConservation": "musée d'Israël",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2898121",
     "titre": "La Mort d'Actéon",
     "artiste": "Titien",
@@ -15439,6 +15742,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2909909",
+    "titre": "Bonaparte devant le Sphinx",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1867",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonaparte%20ante%20la%20Esfinge%2C%20por%20Jean-L%C3%A9on%20G%C3%A9r%C3%B4me.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "61.6 × 101.9 cm",
+    "lieuConservation": "Hearst Castle",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -15500,6 +15818,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29466538",
+    "titre": "Les Deux Majestés",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1883",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9r%C3%B4me%2C%20The%20Two%20Majesties%201883.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "69.22 × 128.91 cm",
+    "lieuConservation": "Milwaukee Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -16510,6 +16843,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3503317",
+    "titre": "Suites d'un bal masqué",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1857",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Suites%20d%27un%20bal%20masqu%C3%A9%20-%20G%C3%A9r%C3%B4me%20-%20Mus%C3%A9e%20Cond%C3%A9.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68 × 99 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -18921,6 +19269,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q47519634",
+    "titre": "Intérieur avec femme en rouge de dos",
+    "artiste": "Artiste inconnu",
+    "annee": "1903",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%20-%20Int%C3%A9rieur%20avec%20femme%20en%20rouge%20de%20dos%20-%202001-0014%20-%20Kunsthaus%20Z%C3%BCrich.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "93 × 71 cm",
+    "lieuConservation": "Kunsthaus de Zurich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q47528213",
+    "titre": "La Visite",
+    "artiste": "Artiste inconnu",
+    "annee": "1899",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%20-%20La%20Visite%20-%20883%20-%20Kunsthaus%20Z%C3%BCrich.jpg",
+    "technique": "gouache",
+    "dimensions": "55.5 × 87 cm",
+    "lieuConservation": "Kunsthaus de Zurich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q47534662",
     "titre": "La Bohémienne",
     "artiste": "Cornelis Visscher",
@@ -18929,6 +19307,37 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée du Louvre",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q47543434",
+    "titre": "Baigneuse assise sur un rocher",
+    "artiste": "Artiste inconnu",
+    "annee": "1910",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%2C%201910%20-%20Baigneuse%20assise%20sur%20un%20rocher.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "50 × 61 cm",
+    "lieuConservation": "musée des Beaux-Arts et d'Archéologie de Besançon",
+    "ville": "Besançon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q47544420",
+    "titre": "Des sables au bord de la Loire",
+    "artiste": "Artiste inconnu",
+    "annee": "1923",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%20-%20Des%20sables%20au%20bord%20de%20la%20Loire%20-%202456%20-%20Kunsthaus%20Z%C3%BCrich.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73 × 100 cm",
+    "lieuConservation": "Kunsthaus de Zurich",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -19677,6 +20086,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6543739",
+    "titre": "Phryné devant l'Aréopage",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1861",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%2C%20Phryne%20revealed%20before%20the%20Areopagus%20%281861%29%20-%2001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "80 × 128 cm",
+    "lieuConservation": "Kunsthalle de Hambourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q656132",
     "titre": "Le Cercle de la rue Royale",
     "artiste": "James Tissot",
@@ -19702,6 +20127,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q67220538",
+    "titre": "La Douleur du pacha",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%BA%D0%BE%D1%80%D0%B1%D1%8C%20%D0%BF%D0%B0%D1%88%D0%B8.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92.5 × 73.5 cm",
+    "lieuConservation": "Joslyn Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -19957,6 +20397,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q87480854",
+    "titre": "Corn Fields",
+    "artiste": "Artiste inconnu",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%20%28French%2C%201865-1925%29%20-%20Corn%20Fields%20%28Les%20Bl%C3%A9s%29%20-%202020.115%20-%20Cleveland%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "27 × 46 cm",
+    "lieuConservation": "Cleveland Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -20279,7 +20734,7 @@ export const FACETTES = {
     },
     {
       "valeur": "Artiste inconnu",
-      "nombre": 44
+      "nombre": 49
     },
     {
       "valeur": "Paul Cézanne",
@@ -20290,12 +20745,16 @@ export const FACETTES = {
       "nombre": 40
     },
     {
+      "valeur": "Jean-Léon Gérôme",
+      "nombre": 34
+    },
+    {
       "valeur": "Édouard Manet",
       "nombre": 33
     },
     {
       "valeur": "Vincent van Gogh",
-      "nombre": 23
+      "nombre": 24
     },
     {
       "valeur": "Paul Gauguin",
@@ -20340,10 +20799,6 @@ export const FACETTES = {
     {
       "valeur": "Albrecht Dürer",
       "nombre": 15
-    },
-    {
-      "valeur": "Jean-Léon Gérôme",
-      "nombre": 13
     },
     {
       "valeur": "Titien",
@@ -20663,6 +21118,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Antonin Mercié",
+      "nombre": 2
+    },
+    {
+      "valeur": "Santiago Rusiñol",
       "nombre": 2
     },
     {
@@ -21223,6 +21682,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Pierre-Charles Comte",
+      "nombre": 1
+    },
+    {
+      "valeur": "John Collier",
       "nombre": 1
     },
     {
@@ -22128,11 +22591,63 @@ export const FACETTES = {
       "nombre": 7
     },
     {
+      "valeur": "Metropolitan Museum of Art",
+      "nombre": 4
+    },
+    {
+      "valeur": "Walters Art Museum",
+      "nombre": 3
+    },
+    {
+      "valeur": "Kunsthaus de Zurich",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée national d'Art de Catalogne",
+      "nombre": 2
+    },
+    {
+      "valeur": "Phoenix Art Museum",
+      "nombre": 1
+    },
+    {
+      "valeur": "Shafik Gabr Collection",
+      "nombre": 1
+    },
+    {
+      "valeur": "National Museum of Wildlife Art",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/e0c459f2cfdad0f18e14fb7e474d9af3",
+      "nombre": 1
+    },
+    {
+      "valeur": "bibliothèque-musée de l'Opéra",
+      "nombre": 1
+    },
+    {
+      "valeur": "Herbert Art Gallery and Museum",
+      "nombre": 1
+    },
+    {
       "valeur": "Clark Art Institute",
       "nombre": 1
     },
     {
+      "valeur": "musée d'Art de Ponce",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée de l'Ermitage",
+      "nombre": 1
+    },
+    {
       "valeur": "Philadelphia Museum of Art",
+      "nombre": 1
+    },
+    {
+      "valeur": "Minneapolis Institute of Art",
       "nombre": 1
     },
     {
@@ -22148,7 +22663,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Metropolitan Museum of Art",
+      "valeur": "musée Kröller-Müller",
       "nombre": 1
     },
     {
@@ -22156,11 +22671,35 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée des Beaux-Arts de Houston",
+      "nombre": 1
+    },
+    {
       "valeur": "musée Hammer",
       "nombre": 1
     },
     {
+      "valeur": "musée d'Israël",
+      "nombre": 1
+    },
+    {
+      "valeur": "Hearst Castle",
+      "nombre": 1
+    },
+    {
+      "valeur": "Milwaukee Art Museum",
+      "nombre": 1
+    },
+    {
       "valeur": "Musée Marmottan Monet",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Condé",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée des Beaux-Arts et d'Archéologie de Besançon",
       "nombre": 1
     },
     {
@@ -22172,14 +22711,26 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Kunsthalle de Hambourg",
+      "nombre": 1
+    },
+    {
+      "valeur": "Joslyn Art Museum",
+      "nombre": 1
+    },
+    {
       "valeur": "Lenbachhaus",
+      "nombre": 1
+    },
+    {
+      "valeur": "Cleveland Museum of Art",
       "nombre": 1
     }
   ],
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 1347
+      "nombre": 1377
     },
     {
       "valeur": "Impressionnisme",
@@ -22247,11 +22798,11 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 827
+      "nombre": 852
     },
     {
       "valeur": "XXe siècle",
-      "nombre": 146
+      "nombre": 151
     },
     {
       "valeur": "XVIe siècle",

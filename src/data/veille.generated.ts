@@ -215,6 +215,49 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "les-promenes-sous-x-de-caillebotte",
+    "titre": "Les promenés sous X de Caillebotte",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/vu/les-promenes-sous-x-de-caillebotte/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2018/10/caillebotte-1300x881.jpg",
+    "datePublication": "2018-10-04",
+    "description": "Avec Le Pont de l'Europe, Gustave Caillebotte capture un Paris en pleine mutation, où les grandes infrastructures incarnent les promesses du progrès industriel. Mais derrière les lignes géométriques de ce pont monumental se dessine aussi toute une société en mouvement. À travers une lecture originale et malicieuse du tableau, François Bénard nous invite à regarder autrement cette œuvre emblématique du XIXe siècle et à en déceler les histoires cachées.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "paul-durand-ruel-le-fou-de-peinture-episode-4-5-du-podcast-l",
+    "titre": "Paul Durand Ruel, le fou de peinture ! : épisode 4/5 du podcast Les Odyssées des musées d'Orsay et de l'Orangerie | France Inter",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/les-odyssees/le-pari-de-l-impressionnisme-5198254",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/ba355eda-6f70-4d1c-b5bc-782e715a944b/1200x680",
+    "datePublication": "2024-04-16",
+    "description": "À une époque où les impressionnistes peinent à trouver leur place dans le monde de l'art, un homme décide de croire en eux : Paul Durand-Ruel. Marchand visionnaire et audacieux, il soutient financièrement Monet, Renoir et leurs contemporains, achète leurs œuvres et s'emploie à les faire connaître au-delà des frontières. Comment cet homme a-t-il contribué à transformer le destin d'un mouvement artistique d'abord décrié, devenu incontournable ? Une passionnante plongée dans les coulisses de la consécration de l'impressionnisme.",
+    "rubrique": "Curiosités",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de",
     "titre": "Pourquoi ces 4 tableaux exceptionnels sont emblématiques de l’œuvre de Titien, l’un des artistes les plus célèbres de la Renaissance italienne",
     "type": "article",
@@ -326,6 +369,49 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "artistes": [
       "Claude Monet"
     ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "les-promenes-sous-x-de-caillebotte",
+    "titre": "Les promenés sous X de Caillebotte",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/vu/les-promenes-sous-x-de-caillebotte/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2018/10/caillebotte-1300x881.jpg",
+    "datePublication": "2018-10-04",
+    "description": "Avec Le Pont de l'Europe, Gustave Caillebotte capture un Paris en pleine mutation, où les grandes infrastructures incarnent les promesses du progrès industriel. Mais derrière les lignes géométriques de ce pont monumental se dessine aussi toute une société en mouvement. À travers une lecture originale et malicieuse du tableau, François Bénard nous invite à regarder autrement cette œuvre emblématique du XIXe siècle et à en déceler les histoires cachées.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "paul-durand-ruel-le-fou-de-peinture-episode-4-5-du-podcast-l",
+    "titre": "Paul Durand Ruel, le fou de peinture ! : épisode 4/5 du podcast Les Odyssées des musées d'Orsay et de l'Orangerie | France Inter",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/les-odyssees/le-pari-de-l-impressionnisme-5198254",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/ba355eda-6f70-4d1c-b5bc-782e715a944b/1200x680",
+    "datePublication": "2024-04-16",
+    "description": "À une époque où les impressionnistes peinent à trouver leur place dans le monde de l'art, un homme décide de croire en eux : Paul Durand-Ruel. Marchand visionnaire et audacieux, il soutient financièrement Monet, Renoir et leurs contemporains, achète leurs œuvres et s'emploie à les faire connaître au-delà des frontières. Comment cet homme a-t-il contribué à transformer le destin d'un mouvement artistique d'abord décrié, devenu incontournable ? Une passionnante plongée dans les coulisses de la consécration de l'impressionnisme.",
+    "rubrique": "Curiosités",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
     "mouvements": [
       "Impressionnisme"
     ],
@@ -687,6 +773,49 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "les-promenes-sous-x-de-caillebotte",
+    "titre": "Les promenés sous X de Caillebotte",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/vu/les-promenes-sous-x-de-caillebotte/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2018/10/caillebotte-1300x881.jpg",
+    "datePublication": "2018-10-04",
+    "description": "Avec Le Pont de l'Europe, Gustave Caillebotte capture un Paris en pleine mutation, où les grandes infrastructures incarnent les promesses du progrès industriel. Mais derrière les lignes géométriques de ce pont monumental se dessine aussi toute une société en mouvement. À travers une lecture originale et malicieuse du tableau, François Bénard nous invite à regarder autrement cette œuvre emblématique du XIXe siècle et à en déceler les histoires cachées.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "paul-durand-ruel-le-fou-de-peinture-episode-4-5-du-podcast-l",
+    "titre": "Paul Durand Ruel, le fou de peinture ! : épisode 4/5 du podcast Les Odyssées des musées d'Orsay et de l'Orangerie | France Inter",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/les-odyssees/le-pari-de-l-impressionnisme-5198254",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/ba355eda-6f70-4d1c-b5bc-782e715a944b/1200x680",
+    "datePublication": "2024-04-16",
+    "description": "À une époque où les impressionnistes peinent à trouver leur place dans le monde de l'art, un homme décide de croire en eux : Paul Durand-Ruel. Marchand visionnaire et audacieux, il soutient financièrement Monet, Renoir et leurs contemporains, achète leurs œuvres et s'emploie à les faire connaître au-delà des frontières. Comment cet homme a-t-il contribué à transformer le destin d'un mouvement artistique d'abord décrié, devenu incontournable ? Une passionnante plongée dans les coulisses de la consécration de l'impressionnisme.",
+    "rubrique": "Curiosités",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
   },
   {
     "id": "pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de",

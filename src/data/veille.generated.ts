@@ -5,6 +5,54 @@ import { ContenuVeille } from '../types/veille';
 
 export const CONTENUS_VEILLE: ContenuVeille[] = [
   {
+    "id": "anecdotes-sur-claude-monet",
+    "titre": "Anecdotes sur Claude Monet",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/cent-merveilles-par-sacha-guitry/anecdotes-sur-claude-monet-2-8-sacha-guitry-8086009",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/08e72442-df86-48ef-bc2f-00242884eb0f/1200x680",
+    "datePublication": "2023-07-15",
+    "description": "Derrière les paysages lumineux et les célèbres Nymphéas se cache une personnalité haute en couleur. À travers une série d'anecdotes savoureuses, Sacha Guitry nous fait découvrir Claude Monet sous un jour plus intime et inattendu : son caractère, ses habitudes, ses relations et quelques épisodes méconnus de sa vie. Une autre façon de rencontrer celui qui a profondément révolutionné la peinture et marqué l'histoire de l'impressionnisme.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "au-musee-de-montmartre-comment-le-cirque-fernando-a-stimule",
+    "titre": "Au musée de Montmartre, comment le cirque Fernando a stimulé l’inspiration des artistes",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/expos/au-musee-de-montmartre-comment-le-cirque-fernando-a-stimule-linspiration-des-artistes/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2026/10/unehenri-de-toulouse-lautrec-la-clownesse-cha-u-kao-1895-huile-sur-carton-58-x-43-cm-paris-musee-dorsay--grandpalaisrmn-ph.-franck-raux-1300x975.jpg",
+    "datePublication": "2026-10-27",
+    "description": "À Montmartre, le cirque Fernando était bien plus qu'un lieu de divertissement : c'était un véritable laboratoire artistique. Fascinés par les acrobates, les clowns, les costumes flamboyants et les jeux de lumière, Degas, Seurat, Toulouse-Lautrec ou encore Picasso y ont puisé une inspiration nouvelle. Comment l'univers de la piste a-t-il contribué à renouveler les formes et les codes de l'art moderne ? Une plongée dans les coulisses d'une rencontre inattendue entre spectacle populaire et avant-garde artistique.",
+    "rubrique": "Curiosités",
+    "oeuvresLiees": [
+      "Q2275610"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "themesLies": [
+      "Fêtes, repas et loisirs"
+    ],
+    "artistes": [
+      "Edgar Degas",
+      "Georges Seurat",
+      "Henri de Toulouse-Lautrec"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "berthe-morisot-une-femme-chez-les-impressionnistes",
     "titre": "Berthe Morisot, une femme chez les impressionnistes",
     "type": "podcast",
@@ -50,6 +98,29 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "claude-monet-a-venise-c-est-trop-beau-pour-etre-peint",
+    "titre": "Claude Monet à Venise : « C’est trop beau pour être peint ! »",
+    "type": "podcast",
+    "source": "France Musique",
+    "url": "https://www.radiofrance.fr/francemusique/podcasts/histoires-de-musique/claude-monet-a-venise-c-est-trop-beau-pour-etre-peint-9490458",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/da38b408-4fac-4d14-b07f-cac42118a576/1200x680",
+    "datePublication": "2023-10-01",
+    "description": "En 1908, Claude Monet découvre Venise et tombe sous le charme de ses palais, de ses canaux et de ses lumières changeantes. Lui qui a passé sa vie à saisir les variations atmosphériques trouve dans la cité des Doges un nouveau terrain d'exploration artistique. Mais comment peindre une ville dont la beauté semble justement défier toute représentation ? Ce podcast nous emmène sur les traces du séjour vénitien de Monet, à la découverte d'une série de tableaux où l'eau, la lumière et l'architecture se fondent dans une poésie singulière.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
   },
   {
     "id": "clemenceau-et-monet",
@@ -285,6 +356,54 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
   {
+    "id": "anecdotes-sur-claude-monet",
+    "titre": "Anecdotes sur Claude Monet",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/cent-merveilles-par-sacha-guitry/anecdotes-sur-claude-monet-2-8-sacha-guitry-8086009",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/08e72442-df86-48ef-bc2f-00242884eb0f/1200x680",
+    "datePublication": "2023-07-15",
+    "description": "Derrière les paysages lumineux et les célèbres Nymphéas se cache une personnalité haute en couleur. À travers une série d'anecdotes savoureuses, Sacha Guitry nous fait découvrir Claude Monet sous un jour plus intime et inattendu : son caractère, ses habitudes, ses relations et quelques épisodes méconnus de sa vie. Une autre façon de rencontrer celui qui a profondément révolutionné la peinture et marqué l'histoire de l'impressionnisme.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "au-musee-de-montmartre-comment-le-cirque-fernando-a-stimule",
+    "titre": "Au musée de Montmartre, comment le cirque Fernando a stimulé l’inspiration des artistes",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/expos/au-musee-de-montmartre-comment-le-cirque-fernando-a-stimule-linspiration-des-artistes/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2026/10/unehenri-de-toulouse-lautrec-la-clownesse-cha-u-kao-1895-huile-sur-carton-58-x-43-cm-paris-musee-dorsay--grandpalaisrmn-ph.-franck-raux-1300x975.jpg",
+    "datePublication": "2026-10-27",
+    "description": "À Montmartre, le cirque Fernando était bien plus qu'un lieu de divertissement : c'était un véritable laboratoire artistique. Fascinés par les acrobates, les clowns, les costumes flamboyants et les jeux de lumière, Degas, Seurat, Toulouse-Lautrec ou encore Picasso y ont puisé une inspiration nouvelle. Comment l'univers de la piste a-t-il contribué à renouveler les formes et les codes de l'art moderne ? Une plongée dans les coulisses d'une rencontre inattendue entre spectacle populaire et avant-garde artistique.",
+    "rubrique": "Curiosités",
+    "oeuvresLiees": [
+      "Q2275610"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "themesLies": [
+      "Fêtes, repas et loisirs"
+    ],
+    "artistes": [
+      "Edgar Degas",
+      "Georges Seurat",
+      "Henri de Toulouse-Lautrec"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "berthe-morisot-une-femme-chez-les-impressionnistes",
     "titre": "Berthe Morisot, une femme chez les impressionnistes",
     "type": "podcast",
@@ -301,6 +420,29 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "compteurConsultations": 0,
     "artistes": [
       "Berthe Morisot"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "claude-monet-a-venise-c-est-trop-beau-pour-etre-peint",
+    "titre": "Claude Monet à Venise : « C’est trop beau pour être peint ! »",
+    "type": "podcast",
+    "source": "France Musique",
+    "url": "https://www.radiofrance.fr/francemusique/podcasts/histoires-de-musique/claude-monet-a-venise-c-est-trop-beau-pour-etre-peint-9490458",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/da38b408-4fac-4d14-b07f-cac42118a576/1200x680",
+    "datePublication": "2023-10-01",
+    "description": "En 1908, Claude Monet découvre Venise et tombe sous le charme de ses palais, de ses canaux et de ses lumières changeantes. Lui qui a passé sa vie à saisir les variations atmosphériques trouve dans la cité des Doges un nouveau terrain d'exploration artistique. Mais comment peindre une ville dont la beauté semble justement défier toute représentation ? Ce podcast nous emmène sur les traces du séjour vénitien de Monet, à la découverte d'une série de tableaux où l'eau, la lumière et l'architecture se fondent dans une poésie singulière.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
     ],
     "mouvements": [
       "Impressionnisme"
@@ -565,6 +707,54 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
 
 export const PLUS_CONSULTES: ContenuVeille[] = [
   {
+    "id": "anecdotes-sur-claude-monet",
+    "titre": "Anecdotes sur Claude Monet",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/cent-merveilles-par-sacha-guitry/anecdotes-sur-claude-monet-2-8-sacha-guitry-8086009",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/08e72442-df86-48ef-bc2f-00242884eb0f/1200x680",
+    "datePublication": "2023-07-15",
+    "description": "Derrière les paysages lumineux et les célèbres Nymphéas se cache une personnalité haute en couleur. À travers une série d'anecdotes savoureuses, Sacha Guitry nous fait découvrir Claude Monet sous un jour plus intime et inattendu : son caractère, ses habitudes, ses relations et quelques épisodes méconnus de sa vie. Une autre façon de rencontrer celui qui a profondément révolutionné la peinture et marqué l'histoire de l'impressionnisme.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "au-musee-de-montmartre-comment-le-cirque-fernando-a-stimule",
+    "titre": "Au musée de Montmartre, comment le cirque Fernando a stimulé l’inspiration des artistes",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/expos/au-musee-de-montmartre-comment-le-cirque-fernando-a-stimule-linspiration-des-artistes/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2026/10/unehenri-de-toulouse-lautrec-la-clownesse-cha-u-kao-1895-huile-sur-carton-58-x-43-cm-paris-musee-dorsay--grandpalaisrmn-ph.-franck-raux-1300x975.jpg",
+    "datePublication": "2026-10-27",
+    "description": "À Montmartre, le cirque Fernando était bien plus qu'un lieu de divertissement : c'était un véritable laboratoire artistique. Fascinés par les acrobates, les clowns, les costumes flamboyants et les jeux de lumière, Degas, Seurat, Toulouse-Lautrec ou encore Picasso y ont puisé une inspiration nouvelle. Comment l'univers de la piste a-t-il contribué à renouveler les formes et les codes de l'art moderne ? Une plongée dans les coulisses d'une rencontre inattendue entre spectacle populaire et avant-garde artistique.",
+    "rubrique": "Curiosités",
+    "oeuvresLiees": [
+      "Q2275610"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "themesLies": [
+      "Fêtes, repas et loisirs"
+    ],
+    "artistes": [
+      "Edgar Degas",
+      "Georges Seurat",
+      "Henri de Toulouse-Lautrec"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "berthe-morisot-une-femme-chez-les-impressionnistes",
     "titre": "Berthe Morisot, une femme chez les impressionnistes",
     "type": "podcast",
@@ -610,6 +800,29 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "claude-monet-a-venise-c-est-trop-beau-pour-etre-peint",
+    "titre": "Claude Monet à Venise : « C’est trop beau pour être peint ! »",
+    "type": "podcast",
+    "source": "France Musique",
+    "url": "https://www.radiofrance.fr/francemusique/podcasts/histoires-de-musique/claude-monet-a-venise-c-est-trop-beau-pour-etre-peint-9490458",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/da38b408-4fac-4d14-b07f-cac42118a576/1200x680",
+    "datePublication": "2023-10-01",
+    "description": "En 1908, Claude Monet découvre Venise et tombe sous le charme de ses palais, de ses canaux et de ses lumières changeantes. Lui qui a passé sa vie à saisir les variations atmosphériques trouve dans la cité des Doges un nouveau terrain d'exploration artistique. Mais comment peindre une ville dont la beauté semble justement défier toute représentation ? Ce podcast nous emmène sur les traces du séjour vénitien de Monet, à la découverte d'une série de tableaux où l'eau, la lumière et l'architecture se fondent dans une poésie singulière.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
   },
   {
     "id": "clemenceau-et-monet",

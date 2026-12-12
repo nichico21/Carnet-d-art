@@ -1,0 +1,35 @@
+{
+  "id": "anecdotes-sur-claude-monet",
+  "titre": "Anecdotes sur Claude Monet",
+  "type": "podcast",
+  "source": "France Culture",
+  "url": "https://www.radiofrance.fr/franceculture/podcasts/cent-merveilles-par-sacha-guitry/anecdotes-sur-claude-monet-2-8-sacha-guitry-8086009",
+  "imageUrl": "https://www.radiofrance.fr/pikapi/images/08e72442-df86-48ef-bc2f-00242884eb0f/1200x680",
+  "duree": null,
+  "datePublication": "2023-07-15",
+  "dateAjout": "2026-12-12",
+  "compteurConsultations": 0,
+  "themesLies": [],
+  "statut": "valide",
+  "pays": [
+    "France"
+  ],
+  "lieux": [],
+  "description": "Derrière les paysages lumineux et les célèbres Nymphéas se cache une personnalité haute en couleur. À travers une série d'anecdotes savoureuses, Sacha Guitry nous fait découvrir Claude Monet sous un jour plus intime et inattendu : son caractère, ses habitudes, ses relations et quelques épisodes méconnus de sa vie. Une autre façon de rencontrer celui qui a profondément révolutionné la peinture et marqué l'histoire de l'impressionnisme.",
+  "motsCles": [],
+  "oeuvresLiees": [],
+  "artistes": [
+    "Claude Monet"
+  ],
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "epoques": [],
+  "disciplines": [],
+  "museesIds": [],
+  "sourceId": null,
+  "guid": null,
+  "acces": null,
+  "etiquetagePar": "manuel",
+  "rubrique": "Artistes"
+}

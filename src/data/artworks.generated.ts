@@ -2873,8 +2873,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Paysage"
+    ],
     "statut": "brouillon"
   },
   {
@@ -4158,8 +4160,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Paysage"
+    ],
     "statut": "brouillon"
   },
   {
@@ -4783,8 +4787,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Art académique",
+    "themes": [
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -8145,7 +8151,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Symbolisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -10392,8 +10398,12 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Romantisme",
+    "themes": [
+      "Paysage",
+      "Hiver",
+      "Neige"
+    ],
     "statut": "brouillon"
   },
   {
@@ -10631,8 +10641,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Ecole vénitienne",
+    "themes": [
+      "Vierge à l'Enfant"
+    ],
     "statut": "brouillon"
   },
   {
@@ -12490,8 +12502,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Fauvisme",
+    "themes": [
+      "Natures mortes et vanités"
+    ],
     "statut": "brouillon"
   },
   {
@@ -14508,7 +14522,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
+    "mouvement": "Maniérisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -16220,8 +16234,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Réalisme",
+    "themes": [
+      "Nu"
+    ],
     "contenuSensible": true,
     "statut": "brouillon"
   },
@@ -21946,10 +21962,71 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 1345
+      "nombre": 1336
+    },
+    {
+      "valeur": "Impressionnisme",
+      "nombre": 2
+    },
+    {
+      "valeur": "Art académique",
+      "nombre": 1
+    },
+    {
+      "valeur": "Symbolisme",
+      "nombre": 1
+    },
+    {
+      "valeur": "Romantisme",
+      "nombre": 1
+    },
+    {
+      "valeur": "Ecole vénitienne",
+      "nombre": 1
+    },
+    {
+      "valeur": "Fauvisme",
+      "nombre": 1
+    },
+    {
+      "valeur": "Maniérisme",
+      "nombre": 1
+    },
+    {
+      "valeur": "Réalisme",
+      "nombre": 1
     }
   ],
-  "genres": [],
+  "genres": [
+    {
+      "valeur": "Paysage",
+      "nombre": 3
+    },
+    {
+      "valeur": "Portraits",
+      "nombre": 1
+    },
+    {
+      "valeur": "Hiver",
+      "nombre": 1
+    },
+    {
+      "valeur": "Neige",
+      "nombre": 1
+    },
+    {
+      "valeur": "Vierge à l'Enfant",
+      "nombre": 1
+    },
+    {
+      "valeur": "Natures mortes et vanités",
+      "nombre": 1
+    },
+    {
+      "valeur": "Nu",
+      "nombre": 1
+    }
+  ],
   "epoques": [
     {
       "valeur": "XIXe siècle",

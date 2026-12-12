@@ -94,5 +94,9 @@ let texte = `${saisies.length} contenu(s) lu(s) dans le ticket : ${ajoutees} ajo
 if (ajoutees > 0) {
   const b = spawnSync(process.execPath, [path.join(__dirname, 'build-veille-data.mjs')], { encoding: 'utf-8', cwd: path.join(__dirname, '..') });
   texte += b.status === 0 ? '\n\n✓ Données de l\'appli régénérées.' : '\n\n⚠ Les fiches sont créées, mais build-veille-data a échoué :\n' + (b.stdout + b.stderr).trim().split('\n').slice(-8).join('\n');
+  if (b.status === 0) {
+    const p = spawnSync(process.execPath, [path.join(__dirname, 'publier-donnees.mjs')], { encoding: 'utf-8', cwd: path.join(__dirname, '..') });
+    texte += p.status === 0 ? '\n✓ Données publiées pour l\'appli (docs/data).' : '\n⚠ Publication des données impossible :\n' + (p.stdout + p.stderr).trim().split('\n').slice(-4).join('\n');
+  }
 }
 fin(texte, ajoutees > 0);

@@ -1,0 +1,47 @@
+{
+  "id": "Q10316722",
+  "titre": "Le Déluge",
+  "artiste": "Léon-François Comerre",
+  "annee": "1911",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20d%C3%A9luge%20-%20mus%C3%A9e%20de%20beaux%20arts%20de%20Nantes%2020091017.jpg",
+  "dimensions": "345 × 448 cm",
+  "technique": "peinture à l'huile",
+  "lieuConservation": "Musée d'Arts de Nantes",
+  "ville": "Nantes",
+  "pays": "France",
+  "localisationSuspecte": false,
+  "contenuSensible": true,
+  "mouvement": null,
+  "themes": [],
+  "description_formelle": null,
+  "contexte_creation": null,
+  "anecdote": null,
+  "pourquoi_ca_compte": null,
+  "statut": "brouillon",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.333,
+    "luminosite": 30,
+    "contraste": 36,
+    "saturation": 31,
+    "dominante": "bleu",
+    "couleurs": [
+      {
+        "nom": "bleu",
+        "poids": 0.39
+      },
+      {
+        "nom": "marron",
+        "poids": 0.2
+      },
+      {
+        "nom": "gris",
+        "poids": 0.14
+      },
+      {
+        "nom": "noir",
+        "poids": 0.1
+      }
+    ]
+  }
+}

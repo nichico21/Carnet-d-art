@@ -17,5 +17,31 @@
   "id": "Q1065493",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "76.2 × 111.8 cm"
+  "dimensions": "76.2 × 111.8 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.471,
+    "luminosite": 31,
+    "contraste": 39,
+    "saturation": 49,
+    "dominante": "vert",
+    "couleurs": [
+      {
+        "nom": "vert",
+        "poids": 0.33
+      },
+      {
+        "nom": "marron",
+        "poids": 0.33
+      },
+      {
+        "nom": "noir",
+        "poids": 0.14
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.11
+      }
+    ]
+  }
 }

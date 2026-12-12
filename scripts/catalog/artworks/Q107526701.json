@@ -1,0 +1,39 @@
+{
+  "id": "Q107526701",
+  "titre": "Le devin Tirésias se métamorphosant en femme",
+  "artiste": "Pietro della Vecchia",
+  "annee": "1650",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro%20della%20Vecchia%20-%20Tiresias%20transformed%20into%20a%20woman.jpg",
+  "dimensions": "107 × 142 cm",
+  "technique": "peinture à l'huile",
+  "lieuConservation": "Musée d'Arts de Nantes",
+  "ville": "Nantes",
+  "pays": "France",
+  "localisationSuspecte": false,
+  "contenuSensible": false,
+  "mouvement": null,
+  "themes": [],
+  "description_formelle": null,
+  "contexte_creation": null,
+  "anecdote": null,
+  "pourquoi_ca_compte": null,
+  "statut": "brouillon",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.299,
+    "luminosite": 30,
+    "contraste": 48,
+    "saturation": 35,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.56
+      },
+      {
+        "nom": "noir",
+        "poids": 0.37
+      }
+    ]
+  }
+}

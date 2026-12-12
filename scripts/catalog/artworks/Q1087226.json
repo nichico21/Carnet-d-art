@@ -17,5 +17,27 @@
   "id": "Q1087226",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "60 × 103.5 cm"
+  "dimensions": "60 × 103.5 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.724,
+    "luminosite": 18,
+    "contraste": 28,
+    "saturation": 36,
+    "dominante": "noir",
+    "couleurs": [
+      {
+        "nom": "noir",
+        "poids": 0.45
+      },
+      {
+        "nom": "marron",
+        "poids": 0.39
+      },
+      {
+        "nom": "gris",
+        "poids": 0.13
+      }
+    ]
+  }
 }

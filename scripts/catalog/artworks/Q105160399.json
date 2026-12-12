@@ -17,5 +17,31 @@
   "contexte_creation": null,
   "anecdote": null,
   "pourquoi_ca_compte": null,
-  "statut": "brouillon"
+  "statut": "brouillon",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.651,
+    "luminosite": 47,
+    "contraste": 50,
+    "saturation": 17,
+    "dominante": "gris",
+    "couleurs": [
+      {
+        "nom": "gris",
+        "poids": 0.44
+      },
+      {
+        "nom": "rouge",
+        "poids": 0.17
+      },
+      {
+        "nom": "marron",
+        "poids": 0.14
+      },
+      {
+        "nom": "noir",
+        "poids": 0.09
+      }
+    ]
+  }
 }

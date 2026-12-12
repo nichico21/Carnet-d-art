@@ -1,0 +1,347 @@
+{
+  "Q10271033": {
+    "titre": "Église de Vétheuil",
+    "artiste": "Claude Monet",
+    "annee": 1879,
+    "propose": "Impressionnisme",
+    "source": "artiste",
+    "confiance": "moyenne",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q1028282": {
+    "titre": "Apollon et Daphné",
+    "artiste": "Piero Pollaiuolo",
+    "annee": 1470,
+    "propose": "Renaissance",
+    "source": "artiste",
+    "confiance": "moyenne",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q10316722": {
+    "titre": "Le Déluge",
+    "artiste": "Léon-François Comerre",
+    "annee": 1911,
+    "propose": "Orientalisme",
+    "source": "artiste",
+    "confiance": "faible",
+    "autres": [
+      "Art académique"
+    ],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q10346982": {
+    "titre": "Rocks at Port-Goulphar, Belle-Île",
+    "artiste": "Claude Monet",
+    "annee": 1886,
+    "propose": "Impressionnisme",
+    "source": "artiste",
+    "confiance": "moyenne",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q10366854": {
+    "titre": "The Holy Family with Saint Elizabeth and Saint John",
+    "artiste": "Pierre Paul Rubens",
+    "annee": 1615,
+    "propose": "Baroque",
+    "source": "artiste",
+    "confiance": "moyenne",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q10368659": {
+    "titre": "Le Saut du Lapin",
+    "artiste": "Amadeo de Souza-Cardoso",
+    "annee": 1911,
+    "propose": "Cubisme",
+    "source": "artiste",
+    "confiance": "faible",
+    "autres": [
+      "Expressionnisme",
+      "Futurisme",
+      "Modernisme",
+      "Orphisme",
+      "Impressionnisme",
+      "Art contemporain"
+    ],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q1044742": {
+    "titre": "Un dimanche après-midi à l'Île de la Grande Jatte",
+    "artiste": "Georges Seurat",
+    "annee": 1884,
+    "propose": "Pointillisme",
+    "source": "oeuvre",
+    "confiance": "moyenne",
+    "autres": [
+      "Post-impressionnisme"
+    ],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q105160399": {
+    "titre": "Portrait de Jean Daurelle",
+    "artiste": "Gustave Caillebotte",
+    "annee": 1887,
+    "propose": "Impressionnisme",
+    "source": "artiste",
+    "confiance": "moyenne",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q105160401": {
+    "titre": "Arbre en fleurs",
+    "artiste": "Gustave Caillebotte",
+    "annee": 1882,
+    "propose": "Impressionnisme",
+    "source": "oeuvre",
+    "confiance": "haute",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q105444311": {
+    "titre": "Petite danseuse de quatorze ans",
+    "artiste": "Edgar Degas",
+    "annee": null,
+    "propose": "Impressionnisme",
+    "source": "artiste",
+    "confiance": "faible",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q1056007": {
+    "titre": "Annonciation",
+    "artiste": "Fra Filippo Lippi",
+    "annee": 1450,
+    "propose": "Renaissance",
+    "source": "artiste",
+    "confiance": "moyenne",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q106233048": {
+    "titre": "Corinthe",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": null,
+    "propose": "Art académique",
+    "source": "artiste",
+    "confiance": "faible",
+    "autres": [
+      "Orientalisme"
+    ],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q1065493": {
+    "titre": "Ophélie",
+    "artiste": "John Everett Millais",
+    "annee": 1851,
+    "propose": "Pré-raphaélisme",
+    "source": "oeuvre",
+    "confiance": "haute",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q107137473": {
+    "titre": "Le Salon de 1874",
+    "artiste": "Camille-Léopold Cabaillot-Lassalle",
+    "annee": 1874,
+    "propose": null,
+    "source": null,
+    "confiance": null,
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q107224322": {
+    "titre": "Le Génie des Arts",
+    "artiste": "Antonin Mercié",
+    "annee": 1877,
+    "propose": null,
+    "source": null,
+    "confiance": null,
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q107526701": {
+    "titre": "Le devin Tirésias se métamorphosant en femme",
+    "artiste": "Pietro della Vecchia",
+    "annee": 1650,
+    "propose": null,
+    "source": null,
+    "confiance": null,
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q107739456": {
+    "titre": "Naufrage du 3 mats \"Emily\" en 1823",
+    "artiste": "Eugène Isabey",
+    "annee": 1865,
+    "propose": null,
+    "source": null,
+    "confiance": null,
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q10871494": {
+    "titre": "Les Deux Baigneuses",
+    "artiste": "William Bouguereau",
+    "annee": 1884,
+    "propose": "Art académique",
+    "source": "oeuvre",
+    "confiance": "haute",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q1087226": {
+    "titre": "Christ dans la maison de Marthe et Marie",
+    "artiste": "Diego Vélasquez",
+    "annee": 1618,
+    "propose": "Baroque",
+    "source": "artiste",
+    "confiance": "moyenne",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q1090371": {
+    "titre": "Philippe IV",
+    "artiste": "Diego Vélasquez",
+    "annee": 1635,
+    "propose": "Baroque",
+    "source": "artiste",
+    "confiance": "moyenne",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q1090837": {
+    "titre": "Une baignade à Asnières",
+    "artiste": "Georges Seurat",
+    "annee": 1884,
+    "propose": "Pointillisme",
+    "source": "oeuvre",
+    "confiance": "haute",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q109969400": {
+    "titre": "Pifferaro",
+    "artiste": "Jean-Léon Gérôme",
+    "annee": 1856,
+    "propose": "Art académique",
+    "source": "artiste",
+    "confiance": "faible",
+    "autres": [
+      "Orientalisme"
+    ],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q109992760": {
+    "titre": "Deux baigneuses, costume de Saint-Donatien",
+    "artiste": "Léopold Robert",
+    "annee": 1827,
+    "propose": "Romantisme",
+    "source": "oeuvre",
+    "confiance": "haute",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q110234071": {
+    "titre": "David\"",
+    "artiste": "Antonin Mercié",
+    "annee": 1873,
+    "propose": null,
+    "source": null,
+    "confiance": null,
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q110589850": {
+    "titre": "Les Nubiens",
+    "artiste": "Louis-Ernest Barrias",
+    "annee": null,
+    "propose": "Néo-baroque",
+    "source": "artiste",
+    "confiance": "faible",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q110715143": {
+    "titre": "Vénus demandant à Vulcain des armes pour Enée.",
+    "artiste": "Charles de La Fosse",
+    "annee": 1694,
+    "propose": null,
+    "source": null,
+    "confiance": null,
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q111104433": {
+    "titre": "Adam et Eve",
+    "artiste": "Claude Marie Dubufe",
+    "annee": 1827,
+    "propose": null,
+    "source": null,
+    "confiance": null,
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q111108937": {
+    "titre": "La Science",
+    "artiste": "Hippolyte Berteaux",
+    "annee": 1876,
+    "propose": null,
+    "source": null,
+    "confiance": null,
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q111108962": {
+    "titre": "Le Paradis perdu",
+    "artiste": "Claude Marie Dubufe",
+    "annee": 1827,
+    "propose": null,
+    "source": null,
+    "confiance": null,
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  },
+  "Q1112863": {
+    "titre": "Vierge Aldobrandini",
+    "artiste": "Titien",
+    "annee": 1532,
+    "propose": "Ecole vénitienne",
+    "source": "oeuvre",
+    "confiance": "haute",
+    "autres": [],
+    "nonReconnus": [],
+    "introuvableSurWikidata": false
+  }
+}

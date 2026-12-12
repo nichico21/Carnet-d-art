@@ -17,5 +17,31 @@
   "id": "Q1090371",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "199.5 × 113 cm"
+  "dimensions": "199.5 × 113 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.564,
+    "luminosite": 25,
+    "contraste": 25,
+    "saturation": 35,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.77
+      },
+      {
+        "nom": "noir",
+        "poids": 0.12
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.05
+      },
+      {
+        "nom": "gris",
+        "poids": 0.05
+      }
+    ]
+  }
 }

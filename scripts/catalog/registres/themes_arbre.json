@@ -1,0 +1,394 @@
+[
+  {
+    "theme": "Religion et spiritualité",
+    "sousThemes": [
+      {
+        "nom": "Scène religieuse",
+        "tags": []
+      },
+      {
+        "nom": "Biblique",
+        "tags": [
+          "Abel et Caïn",
+          "Abraham",
+          "Adam et Eve",
+          "Bethsabée",
+          "David et Goliath",
+          "Esther",
+          "Isaac",
+          "Jacob",
+          "Judith",
+          "Moïse",
+          "Rachel",
+          "Salomé",
+          "Samson et Dalila",
+          "Suzanne et les vieillards"
+        ]
+      },
+      {
+        "nom": "Vie du Christ",
+        "tags": []
+      },
+      {
+        "nom": "Vierge à l'Enfant",
+        "tags": []
+      },
+      {
+        "nom": "Saints et Martyrs",
+        "tags": []
+      },
+      {
+        "nom": "Diable",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "theme": "Mythologie et imaginaire",
+    "sousThemes": [
+      {
+        "nom": "Mythologie",
+        "tags": []
+      },
+      {
+        "nom": "Divinités de l'Olympe",
+        "tags": [
+          "Apollon",
+          "Artémis / Diane",
+          "Athéna / Minerve",
+          "Bacchus / Dionysos",
+          "Héphaïstos / Vulcain",
+          "Héra / Junon",
+          "Mars / Arès",
+          "Mercure / Hermès",
+          "Neptune / Poséidon",
+          "Pluton / Hadès",
+          "Prométhée",
+          "Vénus / Aphrodite",
+          "Zeus / Jupiter"
+        ]
+      },
+      {
+        "nom": "Héros",
+        "tags": [
+          "Achille",
+          "Acis et Galatée",
+          "Actéon",
+          "Ajax",
+          "Briséis",
+          "Calypso",
+          "Circé",
+          "Daphnée (et Apollon)",
+          "Didon",
+          "Echo et Narcisse",
+          "Enfers",
+          "Grâces",
+          "Hector",
+          "Hélène",
+          "Hercule / Héraclès",
+          "Jason",
+          "Méduse",
+          "Midas",
+          "OEdipe et le Sphinx",
+          "Orphée et Euridyce",
+          "Pandore",
+          "Pâris",
+          "Persée",
+          "Perséphone",
+          "Psyché",
+          "Pygmalion et Galatée",
+          "Sirènes",
+          "Thésée, Ariane et le Minotaure",
+          "Ulysse"
+        ]
+      },
+      {
+        "nom": "Allégorie",
+        "tags": []
+      },
+      {
+        "nom": "Littérature et contes",
+        "tags": []
+      },
+      {
+        "nom": "Rêve et fantastique",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "theme": "Histoire",
+    "sousThemes": [
+      {
+        "nom": "Scène historique",
+        "tags": [
+          "Grèce antique",
+          "Royauté à Rome",
+          "République romaine",
+          "Empire romain",
+          "Les croisades",
+          "Les guerres d'Italie à la Renaissance",
+          "La Réforme protestante",
+          "Les Guerres de religion",
+          "Le Grand Siècle",
+          "Guerre d'indépendance américaine",
+          "La Révolution",
+          "Premier empire",
+          "Restauration",
+          "Guerre d'indépendance grecque",
+          "Monarchie de Juillet",
+          "Deuxième République",
+          "Second empire",
+          "Troisième République",
+          "Première guerre mondiale",
+          "Quatrième République",
+          "Seconde guerre mondiale"
+        ]
+      },
+      {
+        "nom": "Personnages historiques",
+        "tags": [
+          "Vercingétorix",
+          "Clovis",
+          "Charlemagne",
+          "Saint Louis",
+          "Jeanne d'Arc",
+          "François Ier",
+          "Henri IV",
+          "Marie de Médicis",
+          "Louis XIII",
+          "Cardinal de Richelieu",
+          "Turenne",
+          "Louis XIV",
+          "Anne d'Autriche",
+          "Cardinal de Mazarin",
+          "Jean-Baptiste Colbert",
+          "Le Grand Congé",
+          "Molière",
+          "Denis Diderot",
+          "Voltaire",
+          "Cardinal de Fleury",
+          "Jean-Jacques Rousseau",
+          "Montesquieu",
+          "Louis XVI",
+          "Marie-Antoinette",
+          "Lafayette",
+          "Robespierre",
+          "Jean-Paul Marat",
+          "Napoléon Bonaparte",
+          "Joséphine de Beauharnais",
+          "Léon Gambetta",
+          "Baron Haussmann",
+          "Impératrice Eugénie",
+          "Napoléon III",
+          "Alphonse de Lamartine",
+          "Victor Hugo",
+          "Abd El-Kader",
+          "Alexandre Ledru-Rollin",
+          "François Guizot",
+          "Adolphe Thiers",
+          "Louis-Philippe",
+          "Chateaubriand",
+          "Charles X",
+          "Louis XVIII",
+          "Alexandre Ier",
+          "Joseph Fouché",
+          "Dominique Vivant Denon",
+          "Talleyrand",
+          "Joachim Murat",
+          "Marie-Louise"
+        ]
+      },
+      {
+        "nom": "Guerres et batailles",
+        "tags": []
+      },
+      {
+        "nom": "Pouvoir et royauté",
+        "tags": []
+      },
+      {
+        "nom": "Révolution et politique",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "theme": "Société",
+    "sousThemes": [
+      {
+        "nom": "Scène de vie quotidienne",
+        "tags": []
+      },
+      {
+        "nom": "Travail et métiers",
+        "tags": []
+      },
+      {
+        "nom": "Fêtes, repas et loisirs",
+        "tags": []
+      },
+      {
+        "nom": "Musique et danse",
+        "tags": []
+      },
+      {
+        "nom": "Ville et vie moderne",
+        "tags": []
+      },
+      {
+        "nom": "Enfance",
+        "tags": []
+      },
+      {
+        "nom": "Femmes puissantes",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "theme": "Portraits et corps",
+    "sousThemes": [
+      {
+        "nom": "Sport",
+        "tags": []
+      },
+      {
+        "nom": "Portraits",
+        "tags": []
+      },
+      {
+        "nom": "Autoportraits d'artistes",
+        "tags": []
+      },
+      {
+        "nom": "Nu",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "theme": "Amour, mort et émotions",
+    "sousThemes": [
+      {
+        "nom": "Baisers",
+        "tags": []
+      },
+      {
+        "nom": "Amour et couple",
+        "tags": []
+      },
+      {
+        "nom": "Larmes",
+        "tags": []
+      },
+      {
+        "nom": "Mort et deuil",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "theme": "Animaux dans l'art",
+    "sousThemes": [
+      {
+        "nom": "Chiens",
+        "tags": []
+      },
+      {
+        "nom": "Chats",
+        "tags": []
+      },
+      {
+        "nom": "Chevaux",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "theme": "Nature et paysages",
+    "sousThemes": [
+      {
+        "nom": "Paysage",
+        "tags": []
+      },
+      {
+        "nom": "Soleil",
+        "tags": []
+      },
+      {
+        "nom": "Nuit, lune et étoiles",
+        "tags": []
+      },
+      {
+        "nom": "Paysage urbain",
+        "tags": []
+      },
+      {
+        "nom": "Pluie",
+        "tags": []
+      },
+      {
+        "nom": "Hiver",
+        "tags": []
+      },
+      {
+        "nom": "Ciel",
+        "tags": []
+      },
+      {
+        "nom": "Neige",
+        "tags": []
+      },
+      {
+        "nom": "Marine",
+        "tags": []
+      },
+      {
+        "nom": "Rivière",
+        "tags": []
+      },
+      {
+        "nom": "Forêt",
+        "tags": []
+      },
+      {
+        "nom": "Fleurs",
+        "tags": []
+      },
+      {
+        "nom": "Jardins",
+        "tags": []
+      },
+      {
+        "nom": "Ruines",
+        "tags": []
+      },
+      {
+        "nom": "Montagne",
+        "tags": []
+      },
+      {
+        "nom": "Natures mortes et vanités",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "theme": "Autres",
+    "sousThemes": [
+      {
+        "nom": "Abstraction",
+        "tags": []
+      },
+      {
+        "nom": "Architecture",
+        "tags": []
+      },
+      {
+        "nom": "Miroirs / mises en abîme",
+        "tags": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "champs": [
+    { "cle": "temperature", "libelle": "Température", "choix": "unique", "valeurs": ["Chaude", "Froide", "Équilibrée"] },
+    { "cle": "luminosite", "libelle": "Luminosité", "choix": "unique", "valeurs": ["Sombre", "Contrastée", "Moyenne / Diffuse", "Claire / Plein jour", "Nocturne"] },
+    { "cle": "palette", "libelle": "Palette", "choix": "multiple", "max": 3, "valeurs": ["Rouge", "Orange", "Jaune / Or", "Vert", "Bleu", "Violet", "Rose", "Brun / Terre", "Noir", "Blanc", "Gris"] },
+    { "cle": "densite", "libelle": "Densité", "choix": "unique", "valeurs": ["Épurée", "Foisonnante", "Mesurée"] },
+    { "cle": "composition", "libelle": "Composition", "choix": "unique", "valeurs": ["Géométrique", "Centrée", "Dynamique"] },
+    { "cle": "facture", "libelle": "Facture", "choix": "unique", "valeurs": ["Lisse", "Touche visible", "Aplats"] },
+    { "cle": "figuration", "libelle": "Figuration", "choix": "unique", "valeurs": ["Réaliste", "Expressif", "Décoratif", "Abstrait"] },
+    {
+      "cle": "emotions",
+      "libelle": "Émotions",
+      "sousChamps": [
+        { "cle": "valence", "libelle": "Valence", "choix": "unique", "valeurs": ["Positive", "Négative", "Neutre"] },
+        { "cle": "intensite", "libelle": "Intensité", "choix": "unique", "valeurs": ["Forte", "Calme", "Modérée"] },
+        { "cle": "types", "libelle": "Type d'émotions", "choix": "multiple", "max": 3, "valeurs": ["Enthousiasme", "Joie", "Calme", "Sérénité", "Satisfaction", "Ennui", "Tristesse", "Dépression", "Colère", "Peur", "Tension"] }
+      ]
+    }
+  ]
+}

@@ -16,5 +16,31 @@
   "statut": "brouillon",
   "id": "Q107224322",
   "ville": "Paris",
-  "pays": "France"
+  "pays": "France",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.25,
+    "luminosite": 49,
+    "contraste": 52,
+    "saturation": 37,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.58
+      },
+      {
+        "nom": "vert",
+        "poids": 0.16
+      },
+      {
+        "nom": "noir",
+        "poids": 0.14
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.07
+      }
+    ]
+  }
 }

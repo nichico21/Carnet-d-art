@@ -252,35 +252,34 @@ footer .valider { flex:1; }
     }).catch(function (e) { if (mon !== enCours) return; zone.textContent = ''; zone.appendChild(el('p', 'aide', 'Wikidata ne répond pas (' + e.message + '). Réessaie dans un instant.')); });
   }
 
-  function requetePeintures(qid, max) {
-    return 'SELECT ?item ?itemLabel ?image ?collectionLabel ?inception ?sitelinks WHERE { '
-      + '{ SELECT ?item ?sitelinks WHERE { ?item wdt:P170 wd:' + qid + '. ?item wdt:P31 wd:Q3305213. ?item wdt:P18 ?img. ?item wikibase:sitelinks ?sitelinks. } ORDER BY DESC(?sitelinks) LIMIT ' + max + ' } '
-      + '?item wdt:P18 ?image. OPTIONAL { ?item wdt:P195 ?collection. } OPTIONAL { ?item wdt:P571 ?inception. } '
-      + 'SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". } }';
-  }
-
-  function interroger(qid, max) {
-    return fetch('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(requetePeintures(qid, max))).then(function (r) {
-      if (!r.ok) throw new Error('Wikidata : réponse ' + r.status); return r.json();
+  function lot(ids) {
+    return appeler({ action: 'wbgetentities', ids: ids.join('|'), props: 'claims|labels|sitelinks', languages: 'fr|en' }).then(function (r) {
+      var out = [];
+      ids.forEach(function (q) {
+        var e = r.entities && r.entities[q]; if (!e || e.missing !== undefined) return;
+        var lab = (e.labels && ((e.labels.fr && e.labels.fr.value) || (e.labels.en && e.labels.en.value))) || '';
+        if (!lab) return;
+        var p18 = e.claims && e.claims.P18 && e.claims.P18[0] && e.claims.P18[0].mainsnak && e.claims.P18[0].mainsnak.datavalue;
+        if (!p18 || !p18.value) return;
+        var p571 = e.claims.P571 && e.claims.P571[0] && e.claims.P571[0].mainsnak && e.claims.P571[0].mainsnak.datavalue;
+        var an = p571 && p571.value && p571.value.time && /^\+?(\d{1,4})/.exec(p571.value.time);
+        out.push({ q: q, titre: lab, desc: an ? String(Number(an[1])) : '', image: 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(String(p18.value)) + '?width=240', score: e.sitelinks ? Object.keys(e.sitelinks).length : 0 });
+      });
+      return out;
     });
   }
 
   function voirPeintures(qid, nom) {
     var zone = document.getElementById('resultats'); zone.textContent = '';
     var mon = ++enCours; zone.appendChild(el('p', 'aide', 'Recherche des peintures de ' + nom + '…'));
-    interroger(qid, 200).catch(function () { return interroger(qid, 60); }).then(function (r) {
+    appeler({ action: 'query', list: 'search', srsearch: 'haswbstatement:P170=' + qid + ' haswbstatement:P31=Q3305213 haswbstatement:P18', srnamespace: '0', srlimit: '300' }).then(function (r) {
+      var ids = ((r.query && r.query.search) || []).map(function (x) { return x.title; }).filter(function (s) { return /^Q\d+$/.test(s); });
+      var lots = []; for (var k = 0; k < ids.length; k += 50) lots.push(ids.slice(k, k + 50));
+      var tout = []; var suite = Promise.resolve();
+      lots.forEach(function (l) { suite = suite.then(function () { if (mon !== enCours) return; return lot(l).then(function (x) { tout = tout.concat(x); }); }); });
+      return suite.then(function () { return tout; });
+    }).then(function (liste) {
       if (mon !== enCours) return;
-      var vus = {}; var liste = [];
-      (r.results.bindings || []).forEach(function (b) {
-        var q = String(b.item.value).split('/').pop();
-        if (vus[q] || !b.image) return;
-        var titre = b.itemLabel ? b.itemLabel.value : q;
-        if (/^Q\d+$/.test(titre)) return;
-        vus[q] = true;
-        var an = b.inception && /^(\d{4})/.exec(b.inception.value);
-        var musee = b.collectionLabel && !/^Q\d+$/.test(b.collectionLabel.value) ? b.collectionLabel.value : '';
-        liste.push({ q: q, titre: titre, desc: [an ? an[1] : '', musee].filter(Boolean).join(' · '), image: String(b.image.value).replace(/^http:/, 'https:') + '?width=240', score: b.sitelinks ? Number(b.sitelinks.value) : 0 });
-      });
       liste.sort(function (x, y) { return y.score - x.score; });
       peintures = liste; affiche = PAGE_TAILLE; artisteCourant = nom;
       dessinerPeintures();
@@ -290,7 +289,7 @@ footer .valider { flex:1; }
   function dessinerPeintures() {
     var zone = document.getElementById('resultats'); zone.textContent = '';
     var nouvelles = peintures.filter(function (o) { return !deja[o.q]; });
-    zone.appendChild(el('p', 'bilan', artisteCourant + ' : ' + peintures.length + ' peinture(s) les plus célèbres avec image sur Wikidata, ' + (peintures.length - nouvelles.length) + ' déjà dans ton catalogue.'));
+    zone.appendChild(el('p', 'bilan', artisteCourant + ' : ' + peintures.length + ' peinture(s) avec image sur Wikidata, ' + (peintures.length - nouvelles.length) + ' déjà dans ton catalogue.'));
     if (!peintures.length) return;
     var montrees = peintures.slice(0, affiche);
     var ajoutables = montrees.filter(function (o) { return !deja[o.q] && !dansListe(o.q); });

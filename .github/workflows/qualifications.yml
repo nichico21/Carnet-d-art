@@ -19,7 +19,7 @@ jobs:
     if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Qualifications')
     runs-on: ubuntu-latest
     concurrency:
-      group: qualifications
+      group: depot-ecriture
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
@@ -48,6 +48,7 @@ jobs:
             echo "Rien à enregistrer."
           else
             git commit -m "Qualifications appliquées depuis le ticket #${{ github.event.issue.number }}"
+            git pull --rebase origin "${BRANCHE}"
             git push origin "HEAD:${BRANCHE}"
           fi
 

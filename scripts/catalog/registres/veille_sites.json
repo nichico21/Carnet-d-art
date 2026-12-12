@@ -1,0 +1,58 @@
+[
+  {
+    "domaine": "arte.tv",
+    "nature": "documentaire",
+    "source": "Arte"
+  },
+  {
+    "domaine": "youtube.com",
+    "nature": "video",
+    "source": "YouTube"
+  },
+  {
+    "domaine": "youtu.be",
+    "nature": "video",
+    "source": "YouTube"
+  },
+  {
+    "domaine": "vimeo.com",
+    "nature": "video",
+    "source": "Vimeo"
+  },
+  {
+    "domaine": "lemonde.fr",
+    "nature": "article",
+    "source": "Le Monde"
+  },
+  {
+    "domaine": "telerama.fr",
+    "nature": "article",
+    "source": "Télérama"
+  },
+  {
+    "domaine": "beauxarts.com",
+    "nature": "article",
+    "source": "Beaux Arts"
+  },
+  {
+    "domaine": "connaissancedesarts.com",
+    "nature": "article",
+    "source": "Connaissance des Arts"
+  },
+  {
+    "domaine": "franceculture.fr",
+    "nature": "podcast",
+    "source": "France Culture"
+  },
+  {
+    "domaine": "radiofrance.fr",
+    "nature": "podcast",
+    "source": "Radio France",
+    "parChemin": {
+      "franceinter": "France Inter",
+      "franceculture": "France Culture",
+      "francemusique": "France Musique",
+      "franceinfo": "franceinfo"
+    }
+  }
+]

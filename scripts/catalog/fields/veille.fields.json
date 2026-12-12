@@ -76,6 +76,19 @@
       "source": "systeme"
     },
     {
+      "nom": "pays",
+      "type": "vocabulaire_liste",
+      "vocabulaire": "pays",
+      "obligatoire": false,
+      "source": "curation"
+    },
+    {
+      "nom": "lieux",
+      "type": "liste_libre",
+      "obligatoire": false,
+      "source": "curation"
+    },
+    {
       "nom": "description",
       "type": "texte_long",
       "obligatoire": false,
@@ -152,6 +165,12 @@
       "obligatoire": false,
       "source": "systeme"
     },
-    { "nom": "rubrique", "type": "vocabulaire", "vocabulaire": "rubriques_veille", "obligatoire": false, "source": "curation" }
+    {
+      "nom": "rubrique",
+      "type": "vocabulaire",
+      "vocabulaire": "rubriques_veille",
+      "obligatoire": false,
+      "source": "curation"
+    }
   ]
 }

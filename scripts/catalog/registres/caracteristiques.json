@@ -13,7 +13,7 @@
       "sousChamps": [
         { "cle": "valence", "libelle": "Valence", "choix": "unique", "valeurs": ["Positive", "Négative", "Neutre"] },
         { "cle": "intensite", "libelle": "Intensité", "choix": "unique", "valeurs": ["Forte", "Calme", "Modérée"] },
-        { "cle": "types", "libelle": "Type d'émotions", "choix": "multiple", "max": 3, "valeurs": ["Enthousiasme", "Joie", "Calme", "Sérénité", "Satisfaction", "Ennui", "Tristesse", "Dépression", "Colère", "Peur", "Tension"] }
+        { "cle": "types", "libelle": "Type d'émotions", "choix": "multiple", "max": 3, "valeurs": ["Enthousiasme", "Joie", "Calme", "Sérénité", "Satisfaction", "Ennui", "Tristesse", "Dépression", "Colère", "Peur", "Tension", "Mysticisme"] }
       ]
     }
   ]

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { aplatirCaracteristiques, appliquerQualification, choisirLot, construireDonnees, imbriquerCaracteristiques, lireExportQualif, lireLot, verifierQualification } from '../lib-qualif.mjs';
+import { aplatirCaracteristiques, appliquerQualification, choisirLot, construireDonnees, imbriquerCaracteristiques, lireExportQualif, lireLot, mouvementsDeFiche, mouvementsDeQualification, verifierQualification } from '../lib-qualif.mjs';
 import { lireArbre } from '../lib-themes.mjs';
 
 const ici = path.dirname(fileURLToPath(import.meta.url));
@@ -43,18 +43,18 @@ test('construireDonnees : valeurs de départ = fiche, sinon propositions', () =>
   const props = { Q1: { propose: 'Impressionnisme', source: 'oeuvre', confiance: 'haute', autres: [] }, Q3: { propose: 'Modernisme', source: 'artiste', confiance: 'faible', autres: ['Baroque'] } };
   const d = construireDonnees({ nom: 'essai', repo: 'u/r', date: '2026-12-12', fiches, propositionsMouvements: props, vocabMouvements: MOUV, arbreThemes: ARBRE, definition: DEF });
   const [o1, o2, o3] = d.oeuvres;
-  assert.equal(o1.init.mouvement, 'Impressionnisme');
+  assert.deepEqual(o1.init.mouvements, ['Impressionnisme']);
   assert.equal(o1.image, 'https://commons.wikimedia.org/wiki/Special:FilePath/a.jpg?width=900');
   assert.deepEqual(o1.init.c.luminosite, ['Claire / Plein jour']);
   assert.equal(o1.init.c.temperature, 'Chaude');
   assert.deepEqual(o1.init.c.palette, ['Jaune / Or']);
-  assert.equal(o2.init.mouvement, 'Baroque');
-  assert.equal(o2.mv.courant, 'Baroque');
+  assert.deepEqual(o2.init.mouvements, ['Baroque']);
+  assert.deepEqual(o2.mv.courants, ['Baroque']);
   assert.deepEqual(o2.init.themes, ['Judith']);
   assert.equal(o2.init.c.temperature, 'Froide');      // la fiche l'emporte sur la proposition
   assert.equal(o2.auto.temperature, 'Chaude');         // mais la proposition reste visible (✦)
-  assert.equal(o3.mv.courant, null);
-  assert.equal(o3.init.mouvement, 'Modernisme');
+  assert.deepEqual(o3.mv.courants, []);
+  assert.deepEqual(o3.init.mouvements, ['Modernisme']);
   assert.deepEqual(o3.mv.autres, ['Baroque']);
   assert.deepEqual(o3.init.c, {});
   assert.equal(d.champs.length, 10);
@@ -77,9 +77,32 @@ test('verifierQualification', () => {
 test('appliquerQualification : ne touche que les champs de qualification', () => {
   const f = { id: 'Q1', titre: 'T', statut: 'brouillon', mouvement: null, themes: [], description_formelle: 'texte', caracteristiques: { densite: 'Épurée' } };
   const n = appliquerQualification(f, { id: 'Q1', mouvement: 'Baroque', themes: ['Judith'], caracteristiques: { temperature: 'Chaude' } }, '2026-12-12');
-  assert.deepEqual(n, { id: 'Q1', titre: 'T', statut: 'brouillon', mouvement: 'Baroque', themes: ['Judith'], description_formelle: 'texte', caracteristiques: { temperature: 'Chaude' }, qualifieLe: '2026-12-12' });
+  assert.deepEqual(n, { id: 'Q1', titre: 'T', statut: 'brouillon', mouvement: 'Baroque', mouvements: ['Baroque'], themes: ['Judith'], description_formelle: 'texte', caracteristiques: { temperature: 'Chaude' }, qualifieLe: '2026-12-12' });
   assert.equal(f.mouvement, null); // l'original n'est pas modifié
   const v = appliquerQualification(f, { id: 'Q1', mouvement: '', themes: [], caracteristiques: {} }, '2026-12-12');
   assert.equal(v.mouvement, null);
   assert.equal('caracteristiques' in v, false);
+});
+
+test('mouvements multiples : lecture des fiches et des qualifications, ancien format compris', () => {
+  assert.deepEqual(mouvementsDeFiche({ mouvement: 'Baroque' }), ['Baroque']);
+  assert.deepEqual(mouvementsDeFiche({ mouvements: ['Maniérisme', 'Baroque'], mouvement: 'Maniérisme' }), ['Maniérisme', 'Baroque']);
+  assert.deepEqual(mouvementsDeFiche({ mouvements: [], mouvement: 'Baroque' }), ['Baroque']);
+  assert.deepEqual(mouvementsDeFiche({ mouvement: 'Non déterminé' }), []);
+  assert.deepEqual(mouvementsDeFiche({}), []);
+  assert.deepEqual(mouvementsDeQualification({ mouvements: ['A', 'B'] }), ['A', 'B']);
+  assert.deepEqual(mouvementsDeQualification({ mouvement: 'A' }), ['A']);
+  assert.deepEqual(mouvementsDeQualification({}), []);
+});
+test('mouvements multiples : contrôle (liste, doublon, 3 au plus) et application', () => {
+  const ctx = { ...CTX, vocabMouvements: ['A', 'B', 'C', 'D'] };
+  assert.deepEqual(verifierQualification({ id: 'Q1', mouvements: ['A', 'B'] }, ctx), []);
+  assert.deepEqual(verifierQualification({ id: 'Q1', mouvement: 'A' }, ctx), []);
+  assert.deepEqual(verifierQualification({ id: 'Q1', mouvements: ['A', 'A'] }, ctx), ['mouvements : valeur en double']);
+  assert.deepEqual(verifierQualification({ id: 'Q1', mouvements: ['A', 'B', 'C', 'D'] }, ctx), ['mouvements : 4 valeurs, 3 au plus']);
+  assert.deepEqual(verifierQualification({ id: 'Q1', mouvements: ['A', 'Z'] }, ctx), ['mouvement hors liste : « Z »']);
+  const n = appliquerQualification({ id: 'Q1', mouvement: null }, { id: 'Q1', mouvements: ['Maniérisme', 'Ecole vénitienne'] }, '2026-12-12');
+  assert.deepEqual([n.mouvement, n.mouvements], ['Maniérisme', ['Maniérisme', 'Ecole vénitienne']]);
+  const ancien = appliquerQualification({ id: 'Q1' }, { id: 'Q1', mouvement: 'Baroque' }, '2026-12-12');
+  assert.deepEqual([ancien.mouvement, ancien.mouvements], ['Baroque', ['Baroque']]);
 });

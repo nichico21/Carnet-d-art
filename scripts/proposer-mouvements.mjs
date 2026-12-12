@@ -143,6 +143,7 @@ async function main() {
       const p = propositions[c.fiche.id];
       if (p?.confiance !== 'haute') continue;
       c.fiche.mouvement = p.propose;
+      c.fiche.mouvements = [p.propose];
       fs.writeFileSync(c.chemin, JSON.stringify(c.fiche, null, 2) + (c.brut.endsWith('\n') ? '\n' : ''), 'utf-8');
       ecrites++;
     }

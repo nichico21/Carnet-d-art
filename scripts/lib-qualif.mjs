@@ -3,7 +3,10 @@
  * Module « pur » : aucun accès réseau ni fichier.
  *
  * Format de l'export (une œuvre par ligne, les lignes commençant par # sont des commentaires) :
- *   {"id":"Q1044742","mouvement":"Pointillisme","themes":["Paysage"],"caracteristiques":{"temperature":"Froide","palette":["Vert","Bleu"]}}
+ *   {"id":"Q1044742","mouvements":["Pointillisme","Néo-impressionnisme"],"themes":["Paysage"],"caracteristiques":{"temperature":"Froide","palette":["Vert","Bleu"]}}
+ *
+ * Une œuvre peut avoir plusieurs mouvements (3 au plus) : le premier est le principal ; il est aussi recopié dans le champ « mouvement »
+ * de la fiche, que le reste de l'appli lit encore. L'ancien format « "mouvement":"X" » reste accepté.
  */
 
 import { champsAPlat, proposer, verifierCaracteristiques } from './lib-caracteristiques.mjs';
@@ -41,6 +44,19 @@ export function lireLot(texte) {
 }
 
 const MOUVEMENT_VIDE = (m) => !m || m === 'Non déterminé';
+export const MAX_MOUVEMENTS = 3;
+
+/** Liste de mouvements d'une fiche : « mouvements » si présent, sinon l'ancien champ « mouvement ». */
+export function mouvementsDeFiche(f) {
+  if (Array.isArray(f?.mouvements) && f.mouvements.length) return f.mouvements.filter((m) => !MOUVEMENT_VIDE(m));
+  return MOUVEMENT_VIDE(f?.mouvement) ? [] : [f.mouvement];
+}
+
+/** Liste de mouvements d'une qualification, ancien format compris. */
+export function mouvementsDeQualification(q) {
+  if (Array.isArray(q?.mouvements)) return q.mouvements;
+  return q?.mouvement ? [q.mouvement] : [];
+}
 
 /** Remplit un objet « c » plat (clés « temperature », « emotions.valence »…) depuis un objet imbriqué. */
 export function aplatirCaracteristiques(imbrique, definition) {
@@ -84,10 +100,10 @@ export function construireDonnees({ nom, repo, date, fiches, propositionsMouveme
       annee: f.annee ?? null,
       lieu: f.lieuConservation ?? null,
       image: urlMiniature(f.image, 900),
-      mv: { courant: MOUVEMENT_VIDE(f.mouvement) ? null : f.mouvement, propose: pm.propose ?? null, source: pm.source ?? null, confiance: pm.confiance ?? null, autres: pm.autres ?? [] },
+      mv: { courants: mouvementsDeFiche(f), propose: pm.propose ?? null, source: pm.source ?? null, confiance: pm.confiance ?? null, autres: pm.autres ?? [] },
       auto,
       init: {
-        mouvement: MOUVEMENT_VIDE(f.mouvement) ? (pm.propose ?? '') : f.mouvement,
+        mouvements: mouvementsDeFiche(f).length ? mouvementsDeFiche(f) : (pm.propose ? [pm.propose] : []),
         themes: Array.isArray(f.themes) ? f.themes : [],
         c,
       },
@@ -125,7 +141,10 @@ export function lireExportQualif(texte) {
 export function verifierQualification(q, { vocabMouvements, arbreThemes, definition }) {
   const p = [];
   if (/^Q\d+$/.test(q.id ?? '') === false) p.push(`identifiant invalide : ${q.id}`);
-  if (q.mouvement !== undefined && q.mouvement !== null && q.mouvement !== '' && vocabMouvements.includes(q.mouvement) === false) p.push(`mouvement hors liste : « ${q.mouvement} »`);
+  const mouvements = mouvementsDeQualification(q);
+  for (const m of mouvements) if (vocabMouvements.includes(m) === false) p.push(`mouvement hors liste : « ${m} »`);
+  if (new Set(mouvements).size !== mouvements.length) p.push('mouvements : valeur en double');
+  if (mouvements.length > MAX_MOUVEMENTS) p.push(`mouvements : ${mouvements.length} valeurs, ${MAX_MOUVEMENTS} au plus`);
   if (q.themes !== undefined) {
     if (Array.isArray(q.themes) === false) p.push('themes : une liste attendue');
     else {
@@ -140,7 +159,8 @@ export function verifierQualification(q, { vocabMouvements, arbreThemes, definit
 /** Applique une qualification à une fiche (renvoie une nouvelle fiche). Ne touche ni au statut ni aux textes. */
 export function appliquerQualification(fiche, q, date) {
   const out = { ...fiche };
-  if (q.mouvement) out.mouvement = q.mouvement;
+  const mouvements = mouvementsDeQualification(q);
+  if (mouvements.length) { out.mouvements = mouvements; out.mouvement = mouvements[0]; }
   if (Array.isArray(q.themes)) out.themes = q.themes;
   const c = q.caracteristiques && Object.keys(q.caracteristiques).length ? q.caracteristiques : null;
   if (c) out.caracteristiques = c; else delete out.caracteristiques;

@@ -87,6 +87,27 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "degas-manet-le-clash-episode-3-5-du-podcast-les-odyssees-des",
+    "titre": "Degas-Manet : Le clash : épisode 3/5 du podcast Les Odyssées des musées d'Orsay et de l'Orangerie | France Inter",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/les-odyssees/degas-manet-8949172",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/7b707427-ca58-43a6-a536-8ffaf5737eb9/1200x680",
+    "datePublication": "2024-04-16",
+    "description": "À la fin du XIXe siècle, Édouard Manet et Edgar Degas bousculent les codes de la peinture et contribuent à transformer profondément le regard porté sur le monde moderne. Amis, rivaux et contemporains, les deux artistes entretiennent une relation aussi riche que complexe. Ce podcast des Odyssées nous entraîne à la rencontre de ces deux figures majeures, au cœur d'une époque où la peinture s'affranchit peu à peu des conventions.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Edgar Degas",
+      "Édouard Manet"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "diego-velazquez-ou-le-realisme-sauvage-regarder-le-documenta",
     "titre": "Diego Velázquez ou le réalisme sauvage - Regarder le documentaire complet | ARTE",
     "type": "documentaire",
@@ -192,6 +213,30 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de",
+    "titre": "Pourquoi ces 4 tableaux exceptionnels sont emblématiques de l’œuvre de Titien, l’un des artistes les plus célèbres de la Renaissance italienne",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de-loeuvre-de-titien-lun-des-artistes-les-plus-celebres-de-la-renaissance-italienne-2248234",
+    "description": "Portraits, scènes mythologiques ou compositions religieuses : quatre tableaux emblématiques permettent de saisir toute l'étendue du talent de Titien, figure incontournable de la Renaissance italienne. Maître de la couleur, de la lumière et des émotions, le peintre vénitien a profondément marqué l'histoire de l'art. Une plongée dans l'œuvre d'un artiste qui a su imposer son style auprès des plus grands de son temps.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "oeuvresLiees": [
+      "Q1206860"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Titien"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
   }
 ];
 
@@ -243,6 +288,27 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "degas-manet-le-clash-episode-3-5-du-podcast-les-odyssees-des",
+    "titre": "Degas-Manet : Le clash : épisode 3/5 du podcast Les Odyssées des musées d'Orsay et de l'Orangerie | France Inter",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/les-odyssees/degas-manet-8949172",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/7b707427-ca58-43a6-a536-8ffaf5737eb9/1200x680",
+    "datePublication": "2024-04-16",
+    "description": "À la fin du XIXe siècle, Édouard Manet et Edgar Degas bousculent les codes de la peinture et contribuent à transformer profondément le regard porté sur le monde moderne. Amis, rivaux et contemporains, les deux artistes entretiennent une relation aussi riche que complexe. Ce podcast des Odyssées nous entraîne à la rencontre de ces deux figures majeures, au cœur d'une époque où la peinture s'affranchit peu à peu des conventions.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Edgar Degas",
+      "Édouard Manet"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "impression-soleil-levant-a-150-ans-retour-sur-les-mysteres-q",
     "titre": "\"Impression, soleil levant\" a 150 ans | Retour sur les mystères qui ont longtemps entouré l'oeuvre de Monet",
     "type": "podcast",
@@ -262,6 +328,30 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     ],
     "mouvements": [
       "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de",
+    "titre": "Pourquoi ces 4 tableaux exceptionnels sont emblématiques de l’œuvre de Titien, l’un des artistes les plus célèbres de la Renaissance italienne",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de-loeuvre-de-titien-lun-des-artistes-les-plus-celebres-de-la-renaissance-italienne-2248234",
+    "description": "Portraits, scènes mythologiques ou compositions religieuses : quatre tableaux emblématiques permettent de saisir toute l'étendue du talent de Titien, figure incontournable de la Renaissance italienne. Maître de la couleur, de la lumière et des émotions, le peintre vénitien a profondément marqué l'histoire de l'art. Une plongée dans l'œuvre d'un artiste qui a su imposer son style auprès des plus grands de son temps.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "oeuvresLiees": [
+      "Q1206860"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Titien"
+    ],
+    "mouvements": [
+      "Renaissance"
     ],
     "statut": "valide"
   },
@@ -471,6 +561,27 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "degas-manet-le-clash-episode-3-5-du-podcast-les-odyssees-des",
+    "titre": "Degas-Manet : Le clash : épisode 3/5 du podcast Les Odyssées des musées d'Orsay et de l'Orangerie | France Inter",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/les-odyssees/degas-manet-8949172",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/7b707427-ca58-43a6-a536-8ffaf5737eb9/1200x680",
+    "datePublication": "2024-04-16",
+    "description": "À la fin du XIXe siècle, Édouard Manet et Edgar Degas bousculent les codes de la peinture et contribuent à transformer profondément le regard porté sur le monde moderne. Amis, rivaux et contemporains, les deux artistes entretiennent une relation aussi riche que complexe. Ce podcast des Odyssées nous entraîne à la rencontre de ces deux figures majeures, au cœur d'une époque où la peinture s'affranchit peu à peu des conventions.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Edgar Degas",
+      "Édouard Manet"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "diego-velazquez-ou-le-realisme-sauvage-regarder-le-documenta",
     "titre": "Diego Velázquez ou le réalisme sauvage - Regarder le documentaire complet | ARTE",
     "type": "documentaire",
@@ -576,5 +687,29 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de",
+    "titre": "Pourquoi ces 4 tableaux exceptionnels sont emblématiques de l’œuvre de Titien, l’un des artistes les plus célèbres de la Renaissance italienne",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de-loeuvre-de-titien-lun-des-artistes-les-plus-celebres-de-la-renaissance-italienne-2248234",
+    "description": "Portraits, scènes mythologiques ou compositions religieuses : quatre tableaux emblématiques permettent de saisir toute l'étendue du talent de Titien, figure incontournable de la Renaissance italienne. Maître de la couleur, de la lumière et des émotions, le peintre vénitien a profondément marqué l'histoire de l'art. Une plongée dans l'œuvre d'un artiste qui a su imposer son style auprès des plus grands de son temps.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "oeuvresLiees": [
+      "Q1206860"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Titien"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
   }
 ];

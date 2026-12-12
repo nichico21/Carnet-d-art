@@ -5,6 +5,29 @@ import { ContenuVeille } from '../types/veille';
 
 export const CONTENUS_VEILLE: ContenuVeille[] = [
   {
+    "id": "berthe-morisot-une-femme-chez-les-impressionnistes",
+    "titre": "Berthe Morisot, une femme chez les impressionnistes",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/autant-en-emporte-l-histoire/berthe-morisot-une-femme-chez-les-impressionnistes-8910479",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/b8dd5798-e821-4441-86ac-eb674ae800f5/1200x680",
+    "datePublication": "2017-03-26",
+    "description": "Berthe Morisot, une femme chez les impressionnistes, On dit d’elle.. qu’elle est la peintre du bonheur.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Berthe Morisot"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "brancusi-les-metamorphoses-de-la-sculpture-regarder-le-docum",
     "titre": "Brancusi : les métamorphoses de la sculpture - Regarder le documentaire complet | ARTE",
     "type": "documentaire",
@@ -174,6 +197,29 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
   {
+    "id": "berthe-morisot-une-femme-chez-les-impressionnistes",
+    "titre": "Berthe Morisot, une femme chez les impressionnistes",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/autant-en-emporte-l-histoire/berthe-morisot-une-femme-chez-les-impressionnistes-8910479",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/b8dd5798-e821-4441-86ac-eb674ae800f5/1200x680",
+    "datePublication": "2017-03-26",
+    "description": "Berthe Morisot, une femme chez les impressionnistes, On dit d’elle.. qu’elle est la peintre du bonheur.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Berthe Morisot"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "clemenceau-et-monet",
     "titre": "Clemenceau et Monet",
     "type": "podcast",
@@ -342,6 +388,29 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
 ];
 
 export const PLUS_CONSULTES: ContenuVeille[] = [
+  {
+    "id": "berthe-morisot-une-femme-chez-les-impressionnistes",
+    "titre": "Berthe Morisot, une femme chez les impressionnistes",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/autant-en-emporte-l-histoire/berthe-morisot-une-femme-chez-les-impressionnistes-8910479",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/b8dd5798-e821-4441-86ac-eb674ae800f5/1200x680",
+    "datePublication": "2017-03-26",
+    "description": "Berthe Morisot, une femme chez les impressionnistes, On dit d’elle.. qu’elle est la peintre du bonheur.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-12",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Berthe Morisot"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
   {
     "id": "brancusi-les-metamorphoses-de-la-sculpture-regarder-le-docum",
     "titre": "Brancusi : les métamorphoses de la sculpture - Regarder le documentaire complet | ARTE",

@@ -599,6 +599,299 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q105761873",
+    "titre": "Le Grand Canal vers Ca' Pesaro",
+    "artiste": "Ippolito Caffi",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%27%20Rezzonico%20-%20Il%20Canal%20Grande%20verso%20Ca%27%20Pesaro%20%28Inv.219%29%20-%20Ippolito%20Caffi.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Ca' Rezzonico",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105834327",
+    "titre": "Venice, the Doge’s Palace and the Molo",
+    "artiste": "Ippolito Caffi",
+    "annee": "1835",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20%28attr.%29%20-%20Venice%2C%20the%20Doge%E2%80%99s%20Palace%20and%20the%20Molo.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "80 × 183 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/0956345d3321756f1e9d4a547496434d",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105834395",
+    "titre": "S. Mark's place in Venice at Moonlight",
+    "artiste": "Ippolito Caffi",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20%28attr%29%20Venezia.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "32.5 × 40 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105834440",
+    "titre": "Nocturnal Celebrations in Via Eugenia at Venice",
+    "artiste": "Ippolito Caffi",
+    "annee": "1841",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20-%20Nocturnal%20Celebrations%20in%20Via%20Eugenia%20at%20Venice%20-%20WGA03742.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "27 × 44 cm",
+    "lieuConservation": "musée Revoltella",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105834488",
+    "titre": "Bombardment of Marghera made by the Austrian Army on the Night of May 24, 1849",
+    "artiste": "Ippolito Caffi",
+    "annee": "1849",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20-%20Bombardment%20of%20Marghera%20on%20the%20Night%20of%20May%2024%2C%201849%20-%20WGA03741.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Galerie Internationale d'Art Moderne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105834565",
+    "titre": "Eclips of the Sun in Venice in July 8, 1842",
+    "artiste": "Ippolito Caffi",
+    "annee": "1842",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%2C%20L%27eclissi%20di%20sole%20a%20Venezia%20dell%278%20luglio%201842.jpg",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/be583e2c03229f6a2ab35278e2391fae",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105840046",
+    "titre": "Snow and Fog on the Grand Canal",
+    "artiste": "Ippolito Caffi",
+    "annee": "1840",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20-%20Snow%20and%20Fog%20on%20the%20Grand%20Canal%20-%20WGA03744.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "16 × 42 cm",
+    "lieuConservation": "Galerie Internationale d'Art Moderne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105846252",
+    "titre": "Venice. The Piazzetta at Night.",
+    "artiste": "Ippolito Caffi",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20Venedi%20Piazzetta%20bei%20Nacht.jpg",
+    "technique": "papier",
+    "dimensions": "14.7 × 18.7 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/f75e26f6e5f6509c941c510c38f276a9",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105846394",
+    "titre": "View to the Maria dei Miracole und Santa Maria Nova churches in Venice",
+    "artiste": "Ippolito Caffi",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20Santa%20Maria%20dei%20Miracole%20e%20Santa%20Maria%20Nova.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "28.4 × 26.4 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/f1f728127e082c36f52a86b9711debea",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105882175",
+    "titre": "Arrival of Emperor Franz Joseph and Empress Elisabeth of Austria in Venice in 1856",
+    "artiste": "Ippolito Caffi",
+    "annee": "1861",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20Ankunft%20Franz%20Joseph%20und%20Elisabeth%20in%20Venedig.jpg",
+    "technique": "papier",
+    "dimensions": "14.7 × 18.7 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/07f3595eae06a7309ca7151174a82dae",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105882222",
+    "titre": "Venice, Festival on Via Eugenia (today Via Garibaldi) at Night",
+    "artiste": "Ippolito Caffi",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20Festival%20in%20Venice.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52 × 66 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/7cfde53bf11e74a413279109324d9195",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105884351",
+    "titre": "Nice. View of the Beach seen from Quai du Midi",
+    "artiste": "Ippolito Caffi",
+    "annee": "1852",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20Nice%201852.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "28.5 × 44 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/4bae3cdfec0d70c1eb36b4b3f112a50c",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105884538",
+    "titre": "Bénédiction de Pie IX du Quirinal la nuit",
+    "artiste": "Ippolito Caffi",
+    "annee": "1848",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedizione%20di%20Pio%20IX%20dal%20Quirinale.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30 × 44 cm",
+    "lieuConservation": "musée de Rome",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105884591",
+    "titre": "La Girandola, Rome",
+    "artiste": "Ippolito Caffi",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Girandola%2C%20Rome%20by%20Cavaliere%20Ippolito%20Caffi.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "37 × 47 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/a5f37d0d3333dc07c62f44c7d37e1e1e",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105884654",
+    "titre": "Carnival in Rome, the Feast of Moccoletti",
+    "artiste": "Ippolito Caffi",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20-%20Carnival%20in%20Rome%2C%20the%20Feast%20of%20Moccoletti.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "63 × 75 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/c776f31e3a73f0af7315988ab330a9d7",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105886756",
+    "titre": "The Roman Forum",
+    "artiste": "Ippolito Caffi",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20-%20The%20Roman%20Forum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "25.5 × 40 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/b832749bdaa55ce53b64e469c08a428d",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105886861",
+    "titre": "Vue de Rome depuis le Pincio",
+    "artiste": "Ippolito Caffi",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%27%20Rezzonico%20-%20Veduta%20di%20Roma%20dal%20Pincio%20%28Inv.221%29%20-%20Ippolito%20Caffi.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Ca' Rezzonico",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105886948",
+    "titre": "Rome, the Via Appia at dawn",
+    "artiste": "Ippolito Caffi",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20-%20Rome%2C%20the%20Via%20Appia%20at%20dawn.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "28 × 44 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/53dd08e8d7d21d408179a5415864e795",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105887180",
+    "titre": "The Colosseum lit with Bengalian Fire",
+    "artiste": "Ippolito Caffi",
+    "annee": "1856",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolitto%20Caffi%20Colosseo%20illuminato%20a%20fuochi%20di%20bengala.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "36 × 29 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/8270912fdcbddb67136153a1db8a576c",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105906128",
+    "titre": "Aqua Claudia",
+    "artiste": "Ippolito Caffi",
+    "annee": "1857",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MBALyon2018%20-%20Expo%20Claude%20-%20Tableau%20Aqua%20Claudia.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30 × 50 cm",
+    "lieuConservation": "musée de Rome",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q106233048",
     "titre": "Corinthe",
     "artiste": "Jean-Léon Gérôme",
@@ -2258,6 +2551,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115239762",
+    "titre": "Baigneuse endormie près d'une source",
+    "artiste": "Théodore Chassériau",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore%20Chass%C3%A9riau-baigneuse%20endormie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "137 × 210 cm",
+    "lieuConservation": "musée Calvet",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -5163,6 +5472,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q133290089",
+    "titre": "Nuit (Venise)",
+    "artiste": "Ippolito Caffi",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Venice%29%20Ippolito%20Caffi%20-%20Notturno%20%28Venezia%29%20-%20Pinacoteca%20Querini%20Stampalia.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Pinacoteca Querini Stampalia",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q133290098",
+    "titre": "Autoportrait",
+    "artiste": "Ippolito Caffi",
+    "annee": "1840",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Venice%29%20Ippolito%20Caffi%20-%20Autoritratto%20-%20Pinacoteca%20Querini%20Stampalia.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 52 cm",
+    "lieuConservation": "Pinacoteca Querini Stampalia",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q133415545",
     "titre": "Trois Femmes sur fond rouge",
     "artiste": "Fernand Léger",
@@ -6199,6 +6537,34 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q141697956",
+    "titre": "Bénédiction de Pie IX depuis le Quirinal la nuit",
+    "artiste": "Ippolito Caffi",
+    "annee": "1848",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Treviso%29%20Blessing%20of%20Pius%20IX%20from%20the%20Quirinale%20at%20Night%20by%20Ippolito%20Caffi%20-%20Museo%20Bailo.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Museo civico Luigi Bailo",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q141734800",
+    "titre": "Nocturne à San Giovanni e Paolo à Venise",
+    "artiste": "Ippolito Caffi",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Treviso%29%20Night%20party%20with%20fireworks%20by%20Ippolito%20Caffi%20-%20Museo%20Bailo%20Treviso.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Museo civico Luigi Bailo",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -18638,6 +19004,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19801587",
+    "titre": "Andromède attachée au rocher par les Néréides",
+    "artiste": "Théodore Chassériau",
+    "annee": "1840",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1840%20Chasseriau%20Theodore%20-%20Andromeda%20Chained%20to%20the%20Rock%20by%20the%20Nereids.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92 × 74 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19820276",
     "titre": "Saint Jérôme",
     "artiste": "Jean-Léon Gérôme",
@@ -18705,6 +19086,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Avenue%20in%20the%20Rain%20Frederick%20Childe%20Hassam%201917.jpeg",
     "technique": "peinture à l'huile",
     "lieuConservation": "Maison-Blanche",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19857299",
+    "titre": "Régate à Venise",
+    "artiste": "Francesco Guardi",
+    "annee": "1770",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guardi%2C%20Francesco%20-%20Regatta%20in%20Venice%20-%20Frick%20Collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48.6 × 78.4 cm",
+    "lieuConservation": "The Frick Collection",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -19698,6 +20094,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19912041",
+    "titre": "Place Saint-Marc",
+    "artiste": "Francesco Guardi",
+    "annee": "1768",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Piazza%20San%20Marco%20MET%20DT1384.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68.9 × 85.7 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19912225",
     "titre": "Mäda Primavesi",
     "artiste": "Gustav Klimt",
@@ -19946,6 +20357,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "46 × 52.7 cm",
     "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19930643",
+    "titre": "Aqueducs dans la campagne romaine",
+    "artiste": "Ippolito Caffi",
+    "annee": "1843",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%2C%20Acquedotti%20nella%20campagna%20romana%2C%201843.jpg",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/8a0b12b524740a560a262a660e30a320",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -23119,6 +23543,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "178 × 46 cm",
     "lieuConservation": "Ca' Pesaro",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20427933",
+    "titre": "Le Parthénon",
+    "artiste": "Ippolito Caffi",
+    "annee": "1843",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%20%281809-1866%29%20The%20Partenon.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Galerie Internationale d'Art Moderne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -27917,6 +28355,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q30728276",
+    "titre": "Le Khalife de Constantine",
+    "artiste": "Théodore Chassériau",
+    "annee": "1854",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore%20Chass%C3%A9riau%20-%20Ali-Ben-Hamet%2C%20Caliph%20of%20Constantinople%20and%20Chief%20of%20the%20Haractas%2C%20Followed%20by%20his%20Escort.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "325 × 259 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -36036,6 +36489,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5971073",
+    "titre": "Adèle et Aline Chassériau",
+    "artiste": "Théodore Chassériau",
+    "annee": "1843",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore%20Chass%C3%A9riau%20-%20Mesdemoiselles%20Chass%C3%A9riau%20%28Louvre%20RF%202214%29%200000787160%20OG.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "180 × 135 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q598913",
     "titre": "La Crucifixion Mond",
     "artiste": "Raphaël",
@@ -38177,6 +38645,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7448167",
+    "titre": "Portrait de l'artiste",
+    "artiste": "Théodore Chassériau",
+    "annee": "1835",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore%20Chass%C3%A9riau%20-%20Portrait%20de%20l%27artiste.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "99 × 82 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q745098",
     "titre": "Le Repos pendant la fuite en Égypte",
     "artiste": "Le Caravage",
@@ -40309,6 +40792,10 @@ export const FACETTES = {
       "nombre": 28
     },
     {
+      "valeur": "Ippolito Caffi",
+      "nombre": 26
+    },
+    {
       "valeur": "Johannes Vermeer",
       "nombre": 25
     },
@@ -40461,6 +40948,10 @@ export const FACETTES = {
       "nombre": 13
     },
     {
+      "valeur": "Théodore Chassériau",
+      "nombre": 13
+    },
+    {
       "valeur": "Lawrence Alma-Tadema",
       "nombre": 13
     },
@@ -40558,10 +41049,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Franz Marc",
-      "nombre": 8
-    },
-    {
-      "valeur": "Théodore Chassériau",
       "nombre": 8
     },
     {
@@ -40794,6 +41281,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Maître de Delft",
+      "nombre": 3
+    },
+    {
+      "valeur": "Francesco Guardi",
       "nombre": 3
     },
     {
@@ -41885,10 +42376,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Francesco Guardi",
-      "nombre": 1
-    },
-    {
       "valeur": "Giovanni Paolo Panini",
       "nombre": 1
     },
@@ -42191,12 +42678,12 @@ export const FACETTES = {
       "nombre": 91
     },
     {
-      "valeur": "Metropolitan Museum of Art",
-      "nombre": 62
+      "valeur": "département des peintures du musée du Louvre",
+      "nombre": 63
     },
     {
-      "valeur": "département des peintures du musée du Louvre",
-      "nombre": 60
+      "valeur": "Metropolitan Museum of Art",
+      "nombre": 63
     },
     {
       "valeur": "musée Jacquemart-André",
@@ -42204,7 +42691,7 @@ export const FACETTES = {
     },
     {
       "valeur": "À compléter",
-      "nombre": 40
+      "nombre": 41
     },
     {
       "valeur": "National Gallery of Art",
@@ -42367,6 +42854,10 @@ export const FACETTES = {
       "nombre": 6
     },
     {
+      "valeur": "The Frick Collection",
+      "nombre": 6
+    },
+    {
       "valeur": "musées royaux des Beaux-Arts de Belgique",
       "nombre": 6
     },
@@ -42407,10 +42898,6 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "The Frick Collection",
-      "nombre": 5
-    },
-    {
       "valeur": "palais des Beaux-Arts de Lille",
       "nombre": 5
     },
@@ -42448,6 +42935,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée de Vienne",
+      "nombre": 4
+    },
+    {
+      "valeur": "Galerie Internationale d'Art Moderne",
       "nombre": 4
     },
     {
@@ -42500,6 +42991,10 @@ export const FACETTES = {
     },
     {
       "valeur": "collection Borghèse",
+      "nombre": 4
+    },
+    {
+      "valeur": "musée de l’Histoire de France",
       "nombre": 4
     },
     {
@@ -42635,10 +43130,6 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "musée de l’Histoire de France",
-      "nombre": 3
-    },
-    {
       "valeur": "musée d'Histoire de l'art de Vienne",
       "nombre": 3
     },
@@ -42649,6 +43140,14 @@ export const FACETTES = {
     {
       "valeur": "Musée d’Art et d’Histoire de Genève",
       "nombre": 3
+    },
+    {
+      "valeur": "Ca' Rezzonico",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée de Rome",
+      "nombre": 2
     },
     {
       "valeur": "musée Rodin",
@@ -42727,6 +43226,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Pinacoteca Querini Stampalia",
+      "nombre": 2
+    },
+    {
       "valeur": "musée d'Art Dahesh",
       "nombre": 2
     },
@@ -42740,6 +43243,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Wadsworth Atheneum",
+      "nombre": 2
+    },
+    {
+      "valeur": "Museo civico Luigi Bailo",
       "nombre": 2
     },
     {
@@ -42943,6 +43450,58 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/0956345d3321756f1e9d4a547496434d",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Revoltella",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/be583e2c03229f6a2ab35278e2391fae",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/f75e26f6e5f6509c941c510c38f276a9",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/f1f728127e082c36f52a86b9711debea",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/07f3595eae06a7309ca7151174a82dae",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/7cfde53bf11e74a413279109324d9195",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/4bae3cdfec0d70c1eb36b4b3f112a50c",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/a5f37d0d3333dc07c62f44c7d37e1e1e",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/c776f31e3a73f0af7315988ab330a9d7",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/b832749bdaa55ce53b64e469c08a428d",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/53dd08e8d7d21d408179a5415864e795",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/8270912fdcbddb67136153a1db8a576c",
+      "nombre": 1
+    },
+    {
       "valeur": "musée des Beaux-Arts de Béziers",
       "nombre": 1
     },
@@ -43044,6 +43603,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Richard Green Fine Paintings",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Calvet",
       "nombre": 1
     },
     {
@@ -43368,6 +43931,10 @@ export const FACETTES = {
     },
     {
       "valeur": "collection privée",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/8a0b12b524740a560a262a660e30a320",
       "nombre": 1
     },
     {
@@ -43747,10 +44314,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Galerie Internationale d'Art Moderne",
-      "nombre": 1
-    },
-    {
       "valeur": "Staatsgalerie Stuttgart",
       "nombre": 1
     },
@@ -43938,7 +44501,7 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 2679
+      "nombre": 2712
     },
     {
       "valeur": "Impressionnisme",
@@ -44006,7 +44569,7 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 1450
+      "nombre": 1479
     },
     {
       "valeur": "XXe siècle",
@@ -44022,7 +44585,7 @@ export const FACETTES = {
     },
     {
       "valeur": "XVIIIe siècle",
-      "nombre": 121
+      "nombre": 123
     },
     {
       "valeur": "XVe siècle",

@@ -191,6 +191,29 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "edgar-degas-celui-qui-ne-peignait-pas-que-des-danseuses-epis",
+    "titre": "Edgar Degas, celui qui ne peignait pas que des danseuses : épisode du podcast Vies d'Impressionnistes | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/edgar-degas-celui-qui-ne-peignait-pas-que-des-danseuses-7912871",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/47ed6f98-b61a-48cf-bffc-6cf42ed5d50d/1200x680",
+    "datePublication": "2001-09-23",
+    "description": "On associe souvent Edgar Degas à ses célèbres danseuses, mais son œuvre est bien plus vaste et surprenante. Scènes de cafés, courses hippiques, portraits, blanchisseuses ou encore moments de la vie quotidienne : l'artiste a exploré de nombreux univers, avec un regard incisif sur la société de son temps. Ce podcast de France Culture nous invite à redécouvrir un peintre inclassable, observateur passionné des gestes et des corps, qui n'a cessé de repousser les frontières de la représentation.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Edgar Degas"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "felix-vallotton-les-couleurs-du-desir-regarder-le-documentai",
     "titre": "Félix Vallotton, les couleurs du désir - Regarder le documentaire complet | ARTE",
     "type": "documentaire",
@@ -351,10 +374,73 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
       "Renaissance"
     ],
     "statut": "valide"
+  },
+  {
+    "id": "pourquoi-re-decouvrir-zurbaran-aujourd-hui",
+    "titre": "Pourquoi (re)découvrir Zurbarán aujourd’hui ?",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-midis-de-culture/pourquoi-re-decouvrir-zurbaran-aujourd-hui-1158710",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/774933ef-ee7c-4fc5-93ba-8ee643e658ef/1200x680",
+    "datePublication": "2026-12-07",
+    "description": "Peintre majeur du Siècle d'or espagnol, Francisco de Zurbarán a développé un art singulier, marqué par une maîtrise saisissante de la lumière, des contrastes et des matières. Ses scènes religieuses, ses figures de saints et ses natures mortes dégagent une intensité et une sobriété qui continuent de fasciner. Pourquoi son œuvre mérite-t-elle aujourd'hui un regard renouvelé ? Ce podcast nous invite à redécouvrir un artiste majeur, parfois éclipsé par ses contemporains Velázquez et Murillo, mais dont la modernité reste étonnante.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Francisco de Zurbarán"
+    ],
+    "mouvements": [
+      "Baroque"
+    ],
+    "statut": "valide"
   }
 ];
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
+  {
+    "id": "edgar-degas-celui-qui-ne-peignait-pas-que-des-danseuses-epis",
+    "titre": "Edgar Degas, celui qui ne peignait pas que des danseuses : épisode du podcast Vies d'Impressionnistes | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/edgar-degas-celui-qui-ne-peignait-pas-que-des-danseuses-7912871",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/47ed6f98-b61a-48cf-bffc-6cf42ed5d50d/1200x680",
+    "datePublication": "2001-09-23",
+    "description": "On associe souvent Edgar Degas à ses célèbres danseuses, mais son œuvre est bien plus vaste et surprenante. Scènes de cafés, courses hippiques, portraits, blanchisseuses ou encore moments de la vie quotidienne : l'artiste a exploré de nombreux univers, avec un regard incisif sur la société de son temps. Ce podcast de France Culture nous invite à redécouvrir un peintre inclassable, observateur passionné des gestes et des corps, qui n'a cessé de repousser les frontières de la représentation.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Edgar Degas"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-re-decouvrir-zurbaran-aujourd-hui",
+    "titre": "Pourquoi (re)découvrir Zurbarán aujourd’hui ?",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-midis-de-culture/pourquoi-re-decouvrir-zurbaran-aujourd-hui-1158710",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/774933ef-ee7c-4fc5-93ba-8ee643e658ef/1200x680",
+    "datePublication": "2026-12-07",
+    "description": "Peintre majeur du Siècle d'or espagnol, Francisco de Zurbarán a développé un art singulier, marqué par une maîtrise saisissante de la lumière, des contrastes et des matières. Ses scènes religieuses, ses figures de saints et ses natures mortes dégagent une intensité et une sobriété qui continuent de fasciner. Pourquoi son œuvre mérite-t-elle aujourd'hui un regard renouvelé ? Ce podcast nous invite à redécouvrir un artiste majeur, parfois éclipsé par ses contemporains Velázquez et Murillo, mais dont la modernité reste étonnante.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Francisco de Zurbarán"
+    ],
+    "mouvements": [
+      "Baroque"
+    ],
+    "statut": "valide"
+  },
   {
     "id": "anecdotes-sur-claude-monet",
     "titre": "Anecdotes sur Claude Monet",
@@ -893,6 +979,29 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "edgar-degas-celui-qui-ne-peignait-pas-que-des-danseuses-epis",
+    "titre": "Edgar Degas, celui qui ne peignait pas que des danseuses : épisode du podcast Vies d'Impressionnistes | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/edgar-degas-celui-qui-ne-peignait-pas-que-des-danseuses-7912871",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/47ed6f98-b61a-48cf-bffc-6cf42ed5d50d/1200x680",
+    "datePublication": "2001-09-23",
+    "description": "On associe souvent Edgar Degas à ses célèbres danseuses, mais son œuvre est bien plus vaste et surprenante. Scènes de cafés, courses hippiques, portraits, blanchisseuses ou encore moments de la vie quotidienne : l'artiste a exploré de nombreux univers, avec un regard incisif sur la société de son temps. Ce podcast de France Culture nous invite à redécouvrir un peintre inclassable, observateur passionné des gestes et des corps, qui n'a cessé de repousser les frontières de la représentation.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Edgar Degas"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "felix-vallotton-les-couleurs-du-desir-regarder-le-documentai",
     "titre": "Félix Vallotton, les couleurs du désir - Regarder le documentaire complet | ARTE",
     "type": "documentaire",
@@ -1051,6 +1160,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "mouvements": [
       "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-re-decouvrir-zurbaran-aujourd-hui",
+    "titre": "Pourquoi (re)découvrir Zurbarán aujourd’hui ?",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-midis-de-culture/pourquoi-re-decouvrir-zurbaran-aujourd-hui-1158710",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/774933ef-ee7c-4fc5-93ba-8ee643e658ef/1200x680",
+    "datePublication": "2026-12-07",
+    "description": "Peintre majeur du Siècle d'or espagnol, Francisco de Zurbarán a développé un art singulier, marqué par une maîtrise saisissante de la lumière, des contrastes et des matières. Ses scènes religieuses, ses figures de saints et ses natures mortes dégagent une intensité et une sobriété qui continuent de fasciner. Pourquoi son œuvre mérite-t-elle aujourd'hui un regard renouvelé ? Ce podcast nous invite à redécouvrir un artiste majeur, parfois éclipsé par ses contemporains Velázquez et Murillo, mais dont la modernité reste étonnante.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Francisco de Zurbarán"
+    ],
+    "mouvements": [
+      "Baroque"
     ],
     "statut": "valide"
   }

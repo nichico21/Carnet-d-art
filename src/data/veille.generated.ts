@@ -5,6 +5,20 @@ import { ContenuVeille } from '../types/veille';
 
 export const CONTENUS_VEILLE: ContenuVeille[] = [
   {
+    "id": "allons-voir-si-le-rose-episode-du-podcast-les-couleurs-une-h",
+    "titre": "Allons voir si le rose... : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/allons-voir-si-le-rose-7039421",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/9f6f0642-a3fc-478f-a2c2-804a0a6332e1/1200x680",
+    "datePublication": "2024-10-19",
+    "description": "Longtemps associé à la délicatesse, à l'élégance et à la douceur, le rose n'a pourtant pas toujours eu les mêmes significations. De la peinture aux vêtements, des représentations aristocratiques aux imaginaires contemporains, cette couleur a connu de profondes transformations symboliques et culturelles. Comment est-elle devenue progressivement associée à la féminité, et que révèle cette évolution de nos sociétés ? Ce podcast de Concordance des temps nous invite à explorer l'histoire surprenante d'une couleur bien moins anodine qu'il n'y paraît.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "anecdotes-sur-claude-monet",
     "titre": "Anecdotes sur Claude Monet",
     "type": "podcast",
@@ -191,6 +205,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "dompter-le-noir-avec-vassily-kandinsky",
+    "titre": "Dompter le noir avec Vassily Kandinsky",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/allons-y-voir/dompter-le-noir-avec-vassily-kandinsky-4266872",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/4449fb3f-3aaa-4906-b97a-d4052378d607/1200x680",
+    "datePublication": "2026-01-11",
+    "description": "Souvent associé à l'obscurité, au vide ou au deuil, le noir occupe une place bien plus complexe dans l'histoire de l'art. Pour Vassily Kandinsky, pionnier de l'abstraction, les couleurs possèdent une véritable résonance intérieure et le noir ne fait pas exception. Comment les artistes ont-ils appris à dompter cette couleur si particulière, à en explorer les nuances et à en faire un puissant moyen d'expression ? Ce podcast nous entraîne dans une réflexion passionnante sur le noir, entre théorie des couleurs, abstraction et émotions.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Russie"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vassily Kandinsky"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "edgar-degas-celui-qui-ne-peignait-pas-que-des-danseuses-epis",
     "titre": "Edgar Degas, celui qui ne peignait pas que des danseuses : épisode du podcast Vies d'Impressionnistes | France Culture",
     "type": "podcast",
@@ -335,6 +369,48 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "le-blanc-une-couleur-ou-pas-episode-du-podcast-les-couleurs",
+    "titre": "Le blanc, une couleur ou pas ? : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-blanc-une-couleur-ou-pas-5456530",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3b9ecf53-996a-4b11-981d-cb9487ad0764/1200x680",
+    "datePublication": "2022-10-08",
+    "description": "Absence de couleur ou synthèse de toutes les couleurs, le blanc entretient depuis toujours une relation singulière avec notre perception et notre imaginaire. Symbole de pureté, de paix et d'innocence, il évoque aussi le deuil, le sacré ou encore le pouvoir selon les époques et les cultures. De la peinture aux vêtements, des traditions religieuses aux usages politiques, ce podcast de Concordance des temps explore l'histoire fascinante d'une couleur aux significations multiples. Une invitation à regarder autrement ce que l'on croit être la plus simple des couleurs.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-jaune-couleur-du-doute-episode-du-podcast-les-couleurs-un",
+    "titre": "Le jaune, couleur du doute : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-jaune-couleur-du-doute-5153112",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/c4fc9f5c-05cd-4816-a49f-6e7f5a140ee1/1200x680",
+    "datePublication": "2019-10-12",
+    "description": "Couleur du soleil, de l'or et de la lumière, le jaune semble porter en lui une promesse d'éclat et de joie. Pourtant, au fil des siècles, il a aussi été associé à la trahison, à la jalousie, à la maladie ou encore à l'exclusion. Comment une même couleur a-t-elle pu incarner des symboliques aussi contradictoires ? Ce podcast de Concordance des temps nous entraîne dans une passionnante histoire culturelle du jaune, à la découverte de ses significations changeantes et de ses représentations dans nos sociétés.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-rouge-couleur-multiple-episode-du-podcast-les-couleurs-un",
+    "titre": "Le rouge, couleur multiple : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-rouge-couleur-multiple-5618859",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/5bae0f8e-8d40-409d-9d64-569d9ae96b40/1200x680",
+    "datePublication": "2014-12-20",
+    "description": "Couleur du feu, du sang et de la passion, le rouge est sans doute l'une des couleurs les plus chargées de significations dans notre histoire. Tour à tour symbole de pouvoir, de richesse, d'amour, de violence ou de révolution, il occupe une place singulière dans les sociétés et les représentations artistiques. Comment cette couleur intense a-t-elle traversé les siècles en multipliant les interprétations ? Ce podcast de Concordance des temps nous entraîne dans une passionnante histoire culturelle du rouge, entre art, politique et imaginaires collectifs.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "le-tableau-prefere-episode-1-25-du-podcast-histoires-de-pein",
     "titre": "Le tableau préféré : épisode 1/25 du podcast Histoires de peintures par Daniel Arasse | France Culture",
     "type": "podcast",
@@ -345,6 +421,34 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "le-vert-les-langages-d-une-couleur-episode-du-podcast-les-co",
+    "titre": "Le vert : les langages d'une couleur : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-vert-les-langages-d-une-couleur-7872492",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/0d819149-c821-479e-b3ef-f31b0e8fdbf8/1200x680",
+    "datePublication": "2012-09-29",
+    "description": "Couleur de la nature, du renouveau et de l'espérance, le vert semble naturellement associé à la vie et à la fertilité. Pourtant, il a aussi longtemps évoqué l'instabilité, le hasard, le poison ou encore l'étrangeté. De l'art médiéval aux paysages impressionnistes, des symboles religieux aux préoccupations écologiques contemporaines, le vert n'a cessé de faire évoluer ses significations. Ce podcast de Concordance des temps nous invite à parcourir l'histoire culturelle d'une couleur aux langages aussi riches que contradictoires.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "les-artistes-et-le-marche-vendre-ses-uvres",
+    "titre": "Les artistes et le marché : vendre ses œuvres",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/les-artistes-et-le-marche-vendre-ses-oeuvres-3948158",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/05f2f43f-fc87-45df-b444-ad43e182e9cb/1200x680",
+    "datePublication": "2026-01-31",
+    "description": "Depuis des siècles, les artistes doivent composer avec une question essentielle : comment faire vivre leur art ? Mécènes, marchands, collectionneurs, commandes publiques et marché des enchères ont successivement façonné les conditions de création et de diffusion des œuvres. De l'Ancien Régime à l'époque contemporaine, ce podcast de Concordance des temps explore les relations parfois complexes entre création artistique et logique commerciale. Une plongée dans l'histoire d'un marché qui a profondément influencé la place des artistes dans la société.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
   },
   {
     "id": "les-promenes-sous-x-de-caillebotte",
@@ -363,6 +467,29 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "compteurConsultations": 0,
     "artistes": [
       "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "mortes-et-enjouees-les-asperges-d-edouard-manet",
+    "titre": "Mortes et enjouées, les asperges d’Édouard Manet",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/allons-y-voir/mortes-et-enjouees-les-asperges-d-edouard-manet-9989174",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/6ec02261-4243-4b1e-b319-9590d8c276d8/1200x680",
+    "datePublication": "2026-02-22",
+    "description": "Une simple botte d'asperges peut-elle devenir un chef-d'œuvre ? Avec Édouard Manet, la nature morte se transforme en un fascinant terrain d'expérimentation artistique. À travers ce motif en apparence anodin, ce podcast explore l'audace du peintre, son rapport aux objets du quotidien et sa manière de renouveler les codes de la peinture. Une plongée pleine de curiosité dans l'univers de Manet, où même les sujets les plus modestes peuvent révéler toute la subtilité d'un grand artiste.",
+    "rubrique": "Artistes",
+    "oeuvresLiees": [
+      "Q15973357"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Édouard Manet"
     ],
     "mouvements": [
       "Impressionnisme"
@@ -437,6 +564,40 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
   {
+    "id": "allons-voir-si-le-rose-episode-du-podcast-les-couleurs-une-h",
+    "titre": "Allons voir si le rose... : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/allons-voir-si-le-rose-7039421",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/9f6f0642-a3fc-478f-a2c2-804a0a6332e1/1200x680",
+    "datePublication": "2024-10-19",
+    "description": "Longtemps associé à la délicatesse, à l'élégance et à la douceur, le rose n'a pourtant pas toujours eu les mêmes significations. De la peinture aux vêtements, des représentations aristocratiques aux imaginaires contemporains, cette couleur a connu de profondes transformations symboliques et culturelles. Comment est-elle devenue progressivement associée à la féminité, et que révèle cette évolution de nos sociétés ? Ce podcast de Concordance des temps nous invite à explorer l'histoire surprenante d'une couleur bien moins anodine qu'il n'y paraît.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "dompter-le-noir-avec-vassily-kandinsky",
+    "titre": "Dompter le noir avec Vassily Kandinsky",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/allons-y-voir/dompter-le-noir-avec-vassily-kandinsky-4266872",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/4449fb3f-3aaa-4906-b97a-d4052378d607/1200x680",
+    "datePublication": "2026-01-11",
+    "description": "Souvent associé à l'obscurité, au vide ou au deuil, le noir occupe une place bien plus complexe dans l'histoire de l'art. Pour Vassily Kandinsky, pionnier de l'abstraction, les couleurs possèdent une véritable résonance intérieure et le noir ne fait pas exception. Comment les artistes ont-ils appris à dompter cette couleur si particulière, à en explorer les nuances et à en faire un puissant moyen d'expression ? Ce podcast nous entraîne dans une réflexion passionnante sur le noir, entre théorie des couleurs, abstraction et émotions.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Russie"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vassily Kandinsky"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "edgar-degas-celui-qui-ne-peignait-pas-que-des-danseuses-epis",
     "titre": "Edgar Degas, celui qui ne peignait pas que des danseuses : épisode du podcast Vies d'Impressionnistes | France Culture",
     "type": "podcast",
@@ -495,6 +656,99 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     ],
     "dateAjout": "2026-12-15",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-blanc-une-couleur-ou-pas-episode-du-podcast-les-couleurs",
+    "titre": "Le blanc, une couleur ou pas ? : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-blanc-une-couleur-ou-pas-5456530",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3b9ecf53-996a-4b11-981d-cb9487ad0764/1200x680",
+    "datePublication": "2022-10-08",
+    "description": "Absence de couleur ou synthèse de toutes les couleurs, le blanc entretient depuis toujours une relation singulière avec notre perception et notre imaginaire. Symbole de pureté, de paix et d'innocence, il évoque aussi le deuil, le sacré ou encore le pouvoir selon les époques et les cultures. De la peinture aux vêtements, des traditions religieuses aux usages politiques, ce podcast de Concordance des temps explore l'histoire fascinante d'une couleur aux significations multiples. Une invitation à regarder autrement ce que l'on croit être la plus simple des couleurs.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-jaune-couleur-du-doute-episode-du-podcast-les-couleurs-un",
+    "titre": "Le jaune, couleur du doute : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-jaune-couleur-du-doute-5153112",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/c4fc9f5c-05cd-4816-a49f-6e7f5a140ee1/1200x680",
+    "datePublication": "2019-10-12",
+    "description": "Couleur du soleil, de l'or et de la lumière, le jaune semble porter en lui une promesse d'éclat et de joie. Pourtant, au fil des siècles, il a aussi été associé à la trahison, à la jalousie, à la maladie ou encore à l'exclusion. Comment une même couleur a-t-elle pu incarner des symboliques aussi contradictoires ? Ce podcast de Concordance des temps nous entraîne dans une passionnante histoire culturelle du jaune, à la découverte de ses significations changeantes et de ses représentations dans nos sociétés.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-rouge-couleur-multiple-episode-du-podcast-les-couleurs-un",
+    "titre": "Le rouge, couleur multiple : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-rouge-couleur-multiple-5618859",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/5bae0f8e-8d40-409d-9d64-569d9ae96b40/1200x680",
+    "datePublication": "2014-12-20",
+    "description": "Couleur du feu, du sang et de la passion, le rouge est sans doute l'une des couleurs les plus chargées de significations dans notre histoire. Tour à tour symbole de pouvoir, de richesse, d'amour, de violence ou de révolution, il occupe une place singulière dans les sociétés et les représentations artistiques. Comment cette couleur intense a-t-elle traversé les siècles en multipliant les interprétations ? Ce podcast de Concordance des temps nous entraîne dans une passionnante histoire culturelle du rouge, entre art, politique et imaginaires collectifs.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-vert-les-langages-d-une-couleur-episode-du-podcast-les-co",
+    "titre": "Le vert : les langages d'une couleur : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-vert-les-langages-d-une-couleur-7872492",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/0d819149-c821-479e-b3ef-f31b0e8fdbf8/1200x680",
+    "datePublication": "2012-09-29",
+    "description": "Couleur de la nature, du renouveau et de l'espérance, le vert semble naturellement associé à la vie et à la fertilité. Pourtant, il a aussi longtemps évoqué l'instabilité, le hasard, le poison ou encore l'étrangeté. De l'art médiéval aux paysages impressionnistes, des symboles religieux aux préoccupations écologiques contemporaines, le vert n'a cessé de faire évoluer ses significations. Ce podcast de Concordance des temps nous invite à parcourir l'histoire culturelle d'une couleur aux langages aussi riches que contradictoires.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "les-artistes-et-le-marche-vendre-ses-uvres",
+    "titre": "Les artistes et le marché : vendre ses œuvres",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/les-artistes-et-le-marche-vendre-ses-oeuvres-3948158",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/05f2f43f-fc87-45df-b444-ad43e182e9cb/1200x680",
+    "datePublication": "2026-01-31",
+    "description": "Depuis des siècles, les artistes doivent composer avec une question essentielle : comment faire vivre leur art ? Mécènes, marchands, collectionneurs, commandes publiques et marché des enchères ont successivement façonné les conditions de création et de diffusion des œuvres. De l'Ancien Régime à l'époque contemporaine, ce podcast de Concordance des temps explore les relations parfois complexes entre création artistique et logique commerciale. Une plongée dans l'histoire d'un marché qui a profondément influencé la place des artistes dans la société.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "mortes-et-enjouees-les-asperges-d-edouard-manet",
+    "titre": "Mortes et enjouées, les asperges d’Édouard Manet",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/allons-y-voir/mortes-et-enjouees-les-asperges-d-edouard-manet-9989174",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/6ec02261-4243-4b1e-b319-9590d8c276d8/1200x680",
+    "datePublication": "2026-02-22",
+    "description": "Une simple botte d'asperges peut-elle devenir un chef-d'œuvre ? Avec Édouard Manet, la nature morte se transforme en un fascinant terrain d'expérimentation artistique. À travers ce motif en apparence anodin, ce podcast explore l'audace du peintre, son rapport aux objets du quotidien et sa manière de renouveler les codes de la peinture. Une plongée pleine de curiosité dans l'univers de Manet, où même les sujets les plus modestes peuvent révéler toute la subtilité d'un grand artiste.",
+    "rubrique": "Artistes",
+    "oeuvresLiees": [
+      "Q15973357"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Édouard Manet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
     "statut": "valide"
   },
   {
@@ -869,6 +1123,20 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
 
 export const PLUS_CONSULTES: ContenuVeille[] = [
   {
+    "id": "allons-voir-si-le-rose-episode-du-podcast-les-couleurs-une-h",
+    "titre": "Allons voir si le rose... : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/allons-voir-si-le-rose-7039421",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/9f6f0642-a3fc-478f-a2c2-804a0a6332e1/1200x680",
+    "datePublication": "2024-10-19",
+    "description": "Longtemps associé à la délicatesse, à l'élégance et à la douceur, le rose n'a pourtant pas toujours eu les mêmes significations. De la peinture aux vêtements, des représentations aristocratiques aux imaginaires contemporains, cette couleur a connu de profondes transformations symboliques et culturelles. Comment est-elle devenue progressivement associée à la féminité, et que révèle cette évolution de nos sociétés ? Ce podcast de Concordance des temps nous invite à explorer l'histoire surprenante d'une couleur bien moins anodine qu'il n'y paraît.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "anecdotes-sur-claude-monet",
     "titre": "Anecdotes sur Claude Monet",
     "type": "podcast",
@@ -1055,6 +1323,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "dompter-le-noir-avec-vassily-kandinsky",
+    "titre": "Dompter le noir avec Vassily Kandinsky",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/allons-y-voir/dompter-le-noir-avec-vassily-kandinsky-4266872",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/4449fb3f-3aaa-4906-b97a-d4052378d607/1200x680",
+    "datePublication": "2026-01-11",
+    "description": "Souvent associé à l'obscurité, au vide ou au deuil, le noir occupe une place bien plus complexe dans l'histoire de l'art. Pour Vassily Kandinsky, pionnier de l'abstraction, les couleurs possèdent une véritable résonance intérieure et le noir ne fait pas exception. Comment les artistes ont-ils appris à dompter cette couleur si particulière, à en explorer les nuances et à en faire un puissant moyen d'expression ? Ce podcast nous entraîne dans une réflexion passionnante sur le noir, entre théorie des couleurs, abstraction et émotions.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Russie"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vassily Kandinsky"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "edgar-degas-celui-qui-ne-peignait-pas-que-des-danseuses-epis",
     "titre": "Edgar Degas, celui qui ne peignait pas que des danseuses : épisode du podcast Vies d'Impressionnistes | France Culture",
     "type": "podcast",
@@ -1199,6 +1487,48 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "le-blanc-une-couleur-ou-pas-episode-du-podcast-les-couleurs",
+    "titre": "Le blanc, une couleur ou pas ? : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-blanc-une-couleur-ou-pas-5456530",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3b9ecf53-996a-4b11-981d-cb9487ad0764/1200x680",
+    "datePublication": "2022-10-08",
+    "description": "Absence de couleur ou synthèse de toutes les couleurs, le blanc entretient depuis toujours une relation singulière avec notre perception et notre imaginaire. Symbole de pureté, de paix et d'innocence, il évoque aussi le deuil, le sacré ou encore le pouvoir selon les époques et les cultures. De la peinture aux vêtements, des traditions religieuses aux usages politiques, ce podcast de Concordance des temps explore l'histoire fascinante d'une couleur aux significations multiples. Une invitation à regarder autrement ce que l'on croit être la plus simple des couleurs.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-jaune-couleur-du-doute-episode-du-podcast-les-couleurs-un",
+    "titre": "Le jaune, couleur du doute : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-jaune-couleur-du-doute-5153112",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/c4fc9f5c-05cd-4816-a49f-6e7f5a140ee1/1200x680",
+    "datePublication": "2019-10-12",
+    "description": "Couleur du soleil, de l'or et de la lumière, le jaune semble porter en lui une promesse d'éclat et de joie. Pourtant, au fil des siècles, il a aussi été associé à la trahison, à la jalousie, à la maladie ou encore à l'exclusion. Comment une même couleur a-t-elle pu incarner des symboliques aussi contradictoires ? Ce podcast de Concordance des temps nous entraîne dans une passionnante histoire culturelle du jaune, à la découverte de ses significations changeantes et de ses représentations dans nos sociétés.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-rouge-couleur-multiple-episode-du-podcast-les-couleurs-un",
+    "titre": "Le rouge, couleur multiple : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-rouge-couleur-multiple-5618859",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/5bae0f8e-8d40-409d-9d64-569d9ae96b40/1200x680",
+    "datePublication": "2014-12-20",
+    "description": "Couleur du feu, du sang et de la passion, le rouge est sans doute l'une des couleurs les plus chargées de significations dans notre histoire. Tour à tour symbole de pouvoir, de richesse, d'amour, de violence ou de révolution, il occupe une place singulière dans les sociétés et les représentations artistiques. Comment cette couleur intense a-t-elle traversé les siècles en multipliant les interprétations ? Ce podcast de Concordance des temps nous entraîne dans une passionnante histoire culturelle du rouge, entre art, politique et imaginaires collectifs.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "le-tableau-prefere-episode-1-25-du-podcast-histoires-de-pein",
     "titre": "Le tableau préféré : épisode 1/25 du podcast Histoires de peintures par Daniel Arasse | France Culture",
     "type": "podcast",
@@ -1209,6 +1539,34 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "le-vert-les-langages-d-une-couleur-episode-du-podcast-les-co",
+    "titre": "Le vert : les langages d'une couleur : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/le-vert-les-langages-d-une-couleur-7872492",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/0d819149-c821-479e-b3ef-f31b0e8fdbf8/1200x680",
+    "datePublication": "2012-09-29",
+    "description": "Couleur de la nature, du renouveau et de l'espérance, le vert semble naturellement associé à la vie et à la fertilité. Pourtant, il a aussi longtemps évoqué l'instabilité, le hasard, le poison ou encore l'étrangeté. De l'art médiéval aux paysages impressionnistes, des symboles religieux aux préoccupations écologiques contemporaines, le vert n'a cessé de faire évoluer ses significations. Ce podcast de Concordance des temps nous invite à parcourir l'histoire culturelle d'une couleur aux langages aussi riches que contradictoires.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "les-artistes-et-le-marche-vendre-ses-uvres",
+    "titre": "Les artistes et le marché : vendre ses œuvres",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/concordance-des-temps/les-artistes-et-le-marche-vendre-ses-oeuvres-3948158",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/05f2f43f-fc87-45df-b444-ad43e182e9cb/1200x680",
+    "datePublication": "2026-01-31",
+    "description": "Depuis des siècles, les artistes doivent composer avec une question essentielle : comment faire vivre leur art ? Mécènes, marchands, collectionneurs, commandes publiques et marché des enchères ont successivement façonné les conditions de création et de diffusion des œuvres. De l'Ancien Régime à l'époque contemporaine, ce podcast de Concordance des temps explore les relations parfois complexes entre création artistique et logique commerciale. Une plongée dans l'histoire d'un marché qui a profondément influencé la place des artistes dans la société.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
   },
   {
     "id": "les-promenes-sous-x-de-caillebotte",
@@ -1227,6 +1585,29 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "compteurConsultations": 0,
     "artistes": [
       "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "mortes-et-enjouees-les-asperges-d-edouard-manet",
+    "titre": "Mortes et enjouées, les asperges d’Édouard Manet",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/allons-y-voir/mortes-et-enjouees-les-asperges-d-edouard-manet-9989174",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/6ec02261-4243-4b1e-b319-9590d8c276d8/1200x680",
+    "datePublication": "2026-02-22",
+    "description": "Une simple botte d'asperges peut-elle devenir un chef-d'œuvre ? Avec Édouard Manet, la nature morte se transforme en un fascinant terrain d'expérimentation artistique. À travers ce motif en apparence anodin, ce podcast explore l'audace du peintre, son rapport aux objets du quotidien et sa manière de renouveler les codes de la peinture. Une plongée pleine de curiosité dans l'univers de Manet, où même les sujets les plus modestes peuvent révéler toute la subtilité d'un grand artiste.",
+    "rubrique": "Artistes",
+    "oeuvresLiees": [
+      "Q15973357"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Édouard Manet"
     ],
     "mouvements": [
       "Impressionnisme"

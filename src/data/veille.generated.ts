@@ -226,6 +226,44 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "georgia-o-keeffe-figure-du-modernisme-americain",
+    "titre": "Georgia O’Keeffe, figure du modernisme américain",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-art-est-la-matiere/georgia-o-keeffe-figure-du-modernisme-americain-1517275",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/bc72897e-6126-4686-b4ed-5c16737f8e8d/1200x680",
+    "datePublication": "2021-09-12",
+    "description": "Fleurs monumentales, paysages désertiques et formes abstraites : Georgia O’Keeffe a développé un univers pictural immédiatement reconnaissable, à la croisée de la figuration et de l'abstraction. Figure majeure du modernisme américain, elle a profondément renouvelé la représentation de la nature et des paysages, tout en s'affranchissant des conventions artistiques de son époque. Ce podcast nous invite à découvrir le parcours d'une artiste indépendante et visionnaire, dont l'œuvre occupe une place singulière dans l'histoire de l'art du XXe siècle.",
+    "rubrique": "Artistes",
+    "pays": [
+      "États-Unis"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Georgia O'Keeffe"
+    ],
+    "mouvements": [
+      "Modernisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-fayet-une-vie-pour-l-art",
+    "titre": "Gustave Fayet : une vie pour l'art",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/buwxv-2_Hqg?si=RkW-_Ous7OSYP2Ks",
+    "description": "Artiste, collectionneur et mécène, Gustave Fayet (1865-1925) fut l'un des grands découvreurs de l'art moderne, pourtant longtemps resté dans l'ombre. Visionnaire, il fut parmi les premiers à reconnaître le talent de Gauguin, Van Gogh, Cézanne ou encore Odilon Redon, réunissant une collection exceptionnelle de plus de 800 œuvres. Mais Fayet était aussi un créateur prolifique, explorant la peinture, l'aquarelle, la céramique et les arts décoratifs. Ce documentaire d'ARTE nous fait découvrir le destin singulier d'un homme pour qui collectionner, soutenir les artistes et créer ne faisaient qu'un.",
+    "rubrique": "Curiosités",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "impression-soleil-levant-a-150-ans-retour-sur-les-mysteres-q",
     "titre": "\"Impression, soleil levant\" a 150 ans | Retour sur les mystères qui ont longtemps entouré l'oeuvre de Monet",
     "type": "podcast",
@@ -419,6 +457,44 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "mouvements": [
       "Impressionnisme"
     ],
+    "statut": "valide"
+  },
+  {
+    "id": "georgia-o-keeffe-figure-du-modernisme-americain",
+    "titre": "Georgia O’Keeffe, figure du modernisme américain",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-art-est-la-matiere/georgia-o-keeffe-figure-du-modernisme-americain-1517275",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/bc72897e-6126-4686-b4ed-5c16737f8e8d/1200x680",
+    "datePublication": "2021-09-12",
+    "description": "Fleurs monumentales, paysages désertiques et formes abstraites : Georgia O’Keeffe a développé un univers pictural immédiatement reconnaissable, à la croisée de la figuration et de l'abstraction. Figure majeure du modernisme américain, elle a profondément renouvelé la représentation de la nature et des paysages, tout en s'affranchissant des conventions artistiques de son époque. Ce podcast nous invite à découvrir le parcours d'une artiste indépendante et visionnaire, dont l'œuvre occupe une place singulière dans l'histoire de l'art du XXe siècle.",
+    "rubrique": "Artistes",
+    "pays": [
+      "États-Unis"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Georgia O'Keeffe"
+    ],
+    "mouvements": [
+      "Modernisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-fayet-une-vie-pour-l-art",
+    "titre": "Gustave Fayet : une vie pour l'art",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/buwxv-2_Hqg?si=RkW-_Ous7OSYP2Ks",
+    "description": "Artiste, collectionneur et mécène, Gustave Fayet (1865-1925) fut l'un des grands découvreurs de l'art moderne, pourtant longtemps resté dans l'ombre. Visionnaire, il fut parmi les premiers à reconnaître le talent de Gauguin, Van Gogh, Cézanne ou encore Odilon Redon, réunissant une collection exceptionnelle de plus de 800 œuvres. Mais Fayet était aussi un créateur prolifique, explorant la peinture, l'aquarelle, la céramique et les arts décoratifs. Ce documentaire d'ARTE nous fait découvrir le destin singulier d'un homme pour qui collectionner, soutenir les artistes et créer ne faisaient qu'un.",
+    "rubrique": "Curiosités",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
     "statut": "valide"
   },
   {
@@ -1012,6 +1088,44 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "georgia-o-keeffe-figure-du-modernisme-americain",
+    "titre": "Georgia O’Keeffe, figure du modernisme américain",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-art-est-la-matiere/georgia-o-keeffe-figure-du-modernisme-americain-1517275",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/bc72897e-6126-4686-b4ed-5c16737f8e8d/1200x680",
+    "datePublication": "2021-09-12",
+    "description": "Fleurs monumentales, paysages désertiques et formes abstraites : Georgia O’Keeffe a développé un univers pictural immédiatement reconnaissable, à la croisée de la figuration et de l'abstraction. Figure majeure du modernisme américain, elle a profondément renouvelé la représentation de la nature et des paysages, tout en s'affranchissant des conventions artistiques de son époque. Ce podcast nous invite à découvrir le parcours d'une artiste indépendante et visionnaire, dont l'œuvre occupe une place singulière dans l'histoire de l'art du XXe siècle.",
+    "rubrique": "Artistes",
+    "pays": [
+      "États-Unis"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Georgia O'Keeffe"
+    ],
+    "mouvements": [
+      "Modernisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-fayet-une-vie-pour-l-art",
+    "titre": "Gustave Fayet : une vie pour l'art",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/buwxv-2_Hqg?si=RkW-_Ous7OSYP2Ks",
+    "description": "Artiste, collectionneur et mécène, Gustave Fayet (1865-1925) fut l'un des grands découvreurs de l'art moderne, pourtant longtemps resté dans l'ombre. Visionnaire, il fut parmi les premiers à reconnaître le talent de Gauguin, Van Gogh, Cézanne ou encore Odilon Redon, réunissant une collection exceptionnelle de plus de 800 œuvres. Mais Fayet était aussi un créateur prolifique, explorant la peinture, l'aquarelle, la céramique et les arts décoratifs. Ce documentaire d'ARTE nous fait découvrir le destin singulier d'un homme pour qui collectionner, soutenir les artistes et créer ne faisaient qu'un.",
+    "rubrique": "Curiosités",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
   },
   {
     "id": "impression-soleil-levant-a-150-ans-retour-sur-les-mysteres-q",

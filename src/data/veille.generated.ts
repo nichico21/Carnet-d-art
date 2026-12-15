@@ -559,6 +559,21 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
       "Baroque"
     ],
     "statut": "valide"
+  },
+  {
+    "id": "van-dyck-huit-portraits-pour-decouvrir-le-genie-du-maitre-fl",
+    "titre": "Van Dyck : huit portraits pour découvrir le génie du maître flamand",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/connaissez-vous-ces-8-saisissants-portraits-de-van-dyck-immense-peintre-contemporain-de-louis-xiii-et-charles-ier-stuart-2266797",
+    "description": "Prince des portraitistes du XVIIe siècle, Anthony van Dyck a su saisir avec une élégance incomparable les visages et la personnalité des puissants de son temps. De la cour de Louis XIII à celle de Charles Ier d'Angleterre, il a façonné une nouvelle manière de représenter les souverains, les aristocrates et les grandes figures de son époque. À travers huit portraits remarquables, cet article nous invite à découvrir la virtuosité d'un peintre qui a durablement influencé l'art du portrait européen.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Antoine van Dyck"
+    ],
+    "statut": "valide"
   }
 ];
 
@@ -768,6 +783,21 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     ],
     "mouvements": [
       "Baroque"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "van-dyck-huit-portraits-pour-decouvrir-le-genie-du-maitre-fl",
+    "titre": "Van Dyck : huit portraits pour découvrir le génie du maître flamand",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/connaissez-vous-ces-8-saisissants-portraits-de-van-dyck-immense-peintre-contemporain-de-louis-xiii-et-charles-ier-stuart-2266797",
+    "description": "Prince des portraitistes du XVIIe siècle, Anthony van Dyck a su saisir avec une élégance incomparable les visages et la personnalité des puissants de son temps. De la cour de Louis XIII à celle de Charles Ier d'Angleterre, il a façonné une nouvelle manière de représenter les souverains, les aristocrates et les grandes figures de son époque. À travers huit portraits remarquables, cet article nous invite à découvrir la virtuosité d'un peintre qui a durablement influencé l'art du portrait européen.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Antoine van Dyck"
     ],
     "statut": "valide"
   },
@@ -1675,6 +1705,21 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "mouvements": [
       "Baroque"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "van-dyck-huit-portraits-pour-decouvrir-le-genie-du-maitre-fl",
+    "titre": "Van Dyck : huit portraits pour découvrir le génie du maître flamand",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/connaissez-vous-ces-8-saisissants-portraits-de-van-dyck-immense-peintre-contemporain-de-louis-xiii-et-charles-ier-stuart-2266797",
+    "description": "Prince des portraitistes du XVIIe siècle, Anthony van Dyck a su saisir avec une élégance incomparable les visages et la personnalité des puissants de son temps. De la cour de Louis XIII à celle de Charles Ier d'Angleterre, il a façonné une nouvelle manière de représenter les souverains, les aristocrates et les grandes figures de son époque. À travers huit portraits remarquables, cet article nous invite à découvrir la virtuosité d'un peintre qui a durablement influencé l'art du portrait européen.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Antoine van Dyck"
     ],
     "statut": "valide"
   }

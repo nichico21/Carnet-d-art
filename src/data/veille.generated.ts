@@ -5,6 +5,36 @@ import { ContenuVeille } from '../types/veille';
 
 export const CONTENUS_VEILLE: ContenuVeille[] = [
   {
+    "id": "4-uvres-pour-decouvrir-chardin-peintre-exceptionnel-du-xviii",
+    "titre": "4 œuvres pour découvrir Chardin, peintre exceptionnel du XVIIIe siècle",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/personnages-historiques/biographies/4-oeuvres-pour-decouvrir-chardin-peintre-exceptionnel-du-xviiie-siecle-2188178?_gl=1*1hx8wmx*_gcl_au*MTQ2NzE2NjM5MC4xNzkwMDYxMDMw",
+    "description": "Scènes domestiques, natures mortes et objets du quotidien : Jean-Siméon Chardin a fait des sujets les plus modestes de véritables chefs-d'œuvre. Loin des grandes compositions historiques et mythologiques qui dominaient son époque, le peintre du XVIIIe siècle s'est distingué par son attention aux détails, sa maîtrise des matières et sa sensibilité à la lumière. À travers quatre œuvres emblématiques, cet article nous invite à découvrir un artiste qui a su révéler toute la poésie de la vie ordinaire.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Jean Siméon Chardin"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "6-incendies-tragiques-immortalises-dans-l-art-de-la-rome-de",
+    "titre": "6 incendies tragiques immortalisés dans l’art, de la Rome de Néron à la Londres du XIXe siècle",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/6-incendies-tragiques-immortalises-dans-lart-de-la-rome-de-neron-au-londres-du-xixe-siecle-2249337",
+    "description": "Des flammes de la Rome antique au grand incendie de Londres, les catastrophes spectaculaires ont de tout temps fasciné les artistes. Destruction, panique, paysages dévastés et villes en proie aux flammes : la peinture s'est emparée de ces événements tragiques pour en conserver la mémoire et en restituer toute la puissance dramatique. À travers six œuvres saisissantes, cet article explore la manière dont les peintres ont représenté le feu, entre témoignage historique, fascination esthétique et méditation sur la fragilité des civilisations.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "allons-voir-si-le-rose-episode-du-podcast-les-couleurs-une-h",
     "titre": "Allons voir si le rose... : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
     "type": "podcast",
@@ -298,6 +328,27 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "henri-matisse-quatre-tableaux-pour-comprendre-une-revolution",
+    "titre": "Henri Matisse : quatre tableaux pour comprendre une révolution artistique",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de-loeuvre-de-matisse-2258880",
+    "description": "Couleurs éclatantes, formes épurées et compositions audacieuses : Henri Matisse n'a cessé de repousser les frontières de la peinture pour inventer un langage artistique profondément personnel. De ses premières recherches picturales à ses célèbres découpages, son œuvre témoigne d'une quête permanente de liberté et d'harmonie. À travers quatre tableaux emblématiques, cet article nous invite à parcourir le cheminement d'un artiste majeur du XXe siècle, qui a profondément renouvelé notre manière de voir et de représenter le monde.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Henri Matisse"
+    ],
+    "mouvements": [
+      "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "impression-soleil-levant-a-150-ans-retour-sur-les-mysteres-q",
     "titre": "\"Impression, soleil levant\" a 150 ans | Retour sur les mystères qui ont longtemps entouré l'oeuvre de Monet",
     "type": "podcast",
@@ -397,6 +448,21 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "le-musee-du-prado-sept-chefs-d-uvre-pour-traverser-l-histoir",
+    "titre": "Le musée du Prado : sept chefs-d'œuvre pour traverser l'histoire de la peinture",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/fra-angelico-rubens-zurbaran-notre-selection-de-7-oeuvres-a-ne-pas-manquer-au-musee-du-prado-2263277",
+    "description": "De Fra Angelico à Rubens, en passant par Zurbarán, le musée du Prado abrite quelques-uns des plus grands trésors de la peinture européenne. Portraits, scènes religieuses et compositions monumentales témoignent de la richesse des collections madrilènes et de la diversité des styles qui ont marqué plusieurs siècles de création. À travers une sélection de sept œuvres incontournables, cet article nous invite à découvrir les chefs-d'œuvre d'un musée qui figure parmi les plus prestigieuses institutions artistiques au monde.",
+    "rubrique": "Musées",
+    "pays": [
+      "Espagne"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "le-rouge-couleur-multiple-episode-du-podcast-les-couleurs-un",
     "titre": "Le rouge, couleur multiple : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
     "type": "podcast",
@@ -474,6 +540,21 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "maurice-quentin-de-la-tour-l-art-du-portrait-a-son-apogee-au",
+    "titre": "Maurice Quentin de La Tour : l'art du portrait à son apogée au siècle des Lumières",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/louis-xv-mondonville-rousseau-quand-maurice-quentin-de-la-tour-sublime-lart-du-portrait-au-siecle-des-lumieres-2255745",
+    "description": "De Louis XV aux grandes figures intellectuelles et artistiques de son temps, Maurice Quentin de La Tour a immortalisé les personnalités qui ont marqué le XVIIIe siècle. Maître du pastel, il se distingue par sa capacité à saisir les expressions, les caractères et la vivacité des regards, donnant à ses portraits une étonnante présence. Comment cet artiste a-t-il renouvelé l'art du portrait et conquis les élites de son époque ? Une plongée dans l'œuvre d'un virtuose qui a su faire du pastel bien plus qu'une simple technique de dessin.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "mortes-et-enjouees-les-asperges-d-edouard-manet",
     "titre": "Mortes et enjouées, les asperges d’Édouard Manet",
     "type": "podcast",
@@ -517,6 +598,18 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "peindre-les-heros-mais-aussi-les-victimes-d-antoine-jean-gro",
+    "titre": "Peindre les héros, mais aussi les victimes : d'Antoine-Jean Gros à Picasso, un regard posé sur la souffrance et l'injustice",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/peindre-les-heros-mais-aussi-les-victimes-dantoine-jean-gros-a-picasso-un-regard-pose-sur-la-souffrance-et-linjustice-2266160",
+    "description": "Des champs de bataille napoléoniens aux tragédies du XXe siècle, les artistes n'ont cessé de représenter la violence, la souffrance et les injustices de leur temps. D'Antoine-Jean Gros à Pablo Picasso, la peinture dépasse la célébration des héros pour donner une place aux victimes et interroger notre regard sur les conflits. Comment l'art peut-il témoigner de la douleur humaine et devenir un puissant vecteur de mémoire et de dénonciation ? Une traversée saisissante de deux siècles de création, où la peinture se fait aussi acte de conscience.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de",
     "titre": "Pourquoi ces 4 tableaux exceptionnels sont emblématiques de l’œuvre de Titien, l’un des artistes les plus célèbres de la Renaissance italienne",
     "type": "article",
@@ -537,6 +630,66 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     ],
     "mouvements": [
       "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-4-uvres-extraordinaires-sont-emblematiques-de-l",
+    "titre": "Pourquoi ces 4 œuvres extraordinaires sont emblématiques de la peinture flamande à la Renaissance",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-4-oeuvres-extraordinaires-sont-emblematiques-de-la-peinture-flamande-a-la-renaissance-2254120",
+    "description": "Précision des détails, maîtrise de la lumière, richesse des couleurs et réalisme saisissant : la peinture flamande de la Renaissance a profondément marqué l'histoire de l'art européen. De la peinture religieuse aux scènes de la vie quotidienne, les artistes de cette tradition ont développé un langage pictural d'une finesse exceptionnelle, où chaque élément semble porteur de sens. À travers quatre œuvres remarquables, cet article nous invite à découvrir les caractéristiques et les innovations d'un mouvement artistique majeur des XVe et XVIe siècles.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "Pays-Bas"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Primitifs flamands"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-5-toiles-exceptionnelles-sont-emblematiques-de",
+    "titre": "Pourquoi ces 5 toiles exceptionnelles sont emblématiques de l’œuvre du Tintoret, maître vénitien de la Renaissance",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-5-toiles-exceptionnelles-sont-emblematiques-de-loeuvre-du-tintoret-maitre-venitien-de-la-renaissance-2250127",
+    "description": "Peintre audacieux de la Renaissance italienne, Jacopo Robusti, dit Le Tintoret, a profondément marqué l'école vénitienne par son style spectaculaire. Compositions dynamiques, perspectives vertigineuses, jeux de lumière et couleurs intenses : son œuvre se distingue par une énergie et une liberté remarquables. À travers cinq tableaux emblématiques, cet article nous invite à découvrir un artiste qui a su repousser les limites de la peinture et imposer une vision singulière, entre héritage de Titien et audace du maniérisme.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Le Tintoret"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-cinq-tableaux-exceptionnels-sont-emblematiques",
+    "titre": "Pourquoi ces cinq tableaux exceptionnels sont emblématiques de l’œuvre de Caravage, maître italien spécialiste du clair-obscur",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-cinq-tableaux-exceptionnels-sont-emblematiques-de-loeuvre-de-caravage-maitre-italien-specialiste-du-clair-obscur-2253898",
+    "description": "Contrastes saisissants, lumières dramatiques et réalisme presque théâtral : Le Caravage a profondément bouleversé la peinture de son temps. En donnant à ses personnages bibliques les traits d'hommes et de femmes ordinaires, et en faisant surgir ses scènes de l'obscurité, il a inventé un langage pictural d'une intensité inédite. À travers cinq tableaux emblématiques, cet article nous invite à découvrir le génie d'un artiste aussi audacieux que révolutionnaire, dont l'influence traverse encore l'histoire de l'art.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Le Caravage"
+    ],
+    "mouvements": [
+      "Caravagisme"
     ],
     "statut": "valide"
   },
@@ -578,6 +731,159 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 ];
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
+  {
+    "id": "4-uvres-pour-decouvrir-chardin-peintre-exceptionnel-du-xviii",
+    "titre": "4 œuvres pour découvrir Chardin, peintre exceptionnel du XVIIIe siècle",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/personnages-historiques/biographies/4-oeuvres-pour-decouvrir-chardin-peintre-exceptionnel-du-xviiie-siecle-2188178?_gl=1*1hx8wmx*_gcl_au*MTQ2NzE2NjM5MC4xNzkwMDYxMDMw",
+    "description": "Scènes domestiques, natures mortes et objets du quotidien : Jean-Siméon Chardin a fait des sujets les plus modestes de véritables chefs-d'œuvre. Loin des grandes compositions historiques et mythologiques qui dominaient son époque, le peintre du XVIIIe siècle s'est distingué par son attention aux détails, sa maîtrise des matières et sa sensibilité à la lumière. À travers quatre œuvres emblématiques, cet article nous invite à découvrir un artiste qui a su révéler toute la poésie de la vie ordinaire.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Jean Siméon Chardin"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "6-incendies-tragiques-immortalises-dans-l-art-de-la-rome-de",
+    "titre": "6 incendies tragiques immortalisés dans l’art, de la Rome de Néron à la Londres du XIXe siècle",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/6-incendies-tragiques-immortalises-dans-lart-de-la-rome-de-neron-au-londres-du-xixe-siecle-2249337",
+    "description": "Des flammes de la Rome antique au grand incendie de Londres, les catastrophes spectaculaires ont de tout temps fasciné les artistes. Destruction, panique, paysages dévastés et villes en proie aux flammes : la peinture s'est emparée de ces événements tragiques pour en conserver la mémoire et en restituer toute la puissance dramatique. À travers six œuvres saisissantes, cet article explore la manière dont les peintres ont représenté le feu, entre témoignage historique, fascination esthétique et méditation sur la fragilité des civilisations.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "henri-matisse-quatre-tableaux-pour-comprendre-une-revolution",
+    "titre": "Henri Matisse : quatre tableaux pour comprendre une révolution artistique",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de-loeuvre-de-matisse-2258880",
+    "description": "Couleurs éclatantes, formes épurées et compositions audacieuses : Henri Matisse n'a cessé de repousser les frontières de la peinture pour inventer un langage artistique profondément personnel. De ses premières recherches picturales à ses célèbres découpages, son œuvre témoigne d'une quête permanente de liberté et d'harmonie. À travers quatre tableaux emblématiques, cet article nous invite à parcourir le cheminement d'un artiste majeur du XXe siècle, qui a profondément renouvelé notre manière de voir et de représenter le monde.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Henri Matisse"
+    ],
+    "mouvements": [
+      "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "le-musee-du-prado-sept-chefs-d-uvre-pour-traverser-l-histoir",
+    "titre": "Le musée du Prado : sept chefs-d'œuvre pour traverser l'histoire de la peinture",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/fra-angelico-rubens-zurbaran-notre-selection-de-7-oeuvres-a-ne-pas-manquer-au-musee-du-prado-2263277",
+    "description": "De Fra Angelico à Rubens, en passant par Zurbarán, le musée du Prado abrite quelques-uns des plus grands trésors de la peinture européenne. Portraits, scènes religieuses et compositions monumentales témoignent de la richesse des collections madrilènes et de la diversité des styles qui ont marqué plusieurs siècles de création. À travers une sélection de sept œuvres incontournables, cet article nous invite à découvrir les chefs-d'œuvre d'un musée qui figure parmi les plus prestigieuses institutions artistiques au monde.",
+    "rubrique": "Musées",
+    "pays": [
+      "Espagne"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "maurice-quentin-de-la-tour-l-art-du-portrait-a-son-apogee-au",
+    "titre": "Maurice Quentin de La Tour : l'art du portrait à son apogée au siècle des Lumières",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/louis-xv-mondonville-rousseau-quand-maurice-quentin-de-la-tour-sublime-lart-du-portrait-au-siecle-des-lumieres-2255745",
+    "description": "De Louis XV aux grandes figures intellectuelles et artistiques de son temps, Maurice Quentin de La Tour a immortalisé les personnalités qui ont marqué le XVIIIe siècle. Maître du pastel, il se distingue par sa capacité à saisir les expressions, les caractères et la vivacité des regards, donnant à ses portraits une étonnante présence. Comment cet artiste a-t-il renouvelé l'art du portrait et conquis les élites de son époque ? Une plongée dans l'œuvre d'un virtuose qui a su faire du pastel bien plus qu'une simple technique de dessin.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "peindre-les-heros-mais-aussi-les-victimes-d-antoine-jean-gro",
+    "titre": "Peindre les héros, mais aussi les victimes : d'Antoine-Jean Gros à Picasso, un regard posé sur la souffrance et l'injustice",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/peindre-les-heros-mais-aussi-les-victimes-dantoine-jean-gros-a-picasso-un-regard-pose-sur-la-souffrance-et-linjustice-2266160",
+    "description": "Des champs de bataille napoléoniens aux tragédies du XXe siècle, les artistes n'ont cessé de représenter la violence, la souffrance et les injustices de leur temps. D'Antoine-Jean Gros à Pablo Picasso, la peinture dépasse la célébration des héros pour donner une place aux victimes et interroger notre regard sur les conflits. Comment l'art peut-il témoigner de la douleur humaine et devenir un puissant vecteur de mémoire et de dénonciation ? Une traversée saisissante de deux siècles de création, où la peinture se fait aussi acte de conscience.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-4-uvres-extraordinaires-sont-emblematiques-de-l",
+    "titre": "Pourquoi ces 4 œuvres extraordinaires sont emblématiques de la peinture flamande à la Renaissance",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-4-oeuvres-extraordinaires-sont-emblematiques-de-la-peinture-flamande-a-la-renaissance-2254120",
+    "description": "Précision des détails, maîtrise de la lumière, richesse des couleurs et réalisme saisissant : la peinture flamande de la Renaissance a profondément marqué l'histoire de l'art européen. De la peinture religieuse aux scènes de la vie quotidienne, les artistes de cette tradition ont développé un langage pictural d'une finesse exceptionnelle, où chaque élément semble porteur de sens. À travers quatre œuvres remarquables, cet article nous invite à découvrir les caractéristiques et les innovations d'un mouvement artistique majeur des XVe et XVIe siècles.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "Pays-Bas"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Primitifs flamands"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-5-toiles-exceptionnelles-sont-emblematiques-de",
+    "titre": "Pourquoi ces 5 toiles exceptionnelles sont emblématiques de l’œuvre du Tintoret, maître vénitien de la Renaissance",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-5-toiles-exceptionnelles-sont-emblematiques-de-loeuvre-du-tintoret-maitre-venitien-de-la-renaissance-2250127",
+    "description": "Peintre audacieux de la Renaissance italienne, Jacopo Robusti, dit Le Tintoret, a profondément marqué l'école vénitienne par son style spectaculaire. Compositions dynamiques, perspectives vertigineuses, jeux de lumière et couleurs intenses : son œuvre se distingue par une énergie et une liberté remarquables. À travers cinq tableaux emblématiques, cet article nous invite à découvrir un artiste qui a su repousser les limites de la peinture et imposer une vision singulière, entre héritage de Titien et audace du maniérisme.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Le Tintoret"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-cinq-tableaux-exceptionnels-sont-emblematiques",
+    "titre": "Pourquoi ces cinq tableaux exceptionnels sont emblématiques de l’œuvre de Caravage, maître italien spécialiste du clair-obscur",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-cinq-tableaux-exceptionnels-sont-emblematiques-de-loeuvre-de-caravage-maitre-italien-specialiste-du-clair-obscur-2253898",
+    "description": "Contrastes saisissants, lumières dramatiques et réalisme presque théâtral : Le Caravage a profondément bouleversé la peinture de son temps. En donnant à ses personnages bibliques les traits d'hommes et de femmes ordinaires, et en faisant surgir ses scènes de l'obscurité, il a inventé un langage pictural d'une intensité inédite. À travers cinq tableaux emblématiques, cet article nous invite à découvrir le génie d'un artiste aussi audacieux que révolutionnaire, dont l'influence traverse encore l'histoire de l'art.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Le Caravage"
+    ],
+    "mouvements": [
+      "Caravagisme"
+    ],
+    "statut": "valide"
+  },
   {
     "id": "allons-voir-si-le-rose-episode-du-podcast-les-couleurs-une-h",
     "titre": "Allons voir si le rose... : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
@@ -1153,6 +1459,36 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
 
 export const PLUS_CONSULTES: ContenuVeille[] = [
   {
+    "id": "4-uvres-pour-decouvrir-chardin-peintre-exceptionnel-du-xviii",
+    "titre": "4 œuvres pour découvrir Chardin, peintre exceptionnel du XVIIIe siècle",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/personnages-historiques/biographies/4-oeuvres-pour-decouvrir-chardin-peintre-exceptionnel-du-xviiie-siecle-2188178?_gl=1*1hx8wmx*_gcl_au*MTQ2NzE2NjM5MC4xNzkwMDYxMDMw",
+    "description": "Scènes domestiques, natures mortes et objets du quotidien : Jean-Siméon Chardin a fait des sujets les plus modestes de véritables chefs-d'œuvre. Loin des grandes compositions historiques et mythologiques qui dominaient son époque, le peintre du XVIIIe siècle s'est distingué par son attention aux détails, sa maîtrise des matières et sa sensibilité à la lumière. À travers quatre œuvres emblématiques, cet article nous invite à découvrir un artiste qui a su révéler toute la poésie de la vie ordinaire.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Jean Siméon Chardin"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "6-incendies-tragiques-immortalises-dans-l-art-de-la-rome-de",
+    "titre": "6 incendies tragiques immortalisés dans l’art, de la Rome de Néron à la Londres du XIXe siècle",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/6-incendies-tragiques-immortalises-dans-lart-de-la-rome-de-neron-au-londres-du-xixe-siecle-2249337",
+    "description": "Des flammes de la Rome antique au grand incendie de Londres, les catastrophes spectaculaires ont de tout temps fasciné les artistes. Destruction, panique, paysages dévastés et villes en proie aux flammes : la peinture s'est emparée de ces événements tragiques pour en conserver la mémoire et en restituer toute la puissance dramatique. À travers six œuvres saisissantes, cet article explore la manière dont les peintres ont représenté le feu, entre témoignage historique, fascination esthétique et méditation sur la fragilité des civilisations.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "allons-voir-si-le-rose-episode-du-podcast-les-couleurs-une-h",
     "titre": "Allons voir si le rose... : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
     "type": "podcast",
@@ -1446,6 +1782,27 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "henri-matisse-quatre-tableaux-pour-comprendre-une-revolution",
+    "titre": "Henri Matisse : quatre tableaux pour comprendre une révolution artistique",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de-loeuvre-de-matisse-2258880",
+    "description": "Couleurs éclatantes, formes épurées et compositions audacieuses : Henri Matisse n'a cessé de repousser les frontières de la peinture pour inventer un langage artistique profondément personnel. De ses premières recherches picturales à ses célèbres découpages, son œuvre témoigne d'une quête permanente de liberté et d'harmonie. À travers quatre tableaux emblématiques, cet article nous invite à parcourir le cheminement d'un artiste majeur du XXe siècle, qui a profondément renouvelé notre manière de voir et de représenter le monde.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Henri Matisse"
+    ],
+    "mouvements": [
+      "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "impression-soleil-levant-a-150-ans-retour-sur-les-mysteres-q",
     "titre": "\"Impression, soleil levant\" a 150 ans | Retour sur les mystères qui ont longtemps entouré l'oeuvre de Monet",
     "type": "podcast",
@@ -1545,6 +1902,21 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "le-musee-du-prado-sept-chefs-d-uvre-pour-traverser-l-histoir",
+    "titre": "Le musée du Prado : sept chefs-d'œuvre pour traverser l'histoire de la peinture",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/fra-angelico-rubens-zurbaran-notre-selection-de-7-oeuvres-a-ne-pas-manquer-au-musee-du-prado-2263277",
+    "description": "De Fra Angelico à Rubens, en passant par Zurbarán, le musée du Prado abrite quelques-uns des plus grands trésors de la peinture européenne. Portraits, scènes religieuses et compositions monumentales témoignent de la richesse des collections madrilènes et de la diversité des styles qui ont marqué plusieurs siècles de création. À travers une sélection de sept œuvres incontournables, cet article nous invite à découvrir les chefs-d'œuvre d'un musée qui figure parmi les plus prestigieuses institutions artistiques au monde.",
+    "rubrique": "Musées",
+    "pays": [
+      "Espagne"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "le-rouge-couleur-multiple-episode-du-podcast-les-couleurs-un",
     "titre": "Le rouge, couleur multiple : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
     "type": "podcast",
@@ -1622,6 +1994,21 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "maurice-quentin-de-la-tour-l-art-du-portrait-a-son-apogee-au",
+    "titre": "Maurice Quentin de La Tour : l'art du portrait à son apogée au siècle des Lumières",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/louis-xv-mondonville-rousseau-quand-maurice-quentin-de-la-tour-sublime-lart-du-portrait-au-siecle-des-lumieres-2255745",
+    "description": "De Louis XV aux grandes figures intellectuelles et artistiques de son temps, Maurice Quentin de La Tour a immortalisé les personnalités qui ont marqué le XVIIIe siècle. Maître du pastel, il se distingue par sa capacité à saisir les expressions, les caractères et la vivacité des regards, donnant à ses portraits une étonnante présence. Comment cet artiste a-t-il renouvelé l'art du portrait et conquis les élites de son époque ? Une plongée dans l'œuvre d'un virtuose qui a su faire du pastel bien plus qu'une simple technique de dessin.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "mortes-et-enjouees-les-asperges-d-edouard-manet",
     "titre": "Mortes et enjouées, les asperges d’Édouard Manet",
     "type": "podcast",
@@ -1665,6 +2052,18 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "peindre-les-heros-mais-aussi-les-victimes-d-antoine-jean-gro",
+    "titre": "Peindre les héros, mais aussi les victimes : d'Antoine-Jean Gros à Picasso, un regard posé sur la souffrance et l'injustice",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/peindre-les-heros-mais-aussi-les-victimes-dantoine-jean-gros-a-picasso-un-regard-pose-sur-la-souffrance-et-linjustice-2266160",
+    "description": "Des champs de bataille napoléoniens aux tragédies du XXe siècle, les artistes n'ont cessé de représenter la violence, la souffrance et les injustices de leur temps. D'Antoine-Jean Gros à Pablo Picasso, la peinture dépasse la célébration des héros pour donner une place aux victimes et interroger notre regard sur les conflits. Comment l'art peut-il témoigner de la douleur humaine et devenir un puissant vecteur de mémoire et de dénonciation ? Une traversée saisissante de deux siècles de création, où la peinture se fait aussi acte de conscience.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de",
     "titre": "Pourquoi ces 4 tableaux exceptionnels sont emblématiques de l’œuvre de Titien, l’un des artistes les plus célèbres de la Renaissance italienne",
     "type": "article",
@@ -1685,6 +2084,66 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "mouvements": [
       "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-4-uvres-extraordinaires-sont-emblematiques-de-l",
+    "titre": "Pourquoi ces 4 œuvres extraordinaires sont emblématiques de la peinture flamande à la Renaissance",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-4-oeuvres-extraordinaires-sont-emblematiques-de-la-peinture-flamande-a-la-renaissance-2254120",
+    "description": "Précision des détails, maîtrise de la lumière, richesse des couleurs et réalisme saisissant : la peinture flamande de la Renaissance a profondément marqué l'histoire de l'art européen. De la peinture religieuse aux scènes de la vie quotidienne, les artistes de cette tradition ont développé un langage pictural d'une finesse exceptionnelle, où chaque élément semble porteur de sens. À travers quatre œuvres remarquables, cet article nous invite à découvrir les caractéristiques et les innovations d'un mouvement artistique majeur des XVe et XVIe siècles.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "Pays-Bas"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Primitifs flamands"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-5-toiles-exceptionnelles-sont-emblematiques-de",
+    "titre": "Pourquoi ces 5 toiles exceptionnelles sont emblématiques de l’œuvre du Tintoret, maître vénitien de la Renaissance",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-5-toiles-exceptionnelles-sont-emblematiques-de-loeuvre-du-tintoret-maitre-venitien-de-la-renaissance-2250127",
+    "description": "Peintre audacieux de la Renaissance italienne, Jacopo Robusti, dit Le Tintoret, a profondément marqué l'école vénitienne par son style spectaculaire. Compositions dynamiques, perspectives vertigineuses, jeux de lumière et couleurs intenses : son œuvre se distingue par une énergie et une liberté remarquables. À travers cinq tableaux emblématiques, cet article nous invite à découvrir un artiste qui a su repousser les limites de la peinture et imposer une vision singulière, entre héritage de Titien et audace du maniérisme.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Le Tintoret"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pourquoi-ces-cinq-tableaux-exceptionnels-sont-emblematiques",
+    "titre": "Pourquoi ces cinq tableaux exceptionnels sont emblématiques de l’œuvre de Caravage, maître italien spécialiste du clair-obscur",
+    "type": "article",
+    "source": "Historia",
+    "url": "https://www.historia.fr/societe-religions/patrimoine/pourquoi-ces-cinq-tableaux-exceptionnels-sont-emblematiques-de-loeuvre-de-caravage-maitre-italien-specialiste-du-clair-obscur-2253898",
+    "description": "Contrastes saisissants, lumières dramatiques et réalisme presque théâtral : Le Caravage a profondément bouleversé la peinture de son temps. En donnant à ses personnages bibliques les traits d'hommes et de femmes ordinaires, et en faisant surgir ses scènes de l'obscurité, il a inventé un langage pictural d'une intensité inédite. À travers cinq tableaux emblématiques, cet article nous invite à découvrir le génie d'un artiste aussi audacieux que révolutionnaire, dont l'influence traverse encore l'histoire de l'art.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Le Caravage"
+    ],
+    "mouvements": [
+      "Caravagisme"
     ],
     "statut": "valide"
   },

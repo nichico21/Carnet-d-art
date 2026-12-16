@@ -185,6 +185,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q104372712",
+    "titre": "Portrait de Jean-Jacques Rousseau (1712-1778), écrivain et philosophe",
+    "artiste": "Maurice-Quentin de La Tour",
+    "annee": "1753",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Quentin%20de%20La%20Tour%20-%20Portrait%20de%20Jean-Jacques%20Rousseau%20%281712-1778%29%2C%20%C3%A9crivain%20et%20philosophe%20-%20P210%20-%20Mus%C3%A9e%20Carnavalet.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "45 × 37 cm",
+    "lieuConservation": "musée Carnavalet",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q104419168",
     "titre": "Maquette pour un portrait de Bonnard",
     "artiste": "Édouard Vuillard",
@@ -290,6 +305,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q104454170",
+    "titre": "Baigneuses à Perros-Guirec",
+    "artiste": "Maurice Denis",
+    "annee": "1910",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Denis%20-%20Baigneuses%20%C3%A0%20Perros-Guirec%20-%20PPP621%20-%20Petit%20Palais.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 122 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1044742",
     "titre": "Un dimanche après-midi à l'Île de la Grande Jatte",
     "artiste": "Georges Seurat",
@@ -360,6 +390,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée de l'Armée",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q104879672",
+    "titre": "Femme lisant dans un intérieur",
+    "artiste": "Artiste inconnu",
+    "annee": "1910",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vallotton%20-%20Femme%20lisant%20dans%20un%20int%C3%A9rieur%2C%201910%2C%201982.01.01.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "110 × 83 cm",
+    "lieuConservation": "musée Léon-Dierx",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -1108,6 +1153,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "73 × 100 cm",
     "lieuConservation": "Hermitage Foundation collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q107437499",
+    "titre": "Eurydice",
+    "artiste": "Maurice Denis",
+    "annee": "1903",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alte%20Nationalgalerie%2C%20Maurice%20Denis%2C%20Eurydike.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "75.5 × 117 cm",
+    "lieuConservation": "Alte Nationalgalerie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -2291,6 +2351,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q113553118",
+    "titre": "Femmes nues aux chats",
+    "artiste": "Artiste inconnu",
+    "annee": "1897",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%2C%201897-98%20ca%20-%20Femmes%20nues%20aux%20chats.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "41 × 52 cm",
+    "lieuConservation": "fondation fédérale Gottfried Keller",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q113637987",
     "titre": "Birch Forest",
     "artiste": "Gustav Klimt",
@@ -2314,6 +2389,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "114 × 190 cm",
     "lieuConservation": "musée des Beaux-Arts de La Rochelle",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q113785138",
+    "titre": "Autoportrait devant le Prieuré",
+    "artiste": "Maurice Denis",
+    "annee": "1921",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MauriceDenis-AutoportraitDevantLePrieure.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "71 × 78 cm",
+    "lieuConservation": "musée départemental Maurice-Denis",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -2863,6 +2953,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Notre-Dame%2C%20vue%20du%20quai%20Saint-Miche%20-%20Maximilien%20Luce%20-%20Wallraf-Richartz-Museum%20%26%20Fondation%20Corboud-8625%20%28without%20frame%29.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "101 × 118.8 cm",
+    "lieuConservation": "musée Wallraf-Richartz",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q116143457",
+    "titre": "L'église rose - Tilloloy",
+    "artiste": "Maurice Denis",
+    "annee": "1922",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27%C3%A9glise%20rose%20-%20Tilloloy%20-%20Maurice%20Denis%20-%20Wallraf-Richartz-Museum%20%26%20Fondation%20Corboud%20%28without%20frame%29-5973%20%28without%20frame%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "43.1 × 76.1 cm",
     "lieuConservation": "musée Wallraf-Richartz",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -3993,6 +4098,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q121271550",
+    "titre": "Madame Ranson au chat",
+    "artiste": "Maurice Denis",
+    "annee": "1892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MauriceDenis-MadameRansonAuChat.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "89 × 45 cm",
+    "lieuConservation": "musée départemental Maurice-Denis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q121272783",
+    "titre": "Régates à Perros-Guirec",
+    "artiste": "Maurice Denis",
+    "annee": "1897",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9gates%20%C3%A0%20Perros-Guirec%20Maurice%20Denis%20PMD%20988.7.1%20%28cropped%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73 × 100 cm",
+    "lieuConservation": "musée départemental Maurice-Denis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1212737",
     "titre": "Femmes d'Alger dans leur appartement",
     "artiste": "Eugène Delacroix",
@@ -4049,6 +4184,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q121334892",
+    "titre": "Mystère catholique",
+    "artiste": "Maurice Denis",
+    "annee": "1889",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MauriceDenis-LeMystereCatholique.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "97 × 143 cm",
+    "lieuConservation": "musée départemental Maurice-Denis",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -4318,6 +4468,35 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "39.4 × 44.5 cm",
     "lieuConservation": "The Frick Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122068870",
+    "titre": "Portrait de Madame la présidente de Rieux, en habit de bal, tenant un masque",
+    "artiste": "Maurice-Quentin de La Tour",
+    "annee": "1742",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice-Quentin%20de%20La%20Tour%2C%20Portrait%20de%20la%20pr%C3%A9sidente%20de%20Rieux%2C%20en%20habit%20de%20bal%2C%20tenant%20un%20masque%20%281742%29.jpg",
+    "technique": "papier",
+    "dimensions": "116 × 90 cm",
+    "lieuConservation": "musée Cognacq-Jay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122149329",
+    "titre": "Jean-Joseph Cassanéa de Mondonville (1711–1772), violoniste et compositeur français",
+    "artiste": "Maurice-Quentin de La Tour",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Joseph%20Cassan%C3%A9a%20de%20Mondonville%20%28original%20replica%29%20by%20Maurice%20Quentin%20de%20La%20Tour.jpg",
+    "technique": "pastel",
+    "dimensions": "65 × 55 cm",
+    "lieuConservation": "musée Antoine-Lécuyer",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -5472,6 +5651,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q132863779",
+    "titre": "Jeanne d'Arc au sacre de Charles VII",
+    "artiste": "Maurice Denis",
+    "annee": "1913",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeanne%20d%27Arc%20au%20sacre%20de%20Charles%20VII%2C%20par%20Maurice%20Denis.jpg",
+    "technique": "toile",
+    "dimensions": "94.1 × 99.2 cm",
+    "lieuConservation": "musée des Beaux-Arts d'Orléans",
+    "ville": "Orléans",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q133043386",
     "titre": "Portrait d'une femme",
     "artiste": "Suzanne Valadon",
@@ -6359,6 +6553,20 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q138828261",
+    "titre": "La treille",
+    "artiste": "Maurice Denis",
+    "annee": "1905",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denis-Die%20Weinlaube%20DSC8903.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Stiftung Weimar Klassik",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -8005,6 +8213,22 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "76.6 × 92.8 cm",
     "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16915536",
+    "titre": "Étude de fesses",
+    "artiste": "Artiste inconnu",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tude%20de%20fesses.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "38 × 46 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/2178be7afb5090749152425bbc42f3c7",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -12000,6 +12224,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17491960",
+    "titre": "La Famille Mellerio",
+    "artiste": "Maurice Denis",
+    "annee": "1897",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20denis%2C%20la%20famiglia%20mellerio%2C%201897%20%28cropped%29.JPG",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17491962",
     "titre": "La Femme à la potiche",
     "artiste": "Edgar Degas",
@@ -12964,6 +13202,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17492600",
+    "titre": "L'Annonciation",
+    "artiste": "Maurice Denis",
+    "annee": "1913",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Denis%20-Annunciation.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 124 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17492628",
     "titre": "L'Assaut",
     "artiste": "William Bouguereau",
@@ -13487,6 +13740,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17493075",
+    "titre": "Le Taureau de Marathon",
+    "artiste": "Maurice Denis",
+    "annee": "1918",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L2965%20-%20Le%20Taureau%20de%20Marathon%20-%20Maurice%20Denis%20%281870-1943%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "180 × 250 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17493115",
     "titre": "Le Paradis",
     "artiste": "Maurice Denis",
@@ -13982,6 +14250,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17494323",
+    "titre": "Montée au calvaire",
+    "artiste": "Maurice Denis",
+    "annee": "1889",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Denis%2C%201889%2C%20Le%20Calvaire%20%28Climbing%20to%20Calvary%29%2C%20oil%20on%20canvas%2C%2041%20x%2032.5%20cm%2C%20Mus%C3%A9e%20d%27Orsay.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "41 × 33 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17494334",
     "titre": "Mort de Francesca de Rimini et de Paolo Malatesta",
     "artiste": "Alexandre Cabanel",
@@ -14416,6 +14699,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17495388",
+    "titre": "Portrait d'Yvonne Lerolle en trois aspects",
+    "artiste": "Maurice Denis",
+    "annee": "1897",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denis%20yvonne%20lerolle.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "170 × 110 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17495452",
+    "titre": "Régates à Perros-Guirec",
+    "artiste": "Maurice Denis",
+    "annee": "1892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/192%20Maurice%20Denis%20R%C3%A9gates%20%C3%A0%20Perros-Guirec.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "42 × 33.5 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17495461",
     "titre": "Rencontre de Faust et de Marguerite",
     "artiste": "James Tissot",
@@ -14685,6 +14998,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17496164",
+    "titre": "Vue du Forum",
+    "artiste": "Maurice Denis",
+    "annee": "1904",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/75%20-%20Mus%C3%A9e%20d%27Orsay%20-%20Vue%20du%20Forum%2C%201904%20-%20Maurice%20Denis%20-Joconde000PE018153.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "46.5 × 71 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q175036",
     "titre": "Guernica",
     "artiste": "Pablo Picasso",
@@ -14860,6 +15188,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17583670",
+    "titre": "Nativité",
+    "artiste": "Maurice Denis",
+    "annee": "1894",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustins%20-%20Nativit%C3%A9%20-%20Maurice%20Denis%2068%2015%201.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "89 × 95 cm",
+    "lieuConservation": "musée des Augustins de Toulouse",
+    "ville": "Toulouse",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -19228,6 +19571,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19833785",
+    "titre": "Le Souper à Emmaüs",
+    "artiste": "Maurice Denis",
+    "annee": "1894",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20Emma%C3%BCsgangers%20-%20s0527S2014%20-%20Van%20Gogh%20Museum.jpg",
+    "lieuConservation": "musée Van-Gogh",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1984131",
     "titre": "Saint Georges et le Dragon",
     "artiste": "Le Tintoret",
@@ -19817,6 +20173,22 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "77 × 65 cm",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/e8686b66e45b28ae22fe66620055a97f",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19888129",
+    "titre": "Le Repos des modèles",
+    "artiste": "Artiste inconnu",
+    "annee": "1905",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%20-%20Die%20Ruhepause%20der%20Modelle.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 195.5 cm",
+    "lieuConservation": "bâtiment du musée des Beaux-Arts de Winterthur",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -20542,6 +20914,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19913515",
+    "titre": "Maison et roseaux",
+    "artiste": "Artiste inconnu",
+    "annee": "1921",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%2C%201923c%20-%20Maison%20et%20roseaux.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 81 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19913543",
+    "titre": "Honfleur dans la brume",
+    "artiste": "Artiste inconnu",
+    "annee": "1911",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton-Honfleur%20dans%20la%20brume-Mus%C3%A9e%20des%20beaux-arts%20de%20Nancy.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "82 × 88 cm",
+    "lieuConservation": "musée des Beaux-Arts de Nancy",
+    "ville": "Nancy",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19917658",
     "titre": "Nu couché",
     "artiste": "Amedeo Modigliani",
@@ -21032,6 +21434,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20181182",
+    "titre": "Portrait de Gabriel Bernard de Rieux",
+    "artiste": "Maurice-Quentin de La Tour",
+    "annee": "1740",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Gabriel%20Bernard%20de%20Rieux%2000106501.jpg",
+    "technique": "papier",
+    "dimensions": "200.7 × 149.9 cm",
+    "lieuConservation": "musée J. Paul Getty",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20182178",
     "titre": "Portrait de Louise-Antoinette Feuardent",
     "artiste": "Jean-François Millet",
@@ -21247,6 +21664,21 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1917",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Chagall.%20Houses%20at%20Viciebsk.%201917.jpg",
     "dimensions": "47.3 × 61.3 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20192494",
+    "titre": "Soucis et mandarines",
+    "artiste": "Artiste inconnu",
+    "annee": "1924",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marigolds%20and%20Tangerines.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "65.3 × 54.2 cm",
     "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -28871,6 +29303,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q31607",
+    "titre": "Portrait de Pierre-Louis Laideguive",
+    "artiste": "Maurice-Quentin de La Tour",
+    "annee": "1761",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice-Quentin%20de%20La%20Tour%20-%20Pierre-Louis%20Laideguive%20-%20Google%20Art%20Project.jpg",
+    "dimensions": "947 × 763 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3171842",
     "titre": "Musique bleue et verte",
     "artiste": "Georgia O'Keeffe",
@@ -30361,6 +30807,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q34785293",
+    "titre": "Autoportrait au jabot de dentelle",
+    "artiste": "Maurice-Quentin de La Tour",
+    "annee": "1750",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Quentin%20de%20La%20Tour%20-%20Self-portrait%20with%20frill%2C%20c1750%20-%20Mus%C3%A9e%20de%20Picardie.jpg",
+    "technique": "papier",
+    "dimensions": "64.5 × 53.5 cm",
+    "lieuConservation": "musée de Picardie",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -35220,6 +35681,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q47518807",
+    "titre": "La Malade",
+    "artiste": "Artiste inconnu",
+    "annee": "1892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%20-%20La%20Malade%20-%20VZK.2016-0072%20-%20Kunsthaus%20Z%C3%BCrich.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74 × 100 cm",
+    "lieuConservation": "Kunsthaus de Zurich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q47518892",
+    "titre": "Portrait d'une femme africaine",
+    "artiste": "Artiste inconnu",
+    "annee": "1910",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%20vallotton%20l%27africaine%201507185.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100 × 81 cm",
+    "lieuConservation": "musée d'Art moderne de Troyes",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q47519597",
     "titre": "Les Cinq Peintres",
     "artiste": "Artiste inconnu",
@@ -35355,6 +35846,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q47536160",
+    "titre": "A Port",
+    "artiste": "Artiste inconnu",
+    "annee": "1901",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%2C%201901%20-%20Port.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "57 × 62 cm",
+    "lieuConservation": "musée des Beaux-Arts Pouchkine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q47540058",
     "titre": "Persée tuant le dragon",
     "artiste": "Artiste inconnu",
@@ -35368,6 +35874,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q47540124",
+    "titre": "Aïcha Goblet",
+    "artiste": "Artiste inconnu",
+    "annee": "1922",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aicha%20Goblet%2C%20by%20Felix%20Vallotton.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100 × 81 cm",
+    "lieuConservation": "Kunsthalle de Hambourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -35475,6 +35996,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q47543963",
+    "titre": "La Réussite",
+    "artiste": "Artiste inconnu",
+    "annee": "1912",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%20-%20La%20R%C3%A9ussite%20-%202459%20-%20Kunsthaus%20Z%C3%BCrich.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "90 × 117 cm",
+    "lieuConservation": "Kunsthaus de Zurich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q47544420",
     "titre": "Des sables au bord de la Loire",
     "artiste": "Artiste inconnu",
@@ -35483,6 +36019,35 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "73 × 100 cm",
     "lieuConservation": "Kunsthaus de Zurich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q47546659",
+    "titre": "Le Pont Neuf",
+    "artiste": "Artiste inconnu",
+    "annee": "1901",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%20-%20Le%20Pont-Neuf.jpeg",
+    "dimensions": "37 × 57 cm",
+    "lieuConservation": "bâtiment du musée des Beaux-Arts de Winterthur",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q47611894",
+    "titre": "Le Chapeau violet",
+    "artiste": "Artiste inconnu",
+    "annee": "1907",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%2C%201907%20-%20Le%20Chapeau%20violet.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 65.5 cm",
+    "lieuConservation": "villa Flora",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -35696,6 +36261,19 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q49178845",
+    "titre": "Annunciation",
+    "artiste": "Maurice Denis",
+    "annee": "1907",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Denis%20-%20Annunciation%20-%201947.187%20-%20Yale%20University%20Art%20Gallery.jpg",
+    "lieuConservation": "Yale University Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -36397,6 +36975,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q55417866",
+    "titre": "Portrait d'Ambroise Vollard",
+    "artiste": "Artiste inconnu",
+    "annee": "1902",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambroise%20Vollard%20by%20Vallotton.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79.3 × 63.8 cm",
+    "lieuConservation": "musée Boijmans Van Beuningen",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -37819,6 +38412,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q62108983",
+    "titre": "Femme nue assise dans un fauteuil",
+    "artiste": "Artiste inconnu",
+    "annee": "1897",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vallotton%20-%20Femme%20nue%20assise%20dans%20un%20fauteuil%2C%201897%2C%20MG%203441.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "28 × 28 cm",
+    "lieuConservation": "musée de Grenoble",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q62274515",
     "titre": "Le Bain au soir d'été",
     "artiste": "Artiste inconnu",
@@ -38240,6 +38849,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q64516656",
+    "titre": "Classical Landscape with Figures",
+    "artiste": "Maurice Denis",
+    "annee": "1898",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Denis%20-%20Classical%20Landscape%20with%20Figures%20-%2069.203%20-%20Rhode%20Island%20School%20of%20Design%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71.1 × 99.1 cm",
+    "lieuConservation": "Rhode Island School of Design Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q64517716",
     "titre": "Portrait d'Édouard Manet",
     "artiste": "Carolus-Duran",
@@ -38445,6 +39069,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q65501094",
+    "titre": "Le Christ apparaissant aux apôtres",
+    "artiste": "Maurice Denis",
+    "annee": "1917",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Christ%20apparaissant%20aux%20ap%C3%B4tres%2C%201917%2C%20Maurice%20Denis.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79.2 × 62.4 cm",
+    "lieuConservation": "collection du musée des Beaux-Arts de Brest",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -38853,6 +39492,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q69412124",
+    "titre": "La communion de Jeanne d'Arc",
+    "artiste": "Maurice Denis",
+    "annee": "1909",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denis-Maurice%20Jeanne-dArc%201200.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Musée des Beaux-Arts de Lyon",
+    "ville": "Lyon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q698015",
     "titre": "La Madone à l'œillet",
     "artiste": "Léonard de Vinci",
@@ -38998,6 +39651,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée de l’Histoire de France",
     "ville": "Versailles",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q71828572",
+    "titre": "Madame Du Châtelet at her Desk",
+    "artiste": "Maurice-Quentin de La Tour",
+    "annee": "1750",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emilie%20Chatelet%20portrait%20by%20Latour.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "120 × 100 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/403078375cfc11dcd207006e8f07866b",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -40754,6 +41422,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q93731220",
+    "titre": "Baigneuses à Port-Blanc",
+    "artiste": "Maurice Denis",
+    "annee": "1925",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baigneuses%20%C3%A0%20Port-Blanc.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "85 × 56 cm",
+    "lieuConservation": "musée de Pont-Aven",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q93897340",
     "titre": "Canard colvert à la bigarade",
     "artiste": "Jean Siméon Chardin",
@@ -40840,6 +41523,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q94636886",
+    "titre": "Trois femmes et une petite fille jouant dans l'eau",
+    "artiste": "Artiste inconnu",
+    "annee": "1907",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%2C%201907%20-%20Trois%20femmes%20et%20une%20petite%20fille%20jouant%20dans%20l%27eau.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130.5 × 195.5 cm",
+    "lieuConservation": "Kunstmuseum Bâle",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -41082,6 +41780,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q96890762",
+    "titre": "Verger à l'Ermitage",
+    "artiste": "Maurice Denis",
+    "annee": "1892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Verger%20%C3%A0%20l%27Ermitage%2C%20Maurice%20Denis.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "57 × 47 cm",
+    "lieuConservation": "Clemens Sels Museum Neuss",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q969367",
     "titre": "La Femme à la balance",
     "artiste": "Johannes Vermeer",
@@ -41219,6 +41932,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q97578512",
+    "titre": "Messe devant la tombe d'Ernest Psichari",
+    "artiste": "Maurice Denis",
+    "annee": "1924",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denis%2C%20Maurice%20-%20Messe%20devant%20la%20tombe%20d%27Ernest%20Psichari%20-%2087.2%20-%20Mus%C3%A9e%20de%20la%20Vie%20romantique.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48 × 49.5 cm",
+    "lieuConservation": "musée de la Vie romantique",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q97606142",
     "titre": "Portrait de M. Victor Hugo",
     "artiste": "Léon Bonnat",
@@ -41276,6 +42004,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q97860806",
+    "titre": "Femme nue dormant au bord de l'eau",
+    "artiste": "Artiste inconnu",
+    "annee": "1921",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vallotton%2C%20Femme%20nue%20dormant%20au%20bord%20de%20l%27eau.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "122.5 × 192.5 cm",
+    "lieuConservation": "musée d'Art moderne et contemporain de Strasbourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -41424,7 +42168,7 @@ export const FACETTES = {
   "artistes": [
     {
       "valeur": "Artiste inconnu",
-      "nombre": 129
+      "nombre": 147
     },
     {
       "valeur": "Claude Monet",
@@ -41469,6 +42213,10 @@ export const FACETTES = {
     {
       "valeur": "Odilon Redon",
       "nombre": 38
+    },
+    {
+      "valeur": "Maurice Denis",
+      "nombre": 36
     },
     {
       "valeur": "Titien",
@@ -41711,10 +42459,6 @@ export const FACETTES = {
       "nombre": 11
     },
     {
-      "valeur": "Maurice Denis",
-      "nombre": 11
-    },
-    {
       "valeur": "Léon Bonnat",
       "nombre": 11
     },
@@ -41792,6 +42536,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Pierre Paul Rubens",
+      "nombre": 7
+    },
+    {
+      "valeur": "Maurice-Quentin de La Tour",
       "nombre": 7
     },
     {
@@ -43382,7 +44130,7 @@ export const FACETTES = {
   "musees": [
     {
       "valeur": "Musée d'Orsay",
-      "nombre": 724
+      "nombre": 732
     },
     {
       "valeur": "National Gallery",
@@ -43414,7 +44162,7 @@ export const FACETTES = {
     },
     {
       "valeur": "National Gallery of Art",
-      "nombre": 40
+      "nombre": 41
     },
     {
       "valeur": "musée de l'Ermitage",
@@ -43438,14 +44186,18 @@ export const FACETTES = {
     },
     {
       "valeur": "musée des Beaux-Arts Pouchkine",
-      "nombre": 17
-    },
-    {
-      "valeur": "galerie des Offices",
-      "nombre": 16
+      "nombre": 18
     },
     {
       "valeur": "musée J. Paul Getty",
+      "nombre": 17
+    },
+    {
+      "valeur": "Alte Nationalgalerie",
+      "nombre": 16
+    },
+    {
+      "valeur": "galerie des Offices",
       "nombre": 16
     },
     {
@@ -43453,19 +44205,19 @@ export const FACETTES = {
       "nombre": 16
     },
     {
-      "valeur": "Alte Nationalgalerie",
-      "nombre": 15
-    },
-    {
       "valeur": "musée Kröller-Müller",
       "nombre": 13
     },
     {
       "valeur": "Musée des Beaux-Arts de Lyon",
-      "nombre": 12
+      "nombre": 13
     },
     {
       "valeur": "Galerie Tretiakov",
+      "nombre": 11
+    },
+    {
+      "valeur": "musée Van-Gogh",
       "nombre": 11
     },
     {
@@ -43473,11 +44225,11 @@ export const FACETTES = {
       "nombre": 11
     },
     {
-      "valeur": "Rijksmuseum",
+      "valeur": "musée des Beaux-Arts de la ville de Paris",
       "nombre": 10
     },
     {
-      "valeur": "musée Van-Gogh",
+      "valeur": "Rijksmuseum",
       "nombre": 10
     },
     {
@@ -43486,10 +44238,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'Art moderne de Paris",
-      "nombre": 9
-    },
-    {
-      "valeur": "musée des Beaux-Arts de la ville de Paris",
       "nombre": 9
     },
     {
@@ -43517,6 +44265,10 @@ export const FACETTES = {
       "nombre": 8
     },
     {
+      "valeur": "Kunstmuseum Bâle",
+      "nombre": 8
+    },
+    {
       "valeur": "Galeries nationales d'Écosse",
       "nombre": 8
     },
@@ -43526,6 +44278,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Cleveland Museum of Art",
+      "nombre": 8
+    },
+    {
+      "valeur": "Kunsthaus de Zurich",
       "nombre": 8
     },
     {
@@ -43553,7 +44309,7 @@ export const FACETTES = {
       "nombre": 7
     },
     {
-      "valeur": "Kunstmuseum Bâle",
+      "valeur": "Kunsthalle de Hambourg",
       "nombre": 7
     },
     {
@@ -43581,6 +44337,14 @@ export const FACETTES = {
       "nombre": 6
     },
     {
+      "valeur": "musée d'Art moderne et contemporain de Strasbourg",
+      "nombre": 6
+    },
+    {
+      "valeur": "musée Wallraf-Richartz",
+      "nombre": 6
+    },
+    {
       "valeur": "musée Solomon R. Guggenheim",
       "nombre": 6
     },
@@ -43593,20 +44357,8 @@ export const FACETTES = {
       "nombre": 6
     },
     {
-      "valeur": "Kunsthalle de Hambourg",
-      "nombre": 6
-    },
-    {
       "valeur": "Musée d'Art d'Indianapolis",
       "nombre": 6
-    },
-    {
-      "valeur": "Kunsthaus de Zurich",
-      "nombre": 6
-    },
-    {
-      "valeur": "musée d'Art moderne et contemporain de Strasbourg",
-      "nombre": 5
     },
     {
       "valeur": "Galerie nationale de Prague",
@@ -43617,15 +44369,15 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "musée Wallraf-Richartz",
-      "nombre": 5
-    },
-    {
       "valeur": "Phillips Collection",
       "nombre": 5
     },
     {
       "valeur": "musée d'art de São Paulo",
+      "nombre": 5
+    },
+    {
+      "valeur": "Yale University Art Gallery",
       "nombre": 5
     },
     {
@@ -43665,6 +44417,10 @@ export const FACETTES = {
       "nombre": 5
     },
     {
+      "valeur": "collection du musée des Beaux-Arts de Brest",
+      "nombre": 5
+    },
+    {
       "valeur": "Collection Bemberg",
       "nombre": 5
     },
@@ -43677,11 +44433,15 @@ export const FACETTES = {
       "nombre": 4
     },
     {
+      "valeur": "musée départemental Maurice-Denis",
+      "nombre": 4
+    },
+    {
       "valeur": "pinacothèque de Brera",
       "nombre": 4
     },
     {
-      "valeur": "Yale University Art Gallery",
+      "valeur": "musée des Beaux-Arts de Nancy",
       "nombre": 4
     },
     {
@@ -43733,10 +44493,6 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "collection du musée des Beaux-Arts de Brest",
-      "nombre": 4
-    },
-    {
       "valeur": "musée de l'Armée",
       "nombre": 3
     },
@@ -43746,6 +44502,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Petit Palais / Musée d'art moderne",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée national d'Art de Catalogne",
       "nombre": 3
     },
     {
@@ -43789,7 +44549,7 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "musée des Beaux-Arts de Nancy",
+      "valeur": "musée d'Art moderne de Troyes",
       "nombre": 3
     },
     {
@@ -43802,6 +44562,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée des Beaux-Arts de Berne",
+      "nombre": 3
+    },
+    {
+      "valeur": "villa Flora",
       "nombre": 3
     },
     {
@@ -43849,6 +44613,10 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "musée de Grenoble",
+      "nombre": 3
+    },
+    {
       "valeur": "musée Toulouse-Lautrec",
       "nombre": 3
     },
@@ -43863,6 +44631,10 @@ export const FACETTES = {
     {
       "valeur": "Institut Courtauld",
       "nombre": 3
+    },
+    {
+      "valeur": "musée Léon-Dierx",
+      "nombre": 2
     },
     {
       "valeur": "Ca' Rezzonico",
@@ -43890,10 +44662,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Musée d'Art de Columbus",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée national d'Art de Catalogne",
       "nombre": 2
     },
     {
@@ -43941,7 +44709,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée d'Art moderne de Troyes",
+      "valeur": "musée Cognacq-Jay",
       "nombre": 2
     },
     {
@@ -43958,6 +44726,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Centre national des arts plastiques",
+      "nombre": 2
+    },
+    {
+      "valeur": "Stiftung Weimar Klassik",
       "nombre": 2
     },
     {
@@ -43981,6 +44753,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "musée des Augustins de Toulouse",
+      "nombre": 2
+    },
+    {
       "valeur": "Fitzwilliam Museum",
       "nombre": 2
     },
@@ -44001,15 +44777,15 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "villa Flora",
-      "nombre": 2
-    },
-    {
       "valeur": "collection de la maison d'Orléans",
       "nombre": 2
     },
     {
       "valeur": "musée des Beaux-Arts de Rouen",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée Boijmans Van Beuningen",
       "nombre": 2
     },
     {
@@ -44026,6 +44802,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée national des Beaux-Arts de Biélorussie",
+      "nombre": 2
+    },
+    {
+      "valeur": "bâtiment du musée des Beaux-Arts de Winterthur",
       "nombre": 2
     },
     {
@@ -44070,10 +44850,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée Hammer",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée de Grenoble",
       "nombre": 2
     },
     {
@@ -44125,6 +44901,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Rhode Island School of Design Museum",
+      "nombre": 2
+    },
+    {
       "valeur": "Musée des beaux-arts de l'Ontario",
       "nombre": 2
     },
@@ -44162,6 +44942,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'art (bâtiment)",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Carnavalet",
       "nombre": 1
     },
     {
@@ -44301,6 +45085,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "fondation fédérale Gottfried Keller",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/803263b92f048056ce3270a1e2068da4",
       "nombre": 1
     },
@@ -44401,6 +45189,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée Antoine-Lécuyer",
+      "nombre": 1
+    },
+    {
       "valeur": "Collezioni comunali d'Arte",
       "nombre": 1
     },
@@ -44450,6 +45242,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée diocésain de Milan",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée des Beaux-Arts d'Orléans",
       "nombre": 1
     },
     {
@@ -44529,10 +45325,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée des Augustins de Toulouse",
-      "nombre": 1
-    },
-    {
       "valeur": "musée de Basse-Saxe",
       "nombre": 1
     },
@@ -44542,6 +45334,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Musée Hirshhorn et jardin de sculptures",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/2178be7afb5090749152425bbc42f3c7",
       "nombre": 1
     },
     {
@@ -44590,10 +45386,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Albertina",
-      "nombre": 1
-    },
-    {
-      "valeur": "musée Boijmans Van Beuningen",
       "nombre": 1
     },
     {
@@ -44670,10 +45462,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Dixon Gallery and Gardens",
-      "nombre": 1
-    },
-    {
-      "valeur": "Stiftung Weimar Klassik",
       "nombre": 1
     },
     {
@@ -44874,6 +45662,10 @@ export const FACETTES = {
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/4e1a94b0071454807677af61ec722470",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée de Picardie",
       "nombre": 1
     },
     {
@@ -45085,10 +45877,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée Léon-Dierx",
-      "nombre": 1
-    },
-    {
       "valeur": "http://www.wikidata.org/.well-known/genid/3728fb049d38a1d9d6f16174add27355",
       "nombre": 1
     },
@@ -45133,10 +45921,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Rhode Island School of Design Museum",
-      "nombre": 1
-    },
-    {
       "valeur": "musée du château de Flers",
       "nombre": 1
     },
@@ -45162,6 +45946,10 @@ export const FACETTES = {
     },
     {
       "valeur": "palais de Caserte",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/403078375cfc11dcd207006e8f07866b",
       "nombre": 1
     },
     {
@@ -45197,6 +45985,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée de Pont-Aven",
+      "nombre": 1
+    },
+    {
       "valeur": "musée Granet",
       "nombre": 1
     },
@@ -45213,11 +46005,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Clemens Sels Museum Neuss",
+      "nombre": 1
+    },
+    {
       "valeur": "Hill-Stead Museum",
       "nombre": 1
     },
     {
-      "valeur": "musée Cognacq-Jay",
+      "valeur": "musée de la Vie romantique",
       "nombre": 1
     },
     {
@@ -45236,7 +46032,7 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 2760
+      "nombre": 2810
     },
     {
       "valeur": "Impressionnisme",
@@ -45304,11 +46100,11 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 1516
+      "nombre": 1531
     },
     {
       "valeur": "XXe siècle",
-      "nombre": 593
+      "nombre": 621
     },
     {
       "valeur": "XVIIe siècle",
@@ -45320,7 +46116,7 @@ export const FACETTES = {
     },
     {
       "valeur": "XVIIIe siècle",
-      "nombre": 123
+      "nombre": 129
     },
     {
       "valeur": "XVe siècle",

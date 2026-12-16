@@ -290,6 +290,25 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "franz-marc-la-quete-spirituelle-et-coloree-d-un-pionnier-de",
+    "titre": "Franz Marc : la quête spirituelle et colorée d'un pionnier de l'expressionnisme",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/131504-000-A/l-expressionniste-franz-marc/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/zToYNPaSPA3JEWkNpTpzYB/1920x1080?type=TEXT&watermark=true",
+    "description": "Chevaux bleus, paysages vibrants et animaux aux couleurs irréelles : Franz Marc a développé un univers pictural singulier, où la couleur devient un véritable langage émotionnel et spirituel. Cofondateur du mouvement Der Blaue Reiter (Le Cavalier bleu), il cherche à dépasser la simple représentation du réel pour exprimer l'essence profonde du monde vivant. Ce documentaire d'ARTE nous invite à découvrir le parcours d'un artiste majeur de l'expressionnisme allemand, dont l'œuvre, interrompue par la Première Guerre mondiale, continue de fasciner par sa puissance poétique.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Allemagne"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Expressionnisme allemand"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "georgia-o-keeffe-figure-du-modernisme-americain",
     "titre": "Georgia O’Keeffe, figure du modernisme américain",
     "type": "podcast",
@@ -310,6 +329,22 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "mouvements": [
       "Modernisme"
     ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-fayet-le-destin-d-un-collectionneur-et-mecene-vision",
+    "titre": "Gustave Fayet : le destin d'un collectionneur et mécène visionnaire",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/127498-000-A/une-vie-pour-l-art-gustave-fayet/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/6wKDjXBMhytfRXULs5wVYD/1920x1080?type=TEXT&watermark=true",
+    "description": "Artiste, collectionneur et mécène, Gustave Fayet (1865-1925) a consacré sa vie à l'art sous toutes ses formes. Visionnaire, il fut l'un des premiers à reconnaître le talent de peintres comme Gauguin, Van Gogh ou Odilon Redon, constituant une collection exceptionnelle et soutenant activement la création de son époque. Mais Fayet était aussi un artiste à part entière, explorant la peinture, les arts décoratifs et la céramique. Ce documentaire d'ARTE retrace le parcours fascinant d'un homme dont la passion pour l'art a largement dépassé les frontières de la collection.",
+    "rubrique": "Curiosités",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
     "statut": "valide"
   },
   {
@@ -394,6 +429,29 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "la-chapelle-sixtine-quand-l-art-et-la-musique-se-rencontrent",
+    "titre": "La chapelle Sixtine : quand l'art et la musique se rencontrent",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/euphonia-la-chapelle-sixtine-a-voir-et-a-entendre-2-5-1ere-diffusion-03-01-1995-7117262",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3b4febc6-9f60-48b3-9646-75cc6e5df5d9/1200x680",
+    "datePublication": "2025-03-04",
+    "description": "Chef-d'œuvre absolu de la Renaissance, la chapelle Sixtine fascine autant par la puissance de ses fresques que par la richesse de son histoire musicale. De Michel-Ange à la tradition polyphonique du Vatican, ce lieu exceptionnel est aussi un espace où peinture, architecture et musique sacrée dialoguent depuis des siècles. Cette émission des Nuits de France Culture nous invite à découvrir la chapelle Sixtine autrement, en explorant ses trésors artistiques autant que son univers sonore. Une immersion sensible au cœur de l'un des lieux les plus extraordinaires de l'histoire de l'art.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Michel-Ange Buronarroti"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
   },
   {
     "id": "la-dame-a-la-licorne-le-portrait-ideal-du-divin-raphael-vu-a",
@@ -552,6 +610,51 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     ],
     "dateAjout": "2026-12-16",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "michel-ange-le-scandale-des-corps-nus-de-la-chapelle-sixtine",
+    "titre": "Michel-Ange : le scandale des corps nus de la chapelle Sixtine",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/120909-000-A/michel-ange-scandale-a-la-chapelle-sixtine/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/Ze9WLnxHMCHgMjKSr8xDkj/1920x1080?type=TEXT&watermark=true",
+    "description": "Lorsqu'il réalise le Jugement dernier dans la chapelle Sixtine, Michel-Ange provoque une véritable onde de choc. Corps nus, musculatures puissantes et représentations audacieuses du sacré : son œuvre bouscule les conventions religieuses et artistiques de son époque, suscitant admiration et indignation. Comment ce chef-d'œuvre de la Renaissance a-t-il pu devenir un objet de controverse au cœur même du Vatican ? Ce documentaire d'ARTE revient sur une affaire fascinante, à la croisée de l'histoire de l'art, de la religion et de la censure.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Michel-Ange Buronarroti"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "michel-ange-les-secrets-techniques-du-chef-d-uvre-de-la-chap",
+    "titre": "Michel-Ange : les secrets techniques du chef-d’œuvre de la chapelle Sixtine",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/euphonia-la-chapelle-sixtine-a-voir-et-a-entendre-3-5-1ere-diffusion-04-01-1995-8610316",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/5ff3c014-7a28-4448-a494-f37816cc8cb8/1200x680",
+    "datePublication": "2025-03-05",
+    "description": "Comment Michel-Ange a-t-il donné naissance aux fresques monumentales de la chapelle Sixtine ? À l'occasion de leur restauration, cette émission nous plonge dans les coulisses de ce chef-d'œuvre de la Renaissance, en explorant les techniques picturales singulières du maître, son travail de la couleur et sa manière de représenter les grandes scènes bibliques. De la technique de la fresque aux choix artistiques qui font toute la force de son œuvre, une immersion passionnante dans le processus créatif de l'un des plus grands génies de l'histoire de l'art. Le parcours est également ponctué de compositions chorales qui rappellent la richesse musicale de la chapelle papale.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Michel-Ange Buronarroti"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
     "statut": "valide"
   },
   {
@@ -762,6 +865,41 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "franz-marc-la-quete-spirituelle-et-coloree-d-un-pionnier-de",
+    "titre": "Franz Marc : la quête spirituelle et colorée d'un pionnier de l'expressionnisme",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/131504-000-A/l-expressionniste-franz-marc/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/zToYNPaSPA3JEWkNpTpzYB/1920x1080?type=TEXT&watermark=true",
+    "description": "Chevaux bleus, paysages vibrants et animaux aux couleurs irréelles : Franz Marc a développé un univers pictural singulier, où la couleur devient un véritable langage émotionnel et spirituel. Cofondateur du mouvement Der Blaue Reiter (Le Cavalier bleu), il cherche à dépasser la simple représentation du réel pour exprimer l'essence profonde du monde vivant. Ce documentaire d'ARTE nous invite à découvrir le parcours d'un artiste majeur de l'expressionnisme allemand, dont l'œuvre, interrompue par la Première Guerre mondiale, continue de fasciner par sa puissance poétique.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Allemagne"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Expressionnisme allemand"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-fayet-le-destin-d-un-collectionneur-et-mecene-vision",
+    "titre": "Gustave Fayet : le destin d'un collectionneur et mécène visionnaire",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/127498-000-A/une-vie-pour-l-art-gustave-fayet/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/6wKDjXBMhytfRXULs5wVYD/1920x1080?type=TEXT&watermark=true",
+    "description": "Artiste, collectionneur et mécène, Gustave Fayet (1865-1925) a consacré sa vie à l'art sous toutes ses formes. Visionnaire, il fut l'un des premiers à reconnaître le talent de peintres comme Gauguin, Van Gogh ou Odilon Redon, constituant une collection exceptionnelle et soutenant activement la création de son époque. Mais Fayet était aussi un artiste à part entière, explorant la peinture, les arts décoratifs et la céramique. Ce documentaire d'ARTE retrace le parcours fascinant d'un homme dont la passion pour l'art a largement dépassé les frontières de la collection.",
+    "rubrique": "Curiosités",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "henri-matisse-quatre-tableaux-pour-comprendre-une-revolution",
     "titre": "Henri Matisse : quatre tableaux pour comprendre une révolution artistique",
     "type": "article",
@@ -779,6 +917,29 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     ],
     "mouvements": [
       "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "la-chapelle-sixtine-quand-l-art-et-la-musique-se-rencontrent",
+    "titre": "La chapelle Sixtine : quand l'art et la musique se rencontrent",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/euphonia-la-chapelle-sixtine-a-voir-et-a-entendre-2-5-1ere-diffusion-03-01-1995-7117262",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3b4febc6-9f60-48b3-9646-75cc6e5df5d9/1200x680",
+    "datePublication": "2025-03-04",
+    "description": "Chef-d'œuvre absolu de la Renaissance, la chapelle Sixtine fascine autant par la puissance de ses fresques que par la richesse de son histoire musicale. De Michel-Ange à la tradition polyphonique du Vatican, ce lieu exceptionnel est aussi un espace où peinture, architecture et musique sacrée dialoguent depuis des siècles. Cette émission des Nuits de France Culture nous invite à découvrir la chapelle Sixtine autrement, en explorant ses trésors artistiques autant que son univers sonore. Une immersion sensible au cœur de l'un des lieux les plus extraordinaires de l'histoire de l'art.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Michel-Ange Buronarroti"
+    ],
+    "mouvements": [
+      "Renaissance"
     ],
     "statut": "valide"
   },
@@ -810,6 +971,51 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     ],
     "dateAjout": "2026-12-16",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "michel-ange-le-scandale-des-corps-nus-de-la-chapelle-sixtine",
+    "titre": "Michel-Ange : le scandale des corps nus de la chapelle Sixtine",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/120909-000-A/michel-ange-scandale-a-la-chapelle-sixtine/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/Ze9WLnxHMCHgMjKSr8xDkj/1920x1080?type=TEXT&watermark=true",
+    "description": "Lorsqu'il réalise le Jugement dernier dans la chapelle Sixtine, Michel-Ange provoque une véritable onde de choc. Corps nus, musculatures puissantes et représentations audacieuses du sacré : son œuvre bouscule les conventions religieuses et artistiques de son époque, suscitant admiration et indignation. Comment ce chef-d'œuvre de la Renaissance a-t-il pu devenir un objet de controverse au cœur même du Vatican ? Ce documentaire d'ARTE revient sur une affaire fascinante, à la croisée de l'histoire de l'art, de la religion et de la censure.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Michel-Ange Buronarroti"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "michel-ange-les-secrets-techniques-du-chef-d-uvre-de-la-chap",
+    "titre": "Michel-Ange : les secrets techniques du chef-d’œuvre de la chapelle Sixtine",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/euphonia-la-chapelle-sixtine-a-voir-et-a-entendre-3-5-1ere-diffusion-04-01-1995-8610316",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/5ff3c014-7a28-4448-a494-f37816cc8cb8/1200x680",
+    "datePublication": "2025-03-05",
+    "description": "Comment Michel-Ange a-t-il donné naissance aux fresques monumentales de la chapelle Sixtine ? À l'occasion de leur restauration, cette émission nous plonge dans les coulisses de ce chef-d'œuvre de la Renaissance, en explorant les techniques picturales singulières du maître, son travail de la couleur et sa manière de représenter les grandes scènes bibliques. De la technique de la fresque aux choix artistiques qui font toute la force de son œuvre, une immersion passionnante dans le processus créatif de l'un des plus grands génies de l'histoire de l'art. Le parcours est également ponctué de compositions chorales qui rappellent la richesse musicale de la chapelle papale.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Michel-Ange Buronarroti"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
     "statut": "valide"
   },
   {
@@ -1744,6 +1950,25 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "franz-marc-la-quete-spirituelle-et-coloree-d-un-pionnier-de",
+    "titre": "Franz Marc : la quête spirituelle et colorée d'un pionnier de l'expressionnisme",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/131504-000-A/l-expressionniste-franz-marc/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/zToYNPaSPA3JEWkNpTpzYB/1920x1080?type=TEXT&watermark=true",
+    "description": "Chevaux bleus, paysages vibrants et animaux aux couleurs irréelles : Franz Marc a développé un univers pictural singulier, où la couleur devient un véritable langage émotionnel et spirituel. Cofondateur du mouvement Der Blaue Reiter (Le Cavalier bleu), il cherche à dépasser la simple représentation du réel pour exprimer l'essence profonde du monde vivant. Ce documentaire d'ARTE nous invite à découvrir le parcours d'un artiste majeur de l'expressionnisme allemand, dont l'œuvre, interrompue par la Première Guerre mondiale, continue de fasciner par sa puissance poétique.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Allemagne"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Expressionnisme allemand"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "georgia-o-keeffe-figure-du-modernisme-americain",
     "titre": "Georgia O’Keeffe, figure du modernisme américain",
     "type": "podcast",
@@ -1764,6 +1989,22 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "mouvements": [
       "Modernisme"
     ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-fayet-le-destin-d-un-collectionneur-et-mecene-vision",
+    "titre": "Gustave Fayet : le destin d'un collectionneur et mécène visionnaire",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/127498-000-A/une-vie-pour-l-art-gustave-fayet/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/6wKDjXBMhytfRXULs5wVYD/1920x1080?type=TEXT&watermark=true",
+    "description": "Artiste, collectionneur et mécène, Gustave Fayet (1865-1925) a consacré sa vie à l'art sous toutes ses formes. Visionnaire, il fut l'un des premiers à reconnaître le talent de peintres comme Gauguin, Van Gogh ou Odilon Redon, constituant une collection exceptionnelle et soutenant activement la création de son époque. Mais Fayet était aussi un artiste à part entière, explorant la peinture, les arts décoratifs et la céramique. Ce documentaire d'ARTE retrace le parcours fascinant d'un homme dont la passion pour l'art a largement dépassé les frontières de la collection.",
+    "rubrique": "Curiosités",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
     "statut": "valide"
   },
   {
@@ -1848,6 +2089,29 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "la-chapelle-sixtine-quand-l-art-et-la-musique-se-rencontrent",
+    "titre": "La chapelle Sixtine : quand l'art et la musique se rencontrent",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/euphonia-la-chapelle-sixtine-a-voir-et-a-entendre-2-5-1ere-diffusion-03-01-1995-7117262",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3b4febc6-9f60-48b3-9646-75cc6e5df5d9/1200x680",
+    "datePublication": "2025-03-04",
+    "description": "Chef-d'œuvre absolu de la Renaissance, la chapelle Sixtine fascine autant par la puissance de ses fresques que par la richesse de son histoire musicale. De Michel-Ange à la tradition polyphonique du Vatican, ce lieu exceptionnel est aussi un espace où peinture, architecture et musique sacrée dialoguent depuis des siècles. Cette émission des Nuits de France Culture nous invite à découvrir la chapelle Sixtine autrement, en explorant ses trésors artistiques autant que son univers sonore. Une immersion sensible au cœur de l'un des lieux les plus extraordinaires de l'histoire de l'art.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Michel-Ange Buronarroti"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
   },
   {
     "id": "la-dame-a-la-licorne-le-portrait-ideal-du-divin-raphael-vu-a",
@@ -2006,6 +2270,51 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "dateAjout": "2026-12-16",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "michel-ange-le-scandale-des-corps-nus-de-la-chapelle-sixtine",
+    "titre": "Michel-Ange : le scandale des corps nus de la chapelle Sixtine",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/120909-000-A/michel-ange-scandale-a-la-chapelle-sixtine/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/Ze9WLnxHMCHgMjKSr8xDkj/1920x1080?type=TEXT&watermark=true",
+    "description": "Lorsqu'il réalise le Jugement dernier dans la chapelle Sixtine, Michel-Ange provoque une véritable onde de choc. Corps nus, musculatures puissantes et représentations audacieuses du sacré : son œuvre bouscule les conventions religieuses et artistiques de son époque, suscitant admiration et indignation. Comment ce chef-d'œuvre de la Renaissance a-t-il pu devenir un objet de controverse au cœur même du Vatican ? Ce documentaire d'ARTE revient sur une affaire fascinante, à la croisée de l'histoire de l'art, de la religion et de la censure.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Michel-Ange Buronarroti"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "michel-ange-les-secrets-techniques-du-chef-d-uvre-de-la-chap",
+    "titre": "Michel-Ange : les secrets techniques du chef-d’œuvre de la chapelle Sixtine",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/euphonia-la-chapelle-sixtine-a-voir-et-a-entendre-3-5-1ere-diffusion-04-01-1995-8610316",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/5ff3c014-7a28-4448-a494-f37816cc8cb8/1200x680",
+    "datePublication": "2025-03-05",
+    "description": "Comment Michel-Ange a-t-il donné naissance aux fresques monumentales de la chapelle Sixtine ? À l'occasion de leur restauration, cette émission nous plonge dans les coulisses de ce chef-d'œuvre de la Renaissance, en explorant les techniques picturales singulières du maître, son travail de la couleur et sa manière de représenter les grandes scènes bibliques. De la technique de la fresque aux choix artistiques qui font toute la force de son œuvre, une immersion passionnante dans le processus créatif de l'un des plus grands génies de l'histoire de l'art. Le parcours est également ponctué de compositions chorales qui rappellent la richesse musicale de la chapelle papale.",
+    "rubrique": "Artistes",
+    "pays": [
+      "Italie"
+    ],
+    "dateAjout": "2026-12-16",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Michel-Ange Buronarroti"
+    ],
+    "mouvements": [
+      "Renaissance"
+    ],
     "statut": "valide"
   },
   {

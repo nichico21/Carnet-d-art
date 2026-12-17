@@ -900,6 +900,28 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "renoir-in-love-la-peinture-comme-celebration-de-l-amour-et-d",
+    "titre": "Renoir in Love : la peinture comme célébration de l'amour et de la beauté",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/127035-000-A/renoir-in-love/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/LYTXqiFDvVfDR6DQUzE4NJ/1920x1080?type=TEXT&watermark=true",
+    "description": "Figures féminines lumineuses, scènes de fête et instants de bonheur partagé : Pierre-Auguste Renoir a fait de l'amour, de la sensualité et de la joie de vivre des thèmes centraux de son œuvre. Des premières toiles impressionnistes à ses compositions plus tardives, son regard sur les corps et les relations humaines témoigne d'une fascination constante pour la beauté du monde. Ce documentaire d'ARTE nous invite à redécouvrir un peintre qui a placé les émotions et la douceur de vivre au cœur de son art.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Auguste Renoir"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "van-dyck-huit-portraits-pour-decouvrir-le-genie-du-maitre-fl",
     "titre": "Van Dyck : huit portraits pour découvrir le génie du maître flamand",
     "type": "article",
@@ -997,6 +1019,28 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "mouvements": [
       "Post-impressionnisme",
       "Art moderne"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "renoir-in-love-la-peinture-comme-celebration-de-l-amour-et-d",
+    "titre": "Renoir in Love : la peinture comme célébration de l'amour et de la beauté",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/127035-000-A/renoir-in-love/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/LYTXqiFDvVfDR6DQUzE4NJ/1920x1080?type=TEXT&watermark=true",
+    "description": "Figures féminines lumineuses, scènes de fête et instants de bonheur partagé : Pierre-Auguste Renoir a fait de l'amour, de la sensualité et de la joie de vivre des thèmes centraux de son œuvre. Des premières toiles impressionnistes à ses compositions plus tardives, son regard sur les corps et les relations humaines témoigne d'une fascination constante pour la beauté du monde. Ce documentaire d'ARTE nous invite à redécouvrir un peintre qui a placé les émotions et la douceur de vivre au cœur de son art.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Auguste Renoir"
+    ],
+    "mouvements": [
+      "Impressionnisme"
     ],
     "statut": "valide"
   },
@@ -2722,6 +2766,28 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "mouvements": [
       "Baroque"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "renoir-in-love-la-peinture-comme-celebration-de-l-amour-et-d",
+    "titre": "Renoir in Love : la peinture comme célébration de l'amour et de la beauté",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/127035-000-A/renoir-in-love/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/LYTXqiFDvVfDR6DQUzE4NJ/1920x1080?type=TEXT&watermark=true",
+    "description": "Figures féminines lumineuses, scènes de fête et instants de bonheur partagé : Pierre-Auguste Renoir a fait de l'amour, de la sensualité et de la joie de vivre des thèmes centraux de son œuvre. Des premières toiles impressionnistes à ses compositions plus tardives, son regard sur les corps et les relations humaines témoigne d'une fascination constante pour la beauté du monde. Ce documentaire d'ARTE nous invite à redécouvrir un peintre qui a placé les émotions et la douceur de vivre au cœur de son art.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Auguste Renoir"
+    ],
+    "mouvements": [
+      "Impressionnisme"
     ],
     "statut": "valide"
   },

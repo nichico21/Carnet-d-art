@@ -1,0 +1,36 @@
+{
+  "id": "paul-cezanne-aux-origines-de-l-art-moderne",
+  "titre": "Paul Cézanne : aux origines de l'art moderne",
+  "type": "documentaire",
+  "source": "Arte",
+  "url": "https://www.arte.tv/fr/videos/124811-000-A/paul-cezanne-pionnier-de-l-art-moderne/",
+  "imageUrl": "https://api-cdn.arte.tv/img/v2/image/e4TuYAkGe2W6KxdatLUSxS/1920x1080?type=TEXT&watermark=true",
+  "duree": null,
+  "datePublication": null,
+  "dateAjout": "2026-12-17",
+  "compteurConsultations": 0,
+  "themesLies": [],
+  "statut": "valide",
+  "pays": [
+    "France"
+  ],
+  "lieux": [],
+  "description": "Longtemps incompris, Paul Cézanne a pourtant profondément bouleversé l'histoire de la peinture. En déconstruisant les perspectives traditionnelles, en explorant les volumes et en faisant de la couleur un véritable outil de construction de l'image, il ouvre la voie aux grandes révolutions artistiques du XXe siècle, notamment au cubisme. Des paysages de Provence aux célèbres natures mortes, ce documentaire d'ARTE nous invite à découvrir le parcours d'un artiste exigeant et visionnaire, considéré comme l'un des pères de l'art moderne.",
+  "motsCles": [],
+  "oeuvresLiees": [],
+  "artistes": [
+    "Paul Cézanne"
+  ],
+  "mouvements": [
+    "Post-impressionnisme",
+    "Art moderne"
+  ],
+  "epoques": [],
+  "disciplines": [],
+  "museesIds": [],
+  "sourceId": null,
+  "guid": null,
+  "acces": null,
+  "etiquetagePar": "manuel",
+  "rubrique": "Artistes"
+}

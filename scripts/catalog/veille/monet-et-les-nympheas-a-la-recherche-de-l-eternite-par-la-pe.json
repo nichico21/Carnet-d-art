@@ -1,0 +1,37 @@
+{
+  "id": "monet-et-les-nympheas-a-la-recherche-de-l-eternite-par-la-pe",
+  "titre": "Monet et les Nymphéas : à la recherche de l'éternité par la peinture",
+  "type": "documentaire",
+  "source": "Arte",
+  "url": "https://www.arte.tv/fr/videos/128087-000-A/monet-et-les-nympheas-l-eternite-retrouvee/",
+  "imageUrl": "https://api-cdn.arte.tv/img/v2/image/AXt7CxBPHGyPjwGwx9gePP/1920x1080?type=TEXT&watermark=true",
+  "duree": null,
+  "datePublication": null,
+  "dateAjout": "2026-12-17",
+  "compteurConsultations": 0,
+  "themesLies": [],
+  "statut": "valide",
+  "pays": [
+    "France"
+  ],
+  "lieux": [],
+  "description": "Pendant les dernières décennies de sa vie, Claude Monet se consacre presque entièrement à un sujet : les Nymphéas de son jardin de Giverny. À travers ces immenses compositions, le peintre explore inlassablement les variations de la lumière, les reflets de l'eau et les métamorphoses de la nature, jusqu'à faire disparaître les frontières entre ciel, végétation et surface aquatique. Véritable aboutissement de ses recherches impressionnistes, ce cycle monumental ouvre aussi la voie à l'abstraction. Ce documentaire d'ARTE nous plonge dans la genèse d'une œuvre hors norme, conçue comme une quête d'éternité.",
+  "motsCles": [],
+  "oeuvresLiees": [],
+  "artistes": [
+    "Claude Monet"
+  ],
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "epoques": [],
+  "disciplines": [],
+  "museesIds": [
+    "musee-de-l-orangerie"
+  ],
+  "sourceId": null,
+  "guid": null,
+  "acces": null,
+  "etiquetagePar": "manuel",
+  "rubrique": "Oeuvres"
+}

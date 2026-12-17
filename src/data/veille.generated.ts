@@ -598,6 +598,25 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "mary-cassatt-une-femme-au-c-ur-de-la-revolution-impressionni",
+    "titre": "Mary Cassatt : une femme au cœur de la révolution impressionniste",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/120910-000-A/mary-cassatt-peintre-impressionniste/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/ZwNUsijXsRfXA2eRnjYJkA/1920x1080?type=TEXT&watermark=true",
+    "description": "Portraits de femmes, scènes familiales et instants de la vie quotidienne : Mary Cassatt a développé une œuvre profondément personnelle, qui explore avec finesse l'intimité et la condition féminine. Américaine installée en France, elle rejoint le cercle des impressionnistes et s'impose comme l'une des rares femmes à participer pleinement à ce mouvement. Inspirée notamment par Edgar Degas et les estampes japonaises, elle renouvelle les cadrages et les compositions de la peinture de son temps. Ce documentaire d'ARTE nous fait découvrir le parcours d'une artiste indépendante qui a su conquérir sa place dans un univers artistique largement dominé par les hommes.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Mary Cassatt"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "maurice-quentin-de-la-tour-l-art-du-portrait-a-son-apogee-au",
     "titre": "Maurice Quentin de La Tour : l'art du portrait à son apogée au siècle des Lumières",
     "type": "article",
@@ -610,6 +629,22 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     ],
     "dateAjout": "2026-12-16",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "max-ernst-l-art-surrealiste-face-a-la-montee-du-fascisme",
+    "titre": "Max Ernst : l'art surréaliste face à la montée du fascisme",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/124812-000-A/max-ernst-le-surrealiste-et-le-monstre-fasciste/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/iy3kgS9oHRajDQKTnYZjEA/1920x1080?type=TEXT&watermark=true",
+    "description": "Figure majeure du surréalisme, Max Ernst a fait de l'imaginaire, de l'étrangeté et de la provocation les ressorts d'une œuvre profondément singulière. Mais son parcours artistique est aussi indissociable des bouleversements politiques de l'Europe du XXe siècle et de la montée du nazisme, qui le contraint à l'exil et menace sa liberté de création. Comment l'artiste a-t-il puisé dans les tourments de son époque pour nourrir son univers artistique ? Ce documentaire d'ARTE explore le destin d'un créateur anticonformiste, dont l'œuvre témoigne des liens complexes entre avant-garde artistique, engagement et barbarie politique.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Surréalisme"
+    ],
     "statut": "valide"
   },
   {
@@ -658,6 +693,31 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "monet-et-les-nympheas-a-la-recherche-de-l-eternite-par-la-pe",
+    "titre": "Monet et les Nymphéas : à la recherche de l'éternité par la peinture",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/128087-000-A/monet-et-les-nympheas-l-eternite-retrouvee/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/AXt7CxBPHGyPjwGwx9gePP/1920x1080?type=TEXT&watermark=true",
+    "description": "Pendant les dernières décennies de sa vie, Claude Monet se consacre presque entièrement à un sujet : les Nymphéas de son jardin de Giverny. À travers ces immenses compositions, le peintre explore inlassablement les variations de la lumière, les reflets de l'eau et les métamorphoses de la nature, jusqu'à faire disparaître les frontières entre ciel, végétation et surface aquatique. Véritable aboutissement de ses recherches impressionnistes, ce cycle monumental ouvre aussi la voie à l'abstraction. Ce documentaire d'ARTE nous plonge dans la genèse d'une œuvre hors norme, conçue comme une quête d'éternité.",
+    "rubrique": "Oeuvres",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "museesIds": [
+      "musee-de-l-orangerie"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "mortes-et-enjouees-les-asperges-d-edouard-manet",
     "titre": "Mortes et enjouées, les asperges d’Édouard Manet",
     "type": "podcast",
@@ -677,6 +737,29 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     ],
     "mouvements": [
       "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "paul-cezanne-aux-origines-de-l-art-moderne",
+    "titre": "Paul Cézanne : aux origines de l'art moderne",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/124811-000-A/paul-cezanne-pionnier-de-l-art-moderne/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/e4TuYAkGe2W6KxdatLUSxS/1920x1080?type=TEXT&watermark=true",
+    "description": "Longtemps incompris, Paul Cézanne a pourtant profondément bouleversé l'histoire de la peinture. En déconstruisant les perspectives traditionnelles, en explorant les volumes et en faisant de la couleur un véritable outil de construction de l'image, il ouvre la voie aux grandes révolutions artistiques du XXe siècle, notamment au cubisme. Des paysages de Provence aux célèbres natures mortes, ce documentaire d'ARTE nous invite à découvrir le parcours d'un artiste exigeant et visionnaire, considéré comme l'un des pères de l'art moderne.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Paul Cézanne"
+    ],
+    "mouvements": [
+      "Post-impressionnisme",
+      "Art moderne"
     ],
     "statut": "valide"
   },
@@ -834,6 +917,89 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 ];
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
+  {
+    "id": "mary-cassatt-une-femme-au-c-ur-de-la-revolution-impressionni",
+    "titre": "Mary Cassatt : une femme au cœur de la révolution impressionniste",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/120910-000-A/mary-cassatt-peintre-impressionniste/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/ZwNUsijXsRfXA2eRnjYJkA/1920x1080?type=TEXT&watermark=true",
+    "description": "Portraits de femmes, scènes familiales et instants de la vie quotidienne : Mary Cassatt a développé une œuvre profondément personnelle, qui explore avec finesse l'intimité et la condition féminine. Américaine installée en France, elle rejoint le cercle des impressionnistes et s'impose comme l'une des rares femmes à participer pleinement à ce mouvement. Inspirée notamment par Edgar Degas et les estampes japonaises, elle renouvelle les cadrages et les compositions de la peinture de son temps. Ce documentaire d'ARTE nous fait découvrir le parcours d'une artiste indépendante qui a su conquérir sa place dans un univers artistique largement dominé par les hommes.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Mary Cassatt"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "max-ernst-l-art-surrealiste-face-a-la-montee-du-fascisme",
+    "titre": "Max Ernst : l'art surréaliste face à la montée du fascisme",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/124812-000-A/max-ernst-le-surrealiste-et-le-monstre-fasciste/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/iy3kgS9oHRajDQKTnYZjEA/1920x1080?type=TEXT&watermark=true",
+    "description": "Figure majeure du surréalisme, Max Ernst a fait de l'imaginaire, de l'étrangeté et de la provocation les ressorts d'une œuvre profondément singulière. Mais son parcours artistique est aussi indissociable des bouleversements politiques de l'Europe du XXe siècle et de la montée du nazisme, qui le contraint à l'exil et menace sa liberté de création. Comment l'artiste a-t-il puisé dans les tourments de son époque pour nourrir son univers artistique ? Ce documentaire d'ARTE explore le destin d'un créateur anticonformiste, dont l'œuvre témoigne des liens complexes entre avant-garde artistique, engagement et barbarie politique.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Surréalisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "monet-et-les-nympheas-a-la-recherche-de-l-eternite-par-la-pe",
+    "titre": "Monet et les Nymphéas : à la recherche de l'éternité par la peinture",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/128087-000-A/monet-et-les-nympheas-l-eternite-retrouvee/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/AXt7CxBPHGyPjwGwx9gePP/1920x1080?type=TEXT&watermark=true",
+    "description": "Pendant les dernières décennies de sa vie, Claude Monet se consacre presque entièrement à un sujet : les Nymphéas de son jardin de Giverny. À travers ces immenses compositions, le peintre explore inlassablement les variations de la lumière, les reflets de l'eau et les métamorphoses de la nature, jusqu'à faire disparaître les frontières entre ciel, végétation et surface aquatique. Véritable aboutissement de ses recherches impressionnistes, ce cycle monumental ouvre aussi la voie à l'abstraction. Ce documentaire d'ARTE nous plonge dans la genèse d'une œuvre hors norme, conçue comme une quête d'éternité.",
+    "rubrique": "Oeuvres",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "museesIds": [
+      "musee-de-l-orangerie"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "paul-cezanne-aux-origines-de-l-art-moderne",
+    "titre": "Paul Cézanne : aux origines de l'art moderne",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/124811-000-A/paul-cezanne-pionnier-de-l-art-moderne/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/e4TuYAkGe2W6KxdatLUSxS/1920x1080?type=TEXT&watermark=true",
+    "description": "Longtemps incompris, Paul Cézanne a pourtant profondément bouleversé l'histoire de la peinture. En déconstruisant les perspectives traditionnelles, en explorant les volumes et en faisant de la couleur un véritable outil de construction de l'image, il ouvre la voie aux grandes révolutions artistiques du XXe siècle, notamment au cubisme. Des paysages de Provence aux célèbres natures mortes, ce documentaire d'ARTE nous invite à découvrir le parcours d'un artiste exigeant et visionnaire, considéré comme l'un des pères de l'art moderne.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Paul Cézanne"
+    ],
+    "mouvements": [
+      "Post-impressionnisme",
+      "Art moderne"
+    ],
+    "statut": "valide"
+  },
   {
     "id": "4-uvres-pour-decouvrir-chardin-peintre-exceptionnel-du-xviii",
     "titre": "4 œuvres pour découvrir Chardin, peintre exceptionnel du XVIIIe siècle",
@@ -2258,6 +2424,25 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "mary-cassatt-une-femme-au-c-ur-de-la-revolution-impressionni",
+    "titre": "Mary Cassatt : une femme au cœur de la révolution impressionniste",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/120910-000-A/mary-cassatt-peintre-impressionniste/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/ZwNUsijXsRfXA2eRnjYJkA/1920x1080?type=TEXT&watermark=true",
+    "description": "Portraits de femmes, scènes familiales et instants de la vie quotidienne : Mary Cassatt a développé une œuvre profondément personnelle, qui explore avec finesse l'intimité et la condition féminine. Américaine installée en France, elle rejoint le cercle des impressionnistes et s'impose comme l'une des rares femmes à participer pleinement à ce mouvement. Inspirée notamment par Edgar Degas et les estampes japonaises, elle renouvelle les cadrages et les compositions de la peinture de son temps. Ce documentaire d'ARTE nous fait découvrir le parcours d'une artiste indépendante qui a su conquérir sa place dans un univers artistique largement dominé par les hommes.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Mary Cassatt"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "maurice-quentin-de-la-tour-l-art-du-portrait-a-son-apogee-au",
     "titre": "Maurice Quentin de La Tour : l'art du portrait à son apogée au siècle des Lumières",
     "type": "article",
@@ -2270,6 +2455,22 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "dateAjout": "2026-12-16",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "max-ernst-l-art-surrealiste-face-a-la-montee-du-fascisme",
+    "titre": "Max Ernst : l'art surréaliste face à la montée du fascisme",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/124812-000-A/max-ernst-le-surrealiste-et-le-monstre-fasciste/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/iy3kgS9oHRajDQKTnYZjEA/1920x1080?type=TEXT&watermark=true",
+    "description": "Figure majeure du surréalisme, Max Ernst a fait de l'imaginaire, de l'étrangeté et de la provocation les ressorts d'une œuvre profondément singulière. Mais son parcours artistique est aussi indissociable des bouleversements politiques de l'Europe du XXe siècle et de la montée du nazisme, qui le contraint à l'exil et menace sa liberté de création. Comment l'artiste a-t-il puisé dans les tourments de son époque pour nourrir son univers artistique ? Ce documentaire d'ARTE explore le destin d'un créateur anticonformiste, dont l'œuvre témoigne des liens complexes entre avant-garde artistique, engagement et barbarie politique.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Surréalisme"
+    ],
     "statut": "valide"
   },
   {
@@ -2318,6 +2519,31 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "monet-et-les-nympheas-a-la-recherche-de-l-eternite-par-la-pe",
+    "titre": "Monet et les Nymphéas : à la recherche de l'éternité par la peinture",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/128087-000-A/monet-et-les-nympheas-l-eternite-retrouvee/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/AXt7CxBPHGyPjwGwx9gePP/1920x1080?type=TEXT&watermark=true",
+    "description": "Pendant les dernières décennies de sa vie, Claude Monet se consacre presque entièrement à un sujet : les Nymphéas de son jardin de Giverny. À travers ces immenses compositions, le peintre explore inlassablement les variations de la lumière, les reflets de l'eau et les métamorphoses de la nature, jusqu'à faire disparaître les frontières entre ciel, végétation et surface aquatique. Véritable aboutissement de ses recherches impressionnistes, ce cycle monumental ouvre aussi la voie à l'abstraction. Ce documentaire d'ARTE nous plonge dans la genèse d'une œuvre hors norme, conçue comme une quête d'éternité.",
+    "rubrique": "Oeuvres",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "museesIds": [
+      "musee-de-l-orangerie"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "mortes-et-enjouees-les-asperges-d-edouard-manet",
     "titre": "Mortes et enjouées, les asperges d’Édouard Manet",
     "type": "podcast",
@@ -2337,6 +2563,29 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "mouvements": [
       "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "paul-cezanne-aux-origines-de-l-art-moderne",
+    "titre": "Paul Cézanne : aux origines de l'art moderne",
+    "type": "documentaire",
+    "source": "Arte",
+    "url": "https://www.arte.tv/fr/videos/124811-000-A/paul-cezanne-pionnier-de-l-art-moderne/",
+    "imageUrl": "https://api-cdn.arte.tv/img/v2/image/e4TuYAkGe2W6KxdatLUSxS/1920x1080?type=TEXT&watermark=true",
+    "description": "Longtemps incompris, Paul Cézanne a pourtant profondément bouleversé l'histoire de la peinture. En déconstruisant les perspectives traditionnelles, en explorant les volumes et en faisant de la couleur un véritable outil de construction de l'image, il ouvre la voie aux grandes révolutions artistiques du XXe siècle, notamment au cubisme. Des paysages de Provence aux célèbres natures mortes, ce documentaire d'ARTE nous invite à découvrir le parcours d'un artiste exigeant et visionnaire, considéré comme l'un des pères de l'art moderne.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Paul Cézanne"
+    ],
+    "mouvements": [
+      "Post-impressionnisme",
+      "Art moderne"
     ],
     "statut": "valide"
   },

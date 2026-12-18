@@ -1445,6 +1445,33 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q109078177",
+    "titre": "Rêverie en la Nuit",
+    "artiste": "Alphonse Osbert",
+    "annee": "1895",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20Osbert%2C%20R%C3%AAverie%20en%20la%20Nuit%2C%201895.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/d125705252417745d8aee74c34518aee",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q109078429",
+    "titre": "Le calme d'eau",
+    "artiste": "Alphonse Osbert",
+    "annee": "1895",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lecalmedeauvanalphonseosbert.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1090837",
     "titre": "Une baignade à Asnières",
     "artiste": "Georges Seurat",
@@ -2093,6 +2120,32 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Odilon%20Redon%20-%20Ophelia.JPG",
     "dimensions": "50.5 × 67.3 cm",
     "lieuConservation": "Ian Woodner Family Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q112175076",
+    "titre": "Nymphe endormie",
+    "artiste": "Alphonse Osbert",
+    "annee": "1905",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Osbert%20nymph.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q112175086",
+    "titre": "The muse at sunrise",
+    "artiste": "Alphonse Osbert",
+    "annee": "1918",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Osbert13.jpg",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -3408,6 +3461,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q11784145",
+    "titre": "Dantis Amor",
+    "artiste": "Dante Gabriel Rossetti",
+    "annee": "1860",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante%20Gabriel%20Rossetti.%20Dantis%20Amor.jpg",
+    "technique": "acajou",
+    "dimensions": "81.3 × 74.9 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q118142327",
     "titre": "L'Empereur",
     "artiste": "Alexandre Cabanel",
@@ -3663,6 +3731,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q119123618",
+    "titre": "Girl Reading",
+    "artiste": "Charles Edward Perugini",
+    "annee": "1878",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Edward%20Perugini%20-%20Girl%20Reading%20%28p%201878%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "97.9 × 73 cm",
+    "lieuConservation": "Manchester City Art Galleries",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q119123818",
     "titre": "An Anxious Moment",
     "artiste": "Artiste inconnu",
@@ -3731,6 +3814,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "250 × 156 cm",
     "lieuConservation": "Harris Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119142570",
+    "titre": "A Summer Shower",
+    "artiste": "Charles Edward Perugini",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Edward%20Perugini%20%281839-1918%29%20-%20A%20Summer%20Shower%20-%20KINCM-2005.5264%20-%20Ferens%20Art%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "115.5 × 76.5 cm",
+    "lieuConservation": "Ferens Art Gallery",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -3904,6 +4002,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q119797126",
+    "titre": "A Capri Girl",
+    "artiste": "Charles Edward Perugini",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Edward%20Perugini%20%281839-1918%29%20-%20A%20Capri%20Girl%20-%20BORGM%2001726%20-%20Russell-Cotes%20Art%20Gallery%20%5E%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34.5 × 27 cm",
+    "lieuConservation": "Russell-Cotes Art Gallery & Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1198515",
     "titre": "Paysage champêtre, le matin",
     "artiste": "Caspar David Friedrich",
@@ -3912,6 +4024,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "55 × 71 cm",
     "lieuConservation": "Alte Nationalgalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119861358",
+    "titre": "At Play",
+    "artiste": "Charles Edward Perugini",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Edward%20Perugini%20%281839-1918%29%20-%20At%20Play%20-%20BIKGM-1736%20-%20Williamson%20Art%20Gallery%20and%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106.6 × 60.9 cm",
+    "lieuConservation": "Williamson Art Gallery and Museum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -6392,6 +6518,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "36 × 50 cm",
     "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q137825360",
+    "titre": "Young woman before a mirror",
+    "artiste": "Charles Edward Perugini",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Edward%20Perugini%20Young%20woman%20before%20a%20mirror.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "126 × 81 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/cb3a3141aeddac6288d03ac4793dbec8",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -11502,6 +11642,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17491403",
+    "titre": "Falaises à Diélette",
+    "artiste": "Alphonse Osbert",
+    "annee": "1889",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20Osbert%2C%20Falaises%20%C3%A0%20Di%C3%A9lette.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "27 × 41 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17491405",
     "titre": "Fantasmagorie",
     "artiste": "Odilon Redon",
@@ -11608,6 +11763,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17491559",
+    "titre": "Fort Desaix",
+    "artiste": "Alphonse Osbert",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C2%AB%20Fort-Desaix%20%C2%BB%20ou%20%C2%AB%20Fort-Desaix%20%28Exp%C3%A9dition%20Marchand%29%20%C2%BB%20ou%20%C2%AB%20Huttes%20au%20bord%20de%20l%27eau%20%C2%BB%20Par%20Alphonse%20Osbert%20.%201900.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48 × 81 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17491560",
     "titre": "La Foulaison du blé en Camargue",
     "artiste": "Rosa Bonheur",
@@ -11659,6 +11829,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Gel%C3%A9e%20blanche%2C%20ancienne%20route%20d%C2%B4Ennery%2C%20Pontoise%20-%201873.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "65.5 × 93.2 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17491641",
+    "titre": "Harmonie du soir sur la mer",
+    "artiste": "Alphonse Osbert",
+    "annee": "1930",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20osbert%2C%20armonia%20della%20sera%20al%20mare%2C%201930%20%28cropped%29.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "45 × 64 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
@@ -14010,6 +14195,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17493626",
+    "titre": "Les Chants de la nuit",
+    "artiste": "Alphonse Osbert",
+    "annee": "1896",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1896SongsoftheNight%20Osbert.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76.5 × 123.2 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17493706",
     "titre": "Les Femmes gauloises : épisode de l'invasion romaine",
     "artiste": "Auguste-Barthélemy Glaize",
@@ -14122,6 +14322,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Courbet%20-%20Self-Portrait%20%28Man%20with%20Leather%20Belt%29%20-%20WGA05486.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "100 × 82 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17493875",
+    "titre": "L'Inspiration",
+    "artiste": "Alphonse Osbert",
+    "annee": "1927",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Osbert%20inspiation.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56 × 37 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
@@ -14422,6 +14637,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Denis%20%289376285403%29%20-%20%27Les%20arbres%20verts%27%20ou%20%27Les%20h%C3%AAtres%20de%20Kerduel%27%20%281893%29%20%28cropped%29.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "46.3 × 42.8 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17494748",
+    "titre": "Paysage avec le Sphinx",
+    "artiste": "Alphonse Osbert",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20Osbert%20%281857%20-%201939%29%20-%20Paysage%20avec%20le%20Sphinx%20-%20RF%201992%20383%20-%20Mus%C3%A9e%20d%27Orsay.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48 × 81 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
@@ -14945,6 +15175,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilien%20Luce%20-%20A%20Street%20in%20Paris%20in%20May%201871%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "1510 × 2250 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17496118",
+    "titre": "Vision",
+    "artiste": "Alphonse Osbert",
+    "annee": "1892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vision%20de%20sainte%20Genevieve-Alphonse%20Osbert-IMG%208214.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "235 × 138 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
@@ -29016,6 +29261,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q30078910",
+    "titre": "Mariana",
+    "artiste": "Dante Gabriel Rossetti",
+    "annee": "1870",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante%20Gabriel%20Rossetti%20-%20Mariana%20%281870%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "109.8 × 90.5 cm",
+    "lieuConservation": "collection des Aberdeen Archives, Gallery and Museums",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3012259",
     "titre": "Whistlejacket",
     "artiste": "George Stubbs",
@@ -35337,6 +35597,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4660495",
+    "titre": "A Vision of Fiammetta",
+    "artiste": "Dante Gabriel Rossetti",
+    "annee": "1878",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Vision%20of%20Fiammetta%20by%20Dante%20Gabriel%20Rossetti.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/3120c7ca680249206f42f295af9cb97a",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q46631916",
     "titre": "Dahlias, Garden at Petit Gennevilliers",
     "artiste": "Gustave Caillebotte",
@@ -37754,6 +38028,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q60335979",
+    "titre": "Chant du soir",
+    "artiste": "Alphonse Osbert",
+    "annee": "1906",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20Osbert%20-%20Chant%20du%20soir%201906.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "178 × 141 cm",
+    "lieuConservation": "musée des Beaux-Arts de Nancy",
+    "ville": "Nancy",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6034540",
     "titre": "Sainte Apolline",
     "artiste": "Francisco de Zurbarán",
@@ -38774,6 +39063,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q64491334",
+    "titre": "Crucifixion",
+    "artiste": "Alphonse Osbert",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20Osbert%2C%20Crucifixion%2C%20esquisse%20pour%20le%20tableau%20plac%C3%A9%20dans%20l%27%C3%A9glise%20de%20Mobecq.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "105 × 60.5 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q64494967",
     "titre": "Tétraèdres",
     "artiste": "Paul Sérusier",
@@ -39110,6 +39414,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "63 × 45 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q65784521",
+    "titre": "Soir antique",
+    "artiste": "Alphonse Osbert",
+    "annee": "1908",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20Osbert%2C%20Soir%20antique%20%281908%29.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "150.5 × 135.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q65785258",
+    "titre": "La Solitude du Christ",
+    "artiste": "Alphonse Osbert",
+    "annee": "1897",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20Osbert%20-%20La%20Solitude%20du%20Christ.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "37.5 × 56 cm",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -42379,6 +42713,10 @@ export const FACETTES = {
       "nombre": 15
     },
     {
+      "valeur": "Alphonse Osbert",
+      "nombre": 15
+    },
+    {
       "valeur": "Émile Bernard",
       "nombre": 15
     },
@@ -42428,6 +42766,10 @@ export const FACETTES = {
     },
     {
       "valeur": "William Bouguereau",
+      "nombre": 12
+    },
+    {
+      "valeur": "Dante Gabriel Rossetti",
       "nombre": 12
     },
     {
@@ -42489,10 +42831,6 @@ export const FACETTES = {
     {
       "valeur": "Léonard de Vinci",
       "nombre": 10
-    },
-    {
-      "valeur": "Dante Gabriel Rossetti",
-      "nombre": 9
     },
     {
       "valeur": "Camille Corot",
@@ -42608,6 +42946,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Jules-Élie Delaunay",
+      "nombre": 5
+    },
+    {
+      "valeur": "Charles Edward Perugini",
       "nombre": 5
     },
     {
@@ -44130,11 +44472,11 @@ export const FACETTES = {
   "musees": [
     {
       "valeur": "Musée d'Orsay",
-      "nombre": 732
+      "nombre": 740
     },
     {
       "valeur": "National Gallery",
-      "nombre": 272
+      "nombre": 273
     },
     {
       "valeur": "Art Institute of Chicago",
@@ -44153,12 +44495,12 @@ export const FACETTES = {
       "nombre": 64
     },
     {
-      "valeur": "musée Jacquemart-André",
-      "nombre": 44
+      "valeur": "À compléter",
+      "nombre": 45
     },
     {
-      "valeur": "À compléter",
-      "nombre": 41
+      "valeur": "musée Jacquemart-André",
+      "nombre": 44
     },
     {
       "valeur": "National Gallery of Art",
@@ -44213,6 +44555,10 @@ export const FACETTES = {
       "nombre": 13
     },
     {
+      "valeur": "musée des Beaux-Arts de la ville de Paris",
+      "nombre": 11
+    },
+    {
       "valeur": "Galerie Tretiakov",
       "nombre": 11
     },
@@ -44223,10 +44569,6 @@ export const FACETTES = {
     {
       "valeur": "Musée national de Norvège",
       "nombre": 11
-    },
-    {
-      "valeur": "musée des Beaux-Arts de la ville de Paris",
-      "nombre": 10
     },
     {
       "valeur": "Rijksmuseum",
@@ -44385,6 +44727,10 @@ export const FACETTES = {
       "nombre": 5
     },
     {
+      "valeur": "musée des Beaux-Arts de Nancy",
+      "nombre": 5
+    },
+    {
       "valeur": "palais des Beaux-Arts de Lille",
       "nombre": 5
     },
@@ -44433,15 +44779,15 @@ export const FACETTES = {
       "nombre": 4
     },
     {
+      "valeur": "collection des Aberdeen Archives, Gallery and Museums",
+      "nombre": 4
+    },
+    {
       "valeur": "musée départemental Maurice-Denis",
       "nombre": 4
     },
     {
       "valeur": "pinacothèque de Brera",
-      "nombre": 4
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Nancy",
       "nombre": 4
     },
     {
@@ -44509,10 +44855,6 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "collection des Aberdeen Archives, Gallery and Museums",
-      "nombre": 3
-    },
-    {
       "valeur": "musée Isabella-Stewart-Gardner",
       "nombre": 3
     },
@@ -44542,6 +44884,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Walker Art Gallery",
+      "nombre": 3
+    },
+    {
+      "valeur": "Manchester City Art Galleries",
       "nombre": 3
     },
     {
@@ -44701,7 +45047,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Manchester City Art Galleries",
+      "valeur": "Russell-Cotes Art Gallery & Museum",
       "nombre": 2
     },
     {
@@ -45037,6 +45383,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/d125705252417745d8aee74c34518aee",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/b598f9ca294720dc2c1b1875489a6ab8",
       "nombre": 1
     },
@@ -45157,10 +45507,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Russell-Cotes Art Gallery & Museum",
-      "nombre": 1
-    },
-    {
       "valeur": "Glasgow Museums Resource Centre",
       "nombre": 1
     },
@@ -45169,7 +45515,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Ferens Art Gallery",
+      "nombre": 1
+    },
+    {
       "valeur": "The Wilson",
+      "nombre": 1
+    },
+    {
+      "valeur": "Williamson Art Gallery and Museum",
       "nombre": 1
     },
     {
@@ -45286,6 +45640,10 @@ export const FACETTES = {
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/188a30ef38ecc8b96e8b20762a55b362",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/cb3a3141aeddac6288d03ac4793dbec8",
       "nombre": 1
     },
     {
@@ -45769,6 +46127,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/3120c7ca680249206f42f295af9cb97a",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/5cb94a9cbe24b9b1ddcd5d5b81fe206a",
       "nombre": 1
     },
@@ -46032,7 +46394,7 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 2810
+      "nombre": 2833
     },
     {
       "valeur": "Impressionnisme",
@@ -46100,11 +46462,11 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 1531
+      "nombre": 1545
     },
     {
       "valeur": "XXe siècle",
-      "nombre": 621
+      "nombre": 627
     },
     {
       "valeur": "XVIIe siècle",

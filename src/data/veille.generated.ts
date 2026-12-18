@@ -478,6 +478,18 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "la-venus-le-peintre-la-pizza-et-le-corbeau-1-3",
+    "titre": "La Vénus | Le Peintre, la Pizza et le Corbeau (1/3)",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/vad8N9PiJfk?si=qx0iB5dPXXyqJ-OU",
+    "description": "En 2016, une œuvre attribuée au maître allemand Lucas Cranach est saisie en pleine exposition à Aix-en-Provence, après la réception d'une mystérieuse lettre anonyme. Derrière cette affaire se dessine l'hypothèse d'un vaste réseau de faux tableaux anciens, impliquant marchands, experts et grandes institutions internationales. Au centre des soupçons : Giuliano Ruffini, un marchand d'art franco-italien au parcours énigmatique. Ce premier volet nous entraîne dans les coulisses d'une enquête hors norme, où l'authenticité des chefs-d'œuvre devient une question judiciaire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "le-blanc-une-couleur-ou-pas-episode-du-podcast-les-couleurs",
     "titre": "Le blanc, une couleur ou pas ? : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
     "type": "podcast",
@@ -488,6 +500,30 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "description": "Absence de couleur ou synthèse de toutes les couleurs, le blanc entretient depuis toujours une relation singulière avec notre perception et notre imaginaire. Symbole de pureté, de paix et d'innocence, il évoque aussi le deuil, le sacré ou encore le pouvoir selon les époques et les cultures. De la peinture aux vêtements, des traditions religieuses aux usages politiques, ce podcast de Concordance des temps explore l'histoire fascinante d'une couleur aux significations multiples. Une invitation à regarder autrement ce que l'on croit être la plus simple des couleurs.",
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-david-et-goliath-le-peintre-la-pizza-et-le-corbeau-2-3",
+    "titre": "Le David et Goliath | Le Peintre, la Pizza et le Corbeau (2/3)",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/DvxPboH0DTg?si=Hm0OlFDk1-FJ1HpF",
+    "description": "L'affaire Ruffini prend une nouvelle dimension lorsqu'un tableau attribué à Orazio Gentileschi, exposé à la National Gallery de Londres, est à son tour décroché. Si son authenticité ne semble pas directement remise en cause, son parcours et sa provenance suscitent de sérieuses interrogations. Les enquêteurs s'intéressent alors au passé rocambolesque de Giuliano Ruffini, à ses collectionneurs et aux mystérieuses conditions de circulation des œuvres. Jusqu'à cette découverte insolite, lors d'une perquisition, d'un four à pizza dissimulé dans une pièce secrète… Un deuxième épisode aux allures de roman policier, qui révèle les zones d'ombre du marché international de l'art.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-gentilhomme-le-peintre-la-pizza-et-le-corbeau-3-3",
+    "titre": "Le Gentilhomme | Le Peintre, la Pizza et le Corbeau (3/3)",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/SMIvogsDmd0?si=9LE_fvut2IMHAXft",
+    "description": "Un troisième tableau vient relancer l'enquête : un portrait de gentilhomme attribué à Frans Hals, que le Louvre avait tenté d'acquérir grâce à une souscription publique. Après l'annulation d'une vente à plusieurs millions d'euros, experts et spécialistes s'affrontent sur l'authenticité de l'œuvre. Alors que Giuliano Ruffini est finalement extradé vers la France et mis en examen pour des faits présumés de trafic de faux, il révèle l'existence d'un autre tableau spectaculaire, attribué à Diego Velázquez. Ce dernier volet nous plonge dans les ultimes rebondissements d'une affaire tentaculaire, qui interroge les mécanismes d'expertise, les rivalités du marché de l'art et la frontière parfois fragile entre authenticité et falsification.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
     "compteurConsultations": 0,
     "statut": "valide"
   },
@@ -939,6 +975,42 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 ];
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
+  {
+    "id": "la-venus-le-peintre-la-pizza-et-le-corbeau-1-3",
+    "titre": "La Vénus | Le Peintre, la Pizza et le Corbeau (1/3)",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/vad8N9PiJfk?si=qx0iB5dPXXyqJ-OU",
+    "description": "En 2016, une œuvre attribuée au maître allemand Lucas Cranach est saisie en pleine exposition à Aix-en-Provence, après la réception d'une mystérieuse lettre anonyme. Derrière cette affaire se dessine l'hypothèse d'un vaste réseau de faux tableaux anciens, impliquant marchands, experts et grandes institutions internationales. Au centre des soupçons : Giuliano Ruffini, un marchand d'art franco-italien au parcours énigmatique. Ce premier volet nous entraîne dans les coulisses d'une enquête hors norme, où l'authenticité des chefs-d'œuvre devient une question judiciaire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-david-et-goliath-le-peintre-la-pizza-et-le-corbeau-2-3",
+    "titre": "Le David et Goliath | Le Peintre, la Pizza et le Corbeau (2/3)",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/DvxPboH0DTg?si=Hm0OlFDk1-FJ1HpF",
+    "description": "L'affaire Ruffini prend une nouvelle dimension lorsqu'un tableau attribué à Orazio Gentileschi, exposé à la National Gallery de Londres, est à son tour décroché. Si son authenticité ne semble pas directement remise en cause, son parcours et sa provenance suscitent de sérieuses interrogations. Les enquêteurs s'intéressent alors au passé rocambolesque de Giuliano Ruffini, à ses collectionneurs et aux mystérieuses conditions de circulation des œuvres. Jusqu'à cette découverte insolite, lors d'une perquisition, d'un four à pizza dissimulé dans une pièce secrète… Un deuxième épisode aux allures de roman policier, qui révèle les zones d'ombre du marché international de l'art.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-gentilhomme-le-peintre-la-pizza-et-le-corbeau-3-3",
+    "titre": "Le Gentilhomme | Le Peintre, la Pizza et le Corbeau (3/3)",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/SMIvogsDmd0?si=9LE_fvut2IMHAXft",
+    "description": "Un troisième tableau vient relancer l'enquête : un portrait de gentilhomme attribué à Frans Hals, que le Louvre avait tenté d'acquérir grâce à une souscription publique. Après l'annulation d'une vente à plusieurs millions d'euros, experts et spécialistes s'affrontent sur l'authenticité de l'œuvre. Alors que Giuliano Ruffini est finalement extradé vers la France et mis en examen pour des faits présumés de trafic de faux, il révèle l'existence d'un autre tableau spectaculaire, attribué à Diego Velázquez. Ce dernier volet nous plonge dans les ultimes rebondissements d'une affaire tentaculaire, qui interroge les mécanismes d'expertise, les rivalités du marché de l'art et la frontière parfois fragile entre authenticité et falsification.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
   {
     "id": "mary-cassatt-une-femme-au-c-ur-de-la-revolution-impressionni",
     "titre": "Mary Cassatt : une femme au cœur de la révolution impressionniste",
@@ -2348,6 +2420,18 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "la-venus-le-peintre-la-pizza-et-le-corbeau-1-3",
+    "titre": "La Vénus | Le Peintre, la Pizza et le Corbeau (1/3)",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/vad8N9PiJfk?si=qx0iB5dPXXyqJ-OU",
+    "description": "En 2016, une œuvre attribuée au maître allemand Lucas Cranach est saisie en pleine exposition à Aix-en-Provence, après la réception d'une mystérieuse lettre anonyme. Derrière cette affaire se dessine l'hypothèse d'un vaste réseau de faux tableaux anciens, impliquant marchands, experts et grandes institutions internationales. Au centre des soupçons : Giuliano Ruffini, un marchand d'art franco-italien au parcours énigmatique. Ce premier volet nous entraîne dans les coulisses d'une enquête hors norme, où l'authenticité des chefs-d'œuvre devient une question judiciaire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "le-blanc-une-couleur-ou-pas-episode-du-podcast-les-couleurs",
     "titre": "Le blanc, une couleur ou pas ? : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
     "type": "podcast",
@@ -2358,6 +2442,30 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "description": "Absence de couleur ou synthèse de toutes les couleurs, le blanc entretient depuis toujours une relation singulière avec notre perception et notre imaginaire. Symbole de pureté, de paix et d'innocence, il évoque aussi le deuil, le sacré ou encore le pouvoir selon les époques et les cultures. De la peinture aux vêtements, des traditions religieuses aux usages politiques, ce podcast de Concordance des temps explore l'histoire fascinante d'une couleur aux significations multiples. Une invitation à regarder autrement ce que l'on croit être la plus simple des couleurs.",
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-david-et-goliath-le-peintre-la-pizza-et-le-corbeau-2-3",
+    "titre": "Le David et Goliath | Le Peintre, la Pizza et le Corbeau (2/3)",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/DvxPboH0DTg?si=Hm0OlFDk1-FJ1HpF",
+    "description": "L'affaire Ruffini prend une nouvelle dimension lorsqu'un tableau attribué à Orazio Gentileschi, exposé à la National Gallery de Londres, est à son tour décroché. Si son authenticité ne semble pas directement remise en cause, son parcours et sa provenance suscitent de sérieuses interrogations. Les enquêteurs s'intéressent alors au passé rocambolesque de Giuliano Ruffini, à ses collectionneurs et aux mystérieuses conditions de circulation des œuvres. Jusqu'à cette découverte insolite, lors d'une perquisition, d'un four à pizza dissimulé dans une pièce secrète… Un deuxième épisode aux allures de roman policier, qui révèle les zones d'ombre du marché international de l'art.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-gentilhomme-le-peintre-la-pizza-et-le-corbeau-3-3",
+    "titre": "Le Gentilhomme | Le Peintre, la Pizza et le Corbeau (3/3)",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/SMIvogsDmd0?si=9LE_fvut2IMHAXft",
+    "description": "Un troisième tableau vient relancer l'enquête : un portrait de gentilhomme attribué à Frans Hals, que le Louvre avait tenté d'acquérir grâce à une souscription publique. Après l'annulation d'une vente à plusieurs millions d'euros, experts et spécialistes s'affrontent sur l'authenticité de l'œuvre. Alors que Giuliano Ruffini est finalement extradé vers la France et mis en examen pour des faits présumés de trafic de faux, il révèle l'existence d'un autre tableau spectaculaire, attribué à Diego Velázquez. Ce dernier volet nous plonge dans les ultimes rebondissements d'une affaire tentaculaire, qui interroge les mécanismes d'expertise, les rivalités du marché de l'art et la frontière parfois fragile entre authenticité et falsification.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
     "compteurConsultations": 0,
     "statut": "valide"
   },

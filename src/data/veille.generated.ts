@@ -332,6 +332,29 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "gustave-courbet-l-insoumis-qui-a-revolutionne-la-peinture",
+    "titre": "Gustave Courbet : l'insoumis qui a révolutionné la peinture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/gustave-courbet-l-insoumis-3357501",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/bc8d5dc7-abd7-4be9-8f86-8cf61c538dd9/1200x680",
+    "datePublication": "2000-10-28",
+    "description": "Peintre anticonformiste et figure majeure du réalisme, Gustave Courbet n'a jamais cessé de défier les conventions artistiques et sociales de son temps. Refusant les sujets idéalisés et les règles académiques, il choisit de représenter le monde tel qu'il le voit : les paysans, les ouvriers, les paysages et la vie ordinaire. Mais son esprit de rébellion dépasse largement la peinture, puisqu'il s'engage également dans les bouleversements politiques de son époque, notamment lors de la Commune de Paris. Ce podcast de Toute une vie retrace le parcours d'un artiste libre et provocateur, dont l'œuvre comme les convictions ont durablement marqué le XIXe siècle.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Courbet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "gustave-fayet-le-destin-d-un-collectionneur-et-mecene-vision",
     "titre": "Gustave Fayet : le destin d'un collectionneur et mécène visionnaire",
     "type": "documentaire",
@@ -380,6 +403,32 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     ],
     "mouvements": [
       "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "il-y-a-100-ans-les-nympheas-de-claude-monet-chef-d-uvre-ou-o",
+    "titre": "Il y a 100 ans, \"Les Nymphéas\" de Claude Monet : chef-d'œuvre ou obsession du peintre ?",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-debat/le-debat-de-la-grand-matinale-du-jeudi-10-decembre-2026-3094530",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/c3ffa0fd-9440-4808-8793-57d4ddbf8f13/1200x680",
+    "datePublication": "2026-12-10",
+    "description": "Il y a cent ans, Claude Monet disparaissait, laissant derrière lui l'un des ensembles picturaux les plus monumentaux de l'histoire de l'art : les Nymphéas. Consacrant les dernières décennies de sa vie à peindre inlassablement son jardin de Giverny, l'artiste a poussé toujours plus loin ses recherches sur la lumière, les reflets et les variations de la nature. Mais comment interpréter cette œuvre immense, fruit d'une fascination presque obsessionnelle ? Ce débat de France Inter interroge la place des Nymphéas dans l'histoire de l'art et invite à porter un regard renouvelé sur l'ultime grande aventure artistique de Monet.",
+    "rubrique": "Oeuvres",
+    "pays": [
+      "France"
+    ],
+    "oeuvresLiees": [
+      "Q3835893",
+      "Q3220338",
+      "Q17627520",
+      "Q20267671"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
     ],
     "statut": "valide"
   },
@@ -478,12 +527,50 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "la-ronde-de-nuit-de-rembrandt-quand-le-clair-obscur-devient",
+    "titre": "La Ronde de nuit de Rembrandt : quand le clair-obscur devient une mise en scène spectaculaire",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/grand-format/la-ronde-de-nuit-de-rembrandt-mutinerie-en-clair-obscur/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2019/07/sk-c-5-1300x1058.jpg",
+    "datePublication": "2021-06-25",
+    "description": "Avec La Ronde de nuit, Rembrandt bouleverse les codes du portrait de groupe en donnant à ses personnages une énergie et une présence inédites. Loin des compositions figées traditionnelles, le peintre met en scène une compagnie de milice dans un jeu saisissant de mouvements, de lumières et d'ombres. Mais derrière cette œuvre monumentale se cachent aussi des choix audacieux, des symboles mystérieux et une histoire riche en rebondissements. Cet article nous invite à décrypter l'un des tableaux les plus célèbres du Siècle d'or hollandais et à percer les secrets de sa composition.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "themesLies": [
+      "Scène historique",
+      "Nuit, lune et étoiles"
+    ],
+    "artistes": [
+      "Rembrandt"
+    ],
+    "mouvements": [
+      "Primitifs flamands"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "la-venus-le-peintre-la-pizza-et-le-corbeau-1-3",
     "titre": "La Vénus | Le Peintre, la Pizza et le Corbeau (1/3)",
     "type": "video",
     "source": "YouTube",
     "url": "https://youtu.be/vad8N9PiJfk?si=qx0iB5dPXXyqJ-OU",
     "description": "En 2016, une œuvre attribuée au maître allemand Lucas Cranach est saisie en pleine exposition à Aix-en-Provence, après la réception d'une mystérieuse lettre anonyme. Derrière cette affaire se dessine l'hypothèse d'un vaste réseau de faux tableaux anciens, impliquant marchands, experts et grandes institutions internationales. Au centre des soupçons : Giuliano Ruffini, un marchand d'art franco-italien au parcours énigmatique. Ce premier volet nous entraîne dans les coulisses d'une enquête hors norme, où l'authenticité des chefs-d'œuvre devient une question judiciaire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "laure-josepha-belizaire-redonner-un-nom-et-une-histoire-aux",
+    "titre": "Laure, Josépha, Bélizaire : redonner un nom et une histoire aux modèles noirs de l'histoire de l'art",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/grand-format/ils-sappelaient-laure-josepha-belizaire-comment-les-musees-sortent-les-modeles-noirs-de-lombre-et-leur-redonnent-une-identite/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2024/11/uneegericault-portrait-de-joseph-gettymuseum-1300x975.jpg",
+    "datePublication": "2024-11-21",
+    "description": "Longtemps relégués au second plan, anonymisés ou simplement oubliés, les modèles noirs ont pourtant occupé une place essentielle dans de nombreuses œuvres de l'histoire de l'art. Aujourd'hui, les musées entreprennent de retrouver leur identité, de retracer leurs parcours et de restituer leur place dans les récits historiques. Qui étaient ces femmes et ces hommes représentés par les grands peintres ? À travers plusieurs enquêtes passionnantes, cet article explore un travail de mémoire qui renouvelle notre regard sur les œuvres et met en lumière celles et ceux qui ont longtemps été invisibilisés.",
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-18",
     "compteurConsultations": 0,
@@ -607,6 +694,20 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "description": "Depuis des siècles, les artistes doivent composer avec une question essentielle : comment faire vivre leur art ? Mécènes, marchands, collectionneurs, commandes publiques et marché des enchères ont successivement façonné les conditions de création et de diffusion des œuvres. De l'Ancien Régime à l'époque contemporaine, ce podcast de Concordance des temps explore les relations parfois complexes entre création artistique et logique commerciale. Une plongée dans l'histoire d'un marché qui a profondément influencé la place des artistes dans la société.",
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "les-cinq-faussaires-les-plus-bluffants-de-l-histoire-quand-l",
+    "titre": "Les cinq faussaires les plus bluffants de l'histoire : quand le faux devient un art",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/grand-format/les-5-faussaires-les-plus-bluffants-de-lhistoire/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2018/12/700669842-2-1300x748.jpg",
+    "datePublication": "2018-12-11",
+    "description": "Derrière certains chefs-d'œuvre se cachent parfois des imposteurs particulièrement talentueux. De fausses signatures aux imitations si convaincantes qu'elles trompent les plus grands experts, l'histoire de l'art regorge de mystifications spectaculaires. Qui sont ces faussaires capables de reproduire le style des plus grands maîtres et de faire passer leurs créations pour des œuvres authentiques ? À travers cinq destins étonnants, cet article explore les coulisses d'un monde où le génie artistique se met au service de la supercherie, et interroge les frontières entre création, imitation et authenticité.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
     "compteurConsultations": 0,
     "statut": "valide"
   },
@@ -936,6 +1037,29 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "qui-gustave-courbet-enterre-t-il-a-ornans",
+    "titre": "Qui Gustave Courbet enterre-t-il à Ornans ?",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/allons-y-voir/qui-gustave-courbet-enterre-t-il-a-ornans-2241096",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/394c80fa-e20a-40c3-b367-259e6be888fb/1200x680",
+    "datePublication": "2026-12-06",
+    "description": "Avec Un enterrement à Ornans, Gustave Courbet provoque une véritable révolution dans la peinture du XIXe siècle. En représentant les habitants de son village natal dans une immense composition aux dimensions habituellement réservées aux sujets historiques, il bouleverse les conventions artistiques de son époque. Mais qui sont réellement les personnages réunis autour de cette tombe ? Et que révèle ce tableau sur la société et les ambitions du peintre réaliste ? Ce podcast nous invite à décrypter l'une des œuvres les plus audacieuses de Courbet, entre enquête historique et découverte artistique.",
+    "rubrique": "Oeuvres",
+    "oeuvresLiees": [
+      "Q540488"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Courbet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "renoir-in-love-la-peinture-comme-celebration-de-l-amour-et-d",
     "titre": "Renoir in Love : la peinture comme célébration de l'amour et de la beauté",
     "type": "documentaire",
@@ -952,6 +1076,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "artistes": [
       "Auguste Renoir"
     ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "sur-les-traces-des-impressionnistes-huit-lieux-pour-voyager",
+    "titre": "Sur les traces des impressionnistes : huit lieux pour voyager au cœur de leurs œuvres",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/lifestyle/pelerinage-impressionniste-en-8-lieux-mythiques/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2019/04/giverny-1300x865.jpg",
+    "datePublication": "2024-05-12",
+    "description": "De Giverny aux bords de Seine, en passant par les rues de Paris et les paysages normands, les impressionnistes ont immortalisé des lieux devenus indissociables de leur histoire. Ces paysages, gares, jardins et lieux de vie ont nourri leur fascination pour la lumière et les scènes du quotidien. À travers huit sites emblématiques, cet article propose un véritable pèlerinage sur les traces de Monet, Renoir, Pissarro et leurs contemporains. Une invitation à découvrir les décors qui ont inspiré leurs chefs-d'œuvre et à regarder ces lieux avec un œil nouveau.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
     "mouvements": [
       "Impressionnisme"
     ],
@@ -976,12 +1120,99 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
   {
+    "id": "gustave-courbet-l-insoumis-qui-a-revolutionne-la-peinture",
+    "titre": "Gustave Courbet : l'insoumis qui a révolutionné la peinture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/gustave-courbet-l-insoumis-3357501",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/bc8d5dc7-abd7-4be9-8f86-8cf61c538dd9/1200x680",
+    "datePublication": "2000-10-28",
+    "description": "Peintre anticonformiste et figure majeure du réalisme, Gustave Courbet n'a jamais cessé de défier les conventions artistiques et sociales de son temps. Refusant les sujets idéalisés et les règles académiques, il choisit de représenter le monde tel qu'il le voit : les paysans, les ouvriers, les paysages et la vie ordinaire. Mais son esprit de rébellion dépasse largement la peinture, puisqu'il s'engage également dans les bouleversements politiques de son époque, notamment lors de la Commune de Paris. Ce podcast de Toute une vie retrace le parcours d'un artiste libre et provocateur, dont l'œuvre comme les convictions ont durablement marqué le XIXe siècle.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Courbet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "il-y-a-100-ans-les-nympheas-de-claude-monet-chef-d-uvre-ou-o",
+    "titre": "Il y a 100 ans, \"Les Nymphéas\" de Claude Monet : chef-d'œuvre ou obsession du peintre ?",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-debat/le-debat-de-la-grand-matinale-du-jeudi-10-decembre-2026-3094530",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/c3ffa0fd-9440-4808-8793-57d4ddbf8f13/1200x680",
+    "datePublication": "2026-12-10",
+    "description": "Il y a cent ans, Claude Monet disparaissait, laissant derrière lui l'un des ensembles picturaux les plus monumentaux de l'histoire de l'art : les Nymphéas. Consacrant les dernières décennies de sa vie à peindre inlassablement son jardin de Giverny, l'artiste a poussé toujours plus loin ses recherches sur la lumière, les reflets et les variations de la nature. Mais comment interpréter cette œuvre immense, fruit d'une fascination presque obsessionnelle ? Ce débat de France Inter interroge la place des Nymphéas dans l'histoire de l'art et invite à porter un regard renouvelé sur l'ultime grande aventure artistique de Monet.",
+    "rubrique": "Oeuvres",
+    "pays": [
+      "France"
+    ],
+    "oeuvresLiees": [
+      "Q3835893",
+      "Q3220338",
+      "Q17627520",
+      "Q20267671"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "la-ronde-de-nuit-de-rembrandt-quand-le-clair-obscur-devient",
+    "titre": "La Ronde de nuit de Rembrandt : quand le clair-obscur devient une mise en scène spectaculaire",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/grand-format/la-ronde-de-nuit-de-rembrandt-mutinerie-en-clair-obscur/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2019/07/sk-c-5-1300x1058.jpg",
+    "datePublication": "2021-06-25",
+    "description": "Avec La Ronde de nuit, Rembrandt bouleverse les codes du portrait de groupe en donnant à ses personnages une énergie et une présence inédites. Loin des compositions figées traditionnelles, le peintre met en scène une compagnie de milice dans un jeu saisissant de mouvements, de lumières et d'ombres. Mais derrière cette œuvre monumentale se cachent aussi des choix audacieux, des symboles mystérieux et une histoire riche en rebondissements. Cet article nous invite à décrypter l'un des tableaux les plus célèbres du Siècle d'or hollandais et à percer les secrets de sa composition.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "themesLies": [
+      "Scène historique",
+      "Nuit, lune et étoiles"
+    ],
+    "artistes": [
+      "Rembrandt"
+    ],
+    "mouvements": [
+      "Primitifs flamands"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "la-venus-le-peintre-la-pizza-et-le-corbeau-1-3",
     "titre": "La Vénus | Le Peintre, la Pizza et le Corbeau (1/3)",
     "type": "video",
     "source": "YouTube",
     "url": "https://youtu.be/vad8N9PiJfk?si=qx0iB5dPXXyqJ-OU",
     "description": "En 2016, une œuvre attribuée au maître allemand Lucas Cranach est saisie en pleine exposition à Aix-en-Provence, après la réception d'une mystérieuse lettre anonyme. Derrière cette affaire se dessine l'hypothèse d'un vaste réseau de faux tableaux anciens, impliquant marchands, experts et grandes institutions internationales. Au centre des soupçons : Giuliano Ruffini, un marchand d'art franco-italien au parcours énigmatique. Ce premier volet nous entraîne dans les coulisses d'une enquête hors norme, où l'authenticité des chefs-d'œuvre devient une question judiciaire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "laure-josepha-belizaire-redonner-un-nom-et-une-histoire-aux",
+    "titre": "Laure, Josépha, Bélizaire : redonner un nom et une histoire aux modèles noirs de l'histoire de l'art",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/grand-format/ils-sappelaient-laure-josepha-belizaire-comment-les-musees-sortent-les-modeles-noirs-de-lombre-et-leur-redonnent-une-identite/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2024/11/uneegericault-portrait-de-joseph-gettymuseum-1300x975.jpg",
+    "datePublication": "2024-11-21",
+    "description": "Longtemps relégués au second plan, anonymisés ou simplement oubliés, les modèles noirs ont pourtant occupé une place essentielle dans de nombreuses œuvres de l'histoire de l'art. Aujourd'hui, les musées entreprennent de retrouver leur identité, de retracer leurs parcours et de restituer leur place dans les récits historiques. Qui étaient ces femmes et ces hommes représentés par les grands peintres ? À travers plusieurs enquêtes passionnantes, cet article explore un travail de mémoire qui renouvelle notre regard sur les œuvres et met en lumière celles et ceux qui ont longtemps été invisibilisés.",
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-18",
     "compteurConsultations": 0,
@@ -1009,6 +1240,63 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-18",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "les-cinq-faussaires-les-plus-bluffants-de-l-histoire-quand-l",
+    "titre": "Les cinq faussaires les plus bluffants de l'histoire : quand le faux devient un art",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/grand-format/les-5-faussaires-les-plus-bluffants-de-lhistoire/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2018/12/700669842-2-1300x748.jpg",
+    "datePublication": "2018-12-11",
+    "description": "Derrière certains chefs-d'œuvre se cachent parfois des imposteurs particulièrement talentueux. De fausses signatures aux imitations si convaincantes qu'elles trompent les plus grands experts, l'histoire de l'art regorge de mystifications spectaculaires. Qui sont ces faussaires capables de reproduire le style des plus grands maîtres et de faire passer leurs créations pour des œuvres authentiques ? À travers cinq destins étonnants, cet article explore les coulisses d'un monde où le génie artistique se met au service de la supercherie, et interroge les frontières entre création, imitation et authenticité.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "qui-gustave-courbet-enterre-t-il-a-ornans",
+    "titre": "Qui Gustave Courbet enterre-t-il à Ornans ?",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/allons-y-voir/qui-gustave-courbet-enterre-t-il-a-ornans-2241096",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/394c80fa-e20a-40c3-b367-259e6be888fb/1200x680",
+    "datePublication": "2026-12-06",
+    "description": "Avec Un enterrement à Ornans, Gustave Courbet provoque une véritable révolution dans la peinture du XIXe siècle. En représentant les habitants de son village natal dans une immense composition aux dimensions habituellement réservées aux sujets historiques, il bouleverse les conventions artistiques de son époque. Mais qui sont réellement les personnages réunis autour de cette tombe ? Et que révèle ce tableau sur la société et les ambitions du peintre réaliste ? Ce podcast nous invite à décrypter l'une des œuvres les plus audacieuses de Courbet, entre enquête historique et découverte artistique.",
+    "rubrique": "Oeuvres",
+    "oeuvresLiees": [
+      "Q540488"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Courbet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "sur-les-traces-des-impressionnistes-huit-lieux-pour-voyager",
+    "titre": "Sur les traces des impressionnistes : huit lieux pour voyager au cœur de leurs œuvres",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/lifestyle/pelerinage-impressionniste-en-8-lieux-mythiques/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2019/04/giverny-1300x865.jpg",
+    "datePublication": "2024-05-12",
+    "description": "De Giverny aux bords de Seine, en passant par les rues de Paris et les paysages normands, les impressionnistes ont immortalisé des lieux devenus indissociables de leur histoire. Ces paysages, gares, jardins et lieux de vie ont nourri leur fascination pour la lumière et les scènes du quotidien. À travers huit sites emblématiques, cet article propose un véritable pèlerinage sur les traces de Monet, Renoir, Pissarro et leurs contemporains. Une invitation à découvrir les décors qui ont inspiré leurs chefs-d'œuvre et à regarder ces lieux avec un œil nouveau.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
     "statut": "valide"
   },
   {
@@ -2274,6 +2562,29 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "gustave-courbet-l-insoumis-qui-a-revolutionne-la-peinture",
+    "titre": "Gustave Courbet : l'insoumis qui a révolutionné la peinture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/gustave-courbet-l-insoumis-3357501",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/bc8d5dc7-abd7-4be9-8f86-8cf61c538dd9/1200x680",
+    "datePublication": "2000-10-28",
+    "description": "Peintre anticonformiste et figure majeure du réalisme, Gustave Courbet n'a jamais cessé de défier les conventions artistiques et sociales de son temps. Refusant les sujets idéalisés et les règles académiques, il choisit de représenter le monde tel qu'il le voit : les paysans, les ouvriers, les paysages et la vie ordinaire. Mais son esprit de rébellion dépasse largement la peinture, puisqu'il s'engage également dans les bouleversements politiques de son époque, notamment lors de la Commune de Paris. Ce podcast de Toute une vie retrace le parcours d'un artiste libre et provocateur, dont l'œuvre comme les convictions ont durablement marqué le XIXe siècle.",
+    "rubrique": "Artistes",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Courbet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "gustave-fayet-le-destin-d-un-collectionneur-et-mecene-vision",
     "titre": "Gustave Fayet : le destin d'un collectionneur et mécène visionnaire",
     "type": "documentaire",
@@ -2322,6 +2633,32 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "mouvements": [
       "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "il-y-a-100-ans-les-nympheas-de-claude-monet-chef-d-uvre-ou-o",
+    "titre": "Il y a 100 ans, \"Les Nymphéas\" de Claude Monet : chef-d'œuvre ou obsession du peintre ?",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-debat/le-debat-de-la-grand-matinale-du-jeudi-10-decembre-2026-3094530",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/c3ffa0fd-9440-4808-8793-57d4ddbf8f13/1200x680",
+    "datePublication": "2026-12-10",
+    "description": "Il y a cent ans, Claude Monet disparaissait, laissant derrière lui l'un des ensembles picturaux les plus monumentaux de l'histoire de l'art : les Nymphéas. Consacrant les dernières décennies de sa vie à peindre inlassablement son jardin de Giverny, l'artiste a poussé toujours plus loin ses recherches sur la lumière, les reflets et les variations de la nature. Mais comment interpréter cette œuvre immense, fruit d'une fascination presque obsessionnelle ? Ce débat de France Inter interroge la place des Nymphéas dans l'histoire de l'art et invite à porter un regard renouvelé sur l'ultime grande aventure artistique de Monet.",
+    "rubrique": "Oeuvres",
+    "pays": [
+      "France"
+    ],
+    "oeuvresLiees": [
+      "Q3835893",
+      "Q3220338",
+      "Q17627520",
+      "Q20267671"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
     ],
     "statut": "valide"
   },
@@ -2420,12 +2757,50 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "la-ronde-de-nuit-de-rembrandt-quand-le-clair-obscur-devient",
+    "titre": "La Ronde de nuit de Rembrandt : quand le clair-obscur devient une mise en scène spectaculaire",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/grand-format/la-ronde-de-nuit-de-rembrandt-mutinerie-en-clair-obscur/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2019/07/sk-c-5-1300x1058.jpg",
+    "datePublication": "2021-06-25",
+    "description": "Avec La Ronde de nuit, Rembrandt bouleverse les codes du portrait de groupe en donnant à ses personnages une énergie et une présence inédites. Loin des compositions figées traditionnelles, le peintre met en scène une compagnie de milice dans un jeu saisissant de mouvements, de lumières et d'ombres. Mais derrière cette œuvre monumentale se cachent aussi des choix audacieux, des symboles mystérieux et une histoire riche en rebondissements. Cet article nous invite à décrypter l'un des tableaux les plus célèbres du Siècle d'or hollandais et à percer les secrets de sa composition.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "themesLies": [
+      "Scène historique",
+      "Nuit, lune et étoiles"
+    ],
+    "artistes": [
+      "Rembrandt"
+    ],
+    "mouvements": [
+      "Primitifs flamands"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "la-venus-le-peintre-la-pizza-et-le-corbeau-1-3",
     "titre": "La Vénus | Le Peintre, la Pizza et le Corbeau (1/3)",
     "type": "video",
     "source": "YouTube",
     "url": "https://youtu.be/vad8N9PiJfk?si=qx0iB5dPXXyqJ-OU",
     "description": "En 2016, une œuvre attribuée au maître allemand Lucas Cranach est saisie en pleine exposition à Aix-en-Provence, après la réception d'une mystérieuse lettre anonyme. Derrière cette affaire se dessine l'hypothèse d'un vaste réseau de faux tableaux anciens, impliquant marchands, experts et grandes institutions internationales. Au centre des soupçons : Giuliano Ruffini, un marchand d'art franco-italien au parcours énigmatique. Ce premier volet nous entraîne dans les coulisses d'une enquête hors norme, où l'authenticité des chefs-d'œuvre devient une question judiciaire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "laure-josepha-belizaire-redonner-un-nom-et-une-histoire-aux",
+    "titre": "Laure, Josépha, Bélizaire : redonner un nom et une histoire aux modèles noirs de l'histoire de l'art",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/grand-format/ils-sappelaient-laure-josepha-belizaire-comment-les-musees-sortent-les-modeles-noirs-de-lombre-et-leur-redonnent-une-identite/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2024/11/uneegericault-portrait-de-joseph-gettymuseum-1300x975.jpg",
+    "datePublication": "2024-11-21",
+    "description": "Longtemps relégués au second plan, anonymisés ou simplement oubliés, les modèles noirs ont pourtant occupé une place essentielle dans de nombreuses œuvres de l'histoire de l'art. Aujourd'hui, les musées entreprennent de retrouver leur identité, de retracer leurs parcours et de restituer leur place dans les récits historiques. Qui étaient ces femmes et ces hommes représentés par les grands peintres ? À travers plusieurs enquêtes passionnantes, cet article explore un travail de mémoire qui renouvelle notre regard sur les œuvres et met en lumière celles et ceux qui ont longtemps été invisibilisés.",
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-18",
     "compteurConsultations": 0,
@@ -2549,6 +2924,20 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "description": "Depuis des siècles, les artistes doivent composer avec une question essentielle : comment faire vivre leur art ? Mécènes, marchands, collectionneurs, commandes publiques et marché des enchères ont successivement façonné les conditions de création et de diffusion des œuvres. De l'Ancien Régime à l'époque contemporaine, ce podcast de Concordance des temps explore les relations parfois complexes entre création artistique et logique commerciale. Une plongée dans l'histoire d'un marché qui a profondément influencé la place des artistes dans la société.",
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-15",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "les-cinq-faussaires-les-plus-bluffants-de-l-histoire-quand-l",
+    "titre": "Les cinq faussaires les plus bluffants de l'histoire : quand le faux devient un art",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/grand-format/les-5-faussaires-les-plus-bluffants-de-lhistoire/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2018/12/700669842-2-1300x748.jpg",
+    "datePublication": "2018-12-11",
+    "description": "Derrière certains chefs-d'œuvre se cachent parfois des imposteurs particulièrement talentueux. De fausses signatures aux imitations si convaincantes qu'elles trompent les plus grands experts, l'histoire de l'art regorge de mystifications spectaculaires. Qui sont ces faussaires capables de reproduire le style des plus grands maîtres et de faire passer leurs créations pour des œuvres authentiques ? À travers cinq destins étonnants, cet article explore les coulisses d'un monde où le génie artistique se met au service de la supercherie, et interroge les frontières entre création, imitation et authenticité.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-18",
     "compteurConsultations": 0,
     "statut": "valide"
   },
@@ -2878,6 +3267,29 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "qui-gustave-courbet-enterre-t-il-a-ornans",
+    "titre": "Qui Gustave Courbet enterre-t-il à Ornans ?",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/allons-y-voir/qui-gustave-courbet-enterre-t-il-a-ornans-2241096",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/394c80fa-e20a-40c3-b367-259e6be888fb/1200x680",
+    "datePublication": "2026-12-06",
+    "description": "Avec Un enterrement à Ornans, Gustave Courbet provoque une véritable révolution dans la peinture du XIXe siècle. En représentant les habitants de son village natal dans une immense composition aux dimensions habituellement réservées aux sujets historiques, il bouleverse les conventions artistiques de son époque. Mais qui sont réellement les personnages réunis autour de cette tombe ? Et que révèle ce tableau sur la société et les ambitions du peintre réaliste ? Ce podcast nous invite à décrypter l'une des œuvres les plus audacieuses de Courbet, entre enquête historique et découverte artistique.",
+    "rubrique": "Oeuvres",
+    "oeuvresLiees": [
+      "Q540488"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Courbet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "renoir-in-love-la-peinture-comme-celebration-de-l-amour-et-d",
     "titre": "Renoir in Love : la peinture comme célébration de l'amour et de la beauté",
     "type": "documentaire",
@@ -2894,6 +3306,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "artistes": [
       "Auguste Renoir"
     ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "sur-les-traces-des-impressionnistes-huit-lieux-pour-voyager",
+    "titre": "Sur les traces des impressionnistes : huit lieux pour voyager au cœur de leurs œuvres",
+    "type": "article",
+    "source": "Beaux Arts",
+    "url": "https://www.beauxarts.com/lifestyle/pelerinage-impressionniste-en-8-lieux-mythiques/",
+    "imageUrl": "https://media.beauxarts.com/uploads/2019/04/giverny-1300x865.jpg",
+    "datePublication": "2024-05-12",
+    "description": "De Giverny aux bords de Seine, en passant par les rues de Paris et les paysages normands, les impressionnistes ont immortalisé des lieux devenus indissociables de leur histoire. Ces paysages, gares, jardins et lieux de vie ont nourri leur fascination pour la lumière et les scènes du quotidien. À travers huit sites emblématiques, cet article propose un véritable pèlerinage sur les traces de Monet, Renoir, Pissarro et leurs contemporains. Une invitation à découvrir les décors qui ont inspiré leurs chefs-d'œuvre et à regarder ces lieux avec un œil nouveau.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
     "mouvements": [
       "Impressionnisme"
     ],

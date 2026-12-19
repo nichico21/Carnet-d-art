@@ -167,6 +167,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "claude-monet-une-vie-entiere-a-saisir-le-mouvement-et-la-lum",
+    "titre": "Claude Monet : une vie entière à saisir le mouvement et la lumière",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/claude-monet-la-vie-en-mouvement-4617838",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a9dfea1b-7259-4f0d-ba21-72ac387b7197/1200x680",
+    "datePublication": "2026-11-30",
+    "description": "Des premières expériences impressionnistes aux monumentaux Nymphéas de Giverny, Claude Monet n'a cessé de poursuivre une même quête : saisir les transformations incessantes du monde qui l'entoure. Fasciné par les variations de la lumière, les paysages et les effets atmosphériques, il peint inlassablement un même motif pour en révéler les métamorphoses. Mais derrière cette recherche artistique se dessine aussi le parcours d'un homme passionné, confronté aux difficultés financières, aux deuils et aux bouleversements de son époque. Ce podcast du Cours de l'histoire retrace la vie d'un peintre qui a fait du mouvement et de l'instant les fondements de son art.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "clemenceau-et-monet",
     "titre": "Clemenceau et Monet",
     "type": "podcast",
@@ -407,6 +427,20 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "histoire-de-l-art-vers-de-nouveaux-recits-et-de-nouveaux-reg",
+    "titre": "Histoire de l'art : vers de nouveaux récits et de nouveaux regards",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-invite-e-des-matins/histoire-de-l-art-quels-nouveaux-recits-1701868",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/fa289b74-5945-4f23-b844-43f3f5bae63d/1200x680",
+    "datePublication": "2026-12-04",
+    "description": "Longtemps racontée à travers les grands maîtres, les chefs-d'œuvre et les mouvements artistiques occidentaux, l'histoire de l'art fait aujourd'hui l'objet d'un profond renouvellement. Artistes oubliés, femmes créatrices, cultures extra-européennes et modèles longtemps invisibilisés : de nouvelles approches viennent enrichir notre compréhension du patrimoine artistique. Quels récits choisir pour raconter autrement l'histoire de l'art ? Et comment les musées et les historiens repensent-ils leurs collections et leurs méthodes ? Cette émission de France Culture ouvre la réflexion sur les nouvelles perspectives qui transforment notre regard sur l'art et son histoire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "il-y-a-100-ans-les-nympheas-de-claude-monet-chef-d-uvre-ou-o",
     "titre": "Il y a 100 ans, \"Les Nymphéas\" de Claude Monet : chef-d'œuvre ou obsession du peintre ?",
     "type": "podcast",
@@ -478,6 +512,40 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "l-impressionnisme-entre-amities-solidarites-et-rivalites-art",
+    "titre": "L'impressionnisme : entre amitiés, solidarités et rivalités artistiques",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/impressionniste-social-club-entre-solidarites-et-rivalites-1306015",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/590dd1c3-b909-482b-8e8b-c693c7640433/1200x680",
+    "datePublication": "2026-12-01",
+    "description": "Derrière les paysages lumineux et les scènes de la vie moderne, l'impressionnisme est aussi une aventure collective faite de rencontres, d'alliances et de tensions. Comment Monet, Renoir, Degas, Pissarro et leurs contemporains ont-ils construit ce mouvement en marge des institutions officielles ? Entre expositions indépendantes, entraide financière, débats esthétiques et rivalités personnelles, ce podcast du Cours de l'histoire explore les relations humaines qui ont façonné l'impressionnisme. Une plongée dans les coulisses d'un mouvement où la révolution artistique s'est aussi jouée dans les rapports entre ses membres.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "l-impressionnisme-sortir-du-cadre-pour-renouveler-notre-rega",
+    "titre": "L'impressionnisme : sortir du cadre pour renouveler notre regard",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nouveaux-regards-sur-l-impressionnisme-sortir-du-cadre-4292178",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/c0647607-1918-4261-96b4-c5f2e15871d6/1200x680",
+    "datePublication": "2026-12-02",
+    "description": "Monet, Renoir, Degas, Pissarro… L'impressionnisme est souvent associé à quelques grands noms et à une révolution picturale autour de la lumière et de la couleur. Pourtant, l'histoire de ce mouvement est bien plus riche et complexe qu'il n'y paraît. Artistes oubliés, trajectoires singulières, influences croisées et nouvelles lectures des œuvres : les recherches récentes invitent à dépasser les récits traditionnels pour redécouvrir l'impressionnisme sous un autre jour. Ce podcast du Cours de l'histoire propose de sortir des sentiers battus et d'élargir notre regard sur l'un des mouvements majeurs de la peinture moderne.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
   },
   {
     "id": "l-invention-de-la-perspective-quand-les-peintres-apprennent",
@@ -796,6 +864,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "mary-cassatt-une-impressionniste-engagee-qui-a-conquis-sa-li",
+    "titre": "Mary Cassatt : une impressionniste engagée qui a conquis sa liberté",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/mary-cassatt-impressionniste-engagee-2409560",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/acf84847-f263-4a2a-b6e1-12858988d057/1200x680",
+    "datePublication": "2026-12-03",
+    "description": "Américaine installée à Paris, Mary Cassatt s'impose à la fin du XIXe siècle comme l'une des rares femmes à rejoindre le cercle des impressionnistes. À travers ses portraits, ses scènes d'intimité et ses représentations de la vie quotidienne, elle porte un regard singulier sur la condition féminine et la place des femmes dans la société. Proche de Degas, elle développe pourtant un style profondément personnel et revendique son indépendance artistique. Ce podcast du Cours de l'histoire nous invite à redécouvrir une artiste pionnière, dont l'engagement dépassait largement les frontières de la peinture.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Mary Cassatt"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "maurice-quentin-de-la-tour-l-art-du-portrait-a-son-apogee-au",
     "titre": "Maurice Quentin de La Tour : l'art du portrait à son apogée au siècle des Lumières",
     "type": "article",
@@ -914,6 +1002,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "artistes": [
       "Édouard Manet"
     ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "new-york-1888-quand-les-impressionnistes-partent-a-la-conque",
+    "titre": "New York, 1888 : quand les impressionnistes partent à la conquête de l'Amérique",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/new-york-1888-les-impressionnistes-sur-la-cinquieme-avenue-6864373",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/0c2f2e3e-7666-4684-9876-1d2f85d48d5f/1200x680",
+    "datePublication": "2024-03-28",
+    "description": "À la fin du XIXe siècle, l'impressionnisme traverse l'Atlantique et trouve aux États-Unis un nouveau terrain de reconnaissance. Alors que les institutions françaises restent longtemps réticentes à l'égard de ces artistes novateurs, des collectionneurs et des marchands américains commencent à s'intéresser à leurs œuvres. Quel rôle New York a-t-elle joué dans la diffusion et la consécration internationale de l'impressionnisme ? Ce podcast du Cours de l'histoire nous plonge dans les coulisses de cette rencontre entre avant-garde européenne et marché de l'art américain, qui contribue à transformer durablement le destin du mouvement.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "États-Unis"
+    ],
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
     "mouvements": [
       "Impressionnisme"
     ],
@@ -1138,6 +1246,21 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "secrets-de-famille-au-musee-d-orsay-une-enquete-dans-la-fran",
+    "titre": "Secrets de famille au musée d'Orsay : une enquête dans la France du XIXe siècle",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/NIik_ETXyE4?si=pEJdWSthw2wBgSzr",
+    "description": "Dans les réserves du musée d'Orsay sommeille un mystérieux album photographique intitulé Denise et Jacques – Histoire vraie par Émile Zola. Qui sont ces deux enfants et quel lien les unit au célèbre écrivain ? À partir de ces archives oubliées, Anne Richard mène une véritable enquête généalogique sur quatre générations d'une famille populaire, entre Paris et la Bourgogne. Révolution industrielle, exode rural et bouleversements sociaux : à travers cette saga familiale, les œuvres et les collections du musée d'Orsay deviennent les témoins précieux de la vie quotidienne au XIXe siècle. Une enquête passionnante à la croisée de l'histoire intime et de la grande Histoire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "museesIds": [
+      "musee-d-orsay"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "sur-les-traces-des-impressionnistes-huit-lieux-pour-voyager",
     "titre": "Sur les traces des impressionnistes : huit lieux pour voyager au cœur de leurs œuvres",
     "type": "article",
@@ -1175,6 +1298,129 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 ];
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
+  {
+    "id": "claude-monet-une-vie-entiere-a-saisir-le-mouvement-et-la-lum",
+    "titre": "Claude Monet : une vie entière à saisir le mouvement et la lumière",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/claude-monet-la-vie-en-mouvement-4617838",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a9dfea1b-7259-4f0d-ba21-72ac387b7197/1200x680",
+    "datePublication": "2026-11-30",
+    "description": "Des premières expériences impressionnistes aux monumentaux Nymphéas de Giverny, Claude Monet n'a cessé de poursuivre une même quête : saisir les transformations incessantes du monde qui l'entoure. Fasciné par les variations de la lumière, les paysages et les effets atmosphériques, il peint inlassablement un même motif pour en révéler les métamorphoses. Mais derrière cette recherche artistique se dessine aussi le parcours d'un homme passionné, confronté aux difficultés financières, aux deuils et aux bouleversements de son époque. Ce podcast du Cours de l'histoire retrace la vie d'un peintre qui a fait du mouvement et de l'instant les fondements de son art.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "histoire-de-l-art-vers-de-nouveaux-recits-et-de-nouveaux-reg",
+    "titre": "Histoire de l'art : vers de nouveaux récits et de nouveaux regards",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-invite-e-des-matins/histoire-de-l-art-quels-nouveaux-recits-1701868",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/fa289b74-5945-4f23-b844-43f3f5bae63d/1200x680",
+    "datePublication": "2026-12-04",
+    "description": "Longtemps racontée à travers les grands maîtres, les chefs-d'œuvre et les mouvements artistiques occidentaux, l'histoire de l'art fait aujourd'hui l'objet d'un profond renouvellement. Artistes oubliés, femmes créatrices, cultures extra-européennes et modèles longtemps invisibilisés : de nouvelles approches viennent enrichir notre compréhension du patrimoine artistique. Quels récits choisir pour raconter autrement l'histoire de l'art ? Et comment les musées et les historiens repensent-ils leurs collections et leurs méthodes ? Cette émission de France Culture ouvre la réflexion sur les nouvelles perspectives qui transforment notre regard sur l'art et son histoire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "l-impressionnisme-entre-amities-solidarites-et-rivalites-art",
+    "titre": "L'impressionnisme : entre amitiés, solidarités et rivalités artistiques",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/impressionniste-social-club-entre-solidarites-et-rivalites-1306015",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/590dd1c3-b909-482b-8e8b-c693c7640433/1200x680",
+    "datePublication": "2026-12-01",
+    "description": "Derrière les paysages lumineux et les scènes de la vie moderne, l'impressionnisme est aussi une aventure collective faite de rencontres, d'alliances et de tensions. Comment Monet, Renoir, Degas, Pissarro et leurs contemporains ont-ils construit ce mouvement en marge des institutions officielles ? Entre expositions indépendantes, entraide financière, débats esthétiques et rivalités personnelles, ce podcast du Cours de l'histoire explore les relations humaines qui ont façonné l'impressionnisme. Une plongée dans les coulisses d'un mouvement où la révolution artistique s'est aussi jouée dans les rapports entre ses membres.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "l-impressionnisme-sortir-du-cadre-pour-renouveler-notre-rega",
+    "titre": "L'impressionnisme : sortir du cadre pour renouveler notre regard",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nouveaux-regards-sur-l-impressionnisme-sortir-du-cadre-4292178",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/c0647607-1918-4261-96b4-c5f2e15871d6/1200x680",
+    "datePublication": "2026-12-02",
+    "description": "Monet, Renoir, Degas, Pissarro… L'impressionnisme est souvent associé à quelques grands noms et à une révolution picturale autour de la lumière et de la couleur. Pourtant, l'histoire de ce mouvement est bien plus riche et complexe qu'il n'y paraît. Artistes oubliés, trajectoires singulières, influences croisées et nouvelles lectures des œuvres : les recherches récentes invitent à dépasser les récits traditionnels pour redécouvrir l'impressionnisme sous un autre jour. Ce podcast du Cours de l'histoire propose de sortir des sentiers battus et d'élargir notre regard sur l'un des mouvements majeurs de la peinture moderne.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "mary-cassatt-une-impressionniste-engagee-qui-a-conquis-sa-li",
+    "titre": "Mary Cassatt : une impressionniste engagée qui a conquis sa liberté",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/mary-cassatt-impressionniste-engagee-2409560",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/acf84847-f263-4a2a-b6e1-12858988d057/1200x680",
+    "datePublication": "2026-12-03",
+    "description": "Américaine installée à Paris, Mary Cassatt s'impose à la fin du XIXe siècle comme l'une des rares femmes à rejoindre le cercle des impressionnistes. À travers ses portraits, ses scènes d'intimité et ses représentations de la vie quotidienne, elle porte un regard singulier sur la condition féminine et la place des femmes dans la société. Proche de Degas, elle développe pourtant un style profondément personnel et revendique son indépendance artistique. Ce podcast du Cours de l'histoire nous invite à redécouvrir une artiste pionnière, dont l'engagement dépassait largement les frontières de la peinture.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Mary Cassatt"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "new-york-1888-quand-les-impressionnistes-partent-a-la-conque",
+    "titre": "New York, 1888 : quand les impressionnistes partent à la conquête de l'Amérique",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/new-york-1888-les-impressionnistes-sur-la-cinquieme-avenue-6864373",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/0c2f2e3e-7666-4684-9876-1d2f85d48d5f/1200x680",
+    "datePublication": "2024-03-28",
+    "description": "À la fin du XIXe siècle, l'impressionnisme traverse l'Atlantique et trouve aux États-Unis un nouveau terrain de reconnaissance. Alors que les institutions françaises restent longtemps réticentes à l'égard de ces artistes novateurs, des collectionneurs et des marchands américains commencent à s'intéresser à leurs œuvres. Quel rôle New York a-t-elle joué dans la diffusion et la consécration internationale de l'impressionnisme ? Ce podcast du Cours de l'histoire nous plonge dans les coulisses de cette rencontre entre avant-garde européenne et marché de l'art américain, qui contribue à transformer durablement le destin du mouvement.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "États-Unis"
+    ],
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "secrets-de-famille-au-musee-d-orsay-une-enquete-dans-la-fran",
+    "titre": "Secrets de famille au musée d'Orsay : une enquête dans la France du XIXe siècle",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/NIik_ETXyE4?si=pEJdWSthw2wBgSzr",
+    "description": "Dans les réserves du musée d'Orsay sommeille un mystérieux album photographique intitulé Denise et Jacques – Histoire vraie par Émile Zola. Qui sont ces deux enfants et quel lien les unit au célèbre écrivain ? À partir de ces archives oubliées, Anne Richard mène une véritable enquête généalogique sur quatre générations d'une famille populaire, entre Paris et la Bourgogne. Révolution industrielle, exode rural et bouleversements sociaux : à travers cette saga familiale, les œuvres et les collections du musée d'Orsay deviennent les témoins précieux de la vie quotidienne au XIXe siècle. Une enquête passionnante à la croisée de l'histoire intime et de la grande Histoire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "museesIds": [
+      "musee-d-orsay"
+    ],
+    "statut": "valide"
+  },
   {
     "id": "gustave-courbet-l-insoumis-qui-a-revolutionne-la-peinture",
     "titre": "Gustave Courbet : l'insoumis qui a révolutionné la peinture",
@@ -2509,6 +2755,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "claude-monet-une-vie-entiere-a-saisir-le-mouvement-et-la-lum",
+    "titre": "Claude Monet : une vie entière à saisir le mouvement et la lumière",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/claude-monet-la-vie-en-mouvement-4617838",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a9dfea1b-7259-4f0d-ba21-72ac387b7197/1200x680",
+    "datePublication": "2026-11-30",
+    "description": "Des premières expériences impressionnistes aux monumentaux Nymphéas de Giverny, Claude Monet n'a cessé de poursuivre une même quête : saisir les transformations incessantes du monde qui l'entoure. Fasciné par les variations de la lumière, les paysages et les effets atmosphériques, il peint inlassablement un même motif pour en révéler les métamorphoses. Mais derrière cette recherche artistique se dessine aussi le parcours d'un homme passionné, confronté aux difficultés financières, aux deuils et aux bouleversements de son époque. Ce podcast du Cours de l'histoire retrace la vie d'un peintre qui a fait du mouvement et de l'instant les fondements de son art.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Claude Monet"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "clemenceau-et-monet",
     "titre": "Clemenceau et Monet",
     "type": "podcast",
@@ -2749,6 +3015,20 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "histoire-de-l-art-vers-de-nouveaux-recits-et-de-nouveaux-reg",
+    "titre": "Histoire de l'art : vers de nouveaux récits et de nouveaux regards",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-invite-e-des-matins/histoire-de-l-art-quels-nouveaux-recits-1701868",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/fa289b74-5945-4f23-b844-43f3f5bae63d/1200x680",
+    "datePublication": "2026-12-04",
+    "description": "Longtemps racontée à travers les grands maîtres, les chefs-d'œuvre et les mouvements artistiques occidentaux, l'histoire de l'art fait aujourd'hui l'objet d'un profond renouvellement. Artistes oubliés, femmes créatrices, cultures extra-européennes et modèles longtemps invisibilisés : de nouvelles approches viennent enrichir notre compréhension du patrimoine artistique. Quels récits choisir pour raconter autrement l'histoire de l'art ? Et comment les musées et les historiens repensent-ils leurs collections et leurs méthodes ? Cette émission de France Culture ouvre la réflexion sur les nouvelles perspectives qui transforment notre regard sur l'art et son histoire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "il-y-a-100-ans-les-nympheas-de-claude-monet-chef-d-uvre-ou-o",
     "titre": "Il y a 100 ans, \"Les Nymphéas\" de Claude Monet : chef-d'œuvre ou obsession du peintre ?",
     "type": "podcast",
@@ -2820,6 +3100,40 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "l-impressionnisme-entre-amities-solidarites-et-rivalites-art",
+    "titre": "L'impressionnisme : entre amitiés, solidarités et rivalités artistiques",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/impressionniste-social-club-entre-solidarites-et-rivalites-1306015",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/590dd1c3-b909-482b-8e8b-c693c7640433/1200x680",
+    "datePublication": "2026-12-01",
+    "description": "Derrière les paysages lumineux et les scènes de la vie moderne, l'impressionnisme est aussi une aventure collective faite de rencontres, d'alliances et de tensions. Comment Monet, Renoir, Degas, Pissarro et leurs contemporains ont-ils construit ce mouvement en marge des institutions officielles ? Entre expositions indépendantes, entraide financière, débats esthétiques et rivalités personnelles, ce podcast du Cours de l'histoire explore les relations humaines qui ont façonné l'impressionnisme. Une plongée dans les coulisses d'un mouvement où la révolution artistique s'est aussi jouée dans les rapports entre ses membres.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "l-impressionnisme-sortir-du-cadre-pour-renouveler-notre-rega",
+    "titre": "L'impressionnisme : sortir du cadre pour renouveler notre regard",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nouveaux-regards-sur-l-impressionnisme-sortir-du-cadre-4292178",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/c0647607-1918-4261-96b4-c5f2e15871d6/1200x680",
+    "datePublication": "2026-12-02",
+    "description": "Monet, Renoir, Degas, Pissarro… L'impressionnisme est souvent associé à quelques grands noms et à une révolution picturale autour de la lumière et de la couleur. Pourtant, l'histoire de ce mouvement est bien plus riche et complexe qu'il n'y paraît. Artistes oubliés, trajectoires singulières, influences croisées et nouvelles lectures des œuvres : les recherches récentes invitent à dépasser les récits traditionnels pour redécouvrir l'impressionnisme sous un autre jour. Ce podcast du Cours de l'histoire propose de sortir des sentiers battus et d'élargir notre regard sur l'un des mouvements majeurs de la peinture moderne.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
   },
   {
     "id": "l-invention-de-la-perspective-quand-les-peintres-apprennent",
@@ -3138,6 +3452,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "mary-cassatt-une-impressionniste-engagee-qui-a-conquis-sa-li",
+    "titre": "Mary Cassatt : une impressionniste engagée qui a conquis sa liberté",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/mary-cassatt-impressionniste-engagee-2409560",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/acf84847-f263-4a2a-b6e1-12858988d057/1200x680",
+    "datePublication": "2026-12-03",
+    "description": "Américaine installée à Paris, Mary Cassatt s'impose à la fin du XIXe siècle comme l'une des rares femmes à rejoindre le cercle des impressionnistes. À travers ses portraits, ses scènes d'intimité et ses représentations de la vie quotidienne, elle porte un regard singulier sur la condition féminine et la place des femmes dans la société. Proche de Degas, elle développe pourtant un style profondément personnel et revendique son indépendance artistique. Ce podcast du Cours de l'histoire nous invite à redécouvrir une artiste pionnière, dont l'engagement dépassait largement les frontières de la peinture.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Mary Cassatt"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "maurice-quentin-de-la-tour-l-art-du-portrait-a-son-apogee-au",
     "titre": "Maurice Quentin de La Tour : l'art du portrait à son apogée au siècle des Lumières",
     "type": "article",
@@ -3256,6 +3590,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "artistes": [
       "Édouard Manet"
     ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "new-york-1888-quand-les-impressionnistes-partent-a-la-conque",
+    "titre": "New York, 1888 : quand les impressionnistes partent à la conquête de l'Amérique",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/new-york-1888-les-impressionnistes-sur-la-cinquieme-avenue-6864373",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/0c2f2e3e-7666-4684-9876-1d2f85d48d5f/1200x680",
+    "datePublication": "2024-03-28",
+    "description": "À la fin du XIXe siècle, l'impressionnisme traverse l'Atlantique et trouve aux États-Unis un nouveau terrain de reconnaissance. Alors que les institutions françaises restent longtemps réticentes à l'égard de ces artistes novateurs, des collectionneurs et des marchands américains commencent à s'intéresser à leurs œuvres. Quel rôle New York a-t-elle joué dans la diffusion et la consécration internationale de l'impressionnisme ? Ce podcast du Cours de l'histoire nous plonge dans les coulisses de cette rencontre entre avant-garde européenne et marché de l'art américain, qui contribue à transformer durablement le destin du mouvement.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "États-Unis"
+    ],
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
     "mouvements": [
       "Impressionnisme"
     ],
@@ -3476,6 +3830,21 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "mouvements": [
       "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "secrets-de-famille-au-musee-d-orsay-une-enquete-dans-la-fran",
+    "titre": "Secrets de famille au musée d'Orsay : une enquête dans la France du XIXe siècle",
+    "type": "video",
+    "source": "YouTube",
+    "url": "https://youtu.be/NIik_ETXyE4?si=pEJdWSthw2wBgSzr",
+    "description": "Dans les réserves du musée d'Orsay sommeille un mystérieux album photographique intitulé Denise et Jacques – Histoire vraie par Émile Zola. Qui sont ces deux enfants et quel lien les unit au célèbre écrivain ? À partir de ces archives oubliées, Anne Richard mène une véritable enquête généalogique sur quatre générations d'une famille populaire, entre Paris et la Bourgogne. Révolution industrielle, exode rural et bouleversements sociaux : à travers cette saga familiale, les œuvres et les collections du musée d'Orsay deviennent les témoins précieux de la vie quotidienne au XIXe siècle. Une enquête passionnante à la croisée de l'histoire intime et de la grande Histoire.",
+    "rubrique": "Curiosités",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "museesIds": [
+      "musee-d-orsay"
     ],
     "statut": "valide"
   },

@@ -97,6 +97,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "barbizon-1847-quand-les-peintres-sortent-des-ateliers-pour-r",
+    "titre": "Barbizon, 1847 : quand les peintres sortent des ateliers pour retrouver la nature",
+    "type": "podcast",
+    "source": "France Culture - Le Cours de l'histoire",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/barbizon-1847-peindre-la-fin-d-un-monde-1473616",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3f258d71-e4ab-4fa8-99c1-133bed4f46fa/1200x680",
+    "datePublication": "2024-03-25",
+    "description": "Au milieu du XIXe siècle, un groupe de peintres prend ses distances avec les conventions académiques et choisit de planter son chevalet au cœur de la forêt de Fontainebleau. À Barbizon, Théodore Rousseau, Jean-François Millet et leurs contemporains explorent une nouvelle manière de représenter les paysages, les paysans et une nature en pleine transformation. Alors que la révolution industrielle bouleverse les campagnes, leurs œuvres témoignent aussi de la disparition progressive d'un monde rural. Ce podcast du Cours de l'histoire nous emmène aux origines de l'école de Barbizon, précurseur essentiel des révolutions picturales qui mèneront à l'impressionnisme.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Jean-François Millet"
+    ],
+    "mouvements": [
+      "Ecole de Barbizon"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "berthe-morisot-une-femme-chez-les-impressionnistes",
     "titre": "Berthe Morisot, une femme chez les impressionnistes",
     "type": "podcast",
@@ -725,6 +745,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "le-havre-1872-le-tableau-qui-donne-son-nom-a-l-impressionnis",
+    "titre": "Le Havre, 1872 : le tableau qui donne son nom à l'impressionnisme",
+    "type": "podcast",
+    "source": "France Culture - Le Cours de l'histoire",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/le-havre-1872-comme-une-impression-de-soleil-levant-7380464",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/4aad23d8-cf11-4926-8ded-23dfb5d24837/1200x680",
+    "datePublication": "2024-03-26",
+    "description": "Un port noyé dans la brume, un soleil rougeoyant et quelques silhouettes de bateaux : avec Impression, soleil levant, Claude Monet peint une scène en apparence ordinaire qui va pourtant marquer l'histoire de l'art. Présentée en 1874, l'œuvre suscite des réactions contrastées et inspire, presque par dérision, le nom du mouvement impressionniste. Pourquoi ce tableau a-t-il provoqué une telle rupture avec les conventions picturales de son époque ? Ce podcast du Cours de l'histoire nous ramène au Havre, sur les traces d'une toile devenue emblématique de la naissance de l'impressionnisme.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "le-jaune-couleur-du-doute-episode-du-podcast-les-couleurs-un",
     "titre": "Le jaune, couleur du doute : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
     "type": "podcast",
@@ -751,6 +791,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     ],
     "dateAjout": "2026-12-16",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-radeau-de-la-meduse-gericault-face-a-l-horreur-et-a-la-tr",
+    "titre": "Le Radeau de la Méduse : Géricault face à l'horreur et à la tragédie humaine",
+    "type": "podcast",
+    "source": "France Culture - La visite au Louvre",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-visite-au-louvre/le-radeau-de-la-meduse-de-theodore-gericault-8619568",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/365ba014-4858-4f53-840e-83821fe5a08b/1200x680",
+    "datePublication": "2015-08-21",
+    "description": "En 1816, le naufrage de la frégate La Méduse et le drame vécu par les survivants bouleversent l'opinion publique française. Quelques années plus tard, Théodore Géricault s'empare de cet épisode tragique pour réaliser une toile monumentale, devenue l'un des chefs-d'œuvre du romantisme. Corps meurtris, désespoir et espoir fragile : par sa composition spectaculaire et son réalisme saisissant, le peintre transforme un fait divers en une réflexion universelle sur la souffrance humaine. Cette visite au Louvre nous invite à décrypter une œuvre puissante, à la croisée de l'art, de l'histoire et de l'engagement.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "themesLies": [
+      "Scène historique"
+    ],
+    "mouvements": [
+      "Romantisme"
+    ],
     "statut": "valide"
   },
   {
@@ -1019,6 +1079,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "rubrique": "Mouvements",
     "pays": [
       "États-Unis"
+    ],
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "paris-1874-l-exposition-qui-fait-naitre-l-impressionnisme",
+    "titre": "Paris, 1874 : l'exposition qui fait naître l'impressionnisme",
+    "type": "podcast",
+    "source": "France Culture - Le Cours de l'histoire",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/paris-1874-une-exposition-qui-sort-du-cadre-3211630",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/55881170-3d9c-4511-a007-5cb0b5d8826d/1200x680",
+    "datePublication": "2024-03-27",
+    "description": "En 1874, une poignée de peintres décide de prendre ses distances avec le Salon officiel et d'organiser sa propre exposition à Paris. Monet, Renoir, Degas, Pissarro et leurs compagnons présentent des œuvres qui bousculent les conventions académiques : touches visibles, compositions audacieuses et scènes de la vie moderne. L'accueil est loin d'être unanime, mais cette initiative marque un tournant décisif dans l'histoire de la peinture. Ce podcast du Cours de l'histoire revient sur les origines d'une exposition devenue mythique et sur la naissance d'un mouvement qui allait révolutionner l'art moderne.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "France"
     ],
     "dateAjout": "2026-12-19",
     "compteurConsultations": 0,
@@ -1299,6 +1379,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
   {
+    "id": "barbizon-1847-quand-les-peintres-sortent-des-ateliers-pour-r",
+    "titre": "Barbizon, 1847 : quand les peintres sortent des ateliers pour retrouver la nature",
+    "type": "podcast",
+    "source": "France Culture - Le Cours de l'histoire",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/barbizon-1847-peindre-la-fin-d-un-monde-1473616",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3f258d71-e4ab-4fa8-99c1-133bed4f46fa/1200x680",
+    "datePublication": "2024-03-25",
+    "description": "Au milieu du XIXe siècle, un groupe de peintres prend ses distances avec les conventions académiques et choisit de planter son chevalet au cœur de la forêt de Fontainebleau. À Barbizon, Théodore Rousseau, Jean-François Millet et leurs contemporains explorent une nouvelle manière de représenter les paysages, les paysans et une nature en pleine transformation. Alors que la révolution industrielle bouleverse les campagnes, leurs œuvres témoignent aussi de la disparition progressive d'un monde rural. Ce podcast du Cours de l'histoire nous emmène aux origines de l'école de Barbizon, précurseur essentiel des révolutions picturales qui mèneront à l'impressionnisme.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Jean-François Millet"
+    ],
+    "mouvements": [
+      "Ecole de Barbizon"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "claude-monet-une-vie-entiere-a-saisir-le-mouvement-et-la-lum",
     "titre": "Claude Monet : une vie entière à saisir le mouvement et la lumière",
     "type": "podcast",
@@ -1367,6 +1467,46 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "le-havre-1872-le-tableau-qui-donne-son-nom-a-l-impressionnis",
+    "titre": "Le Havre, 1872 : le tableau qui donne son nom à l'impressionnisme",
+    "type": "podcast",
+    "source": "France Culture - Le Cours de l'histoire",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/le-havre-1872-comme-une-impression-de-soleil-levant-7380464",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/4aad23d8-cf11-4926-8ded-23dfb5d24837/1200x680",
+    "datePublication": "2024-03-26",
+    "description": "Un port noyé dans la brume, un soleil rougeoyant et quelques silhouettes de bateaux : avec Impression, soleil levant, Claude Monet peint une scène en apparence ordinaire qui va pourtant marquer l'histoire de l'art. Présentée en 1874, l'œuvre suscite des réactions contrastées et inspire, presque par dérision, le nom du mouvement impressionniste. Pourquoi ce tableau a-t-il provoqué une telle rupture avec les conventions picturales de son époque ? Ce podcast du Cours de l'histoire nous ramène au Havre, sur les traces d'une toile devenue emblématique de la naissance de l'impressionnisme.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "le-radeau-de-la-meduse-gericault-face-a-l-horreur-et-a-la-tr",
+    "titre": "Le Radeau de la Méduse : Géricault face à l'horreur et à la tragédie humaine",
+    "type": "podcast",
+    "source": "France Culture - La visite au Louvre",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-visite-au-louvre/le-radeau-de-la-meduse-de-theodore-gericault-8619568",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/365ba014-4858-4f53-840e-83821fe5a08b/1200x680",
+    "datePublication": "2015-08-21",
+    "description": "En 1816, le naufrage de la frégate La Méduse et le drame vécu par les survivants bouleversent l'opinion publique française. Quelques années plus tard, Théodore Géricault s'empare de cet épisode tragique pour réaliser une toile monumentale, devenue l'un des chefs-d'œuvre du romantisme. Corps meurtris, désespoir et espoir fragile : par sa composition spectaculaire et son réalisme saisissant, le peintre transforme un fait divers en une réflexion universelle sur la souffrance humaine. Cette visite au Louvre nous invite à décrypter une œuvre puissante, à la croisée de l'art, de l'histoire et de l'engagement.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "themesLies": [
+      "Scène historique"
+    ],
+    "mouvements": [
+      "Romantisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "mary-cassatt-une-impressionniste-engagee-qui-a-conquis-sa-li",
     "titre": "Mary Cassatt : une impressionniste engagée qui a conquis sa liberté",
     "type": "podcast",
@@ -1398,6 +1538,26 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "rubrique": "Mouvements",
     "pays": [
       "États-Unis"
+    ],
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "paris-1874-l-exposition-qui-fait-naitre-l-impressionnisme",
+    "titre": "Paris, 1874 : l'exposition qui fait naître l'impressionnisme",
+    "type": "podcast",
+    "source": "France Culture - Le Cours de l'histoire",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/paris-1874-une-exposition-qui-sort-du-cadre-3211630",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/55881170-3d9c-4511-a007-5cb0b5d8826d/1200x680",
+    "datePublication": "2024-03-27",
+    "description": "En 1874, une poignée de peintres décide de prendre ses distances avec le Salon officiel et d'organiser sa propre exposition à Paris. Monet, Renoir, Degas, Pissarro et leurs compagnons présentent des œuvres qui bousculent les conventions académiques : touches visibles, compositions audacieuses et scènes de la vie moderne. L'accueil est loin d'être unanime, mais cette initiative marque un tournant décisif dans l'histoire de la peinture. Ce podcast du Cours de l'histoire revient sur les origines d'une exposition devenue mythique et sur la naissance d'un mouvement qui allait révolutionner l'art moderne.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "France"
     ],
     "dateAjout": "2026-12-19",
     "compteurConsultations": 0,
@@ -2685,6 +2845,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "barbizon-1847-quand-les-peintres-sortent-des-ateliers-pour-r",
+    "titre": "Barbizon, 1847 : quand les peintres sortent des ateliers pour retrouver la nature",
+    "type": "podcast",
+    "source": "France Culture - Le Cours de l'histoire",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/barbizon-1847-peindre-la-fin-d-un-monde-1473616",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3f258d71-e4ab-4fa8-99c1-133bed4f46fa/1200x680",
+    "datePublication": "2024-03-25",
+    "description": "Au milieu du XIXe siècle, un groupe de peintres prend ses distances avec les conventions académiques et choisit de planter son chevalet au cœur de la forêt de Fontainebleau. À Barbizon, Théodore Rousseau, Jean-François Millet et leurs contemporains explorent une nouvelle manière de représenter les paysages, les paysans et une nature en pleine transformation. Alors que la révolution industrielle bouleverse les campagnes, leurs œuvres témoignent aussi de la disparition progressive d'un monde rural. Ce podcast du Cours de l'histoire nous emmène aux origines de l'école de Barbizon, précurseur essentiel des révolutions picturales qui mèneront à l'impressionnisme.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Jean-François Millet"
+    ],
+    "mouvements": [
+      "Ecole de Barbizon"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "berthe-morisot-une-femme-chez-les-impressionnistes",
     "titre": "Berthe Morisot, une femme chez les impressionnistes",
     "type": "podcast",
@@ -3313,6 +3493,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "le-havre-1872-le-tableau-qui-donne-son-nom-a-l-impressionnis",
+    "titre": "Le Havre, 1872 : le tableau qui donne son nom à l'impressionnisme",
+    "type": "podcast",
+    "source": "France Culture - Le Cours de l'histoire",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/le-havre-1872-comme-une-impression-de-soleil-levant-7380464",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/4aad23d8-cf11-4926-8ded-23dfb5d24837/1200x680",
+    "datePublication": "2024-03-26",
+    "description": "Un port noyé dans la brume, un soleil rougeoyant et quelques silhouettes de bateaux : avec Impression, soleil levant, Claude Monet peint une scène en apparence ordinaire qui va pourtant marquer l'histoire de l'art. Présentée en 1874, l'œuvre suscite des réactions contrastées et inspire, presque par dérision, le nom du mouvement impressionniste. Pourquoi ce tableau a-t-il provoqué une telle rupture avec les conventions picturales de son époque ? Ce podcast du Cours de l'histoire nous ramène au Havre, sur les traces d'une toile devenue emblématique de la naissance de l'impressionnisme.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "France"
+    ],
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "le-jaune-couleur-du-doute-episode-du-podcast-les-couleurs-un",
     "titre": "Le jaune, couleur du doute : épisode du podcast Les couleurs, une histoire tout en nuances | France Culture",
     "type": "podcast",
@@ -3339,6 +3539,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     ],
     "dateAjout": "2026-12-16",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-radeau-de-la-meduse-gericault-face-a-l-horreur-et-a-la-tr",
+    "titre": "Le Radeau de la Méduse : Géricault face à l'horreur et à la tragédie humaine",
+    "type": "podcast",
+    "source": "France Culture - La visite au Louvre",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-visite-au-louvre/le-radeau-de-la-meduse-de-theodore-gericault-8619568",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/365ba014-4858-4f53-840e-83821fe5a08b/1200x680",
+    "datePublication": "2015-08-21",
+    "description": "En 1816, le naufrage de la frégate La Méduse et le drame vécu par les survivants bouleversent l'opinion publique française. Quelques années plus tard, Théodore Géricault s'empare de cet épisode tragique pour réaliser une toile monumentale, devenue l'un des chefs-d'œuvre du romantisme. Corps meurtris, désespoir et espoir fragile : par sa composition spectaculaire et son réalisme saisissant, le peintre transforme un fait divers en une réflexion universelle sur la souffrance humaine. Cette visite au Louvre nous invite à décrypter une œuvre puissante, à la croisée de l'art, de l'histoire et de l'engagement.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "themesLies": [
+      "Scène historique"
+    ],
+    "mouvements": [
+      "Romantisme"
+    ],
     "statut": "valide"
   },
   {
@@ -3607,6 +3827,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "rubrique": "Mouvements",
     "pays": [
       "États-Unis"
+    ],
+    "dateAjout": "2026-12-19",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "paris-1874-l-exposition-qui-fait-naitre-l-impressionnisme",
+    "titre": "Paris, 1874 : l'exposition qui fait naître l'impressionnisme",
+    "type": "podcast",
+    "source": "France Culture - Le Cours de l'histoire",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/paris-1874-une-exposition-qui-sort-du-cadre-3211630",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/55881170-3d9c-4511-a007-5cb0b5d8826d/1200x680",
+    "datePublication": "2024-03-27",
+    "description": "En 1874, une poignée de peintres décide de prendre ses distances avec le Salon officiel et d'organiser sa propre exposition à Paris. Monet, Renoir, Degas, Pissarro et leurs compagnons présentent des œuvres qui bousculent les conventions académiques : touches visibles, compositions audacieuses et scènes de la vie moderne. L'accueil est loin d'être unanime, mais cette initiative marque un tournant décisif dans l'histoire de la peinture. Ce podcast du Cours de l'histoire revient sur les origines d'une exposition devenue mythique et sur la naissance d'un mouvement qui allait révolutionner l'art moderne.",
+    "rubrique": "Mouvements",
+    "pays": [
+      "France"
     ],
     "dateAjout": "2026-12-19",
     "compteurConsultations": 0,

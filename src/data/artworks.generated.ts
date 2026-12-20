@@ -245,6 +245,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q104443969",
+    "titre": "Roses de Trianon",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1917",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20Roses%20de%20Trianon%20-%20PPP3761%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91.5 × 73 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q104444922",
     "titre": "Bretonne au bouquet",
     "artiste": "Paul Sérusier",
@@ -282,6 +297,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marguerite%20Stern-Charles%20Durant.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "215 × 112 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q104445700",
+    "titre": "Le vitrail, Chartres",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1901",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20Le%20vitrail%2C%20Chartres%20-%20PPP3734%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92.5 × 63 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q104445744",
+    "titre": "Le pont des Soupirs",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1906",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20Le%20pont%20des%20Soupirs%20-%20PPP450%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "118 × 103.5 cm",
     "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -1040,6 +1085,33 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q106642947",
+    "titre": "Lavandière",
+    "artiste": "Maximilien Luce",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilien%20Luce%20-%20Lavandi%C3%A8re.jpg",
+    "lieuConservation": "musée des Beaux-Arts de Carcassonne",
+    "ville": "Carcassonne",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106767637",
+    "titre": "La plage à Trouville",
+    "artiste": "Eugène Boudin",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin%20-%20The%20Beach%20at%20Trouville%20-%20y1950-65%20-%20Princeton%20University%20Art%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "38 × 62.8 cm",
+    "lieuConservation": "musée d'Art de l'université de Princeton",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q106769185",
     "titre": "Apparition",
     "artiste": "Odilon Redon",
@@ -1381,6 +1453,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q108479158",
+    "titre": "Window with Carnations, Gerberoy",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1908",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MB-Les-01%20Le-Sidaner%20Fenster-mit-Nelken-Gerberoy%201.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100 × 81 cm",
+    "lieuConservation": "musée Barberini",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -2127,6 +2214,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q112127249",
+    "titre": "Sur les dunes, Etaples",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sur%20les%20dunes%2C%20Etaples.JPG",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Paisley Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q112175076",
     "titre": "Nymphe endormie",
     "artiste": "Alphonse Osbert",
@@ -2146,6 +2247,33 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1918",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Osbert13.jpg",
     "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q112262597",
+    "titre": "L'église Saint-Michel d’Étaples",
+    "artiste": "Henri Le Sidaner",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dunkerque%20musee%20BA%20lesidaner%20etaple%20eglise.JPG",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "collection du musée des Beaux-Arts de Dunkerque",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q112262871",
+    "titre": "La promenade des orphelines, Berck",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dunkerque%20musee%20BA%20lesidaner%20promenade%20orphelines.JPG",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "collection du musée des Beaux-Arts de Dunkerque",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -2697,6 +2825,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q115132401",
+    "titre": "Le canal, soleil, Gisors",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1913",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20Le%20canal%2C%20soleil%2C%20Gisors.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54.6 × 66 cm",
+    "lieuConservation": "Richard Green Fine Paintings",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115132402",
+    "titre": "La petite table",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1920",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20La%20petite%20table.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "61 × 73.7 cm",
+    "lieuConservation": "Richard Green Fine Paintings",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q115132424",
     "titre": "Bouquet de fleurs sur une petite table",
     "artiste": "Suzanne Valadon",
@@ -2811,6 +2969,21 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "157 × 113 cm",
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115740508",
+    "titre": "Nature morte au potiron",
+    "artiste": "Eugène Boudin",
+    "annee": "1856",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Toulouse%29%20Nature%20morte%20au%20potiron%20-%20Eug%C3%A8ne%20Boudin%20-%20Le%20Havre%20-%20Mus%C3%A9e%20d%27art%20moderne%20Andr%C3%A9-Malraux%20%28MuMa%29%20joconde07200001993.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56 × 83.5 cm",
+    "lieuConservation": "musée d'art moderne André-Malraux",
+    "ville": "Le Havre",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -3014,6 +3187,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q116143434",
+    "titre": "La maison aux roses, Versailles",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1918",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20maison%20aux%20roses%2C%20Versailles%2C%20Henri%20Le%20Sidaner%20%28Dep.%200704%20FC%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "108 × 90 cm",
+    "lieuConservation": "musée Wallraf-Richartz",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q116143457",
     "titre": "L'église rose - Tilloloy",
     "artiste": "Maurice Denis",
@@ -3021,6 +3209,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27%C3%A9glise%20rose%20-%20Tilloloy%20-%20Maurice%20Denis%20-%20Wallraf-Richartz-Museum%20%26%20Fondation%20Corboud%20%28without%20frame%29-5973%20%28without%20frame%29.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "43.1 × 76.1 cm",
+    "lieuConservation": "musée Wallraf-Richartz",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q116143470",
+    "titre": "La fontaine aux Tuileries",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20fontaine%20aux%20Tuileries%2C%20Henrie%20Le%20Sidaner%20%28Dep.%200768%20FC%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "21.3 × 18.1 cm",
+    "lieuConservation": "musée Wallraf-Richartz",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q116143471",
+    "titre": "Petite place à la neige, Chartres",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1919",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Petite%20place%20%C3%A0%20la%20neige%2C%20Chartres%2C%20Henri%20Le%20Sidaner%20%28Dep.%200769%20FC%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60.5 × 73.5 cm",
     "lieuConservation": "musée Wallraf-Richartz",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -3410,6 +3628,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "121 × 89 cm",
     "lieuConservation": "Palais des ducs de Lorraine – Musée lorrain",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q117435286",
+    "titre": "Le port de Londres, la nuit",
+    "artiste": "Maximilien Luce",
+    "annee": "1894",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Port%20of%20London%2C%20Night%20by%20Maximilien%20Luce%2C%20High%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71.1 × 89.5 cm",
+    "lieuConservation": "High Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -4601,6 +4834,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q122011683",
+    "titre": "Le Dimanche",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1898",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Douai%20%28Nord%29%20-%20Mus%C3%A9e%20de%20la%20Chartreuse%20-%20%22Le%20dimanche%22%20%28Henri%20Le%20Sidaner%2C%201862-1939%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "112.5 × 192 cm",
+    "lieuConservation": "musée de la Chartreuse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122011687",
+    "titre": "La Nappe rouge",
+    "artiste": "Henri Le Sidaner",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20de%20la%20Chartreuse%20La%20nappe%20rouge%20le%20sidaner.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100.5 × 81 cm",
+    "lieuConservation": "musée de la Chartreuse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q122068870",
     "titre": "Portrait de Madame la présidente de Rieux, en habit de bal, tenant un masque",
     "artiste": "Maurice-Quentin de La Tour",
@@ -4623,6 +4885,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "pastel",
     "dimensions": "65 × 55 cm",
     "lieuConservation": "musée Antoine-Lécuyer",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122209648",
+    "titre": "Le jardin blanc au crépuscule",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1912",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20jardin%20blanc%20au%20cr%C3%A9puscule.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "77 × 119 cm",
+    "lieuConservation": "musées royaux des Beaux-Arts de Belgique",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -5851,6 +6128,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q133305674",
+    "titre": "Scène de Rue à Paris",
+    "artiste": "Maximilien Luce",
+    "annee": "1896",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilien%20Luce%20Sc%C3%A8ne%20de%20Rue%20%C3%A0%20Paris%201896.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q133415545",
     "titre": "Trois Femmes sur fond rouge",
     "artiste": "Fernand Léger",
@@ -6202,6 +6492,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "180.4 × 130.5 cm",
     "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q136500357",
+    "titre": "Le jardin blanc au crépuscule a Gerberoy",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1912",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20jardin%20blanc%20au%20cr%C3%A9puscule%20a%20Gerberoy%2C%20Henri%20Le%20Sidaner%20%28Dep.%200587%20FC%29.jpg",
+    "technique": "papier",
+    "dimensions": "77 × 119 cm",
+    "lieuConservation": "musée Wallraf-Richartz",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -13492,6 +13797,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17492793",
+    "titre": "Le Chantier",
+    "artiste": "Maximilien Luce",
+    "annee": "1911",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20chantier.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73 × 60 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17492795",
     "titre": "Le Chat blanc",
     "artiste": "Pierre Bonnard",
@@ -13917,6 +14237,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20H%C3%A9ron%20aux%20ailes%20d%C3%A9ploy%C3%A9es.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "80 × 100 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17493019",
+    "titre": "Le Louvre et le Pont Neuf, la nuit",
+    "artiste": "Maximilien Luce",
+    "annee": "1892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LuceLouvrePontNeuf.jpg",
+    "technique": "papier",
+    "dimensions": "20 × 57 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
@@ -14397,6 +14732,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile%20Bernard%20-%20Madeleine%20au%20Bois%20d%27Amour%20%281888%29.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "137 × 163 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17494191",
+    "titre": "Marine, soleil couchant",
+    "artiste": "Eugène Boudin",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Granet008%20Boudin%20marine%20soleil%20couchant.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "27 × 21.3 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
@@ -17150,6 +17500,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18640782",
+    "titre": "Le Leuvehaven, à Rotterdam",
+    "artiste": "Eugène Boudin",
+    "annee": "1870",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin%20013.jpg",
+    "technique": "bois",
+    "dimensions": "24 × 32.5 cm",
+    "lieuConservation": "musée Boijmans Van Beuningen",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18643531",
     "titre": "Tour Eiffel",
     "artiste": "Robert Delaunay",
@@ -19130,6 +19495,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18919351",
+    "titre": "Côte de la Citadelle",
+    "artiste": "Maximilien Luce",
+    "annee": "1892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luce-C%C3%B4te%20de%20la%20citadelle-Mus%C3%A9e%20de%20l%27Annonciade.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "musée de l'Annonciade",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18921184",
     "titre": "Le Verre de porto",
     "artiste": "Artiste inconnu",
@@ -20950,6 +21329,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19912290",
+    "titre": "Matin. Intérieur",
+    "artiste": "Maximilien Luce",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Morning%2C%20Interior%20-%20Luce.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "64.8 × 81 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19912372",
     "titre": "Comtesse de la Châtre",
     "artiste": "Élisabeth Vigée Le Brun",
@@ -21159,6 +21553,50 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19913424",
+    "titre": "Sur la plage, Dieppe",
+    "artiste": "Eugène Boudin",
+    "annee": "1864",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin%20-%20Sur%20la%20plage%2C%20Dieppe.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "31.8 × 29.2 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19913425",
+    "titre": "La princesse Pauline de Metternich sur la plage",
+    "artiste": "Eugène Boudin",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin%20-%20La%20princesse%20Pauline%20de%20Metternich%20sur%20la%20plage.jpg",
+    "dimensions": "29.5 × 23.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19913470",
+    "titre": "Sur la plage, coucher de soleil",
+    "artiste": "Eugène Boudin",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin%20-%20Sur%20la%20plage%2C%20coucher%20de%20soleil.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "38.1 × 58.4 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19913515",
     "titre": "Maison et roseaux",
     "artiste": "Artiste inconnu",
@@ -21228,6 +21666,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "46 × 52.7 cm",
     "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19925970",
+    "titre": "Nocturne au clair de lune à Cherbourg",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1934",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidaner%20pleintje%20te%20cherbourg%20bij%20avond%201934.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "46.5 × 55.7 cm",
+    "lieuConservation": "musée Boijmans Van Beuningen",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -21739,6 +22192,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20188662",
+    "titre": "Concert at the Casino of Deauville",
+    "artiste": "Eugène Boudin",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Concert%20at%20the%20Casino%20of%20Deauville%20A18973.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "41.7 × 73 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20188704",
     "titre": "The Dance Class",
     "artiste": "Edgar Degas",
@@ -21798,6 +22266,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20189875",
+    "titre": "On the Beach, Trouville",
+    "artiste": "Eugène Boudin",
+    "annee": "1887",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin%20%281824%20-%201898%29%2C%20On%20the%20Beach%2C%20Trouville%2C%201887%2C%20oil%20on%20wood.%20National%20Gallery%20of%20Art%2C%20Washington.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "18.4 × 32.7 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20190126",
     "titre": "Ferme au Pouldu",
     "artiste": "Paul Sérusier",
@@ -21840,6 +22323,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20190455",
+    "titre": "Washerwomen on the Beach of Etretat",
+    "artiste": "Eugène Boudin",
+    "annee": "1894",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Washerwomen%20on%20the%20Beach%20of%20Etretat%20A21585.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "37.2 × 54.9 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -24525,6 +25023,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20443705",
+    "titre": "Le Canal à Bruges, Hiver",
+    "artiste": "Henri Le Sidaner",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20Canal%20in%20Bruges%2C%20winter%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "985 × 1130 cm",
+    "lieuConservation": "Galerie d'art de Nouvelle-Galles du Sud",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2046100",
     "titre": "Flore",
     "artiste": "Titien",
@@ -24631,6 +25143,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20539471",
+    "titre": "Venice, Santa Maria della Salute from San Giorgio",
+    "artiste": "Eugène Boudin",
+    "annee": "1895",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Louis%20Boudin%20-%20Venice%2C%20Santa%20Maria%20della%20Salute%20from%20San%20Giorgio%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "46.3 × 65.4 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20539993",
     "titre": "Fruits à l'étalage",
     "artiste": "Gustave Caillebotte",
@@ -24638,6 +25165,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Caillebotte%20-%20Fruit%20Displayed%20on%20a%20Stand%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "76.5 × 100.6 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20540071",
+    "titre": "Grand Trianon",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1905",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Eug%C3%A8ne%20Augustin%20Le%20Sidaner%20-%20Grand%20Trianon%20-%2068.567%20-%20Museum%20of%20Fine%20Arts.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "70.5 × 94.6 cm",
     "lieuConservation": "musée des Beaux-Arts de Boston",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -25244,6 +25786,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q21674945",
+    "titre": "La table au jardin blanc à Gerberoy",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20The%20Table%20in%20the%20White%20Garden%20at%20Gerberoy%20-%201493%20-%20Collectie%20Vlaamse%20Gemeenschap.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "89.5 × 117 cm",
+    "lieuConservation": "Collectie Vlaamse Gemeenschap",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21676025",
+    "titre": "Barque sur le Canal (matin)",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1905",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barque%20sur%20le%20Canal%20%28matin%29%20%28Boot%20op%20het%20Kanaal%20%28%E2%80%98s%20morgens%29%29%2C%20circa%201905%2C%20Groeningemuseum%2C%200040126000.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "66.5 × 54.5 cm",
+    "lieuConservation": "musée Groeninge",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q21693177",
     "titre": "Le Vielleur au chien",
     "artiste": "Georges de La Tour",
@@ -25281,6 +25853,33 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Delaunay%20-%20Portuguese%20Woman%20-%201916%20-%20Thyssen-Bornemisza%20Museum.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "180 × 205 cm",
+    "lieuConservation": "musée Thyssen-Bornemisza",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21712058",
+    "titre": "Church Street, Villefranche-sur-Mer",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1928",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20rue%20de%20l%27Eglise%2C%20Villefranche-sur-Mer.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71 × 60 cm",
+    "lieuConservation": "musée Thyssen-Bornemisza",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21712071",
+    "titre": "Factory in the Moonlight",
+    "artiste": "Maximilien Luce",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Factory%20in%20the%20Moonlight%20by%20Maximilien%20Luce%2C%201898.jpg",
     "lieuConservation": "musée Thyssen-Bornemisza",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -26213,6 +26812,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "59 × 72.4 cm",
     "lieuConservation": "Whitney Museum of American Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23499011",
+    "titre": "Le Parc Cordier à Trouville",
+    "artiste": "Eugène Boudin",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Barcelona%29%20Louis-Eug%C3%A8ne%20Boudin%20-%20Cordier%20Park%20in%20Trouville%20-%20Museu%20Nacional%20d%27Art%20de%20Catalunya.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "510 × 620 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -27434,6 +28048,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q26706274",
+    "titre": "The Entrance to Trouville Harbour",
+    "artiste": "Eugène Boudin",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Boudin-The-Entrance.jpg",
+    "technique": "acajou",
+    "dimensions": "32.4 × 40.9 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q26708418",
     "titre": "Saint Georges et le Dragon",
     "artiste": "Gustave Moreau",
@@ -27507,6 +28136,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27024185",
+    "titre": "La place Ary Scheffer, Dordrecht",
+    "artiste": "Eugène Boudin",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin%20-%20La%20Place%20Ary%20Scheffer%2C%20Dordrecht.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "27 × 21.4 cm",
+    "lieuConservation": "musée de Dordrecht",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -27766,6 +28410,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q27895072",
+    "titre": "Steps of the Palace at Versailles (Les Marches du Palais Versailles)",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1925",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Eug%C3%A8ne%20Le%20Sidaner%20-%20Steps%20of%20the%20Palace%20at%20Versailles%20%28Les%20Marches%20du%20Palais%20Versailles%29%20-%2071.40.4%20-%20Indianapolis%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Musée d'Art d'Indianapolis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q27895093",
     "titre": "Bretons dans la forêt d'Huelgoat",
     "artiste": "Paul Sérusier",
@@ -27787,6 +28445,19 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1900",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosa%20Bonheur%20-%20Ram%20-%2055.20%20-%20Indianapolis%20Museum%20of%20Art.jpg",
     "technique": "peinture à l'huile",
+    "lieuConservation": "Musée d'Art d'Indianapolis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27896561",
+    "titre": "La chambre à coucher",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Eug%C3%A8ne%20Le%20Sidaner%20-%20The%20Bedroom%20%28La%20Chambre%20%C3%A0%20Coucher%29%20-%2071.40.3%20-%20Indianapolis%20Museum%20of%20Art.jpg",
     "lieuConservation": "Musée d'Art d'Indianapolis",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -27875,6 +28546,21 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1896",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20Before%20the%20Performance%20-%20Google%20Art%20Project.jpg",
     "dimensions": "47.6 × 62.5 cm",
+    "lieuConservation": "Galeries nationales d'Écosse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27968127",
+    "titre": "Trouville Harbour",
+    "artiste": "Eugène Boudin",
+    "annee": "1873",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Louis%20Boudin%20%281824-1898%29%20-%20Trouville%20Harbour%20-%20NG%202371%20-%20National%20Galleries%20of%20Scotland.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30.7 × 57.6 cm",
     "lieuConservation": "Galeries nationales d'Écosse",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -28615,6 +29301,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28796180",
+    "titre": "Petite table dans le crépuscule du soir",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1921",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20Small%20Table%20in%20Evening%20Dusk%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "1000 × 811 cm",
+    "lieuConservation": "musée d'Art Ōhara",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28796798",
     "titre": "Portrait of Mrs. Cecil Wade",
     "artiste": "Artiste inconnu",
@@ -28902,6 +29603,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q29108219",
+    "titre": "The blue table",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sidaner%2C%20Le%20table%20bleue%2C%20Gerberoy.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73.5 × 92.5 cm",
+    "lieuConservation": "Singer Laren",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2912117",
     "titre": "Le Tub",
     "artiste": "Edgar Degas",
@@ -29029,6 +29745,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "69.22 × 128.91 cm",
     "lieuConservation": "Milwaukee Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29512014",
+    "titre": "Bessy-Sur-Cure, les Lavandières au Bord de l'Eau",
+    "artiste": "Maximilien Luce",
+    "annee": "1906",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Bessy-Sur-Cure%2C%20les%20Lavandi%C3%A8res%20au%20Bord%20de%20l%27Eau%27%20by%20Maximilien%20Luce.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "66 × 81.3 cm",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -36837,6 +37568,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q50812927",
+    "titre": "The jetty and lighthouse at Honfleur",
+    "artiste": "Eugène Boudin",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Louis%20Boudin%20%281824-1898%29%20-%20The%20Jetty%20and%20Lighthouse%20at%20Honfleur%20-%20PD.6-1967%20-%20Fitzwilliam%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "18.7 × 24 cm",
+    "lieuConservation": "Fitzwilliam Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q50818703",
     "titre": "Soleil couchant sur la seine à Lavacourt, effet d'hiver",
     "artiste": "Claude Monet",
@@ -38193,6 +38938,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q60475908",
+    "titre": "Vue de Bordeaux, du quai des Chartrons",
+    "artiste": "Eugène Boudin",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clevelandart%201986.73.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54.7 × 89.5 cm",
+    "lieuConservation": "Cleveland Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q60502429",
     "titre": "l'été",
     "artiste": "Pierre Puvis de Chavannes",
@@ -39257,6 +40017,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q64681251",
+    "titre": "Barque de pêche dans la brume",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1889",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%201889%20Barque%20de%20p%C3%AAche%20dans%20la%20brume.jpg",
+    "lieuConservation": "collection du musée des Beaux-Arts de Brest",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q64788037",
     "titre": "Pietà",
     "artiste": "Artiste inconnu",
@@ -39451,6 +40224,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q65936533",
+    "titre": "La Sambre à Charleroi",
+    "artiste": "Maximilien Luce",
+    "annee": "1896",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20River%20Sambre%20at%20Charleroi%20%28La%20Sambre%20a%20Charleroi%29%20by%20Maximilien%20Luce%2C%201896%2C%20oil%20on%20canvas%20-%20Chazen%20Museum%20of%20Art%20-%20DSC02256.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "65.5 × 81.3 cm",
+    "lieuConservation": "Chazen Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q65965660",
     "titre": "Portrait de Claude Monet",
     "artiste": "Carolus-Duran",
@@ -39474,6 +40262,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "32 × 41 cm",
     "lieuConservation": "musée Isabella-Stewart-Gardner",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q66107693",
+    "titre": "La Barrière verte",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1901",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20La%20Barri%C3%A8re%20verte.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "49 × 65 cm",
+    "lieuConservation": "musée des Beaux-Arts de Pau",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -39654,6 +40457,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "72.4 × 92.1 cm",
     "lieuConservation": "Yale University Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q67722071",
+    "titre": "Maison de campagne parmi les roses",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1913",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Buitenhuis%20tussen%20rozen%2C%20Henri%20Le%20Sidaner%2C%20schilderij%2C%20Museum%20Plantin-Moretus%20%28Antwerpen%29%20-%20MPM%20V%20V%20603%20030.jpg",
+    "lieuConservation": "musée Plantin-Moretus",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40050,6 +40866,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q72264629",
+    "titre": "L'Embouchure de la Seine",
+    "artiste": "Gustave Courbet",
+    "annee": "1841",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lille%20PdBA%20courbet%20marine.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "43.5 × 65 cm",
+    "lieuConservation": "palais des Beaux-Arts de Lille",
+    "ville": "Lille",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q72269185",
+    "titre": "Le port de Camaret par ciel d'orage",
+    "artiste": "Eugène Boudin",
+    "annee": "1873",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin%20%281824-1898%29%20-%20De%20haven%20van%20Camaret%20bij%20onweerslucht%20-%20Palais%20des%20Beaux%20Arts%20de%20Lille%2025-11-2010%2014-55-22.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79.4 × 109.5 cm",
+    "lieuConservation": "palais des Beaux-Arts de Lille",
+    "ville": "Lille",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q72271618",
     "titre": "L'Homme endormi",
     "artiste": "Carolus-Duran",
@@ -40119,6 +40965,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Galerie Tretiakov",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q72589374",
+    "titre": "Le presbytère et l'église de Gerberoy",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1903",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lille%20PdBA%20le%20sidaner%20eglise%20gerberoy.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "59 × 62 cm",
+    "lieuConservation": "palais des Beaux-Arts de Lille",
+    "ville": "Lille",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -40329,6 +41190,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "93.5 × 73.4 cm",
     "lieuConservation": "château de Weimar",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q74592966",
+    "titre": "Roses and Wisterias on the House",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1907",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%20-%20Roses%20and%20Wisterias%20on%20the%20House%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 81 cm",
+    "lieuConservation": "DIC",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40706,6 +41582,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q77892351",
+    "titre": "Versailles: Cour d'Honneur",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1912",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Versailles-%20Cour%20d%27Honneur%20.PNG",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 81 cm",
+    "lieuConservation": "Galerie nationale d'Irlande",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q77896821",
     "titre": "Lulu dans la salle à manger, rue de Naples",
     "artiste": "Édouard Vuillard",
@@ -40759,6 +41650,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "69 × 57 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q78642237",
+    "titre": "Camaret, Moonlight and Fishing Boats",
+    "artiste": "Maximilien Luce",
+    "annee": "1894",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilien%20Luce%20-%20Camaret%2C%20Moonlight%20and%20Fishing%20Boats%20-%2029-1998%20-%20Saint%20Louis%20Art%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "musée d'Art de Saint-Louis",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40943,6 +41848,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q81723909",
+    "titre": "Nature morte au homard sur une nappe blanche",
+    "artiste": "Eugène Boudin",
+    "annee": "1853",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Still%20Life%20with%20Lobster%20on%20a%20White%20Tablecloth%20by%20Eug%C3%A8ne%20Louis%20Boudin%2C%20High%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "High Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q8187529",
     "titre": "Un atelier aux Batignolles",
     "artiste": "Henri Fantin-Latour",
@@ -41070,6 +41989,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bemberg%20Fondation%20Toulouse%20-%20L%27omnibus%20%281895%29%20-%20Pierre%20Bonnard%2034.5x27.4%20Inv.2007.jpg",
     "technique": "toile",
     "dimensions": "34.5 × 27.4 cm",
+    "lieuConservation": "Collection Bemberg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q83507995",
+    "titre": "La Table de la mer, Villefranche-sur-Mer",
+    "artiste": "Henri Le Sidaner",
+    "annee": "1920",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bemberg%20Fondation%20-%20La%20Table%20de%20la%20mer%2C%20Villefranche-sur-Mer%201920%20-%20Henri%20Le%20sidaner%2061.4x50.2.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "61 × 52 cm",
     "lieuConservation": "Collection Bemberg",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -41244,6 +42178,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q86856725",
+    "titre": "Notre Dame",
+    "artiste": "Maximilien Luce",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Notre%20Dame%20by%20Maximilien%20Luce%2C%20San%20Diego%20Museum%20of%20Art.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "81.3 × 60.7 cm",
+    "lieuConservation": "musée d'art de San Diego",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q8703547",
     "titre": "La Visite à la nourrice",
     "artiste": "Jean-Honoré Fragonard",
@@ -41329,6 +42278,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q88022323",
+    "titre": "Plage en Normandie, France",
+    "artiste": "Eugène Boudin",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Louis%20Boudin%20%281824-1898%29%20-%20Plage%20en%20Normandie%2C%20France%20-%20VIS.LI.900%20-%20Sheffield%20Galleries%20and%20Museums%20Trust.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "67.8 × 97.4 cm",
+    "lieuConservation": "Sheffield Galleries and Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -42433,6 +43397,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q99430810",
+    "titre": "Marine",
+    "artiste": "Eugène Boudin",
+    "annee": "1894",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin-Marine%20%28Mulhouse%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "40.4 × 70.4 cm",
+    "lieuConservation": "musée des Beaux-Arts de Mulhouse",
+    "ville": "Mulhouse",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q99450402",
     "titre": "Portrait de Delacroix, peintre",
     "artiste": "Eugène Delacroix",
@@ -42549,6 +43528,10 @@ export const FACETTES = {
       "nombre": 38
     },
     {
+      "valeur": "Henri Le Sidaner",
+      "nombre": 37
+    },
+    {
       "valeur": "Maurice Denis",
       "nombre": 36
     },
@@ -42558,7 +43541,7 @@ export const FACETTES = {
     },
     {
       "valeur": "Gustave Courbet",
-      "nombre": 33
+      "nombre": 34
     },
     {
       "valeur": "Pierre Bonnard",
@@ -42597,6 +43580,10 @@ export const FACETTES = {
       "nombre": 26
     },
     {
+      "valeur": "Eugène Boudin",
+      "nombre": 25
+    },
+    {
       "valeur": "Johannes Vermeer",
       "nombre": 25
     },
@@ -42627,6 +43614,10 @@ export const FACETTES = {
     {
       "valeur": "Edvard Munch",
       "nombre": 24
+    },
+    {
+      "valeur": "Maximilien Luce",
+      "nombre": 23
     },
     {
       "valeur": "Jean-Honoré Fragonard",
@@ -42783,10 +43774,6 @@ export const FACETTES = {
     {
       "valeur": "Artemisia Gentileschi",
       "nombre": 12
-    },
-    {
-      "valeur": "Maximilien Luce",
-      "nombre": 11
     },
     {
       "valeur": "Frank Bernard Dicksee",
@@ -42993,10 +43980,6 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "Henri Le Sidaner",
-      "nombre": 4
-    },
-    {
       "valeur": "Henri Gervex",
       "nombre": 4
     },
@@ -43010,10 +43993,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Jean-Charles Cazin",
-      "nombre": 4
-    },
-    {
-      "valeur": "Eugène Boudin",
       "nombre": 4
     },
     {
@@ -44472,11 +45451,11 @@ export const FACETTES = {
   "musees": [
     {
       "valeur": "Musée d'Orsay",
-      "nombre": 740
+      "nombre": 743
     },
     {
       "valeur": "National Gallery",
-      "nombre": 273
+      "nombre": 274
     },
     {
       "valeur": "Art Institute of Chicago",
@@ -44488,7 +45467,7 @@ export const FACETTES = {
     },
     {
       "valeur": "Metropolitan Museum of Art",
-      "nombre": 69
+      "nombre": 73
     },
     {
       "valeur": "département des peintures du musée du Louvre",
@@ -44496,7 +45475,7 @@ export const FACETTES = {
     },
     {
       "valeur": "À compléter",
-      "nombre": 45
+      "nombre": 47
     },
     {
       "valeur": "musée Jacquemart-André",
@@ -44504,7 +45483,7 @@ export const FACETTES = {
     },
     {
       "valeur": "National Gallery of Art",
-      "nombre": 41
+      "nombre": 44
     },
     {
       "valeur": "musée de l'Ermitage",
@@ -44520,7 +45499,7 @@ export const FACETTES = {
     },
     {
       "valeur": "musée des Beaux-Arts de Boston",
-      "nombre": 18
+      "nombre": 20
     },
     {
       "valeur": "musée du Prado",
@@ -44547,16 +45526,16 @@ export const FACETTES = {
       "nombre": 16
     },
     {
+      "valeur": "musée des Beaux-Arts de la ville de Paris",
+      "nombre": 14
+    },
+    {
       "valeur": "musée Kröller-Müller",
       "nombre": 13
     },
     {
       "valeur": "Musée des Beaux-Arts de Lyon",
       "nombre": 13
-    },
-    {
-      "valeur": "musée des Beaux-Arts de la ville de Paris",
-      "nombre": 11
     },
     {
       "valeur": "Galerie Tretiakov",
@@ -44571,7 +45550,15 @@ export const FACETTES = {
       "nombre": 11
     },
     {
+      "valeur": "musée Wallraf-Richartz",
+      "nombre": 10
+    },
+    {
       "valeur": "Rijksmuseum",
+      "nombre": 10
+    },
+    {
+      "valeur": "musée Thyssen-Bornemisza",
       "nombre": 10
     },
     {
@@ -44591,6 +45578,14 @@ export const FACETTES = {
       "nombre": 9
     },
     {
+      "valeur": "Galeries nationales d'Écosse",
+      "nombre": 9
+    },
+    {
+      "valeur": "Cleveland Museum of Art",
+      "nombre": 9
+    },
+    {
       "valeur": "Musée Fabre",
       "nombre": 8
     },
@@ -44599,11 +45594,11 @@ export const FACETTES = {
       "nombre": 8
     },
     {
-      "valeur": "musée Thyssen-Bornemisza",
+      "valeur": "collection Jean-Walter-et-Paul-Guillaume",
       "nombre": 8
     },
     {
-      "valeur": "collection Jean-Walter-et-Paul-Guillaume",
+      "valeur": "palais des Beaux-Arts de Lille",
       "nombre": 8
     },
     {
@@ -44611,15 +45606,11 @@ export const FACETTES = {
       "nombre": 8
     },
     {
-      "valeur": "Galeries nationales d'Écosse",
-      "nombre": 8
-    },
-    {
       "valeur": "Statens Museum for Kunst",
       "nombre": 8
     },
     {
-      "valeur": "Cleveland Museum of Art",
+      "valeur": "Musée d'Art d'Indianapolis",
       "nombre": 8
     },
     {
@@ -44644,6 +45635,10 @@ export const FACETTES = {
     },
     {
       "valeur": "The Frick Collection",
+      "nombre": 7
+    },
+    {
+      "valeur": "musées royaux des Beaux-Arts de Belgique",
       "nombre": 7
     },
     {
@@ -44683,15 +45678,7 @@ export const FACETTES = {
       "nombre": 6
     },
     {
-      "valeur": "musée Wallraf-Richartz",
-      "nombre": 6
-    },
-    {
       "valeur": "musée Solomon R. Guggenheim",
-      "nombre": 6
-    },
-    {
-      "valeur": "musées royaux des Beaux-Arts de Belgique",
       "nombre": 6
     },
     {
@@ -44699,7 +45686,11 @@ export const FACETTES = {
       "nombre": 6
     },
     {
-      "valeur": "Musée d'Art d'Indianapolis",
+      "valeur": "collection du musée des Beaux-Arts de Brest",
+      "nombre": 6
+    },
+    {
+      "valeur": "Collection Bemberg",
       "nombre": 6
     },
     {
@@ -44731,10 +45722,6 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "palais des Beaux-Arts de Lille",
-      "nombre": 5
-    },
-    {
       "valeur": "collection du musée Gustave-Moreau",
       "nombre": 5
     },
@@ -44763,19 +45750,15 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "collection du musée des Beaux-Arts de Brest",
-      "nombre": 5
-    },
-    {
-      "valeur": "Collection Bemberg",
-      "nombre": 5
-    },
-    {
       "valeur": "musée de Vienne",
       "nombre": 4
     },
     {
       "valeur": "Galerie Internationale d'Art Moderne",
+      "nombre": 4
+    },
+    {
+      "valeur": "musée national d'Art de Catalogne",
       "nombre": 4
     },
     {
@@ -44808,6 +45791,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée de Capodimonte",
+      "nombre": 4
+    },
+    {
+      "valeur": "musée Boijmans Van Beuningen",
       "nombre": 4
     },
     {
@@ -44851,7 +45838,7 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "musée national d'Art de Catalogne",
+      "valeur": "musée Barberini",
       "nombre": 3
     },
     {
@@ -44868,6 +45855,14 @@ export const FACETTES = {
     },
     {
       "valeur": "musée provincial Félicien Rops",
+      "nombre": 3
+    },
+    {
+      "valeur": "Richard Green Fine Paintings",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée d'art moderne André-Malraux",
       "nombre": 3
     },
     {
@@ -44907,6 +45902,10 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Fitzwilliam Museum",
+      "nombre": 3
+    },
+    {
       "valeur": "musée des Beaux-Arts de Berne",
       "nombre": 3
     },
@@ -44928,6 +45927,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Carnegie Museum of Art",
+      "nombre": 3
+    },
+    {
+      "valeur": "Galerie d'art de Nouvelle-Galles du Sud",
       "nombre": 3
     },
     {
@@ -44955,6 +45958,10 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "musée de Dordrecht",
+      "nombre": 3
+    },
+    {
       "valeur": "musée des Beaux-Arts de Budapest",
       "nombre": 3
     },
@@ -44964,6 +45971,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée Toulouse-Lautrec",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée d'Art de Saint-Louis",
       "nombre": 3
     },
     {
@@ -44995,6 +46006,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "musée d'Art de l'université de Princeton",
+      "nombre": 2
+    },
+    {
       "valeur": "musée Busch-Reisinger",
       "nombre": 2
     },
@@ -45023,6 +46038,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "collection du musée des Beaux-Arts de Dunkerque",
+      "nombre": 2
+    },
+    {
       "valeur": "Lady Lever Art Gallery",
       "nombre": 2
     },
@@ -45043,6 +46062,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "High Museum of Art",
+      "nombre": 2
+    },
+    {
       "valeur": "Royal Holloway",
       "nombre": 2
     },
@@ -45055,11 +46078,11 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée Cognacq-Jay",
+      "valeur": "musée de la Chartreuse",
       "nombre": 2
     },
     {
-      "valeur": "musée d'art moderne André-Malraux",
+      "valeur": "musée Cognacq-Jay",
       "nombre": 2
     },
     {
@@ -45103,10 +46126,6 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Fitzwilliam Museum",
-      "nombre": 2
-    },
-    {
       "valeur": "Chrysler Museum of Art",
       "nombre": 2
     },
@@ -45131,10 +46150,6 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée Boijmans Van Beuningen",
-      "nombre": 2
-    },
-    {
       "valeur": "musée d'Art de Ponce",
       "nombre": 2
     },
@@ -45151,15 +46166,15 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "musée d'art de San Diego",
+      "nombre": 2
+    },
+    {
       "valeur": "bâtiment du musée des Beaux-Arts de Winterthur",
       "nombre": 2
     },
     {
       "valeur": "Dayton Art Institute",
-      "nombre": 2
-    },
-    {
-      "valeur": "Galerie d'art de Nouvelle-Galles du Sud",
       "nombre": 2
     },
     {
@@ -45180,10 +46195,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'Art Kimbell",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée de Dordrecht",
       "nombre": 2
     },
     {
@@ -45211,11 +46222,11 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée d'Art de Saint-Louis",
+      "valeur": "Galerie Nationale d'Art Moderne et Contemporain",
       "nombre": 2
     },
     {
-      "valeur": "Galerie Nationale d'Art Moderne et Contemporain",
+      "valeur": "musée des Beaux-Arts de Pau",
       "nombre": 2
     },
     {
@@ -45247,15 +46258,15 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Galerie nationale d'Irlande",
+      "nombre": 2
+    },
+    {
       "valeur": "Rhode Island School of Design Museum",
       "nombre": 2
     },
     {
       "valeur": "Musée des beaux-arts de l'Ontario",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée Barberini",
       "nombre": 2
     },
     {
@@ -45367,7 +46378,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée d'Art de l'université de Princeton",
+      "valeur": "musée des Beaux-Arts de Carcassonne",
       "nombre": 1
     },
     {
@@ -45419,6 +46430,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Paisley Museum",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/637e371086b637a099a50f0c459d1ebf",
       "nombre": 1
     },
@@ -45464,10 +46479,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée Boucher-de-Perthes",
-      "nombre": 1
-    },
-    {
-      "valeur": "Richard Green Fine Paintings",
       "nombre": 1
     },
     {
@@ -45751,6 +46762,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée de l'Annonciade",
+      "nombre": 1
+    },
+    {
       "valeur": "Louvre Abou Dabi",
       "nombre": 1
     },
@@ -45768,10 +46783,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Maison-Blanche",
-      "nombre": 1
-    },
-    {
-      "valeur": "musée d'art de San Diego",
       "nombre": 1
     },
     {
@@ -45864,6 +46875,14 @@ export const FACETTES = {
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/39a4d2497f518d29543b2439f42b4327",
+      "nombre": 1
+    },
+    {
+      "valeur": "Collectie Vlaamse Gemeenschap",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Groeninge",
       "nombre": 1
     },
     {
@@ -45967,6 +46986,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée d'Art Ōhara",
+      "nombre": 1
+    },
+    {
       "valeur": "Museum Kunstpalast",
       "nombre": 1
     },
@@ -45976,6 +46999,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Hearst Castle",
+      "nombre": 1
+    },
+    {
+      "valeur": "Singer Laren",
       "nombre": 1
     },
     {
@@ -46048,10 +47075,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Fondation Cavallini Sgarbi",
-      "nombre": 1
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Pau",
       "nombre": 1
     },
     {
@@ -46279,11 +47302,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Galerie nationale d'Irlande",
+      "valeur": "musée du château de Flers",
       "nombre": 1
     },
     {
-      "valeur": "musée du château de Flers",
+      "valeur": "Chazen Museum of Art",
       "nombre": 1
     },
     {
@@ -46296,6 +47319,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Joslyn Art Museum",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Plantin-Moretus",
       "nombre": 1
     },
     {
@@ -46323,6 +47350,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "DIC",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/fceaaecdc901d078bd7fd46310a92940",
       "nombre": 1
     },
@@ -46344,6 +47375,10 @@ export const FACETTES = {
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/ab00b092dc9005240ae2730cf39efee0",
+      "nombre": 1
+    },
+    {
+      "valeur": "Sheffield Galleries and Museums Trust",
       "nombre": 1
     },
     {
@@ -46387,6 +47422,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée des Beaux-Arts de Mulhouse",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/802c9eb7101b4d900833a5b878fe81b7",
       "nombre": 1
     }
@@ -46394,7 +47433,7 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 2833
+      "nombre": 2900
     },
     {
       "valeur": "Impressionnisme",
@@ -46462,11 +47501,11 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 1545
+      "nombre": 1582
     },
     {
       "valeur": "XXe siècle",
-      "nombre": 627
+      "nombre": 651
     },
     {
       "valeur": "XVIIe siècle",

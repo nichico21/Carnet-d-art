@@ -372,6 +372,20 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "gericault-le-tableau-inacheve-qui-prolonge-le-message-du-rad",
+    "titre": "Géricault : le tableau inachevé qui prolonge le message du Radeau de la Méduse",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/affaire-en-cours/la-traite-des-noirs-le-pendant-inacheve-du-radeau-de-la-meduse-de-gericault-7147254",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/32d520d6-a085-413a-ac4a-e2885f6ad53b/1200x680",
+    "datePublication": "2021-05-10",
+    "description": "Connu pour son monumental Radeau de la Méduse, Théodore Géricault avait également entrepris un projet pictural consacré à la traite négrière, finalement resté inachevé. Dans le prolongement de son intérêt pour la souffrance humaine et les injustices de son temps, cette œuvre témoigne de son ambition de dénoncer les violences de l'esclavage. Quel regard le peintre portait-il sur la traite des Noirs et quel aurait été le sens de cette composition ? Cette émission de France Culture nous fait découvrir un projet méconnu, éclairant sous un nouveau jour les engagements et les préoccupations d'un artiste profondément marqué par les drames humains de son époque.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "gustave-courbet-l-insoumis-qui-a-revolutionne-la-peinture",
     "titre": "Gustave Courbet : l'insoumis qui a révolutionné la peinture",
     "type": "podcast",
@@ -520,6 +534,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "jean-renoir-mon-pere-etait-un-revolutionnaire-parce-qu-il-vo",
+    "titre": "Jean Renoir : \"Mon père était un révolutionnaire parce qu'il voyait la nature autrement\" : épisode 8 du podcast Jean Renoir en 1958 : son époque, ses films et son père, le peintre Auguste Renoir | France Culture",
+    "type": "podcast",
+    "source": "France Culture - Mémorables",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/memorables/jean-renoir-mon-pere-etait-un-revolutionnaire-parce-qu-il-voyait-la-nature-autrement-4328477",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/87a5842a-880d-4cb7-9c46-041301e95ace/1200x680",
+    "datePublication": "2001-05-15",
+    "description": "« Mon père était un révolutionnaire parce qu'il voyait la nature autrement » : à travers cette formule de Jean Renoir, c'est toute la singularité du regard d'Auguste Renoir qui se révèle. Figure majeure de l'impressionnisme, le peintre a profondément renouvelé la représentation des paysages, des corps et des scènes de la vie quotidienne, en privilégiant la lumière, les couleurs et la spontanéité. Dans cette émission d'archives, son fils évoque l'homme derrière l'artiste et revient sur sa manière si particulière d'appréhender le monde. Un témoignage intime pour redécouvrir Renoir sous un jour nouveau.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Auguste Renoir"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
   },
   {
     "id": "l-angelus-de-millet-decrypte-par-louvre-ravioli-une-notifica",
@@ -882,6 +916,20 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "les-monomanes-de-gericault-quand-la-peinture-explore-les-tou",
+    "titre": "Les Monomanes de Géricault : quand la peinture explore les tourments de l'esprit",
+    "type": "podcast",
+    "source": "France Culture - Personnages en personne",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/personnages-en-personne/les-monomanes-de-gericault-ou-les-passions-retenues-6486742",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/5c9d7795-a745-4e76-98f7-d815b3818911/1200x680",
+    "datePublication": "2019-01-13",
+    "description": "Folie du jeu, obsession du commandement ou passion dévorante : avec sa série des Monomanes, Théodore Géricault s'intéresse aux manifestations les plus singulières de l'esprit humain. Réalisés au début du XIXe siècle, ces portraits saisissants représentent des individus enfermés dans leurs obsessions, avec une intensité psychologique alors peu commune dans la peinture. Entre fascination pour la médecine aliéniste et exploration de la condition humaine, ce podcast de France Culture nous invite à découvrir une facette méconnue du peintre du Radeau de la Méduse et à interroger le regard porté sur la folie à son époque.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "les-promenes-sous-x-de-caillebotte",
     "titre": "Les promenés sous X de Caillebotte",
     "type": "article",
@@ -1177,6 +1225,23 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "postimpressionnisme-la-fin-d-une-aventure-le-debut-de-beauco",
+    "titre": "Postimpressionnisme, la fin d'une aventure, le début de beaucoup d'autres : épisode 4/4 du podcast Une histoire de l'impressionnisme | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-fabrique-de-l-histoire/impressionnisme-4-4-1886-la-fin-d-une-aventure-le-debut-de-beaucoup-d-autres-8298779",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a0c9bcbc-e6fc-4813-ab13-6a72e6ae65fa/1200x680",
+    "datePublication": "2014-02-13",
+    "description": "En 1886, la huitième et dernière exposition impressionniste marque un tournant dans l'histoire de la peinture. Après plus d'une décennie de combats pour imposer leur vision artistique, Monet, Renoir, Degas et leurs contemporains voient leur mouvement évoluer et se transformer. De nouvelles générations d'artistes, parmi lesquels Georges Seurat et Paul Signac, explorent d'autres voies picturales et ouvrent la voie au postimpressionnisme. Ce dernier épisode de la série de France Culture revient sur la fin d'une aventure collective et sur l'extraordinaire héritage d'un mouvement qui allait inspirer les grandes révolutions artistiques du XXe siècle.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de",
     "titre": "Pourquoi ces 4 tableaux exceptionnels sont emblématiques de l’œuvre de Titien, l’un des artistes les plus célèbres de la Renaissance italienne",
     "type": "article",
@@ -1304,6 +1369,20 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "qui-se-cache-derriere-l-herodiade-de-montpellier",
+    "titre": "Qui se cache derrière l’Hérodiade de Montpellier ?",
+    "type": "podcast",
+    "source": "France Culture - Récits d'enquête",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/recits-d-enquete/qui-se-cache-derriere-l-herodiade-de-montpellier-2820330",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a79e42c7-c8ff-4e0e-a72f-496bc178efca/1200x680",
+    "datePublication": "2026-12-19",
+    "description": "Derrière une œuvre d'art peut parfois se cacher une véritable énigme. Qui est réellement l'auteur de l'Hérodiade conservée à Montpellier ? À travers une enquête mêlant histoire de l'art, archives et investigations, cette émission de France Culture nous entraîne dans les coulisses d'une recherche d'attribution, où chaque indice peut remettre en question les certitudes établies. Une plongée captivante dans le travail des historiens et des spécialistes, qui révèle combien l'identité d'une œuvre peut être le fruit d'une enquête minutieuse.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "renoir-in-love-la-peinture-comme-celebration-de-l-amour-et-d",
     "titre": "Renoir in Love : la peinture comme célébration de l'amour et de la beauté",
     "type": "documentaire",
@@ -1316,6 +1395,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
       "France"
     ],
     "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Auguste Renoir"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "renoir-pere-et-fils-deux-artistes-deux-regards-sur-le-monde",
+    "titre": "Renoir père et fils : deux artistes, deux regards sur le monde",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/renoir-pere-et-fils-9821324",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/ee930754-9e13-4a7f-a4c7-4458388132c8/1200x680",
+    "datePublication": "2020-12-10",
+    "description": "Auguste Renoir, figure majeure de l'impressionnisme, et son fils Jean, futur grand cinéaste, ont chacun révolutionné leur discipline en développant un regard profondément singulier sur le monde. Entre héritage artistique, influences réciproques et chemins de création différents, leur relation offre un éclairage passionnant sur la transmission et la liberté artistique. Comment le cinéma de Jean Renoir a-t-il été nourri par l'univers pictural de son père ? Et que reste-t-il de l'héritage du peintre dans le regard du réalisateur ? Ce podcast de La Compagnie des œuvres explore les liens intimes et artistiques entre deux figures majeures de la création française.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-24",
     "compteurConsultations": 0,
     "artistes": [
       "Auguste Renoir"
@@ -1378,6 +1477,105 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 ];
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
+  {
+    "id": "gericault-le-tableau-inacheve-qui-prolonge-le-message-du-rad",
+    "titre": "Géricault : le tableau inachevé qui prolonge le message du Radeau de la Méduse",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/affaire-en-cours/la-traite-des-noirs-le-pendant-inacheve-du-radeau-de-la-meduse-de-gericault-7147254",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/32d520d6-a085-413a-ac4a-e2885f6ad53b/1200x680",
+    "datePublication": "2021-05-10",
+    "description": "Connu pour son monumental Radeau de la Méduse, Théodore Géricault avait également entrepris un projet pictural consacré à la traite négrière, finalement resté inachevé. Dans le prolongement de son intérêt pour la souffrance humaine et les injustices de son temps, cette œuvre témoigne de son ambition de dénoncer les violences de l'esclavage. Quel regard le peintre portait-il sur la traite des Noirs et quel aurait été le sens de cette composition ? Cette émission de France Culture nous fait découvrir un projet méconnu, éclairant sous un nouveau jour les engagements et les préoccupations d'un artiste profondément marqué par les drames humains de son époque.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "jean-renoir-mon-pere-etait-un-revolutionnaire-parce-qu-il-vo",
+    "titre": "Jean Renoir : \"Mon père était un révolutionnaire parce qu'il voyait la nature autrement\" : épisode 8 du podcast Jean Renoir en 1958 : son époque, ses films et son père, le peintre Auguste Renoir | France Culture",
+    "type": "podcast",
+    "source": "France Culture - Mémorables",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/memorables/jean-renoir-mon-pere-etait-un-revolutionnaire-parce-qu-il-voyait-la-nature-autrement-4328477",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/87a5842a-880d-4cb7-9c46-041301e95ace/1200x680",
+    "datePublication": "2001-05-15",
+    "description": "« Mon père était un révolutionnaire parce qu'il voyait la nature autrement » : à travers cette formule de Jean Renoir, c'est toute la singularité du regard d'Auguste Renoir qui se révèle. Figure majeure de l'impressionnisme, le peintre a profondément renouvelé la représentation des paysages, des corps et des scènes de la vie quotidienne, en privilégiant la lumière, les couleurs et la spontanéité. Dans cette émission d'archives, son fils évoque l'homme derrière l'artiste et revient sur sa manière si particulière d'appréhender le monde. Un témoignage intime pour redécouvrir Renoir sous un jour nouveau.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Auguste Renoir"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "les-monomanes-de-gericault-quand-la-peinture-explore-les-tou",
+    "titre": "Les Monomanes de Géricault : quand la peinture explore les tourments de l'esprit",
+    "type": "podcast",
+    "source": "France Culture - Personnages en personne",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/personnages-en-personne/les-monomanes-de-gericault-ou-les-passions-retenues-6486742",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/5c9d7795-a745-4e76-98f7-d815b3818911/1200x680",
+    "datePublication": "2019-01-13",
+    "description": "Folie du jeu, obsession du commandement ou passion dévorante : avec sa série des Monomanes, Théodore Géricault s'intéresse aux manifestations les plus singulières de l'esprit humain. Réalisés au début du XIXe siècle, ces portraits saisissants représentent des individus enfermés dans leurs obsessions, avec une intensité psychologique alors peu commune dans la peinture. Entre fascination pour la médecine aliéniste et exploration de la condition humaine, ce podcast de France Culture nous invite à découvrir une facette méconnue du peintre du Radeau de la Méduse et à interroger le regard porté sur la folie à son époque.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "postimpressionnisme-la-fin-d-une-aventure-le-debut-de-beauco",
+    "titre": "Postimpressionnisme, la fin d'une aventure, le début de beaucoup d'autres : épisode 4/4 du podcast Une histoire de l'impressionnisme | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-fabrique-de-l-histoire/impressionnisme-4-4-1886-la-fin-d-une-aventure-le-debut-de-beaucoup-d-autres-8298779",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a0c9bcbc-e6fc-4813-ab13-6a72e6ae65fa/1200x680",
+    "datePublication": "2014-02-13",
+    "description": "En 1886, la huitième et dernière exposition impressionniste marque un tournant dans l'histoire de la peinture. Après plus d'une décennie de combats pour imposer leur vision artistique, Monet, Renoir, Degas et leurs contemporains voient leur mouvement évoluer et se transformer. De nouvelles générations d'artistes, parmi lesquels Georges Seurat et Paul Signac, explorent d'autres voies picturales et ouvrent la voie au postimpressionnisme. Ce dernier épisode de la série de France Culture revient sur la fin d'une aventure collective et sur l'extraordinaire héritage d'un mouvement qui allait inspirer les grandes révolutions artistiques du XXe siècle.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "qui-se-cache-derriere-l-herodiade-de-montpellier",
+    "titre": "Qui se cache derrière l’Hérodiade de Montpellier ?",
+    "type": "podcast",
+    "source": "France Culture - Récits d'enquête",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/recits-d-enquete/qui-se-cache-derriere-l-herodiade-de-montpellier-2820330",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a79e42c7-c8ff-4e0e-a72f-496bc178efca/1200x680",
+    "datePublication": "2026-12-19",
+    "description": "Derrière une œuvre d'art peut parfois se cacher une véritable énigme. Qui est réellement l'auteur de l'Hérodiade conservée à Montpellier ? À travers une enquête mêlant histoire de l'art, archives et investigations, cette émission de France Culture nous entraîne dans les coulisses d'une recherche d'attribution, où chaque indice peut remettre en question les certitudes établies. Une plongée captivante dans le travail des historiens et des spécialistes, qui révèle combien l'identité d'une œuvre peut être le fruit d'une enquête minutieuse.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "renoir-pere-et-fils-deux-artistes-deux-regards-sur-le-monde",
+    "titre": "Renoir père et fils : deux artistes, deux regards sur le monde",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/renoir-pere-et-fils-9821324",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/ee930754-9e13-4a7f-a4c7-4458388132c8/1200x680",
+    "datePublication": "2020-12-10",
+    "description": "Auguste Renoir, figure majeure de l'impressionnisme, et son fils Jean, futur grand cinéaste, ont chacun révolutionné leur discipline en développant un regard profondément singulier sur le monde. Entre héritage artistique, influences réciproques et chemins de création différents, leur relation offre un éclairage passionnant sur la transmission et la liberté artistique. Comment le cinéma de Jean Renoir a-t-il été nourri par l'univers pictural de son père ? Et que reste-t-il de l'héritage du peintre dans le regard du réalisateur ? Ce podcast de La Compagnie des œuvres explore les liens intimes et artistiques entre deux figures majeures de la création française.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Auguste Renoir"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
   {
     "id": "barbizon-1847-quand-les-peintres-sortent-des-ateliers-pour-r",
     "titre": "Barbizon, 1847 : quand les peintres sortent des ateliers pour retrouver la nature",
@@ -3120,6 +3318,20 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "gericault-le-tableau-inacheve-qui-prolonge-le-message-du-rad",
+    "titre": "Géricault : le tableau inachevé qui prolonge le message du Radeau de la Méduse",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/affaire-en-cours/la-traite-des-noirs-le-pendant-inacheve-du-radeau-de-la-meduse-de-gericault-7147254",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/32d520d6-a085-413a-ac4a-e2885f6ad53b/1200x680",
+    "datePublication": "2021-05-10",
+    "description": "Connu pour son monumental Radeau de la Méduse, Théodore Géricault avait également entrepris un projet pictural consacré à la traite négrière, finalement resté inachevé. Dans le prolongement de son intérêt pour la souffrance humaine et les injustices de son temps, cette œuvre témoigne de son ambition de dénoncer les violences de l'esclavage. Quel regard le peintre portait-il sur la traite des Noirs et quel aurait été le sens de cette composition ? Cette émission de France Culture nous fait découvrir un projet méconnu, éclairant sous un nouveau jour les engagements et les préoccupations d'un artiste profondément marqué par les drames humains de son époque.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "gustave-courbet-l-insoumis-qui-a-revolutionne-la-peinture",
     "titre": "Gustave Courbet : l'insoumis qui a révolutionné la peinture",
     "type": "podcast",
@@ -3268,6 +3480,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "jean-renoir-mon-pere-etait-un-revolutionnaire-parce-qu-il-vo",
+    "titre": "Jean Renoir : \"Mon père était un révolutionnaire parce qu'il voyait la nature autrement\" : épisode 8 du podcast Jean Renoir en 1958 : son époque, ses films et son père, le peintre Auguste Renoir | France Culture",
+    "type": "podcast",
+    "source": "France Culture - Mémorables",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/memorables/jean-renoir-mon-pere-etait-un-revolutionnaire-parce-qu-il-voyait-la-nature-autrement-4328477",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/87a5842a-880d-4cb7-9c46-041301e95ace/1200x680",
+    "datePublication": "2001-05-15",
+    "description": "« Mon père était un révolutionnaire parce qu'il voyait la nature autrement » : à travers cette formule de Jean Renoir, c'est toute la singularité du regard d'Auguste Renoir qui se révèle. Figure majeure de l'impressionnisme, le peintre a profondément renouvelé la représentation des paysages, des corps et des scènes de la vie quotidienne, en privilégiant la lumière, les couleurs et la spontanéité. Dans cette émission d'archives, son fils évoque l'homme derrière l'artiste et revient sur sa manière si particulière d'appréhender le monde. Un témoignage intime pour redécouvrir Renoir sous un jour nouveau.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Auguste Renoir"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
   },
   {
     "id": "l-angelus-de-millet-decrypte-par-louvre-ravioli-une-notifica",
@@ -3630,6 +3862,20 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "les-monomanes-de-gericault-quand-la-peinture-explore-les-tou",
+    "titre": "Les Monomanes de Géricault : quand la peinture explore les tourments de l'esprit",
+    "type": "podcast",
+    "source": "France Culture - Personnages en personne",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/personnages-en-personne/les-monomanes-de-gericault-ou-les-passions-retenues-6486742",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/5c9d7795-a745-4e76-98f7-d815b3818911/1200x680",
+    "datePublication": "2019-01-13",
+    "description": "Folie du jeu, obsession du commandement ou passion dévorante : avec sa série des Monomanes, Théodore Géricault s'intéresse aux manifestations les plus singulières de l'esprit humain. Réalisés au début du XIXe siècle, ces portraits saisissants représentent des individus enfermés dans leurs obsessions, avec une intensité psychologique alors peu commune dans la peinture. Entre fascination pour la médecine aliéniste et exploration de la condition humaine, ce podcast de France Culture nous invite à découvrir une facette méconnue du peintre du Radeau de la Méduse et à interroger le regard porté sur la folie à son époque.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "les-promenes-sous-x-de-caillebotte",
     "titre": "Les promenés sous X de Caillebotte",
     "type": "article",
@@ -3925,6 +4171,23 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "postimpressionnisme-la-fin-d-une-aventure-le-debut-de-beauco",
+    "titre": "Postimpressionnisme, la fin d'une aventure, le début de beaucoup d'autres : épisode 4/4 du podcast Une histoire de l'impressionnisme | France Culture",
+    "type": "podcast",
+    "source": "France Culture",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-fabrique-de-l-histoire/impressionnisme-4-4-1886-la-fin-d-une-aventure-le-debut-de-beaucoup-d-autres-8298779",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a0c9bcbc-e6fc-4813-ab13-6a72e6ae65fa/1200x680",
+    "datePublication": "2014-02-13",
+    "description": "En 1886, la huitième et dernière exposition impressionniste marque un tournant dans l'histoire de la peinture. Après plus d'une décennie de combats pour imposer leur vision artistique, Monet, Renoir, Degas et leurs contemporains voient leur mouvement évoluer et se transformer. De nouvelles générations d'artistes, parmi lesquels Georges Seurat et Paul Signac, explorent d'autres voies picturales et ouvrent la voie au postimpressionnisme. Ce dernier épisode de la série de France Culture revient sur la fin d'une aventure collective et sur l'extraordinaire héritage d'un mouvement qui allait inspirer les grandes révolutions artistiques du XXe siècle.",
+    "rubrique": "Mouvements",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "pourquoi-ces-4-tableaux-exceptionnels-sont-emblematiques-de",
     "titre": "Pourquoi ces 4 tableaux exceptionnels sont emblématiques de l’œuvre de Titien, l’un des artistes les plus célèbres de la Renaissance italienne",
     "type": "article",
@@ -4052,6 +4315,20 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "qui-se-cache-derriere-l-herodiade-de-montpellier",
+    "titre": "Qui se cache derrière l’Hérodiade de Montpellier ?",
+    "type": "podcast",
+    "source": "France Culture - Récits d'enquête",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/recits-d-enquete/qui-se-cache-derriere-l-herodiade-de-montpellier-2820330",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a79e42c7-c8ff-4e0e-a72f-496bc178efca/1200x680",
+    "datePublication": "2026-12-19",
+    "description": "Derrière une œuvre d'art peut parfois se cacher une véritable énigme. Qui est réellement l'auteur de l'Hérodiade conservée à Montpellier ? À travers une enquête mêlant histoire de l'art, archives et investigations, cette émission de France Culture nous entraîne dans les coulisses d'une recherche d'attribution, où chaque indice peut remettre en question les certitudes établies. Une plongée captivante dans le travail des historiens et des spécialistes, qui révèle combien l'identité d'une œuvre peut être le fruit d'une enquête minutieuse.",
+    "rubrique": "Oeuvres",
+    "dateAjout": "2026-12-24",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "renoir-in-love-la-peinture-comme-celebration-de-l-amour-et-d",
     "titre": "Renoir in Love : la peinture comme célébration de l'amour et de la beauté",
     "type": "documentaire",
@@ -4064,6 +4341,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
       "France"
     ],
     "dateAjout": "2026-12-17",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Auguste Renoir"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "renoir-pere-et-fils-deux-artistes-deux-regards-sur-le-monde",
+    "titre": "Renoir père et fils : deux artistes, deux regards sur le monde",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/renoir-pere-et-fils-9821324",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/ee930754-9e13-4a7f-a4c7-4458388132c8/1200x680",
+    "datePublication": "2020-12-10",
+    "description": "Auguste Renoir, figure majeure de l'impressionnisme, et son fils Jean, futur grand cinéaste, ont chacun révolutionné leur discipline en développant un regard profondément singulier sur le monde. Entre héritage artistique, influences réciproques et chemins de création différents, leur relation offre un éclairage passionnant sur la transmission et la liberté artistique. Comment le cinéma de Jean Renoir a-t-il été nourri par l'univers pictural de son père ? Et que reste-t-il de l'héritage du peintre dans le regard du réalisateur ? Ce podcast de La Compagnie des œuvres explore les liens intimes et artistiques entre deux figures majeures de la création française.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-24",
     "compteurConsultations": 0,
     "artistes": [
       "Auguste Renoir"

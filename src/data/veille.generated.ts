@@ -407,6 +407,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "francis-picabia-1879-1953-episode-du-podcast-vies-d-impressi",
+    "titre": "Francis Picabia (1879-1953) : épisode du podcast Vies d'Impressionnistes | France Culture",
+    "type": "podcast",
+    "source": "France Culture - Vies d'impressionnistes",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/francis-picabia-1879-1953-2473732",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/e1448c2e-3d73-4aa7-88b6-d0f675972389/1200x680",
+    "datePublication": "1989-10-21",
+    "description": "Impressionniste, pointilliste, abstrait, dadaïste : Francis Picabia aura traversé les avant-gardes du début du XXe siècle sans jamais se laisser enfermer dans un mouvement. Figure insaisissable, provocateur et volontiers anticonformiste, il fait de la rupture et du renouvellement permanents une véritable méthode artistique. De ses premières toiles impressionnistes à ses expérimentations dadaïstes, en passant par ses séjours à Paris, New York et Zurich, ce documentaire retrace le parcours mouvementé d’un artiste qui semble faire feu de tout bois. Derrière ses provocations et ses paradoxes, se dessine le portrait d’un esprit libre qui contribua à bouleverser les codes de la peinture moderne.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme",
+      "Dadaïsme",
+      "Pointillisme",
+      "Expressionnisme abstrait"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "franz-marc-la-quete-spirituelle-et-coloree-d-un-pionnier-de",
     "titre": "Franz Marc : la quête spirituelle et colorée d'un pionnier de l'expressionnisme",
     "type": "documentaire",
@@ -477,6 +497,46 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "rubrique": "Artistes",
     "dateAjout": "2026-12-24",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-caillebotte-peintre-impressionniste-enfin-exhume",
+    "titre": "Gustave Caillebotte : peintre impressionniste enfin exhumé",
+    "type": "podcast",
+    "source": "France Culture - L'Art est la matière",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-art-est-la-matiere/caillebotte-exhume-8376777",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a894f2ed-b971-4e18-a466-7fb066c8b485/1200x680",
+    "datePublication": "2021-12-12",
+    "description": "Longtemps resté dans l’ombre de ses contemporains, Gustave Caillebotte n’a cessé de susciter de nouvelles découvertes et de renouveler notre regard sur l’impressionnisme. Cette émission revient sur la redécouverte de son œuvre et de son héritage, en interrogeant ce que les archives, les collections et les recherches permettent aujourd’hui de révéler de l’artiste. Au-delà des tableaux les plus célèbres, elle invite à explorer les facettes moins connues d’un peintre dont la postérité reste encore à écrire.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-caillebotte-peintre-impressionniste-et-mecene-un-her",
+    "titre": "Gustave Caillebotte, peintre impressionniste et mécène : un héros très discret : épisode du podcast Vies d'Impressionnistes | France Culture",
+    "type": "podcast",
+    "source": "France Culture - Vies d'impressionnistes",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/une-vie-une-oeuvre/gustave-caillebotte-1848-1894-un-heros-tres-discret-9350771",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/ea5f5e78-5a22-4d86-89c6-04e102a0c041/1200x680",
+    "datePublication": "2016-03-26",
+    "description": "Peintre audacieux, mécène généreux et compagnon de route des impressionnistes, Gustave Caillebotte a pourtant longtemps été éclipsé par les grandes figures du mouvement. Issu de la grande bourgeoisie parisienne, il met sa fortune au service de ses amis, contribuant activement à faire connaître et reconnaître une peinture alors révolutionnaire. Mais réduire Caillebotte à ce rôle de bienfaiteur serait oublier l’originalité de son propre travail : observateur attentif de la modernité urbaine, il développe un regard singulier sur les hommes, les paysages et la vie quotidienne. Ce portrait redonne toute sa place à un artiste aussi discret qu'essentiel dans l'histoire de l'impressionnisme.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
     "statut": "valide"
   },
   {
@@ -1488,6 +1548,20 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "picabia-artiste-libertaire",
+    "titre": "Picabia, artiste libertaire",
+    "type": "podcast",
+    "source": "France Culture - L'Art est la matière",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-art-est-la-matiere/picabia-artiste-libertaire-2991300",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/46e85e4d-49be-4bb7-83b4-9161ccbbdc4f/1200x680",
+    "datePublication": "2021-11-14",
+    "description": "Difficile de réduire Francis Picabia à un style ou à un mouvement : entre abstraction et figuration, géométrie et biomorphisme, réalisme et onirisme, l’artiste n’a cessé de brouiller les pistes. Précurseur de l’abstraction, compagnon de route de Dada et figure incontournable des avant-gardes, il traverse le XXe siècle au gré d’expérimentations incessantes, de provocations et de ruptures. À l’occasion de la parution de la biographie que lui consacre Bernard Marcadé, cette émission explore le parcours d’un créateur boulimique, dont la liberté consiste précisément à ne jamais se laisser enfermer dans une identité artistique. Un portrait haut en couleur d’un artiste qui fit de la contradiction et du mouvement perpétuel sa véritable signature.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "pierre-soulages-et-l-abbaye-de-conques-episode-3-5-du-podcas",
     "titre": "Pierre Soulages et l'abbaye de Conques : épisode 3/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
     "type": "podcast",
@@ -1941,6 +2015,26 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "francis-picabia-1879-1953-episode-du-podcast-vies-d-impressi",
+    "titre": "Francis Picabia (1879-1953) : épisode du podcast Vies d'Impressionnistes | France Culture",
+    "type": "podcast",
+    "source": "France Culture - Vies d'impressionnistes",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/francis-picabia-1879-1953-2473732",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/e1448c2e-3d73-4aa7-88b6-d0f675972389/1200x680",
+    "datePublication": "1989-10-21",
+    "description": "Impressionniste, pointilliste, abstrait, dadaïste : Francis Picabia aura traversé les avant-gardes du début du XXe siècle sans jamais se laisser enfermer dans un mouvement. Figure insaisissable, provocateur et volontiers anticonformiste, il fait de la rupture et du renouvellement permanents une véritable méthode artistique. De ses premières toiles impressionnistes à ses expérimentations dadaïstes, en passant par ses séjours à Paris, New York et Zurich, ce documentaire retrace le parcours mouvementé d’un artiste qui semble faire feu de tout bois. Derrière ses provocations et ses paradoxes, se dessine le portrait d’un esprit libre qui contribua à bouleverser les codes de la peinture moderne.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme",
+      "Dadaïsme",
+      "Pointillisme",
+      "Expressionnisme abstrait"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "georges-kars-1882-1945-un-peintre-du-monde-d-hier",
     "titre": "Georges Kars (1882-1945), un peintre du monde d’hier",
     "type": "podcast",
@@ -1954,6 +2048,46 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "compteurConsultations": 0,
     "mouvements": [
       "Ecole de Paris"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-caillebotte-peintre-impressionniste-enfin-exhume",
+    "titre": "Gustave Caillebotte : peintre impressionniste enfin exhumé",
+    "type": "podcast",
+    "source": "France Culture - L'Art est la matière",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-art-est-la-matiere/caillebotte-exhume-8376777",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a894f2ed-b971-4e18-a466-7fb066c8b485/1200x680",
+    "datePublication": "2021-12-12",
+    "description": "Longtemps resté dans l’ombre de ses contemporains, Gustave Caillebotte n’a cessé de susciter de nouvelles découvertes et de renouveler notre regard sur l’impressionnisme. Cette émission revient sur la redécouverte de son œuvre et de son héritage, en interrogeant ce que les archives, les collections et les recherches permettent aujourd’hui de révéler de l’artiste. Au-delà des tableaux les plus célèbres, elle invite à explorer les facettes moins connues d’un peintre dont la postérité reste encore à écrire.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-caillebotte-peintre-impressionniste-et-mecene-un-her",
+    "titre": "Gustave Caillebotte, peintre impressionniste et mécène : un héros très discret : épisode du podcast Vies d'Impressionnistes | France Culture",
+    "type": "podcast",
+    "source": "France Culture - Vies d'impressionnistes",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/une-vie-une-oeuvre/gustave-caillebotte-1848-1894-un-heros-tres-discret-9350771",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/ea5f5e78-5a22-4d86-89c6-04e102a0c041/1200x680",
+    "datePublication": "2016-03-26",
+    "description": "Peintre audacieux, mécène généreux et compagnon de route des impressionnistes, Gustave Caillebotte a pourtant longtemps été éclipsé par les grandes figures du mouvement. Issu de la grande bourgeoisie parisienne, il met sa fortune au service de ses amis, contribuant activement à faire connaître et reconnaître une peinture alors révolutionnaire. Mais réduire Caillebotte à ce rôle de bienfaiteur serait oublier l’originalité de son propre travail : observateur attentif de la modernité urbaine, il développe un regard singulier sur les hommes, les paysages et la vie quotidienne. Ce portrait redonne toute sa place à un artiste aussi discret qu'essentiel dans l'histoire de l'impressionnisme.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
     ],
     "statut": "valide"
   },
@@ -2124,6 +2258,20 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "museesIds": [
       "louvre"
     ],
+    "statut": "valide"
+  },
+  {
+    "id": "picabia-artiste-libertaire",
+    "titre": "Picabia, artiste libertaire",
+    "type": "podcast",
+    "source": "France Culture - L'Art est la matière",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-art-est-la-matiere/picabia-artiste-libertaire-2991300",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/46e85e4d-49be-4bb7-83b4-9161ccbbdc4f/1200x680",
+    "datePublication": "2021-11-14",
+    "description": "Difficile de réduire Francis Picabia à un style ou à un mouvement : entre abstraction et figuration, géométrie et biomorphisme, réalisme et onirisme, l’artiste n’a cessé de brouiller les pistes. Précurseur de l’abstraction, compagnon de route de Dada et figure incontournable des avant-gardes, il traverse le XXe siècle au gré d’expérimentations incessantes, de provocations et de ruptures. À l’occasion de la parution de la biographie que lui consacre Bernard Marcadé, cette émission explore le parcours d’un créateur boulimique, dont la liberté consiste précisément à ne jamais se laisser enfermer dans une identité artistique. Un portrait haut en couleur d’un artiste qui fit de la contradiction et du mouvement perpétuel sa véritable signature.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
     "statut": "valide"
   },
   {
@@ -4125,6 +4273,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "francis-picabia-1879-1953-episode-du-podcast-vies-d-impressi",
+    "titre": "Francis Picabia (1879-1953) : épisode du podcast Vies d'Impressionnistes | France Culture",
+    "type": "podcast",
+    "source": "France Culture - Vies d'impressionnistes",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/francis-picabia-1879-1953-2473732",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/e1448c2e-3d73-4aa7-88b6-d0f675972389/1200x680",
+    "datePublication": "1989-10-21",
+    "description": "Impressionniste, pointilliste, abstrait, dadaïste : Francis Picabia aura traversé les avant-gardes du début du XXe siècle sans jamais se laisser enfermer dans un mouvement. Figure insaisissable, provocateur et volontiers anticonformiste, il fait de la rupture et du renouvellement permanents une véritable méthode artistique. De ses premières toiles impressionnistes à ses expérimentations dadaïstes, en passant par ses séjours à Paris, New York et Zurich, ce documentaire retrace le parcours mouvementé d’un artiste qui semble faire feu de tout bois. Derrière ses provocations et ses paradoxes, se dessine le portrait d’un esprit libre qui contribua à bouleverser les codes de la peinture moderne.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Impressionnisme",
+      "Dadaïsme",
+      "Pointillisme",
+      "Expressionnisme abstrait"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "franz-marc-la-quete-spirituelle-et-coloree-d-un-pionnier-de",
     "titre": "Franz Marc : la quête spirituelle et colorée d'un pionnier de l'expressionnisme",
     "type": "documentaire",
@@ -4195,6 +4363,46 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "rubrique": "Artistes",
     "dateAjout": "2026-12-24",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-caillebotte-peintre-impressionniste-enfin-exhume",
+    "titre": "Gustave Caillebotte : peintre impressionniste enfin exhumé",
+    "type": "podcast",
+    "source": "France Culture - L'Art est la matière",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-art-est-la-matiere/caillebotte-exhume-8376777",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a894f2ed-b971-4e18-a466-7fb066c8b485/1200x680",
+    "datePublication": "2021-12-12",
+    "description": "Longtemps resté dans l’ombre de ses contemporains, Gustave Caillebotte n’a cessé de susciter de nouvelles découvertes et de renouveler notre regard sur l’impressionnisme. Cette émission revient sur la redécouverte de son œuvre et de son héritage, en interrogeant ce que les archives, les collections et les recherches permettent aujourd’hui de révéler de l’artiste. Au-delà des tableaux les plus célèbres, elle invite à explorer les facettes moins connues d’un peintre dont la postérité reste encore à écrire.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "gustave-caillebotte-peintre-impressionniste-et-mecene-un-her",
+    "titre": "Gustave Caillebotte, peintre impressionniste et mécène : un héros très discret : épisode du podcast Vies d'Impressionnistes | France Culture",
+    "type": "podcast",
+    "source": "France Culture - Vies d'impressionnistes",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/une-vie-une-oeuvre/gustave-caillebotte-1848-1894-un-heros-tres-discret-9350771",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/ea5f5e78-5a22-4d86-89c6-04e102a0c041/1200x680",
+    "datePublication": "2016-03-26",
+    "description": "Peintre audacieux, mécène généreux et compagnon de route des impressionnistes, Gustave Caillebotte a pourtant longtemps été éclipsé par les grandes figures du mouvement. Issu de la grande bourgeoisie parisienne, il met sa fortune au service de ses amis, contribuant activement à faire connaître et reconnaître une peinture alors révolutionnaire. Mais réduire Caillebotte à ce rôle de bienfaiteur serait oublier l’originalité de son propre travail : observateur attentif de la modernité urbaine, il développe un regard singulier sur les hommes, les paysages et la vie quotidienne. Ce portrait redonne toute sa place à un artiste aussi discret qu'essentiel dans l'histoire de l'impressionnisme.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Gustave Caillebotte"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
     "statut": "valide"
   },
   {
@@ -5202,6 +5410,20 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "description": "À la Renaissance, l'invention de la perspective transforme la manière dont les peintres représentent l'espace, mais elle devient aussi un formidable outil de narration et de symbolisme. Dans les scènes d'Annonciation, la construction géométrique des décors, la profondeur des architectures et la disposition des personnages donnent une nouvelle dimension à l'événement biblique. Comment les artistes ont-ils utilisé cette révolution picturale pour représenter l'irruption du divin dans le monde des hommes ? Cet épisode d'Une histoire de nous invite à explorer les liens fascinants entre innovations techniques, composition artistique et iconographie religieuse.",
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "picabia-artiste-libertaire",
+    "titre": "Picabia, artiste libertaire",
+    "type": "podcast",
+    "source": "France Culture - L'Art est la matière",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-art-est-la-matiere/picabia-artiste-libertaire-2991300",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/46e85e4d-49be-4bb7-83b4-9161ccbbdc4f/1200x680",
+    "datePublication": "2021-11-14",
+    "description": "Difficile de réduire Francis Picabia à un style ou à un mouvement : entre abstraction et figuration, géométrie et biomorphisme, réalisme et onirisme, l’artiste n’a cessé de brouiller les pistes. Précurseur de l’abstraction, compagnon de route de Dada et figure incontournable des avant-gardes, il traverse le XXe siècle au gré d’expérimentations incessantes, de provocations et de ruptures. À l’occasion de la parution de la biographie que lui consacre Bernard Marcadé, cette émission explore le parcours d’un créateur boulimique, dont la liberté consiste précisément à ne jamais se laisser enfermer dans une identité artistique. Un portrait haut en couleur d’un artiste qui fit de la contradiction et du mouvement perpétuel sa véritable signature.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
     "compteurConsultations": 0,
     "statut": "valide"
   },

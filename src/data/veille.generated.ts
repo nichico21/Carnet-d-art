@@ -361,6 +361,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "episode-2-4-van-gogh-l-artiste-maudit-etait-il-en-realite-un",
+    "titre": "Episode 2/4 : Van Gogh, l'artiste maudit, était-il en réalité un entrepreneur visionnaire ?",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/une-oeuvre-en-or-5714334",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/40b15a64-64b9-4380-b4cb-1cae7cd37fee/1200x680",
+    "datePublication": "2020-09-08",
+    "description": "Et si Vincent van Gogh avait été bien plus qu'un artiste incompris et désargenté ? À rebours du mythe de l'artiste maudit, cet épisode explore les rapports singuliers du peintre et de son frère Théo à l'argent, au travail et au marché de l'art. En s'appuyant sur les recherches de l'historien Wouter van der Veen, l'émission dévoile un Van Gogh stratège, dont les choix artistiques et techniques semblent parfois répondre à une ambition de postérité plutôt qu'à la recherche d'un succès immédiat. Une lecture originale qui renouvelle profondément notre compréhension de l'un des peintres les plus célèbres de l'histoire de l'art.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vincent van Gogh"
+    ],
+    "mouvements": [
+      "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "felix-vallotton-les-couleurs-du-desir-regarder-le-documentai",
     "titre": "Félix Vallotton, les couleurs du désir - Regarder le documentaire complet | ARTE",
     "type": "documentaire",
@@ -609,6 +629,23 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "l-art-athee-de-van-gogh-episode-4-4-du-podcast-van-gogh-et-l",
+    "titre": "L'art athée de Van Gogh : épisode 4/4 du podcast Van Gogh et le monde tel qu'il est | France Culture",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/l-art-athee-de-van-gogh-2221380",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a1ca5f45-9d71-4a5d-87df-7173733a7cfc/1200x680",
+    "datePublication": "2020-09-10",
+    "description": "Comment définir Van Gogh, artiste inclassable qui semble échapper à toutes les écoles et à tous les courants de son temps ? Dans ce dernier épisode, l’historien de l’art Jan Blanc explore la quête de puissance expressive qui traverse son œuvre, au-delà des étiquettes de réaliste, de naturaliste ou de symboliste. Il s’intéresse notamment au rapport profondément ambivalent du peintre à Dieu, à la tradition artistique et aux grands maîtres qu’il n’hésita pas à réinterpréter. Affranchi de toute emprise idéologique ou esthétique, Van Gogh aurait ainsi trouvé une forme de liberté radicale, capable de faire surgir une véritable « magie métaphysique » des scènes les plus ordinaires du quotidien.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vincent van Gogh"
+    ],
+    "statut": "valide"
   },
   {
     "id": "l-eternelle-jeune-dame-un-lifting-s-impose-episode-10-10-du",
@@ -965,6 +1002,26 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-15",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-suicide-de-qui-episode-3-4-du-podcast-van-gogh-et-le-mond",
+    "titre": "Le suicidé de qui ? : épisode 3/4 du podcast Van Gogh et le monde tel qu'il est",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/le-suicide-de-qui-6981875",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3fa8a0ab-f219-4dbe-8dc2-f1188c67d1f6/1200x680",
+    "datePublication": "2020-09-09",
+    "description": "Van Gogh était-il un artiste rongé par la folie, condamné à une fin tragique, ou un homme profondément mélancolique dont la souffrance a longtemps été mal comprise ? Cet épisode explore les zones d'ombre de la vie du peintre, en revenant notamment sur son rapport à la maladie, à la mort et à ses contemporains. Il s'intéresse également à l'influence qu'il a exercée sur Antonin Artaud, qui lui consacra son célèbre essai Van Gogh, le suicidé de la société. Entre histoire de l'art, psychiatrie et littérature, cette émission propose une réflexion passionnante sur la construction du mythe de l'artiste maudit et sur la puissance bouleversante du regard de Van Gogh.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vincent van Gogh"
+    ],
+    "mouvements": [
+      "Post-impressionnisme"
+    ],
     "statut": "valide"
   },
   {
@@ -1759,6 +1816,43 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "episode-2-4-van-gogh-l-artiste-maudit-etait-il-en-realite-un",
+    "titre": "Episode 2/4 : Van Gogh, l'artiste maudit, était-il en réalité un entrepreneur visionnaire ?",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/une-oeuvre-en-or-5714334",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/40b15a64-64b9-4380-b4cb-1cae7cd37fee/1200x680",
+    "datePublication": "2020-09-08",
+    "description": "Et si Vincent van Gogh avait été bien plus qu'un artiste incompris et désargenté ? À rebours du mythe de l'artiste maudit, cet épisode explore les rapports singuliers du peintre et de son frère Théo à l'argent, au travail et au marché de l'art. En s'appuyant sur les recherches de l'historien Wouter van der Veen, l'émission dévoile un Van Gogh stratège, dont les choix artistiques et techniques semblent parfois répondre à une ambition de postérité plutôt qu'à la recherche d'un succès immédiat. Une lecture originale qui renouvelle profondément notre compréhension de l'un des peintres les plus célèbres de l'histoire de l'art.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vincent van Gogh"
+    ],
+    "mouvements": [
+      "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "l-art-athee-de-van-gogh-episode-4-4-du-podcast-van-gogh-et-l",
+    "titre": "L'art athée de Van Gogh : épisode 4/4 du podcast Van Gogh et le monde tel qu'il est | France Culture",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/l-art-athee-de-van-gogh-2221380",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a1ca5f45-9d71-4a5d-87df-7173733a7cfc/1200x680",
+    "datePublication": "2020-09-10",
+    "description": "Comment définir Van Gogh, artiste inclassable qui semble échapper à toutes les écoles et à tous les courants de son temps ? Dans ce dernier épisode, l’historien de l’art Jan Blanc explore la quête de puissance expressive qui traverse son œuvre, au-delà des étiquettes de réaliste, de naturaliste ou de symboliste. Il s’intéresse notamment au rapport profondément ambivalent du peintre à Dieu, à la tradition artistique et aux grands maîtres qu’il n’hésita pas à réinterpréter. Affranchi de toute emprise idéologique ou esthétique, Van Gogh aurait ainsi trouvé une forme de liberté radicale, capable de faire surgir une véritable « magie métaphysique » des scènes les plus ordinaires du quotidien.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vincent van Gogh"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "l-eternelle-jeune-dame-un-lifting-s-impose-episode-10-10-du",
     "titre": "L’éternelle jeune dame : un lifting s’impose ? : épisode 10/10 du podcast La Joconde sort du silence | France Culture",
     "type": "podcast",
@@ -1818,6 +1912,26 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     ],
     "mouvements": [
       "Renaissance"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "le-suicide-de-qui-episode-3-4-du-podcast-van-gogh-et-le-mond",
+    "titre": "Le suicidé de qui ? : épisode 3/4 du podcast Van Gogh et le monde tel qu'il est",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/le-suicide-de-qui-6981875",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3fa8a0ab-f219-4dbe-8dc2-f1188c67d1f6/1200x680",
+    "datePublication": "2020-09-09",
+    "description": "Van Gogh était-il un artiste rongé par la folie, condamné à une fin tragique, ou un homme profondément mélancolique dont la souffrance a longtemps été mal comprise ? Cet épisode explore les zones d'ombre de la vie du peintre, en revenant notamment sur son rapport à la maladie, à la mort et à ses contemporains. Il s'intéresse également à l'influence qu'il a exercée sur Antonin Artaud, qui lui consacra son célèbre essai Van Gogh, le suicidé de la société. Entre histoire de l'art, psychiatrie et littérature, cette émission propose une réflexion passionnante sur la construction du mythe de l'artiste maudit et sur la puissance bouleversante du regard de Van Gogh.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vincent van Gogh"
+    ],
+    "mouvements": [
+      "Post-impressionnisme"
     ],
     "statut": "valide"
   },
@@ -3783,6 +3897,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "episode-2-4-van-gogh-l-artiste-maudit-etait-il-en-realite-un",
+    "titre": "Episode 2/4 : Van Gogh, l'artiste maudit, était-il en réalité un entrepreneur visionnaire ?",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/une-oeuvre-en-or-5714334",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/40b15a64-64b9-4380-b4cb-1cae7cd37fee/1200x680",
+    "datePublication": "2020-09-08",
+    "description": "Et si Vincent van Gogh avait été bien plus qu'un artiste incompris et désargenté ? À rebours du mythe de l'artiste maudit, cet épisode explore les rapports singuliers du peintre et de son frère Théo à l'argent, au travail et au marché de l'art. En s'appuyant sur les recherches de l'historien Wouter van der Veen, l'émission dévoile un Van Gogh stratège, dont les choix artistiques et techniques semblent parfois répondre à une ambition de postérité plutôt qu'à la recherche d'un succès immédiat. Une lecture originale qui renouvelle profondément notre compréhension de l'un des peintres les plus célèbres de l'histoire de l'art.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vincent van Gogh"
+    ],
+    "mouvements": [
+      "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
     "id": "felix-vallotton-les-couleurs-du-desir-regarder-le-documentai",
     "titre": "Félix Vallotton, les couleurs du désir - Regarder le documentaire complet | ARTE",
     "type": "documentaire",
@@ -4031,6 +4165,23 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "dateAjout": "2026-09-26",
     "compteurConsultations": 0,
     "statut": "brouillon"
+  },
+  {
+    "id": "l-art-athee-de-van-gogh-episode-4-4-du-podcast-van-gogh-et-l",
+    "titre": "L'art athée de Van Gogh : épisode 4/4 du podcast Van Gogh et le monde tel qu'il est | France Culture",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/l-art-athee-de-van-gogh-2221380",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/a1ca5f45-9d71-4a5d-87df-7173733a7cfc/1200x680",
+    "datePublication": "2020-09-10",
+    "description": "Comment définir Van Gogh, artiste inclassable qui semble échapper à toutes les écoles et à tous les courants de son temps ? Dans ce dernier épisode, l’historien de l’art Jan Blanc explore la quête de puissance expressive qui traverse son œuvre, au-delà des étiquettes de réaliste, de naturaliste ou de symboliste. Il s’intéresse notamment au rapport profondément ambivalent du peintre à Dieu, à la tradition artistique et aux grands maîtres qu’il n’hésita pas à réinterpréter. Affranchi de toute emprise idéologique ou esthétique, Van Gogh aurait ainsi trouvé une forme de liberté radicale, capable de faire surgir une véritable « magie métaphysique » des scènes les plus ordinaires du quotidien.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vincent van Gogh"
+    ],
+    "statut": "valide"
   },
   {
     "id": "l-eternelle-jeune-dame-un-lifting-s-impose-episode-10-10-du",
@@ -4387,6 +4538,26 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-15",
     "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "le-suicide-de-qui-episode-3-4-du-podcast-van-gogh-et-le-mond",
+    "titre": "Le suicidé de qui ? : épisode 3/4 du podcast Van Gogh et le monde tel qu'il est",
+    "type": "podcast",
+    "source": "France Culture - La Compagnie des œuvres",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/la-compagnie-des-oeuvres/le-suicide-de-qui-6981875",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/3fa8a0ab-f219-4dbe-8dc2-f1188c67d1f6/1200x680",
+    "datePublication": "2020-09-09",
+    "description": "Van Gogh était-il un artiste rongé par la folie, condamné à une fin tragique, ou un homme profondément mélancolique dont la souffrance a longtemps été mal comprise ? Cet épisode explore les zones d'ombre de la vie du peintre, en revenant notamment sur son rapport à la maladie, à la mort et à ses contemporains. Il s'intéresse également à l'influence qu'il a exercée sur Antonin Artaud, qui lui consacra son célèbre essai Van Gogh, le suicidé de la société. Entre histoire de l'art, psychiatrie et littérature, cette émission propose une réflexion passionnante sur la construction du mythe de l'artiste maudit et sur la puissance bouleversante du regard de Van Gogh.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "artistes": [
+      "Vincent van Gogh"
+    ],
+    "mouvements": [
+      "Post-impressionnisme"
+    ],
     "statut": "valide"
   },
   {

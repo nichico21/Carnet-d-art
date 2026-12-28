@@ -164,6 +164,20 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "christian-bobin-le-visiteur-de-sete-episode-4-5-du-podcast-p",
+    "titre": "Christian Bobin, le visiteur de Sète : épisode 4/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/christian-bobin-le-visiteur-de-sete-serie-pierre-soulages-episode-4-1947650",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/85b0b782-110d-49f4-b02a-03984bbb8dfa/1200x680",
+    "datePublication": "2019-12-26",
+    "description": "Pour célébrer le centenaire de Pierre Soulages, l’écrivain Christian Bobin entreprend un voyage nocturne en train jusqu’à Sète, où vit le peintre. De cette rencontre naît un portrait singulier, loin de la biographie classique : à travers les souvenirs, les conversations et les impressions du voyage, Bobin cherche à saisir ce qui fait la présence d’un homme et la puissance de son œuvre. Loin de s’en tenir à l’Outrenoir, il révèle un Soulages intime, profondément humain, dont la peinture devient le point de départ d’une méditation poétique sur l’amitié, la beauté et le mystère de l’existence.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "claude-monet-a-venise-c-est-trop-beau-pour-etre-peint",
     "titre": "Claude Monet à Venise : « C’est trop beau pour être peint ! »",
     "type": "podcast",
@@ -408,6 +422,23 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "compteurConsultations": 0,
     "mouvements": [
       "Expressionnisme allemand"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "georges-kars-1882-1945-un-peintre-du-monde-d-hier",
+    "titre": "Georges Kars (1882-1945), un peintre du monde d’hier",
+    "type": "podcast",
+    "source": "France Culture - Une vie, une œuvre",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/georges-kars-1882-1945-un-peintre-du-monde-d-hier-4618060",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/9456d9c8-3b5a-4e51-a2f8-2a5b709d8df0/1200x680",
+    "datePublication": "2026-11-15",
+    "description": "Proche de Picasso, Braque, Juan Gris ou encore Modigliani, Georges Kars fut un acteur reconnu de la scène artistique parisienne et pragoise avant de sombrer dans l’oubli. Né dans une famille juive de l’Empire austro-hongrois, ce peintre cosmopolite traverse les bouleversements de la première moitié du XXe siècle, jusqu’à ce que la persécution nazie vienne briser sa carrière et sa vie. À travers ses autoportraits, ses paysages et ses dessins, cette émission tente de retrouver la trace d’un artiste dont l’œuvre porte l’écho d’un monde disparu, emporté par la guerre, la Shoah et l’effacement de la mémoire.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Ecole de Paris"
     ],
     "statut": "valide"
   },
@@ -1457,6 +1488,66 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
     "statut": "valide"
   },
   {
+    "id": "pierre-soulages-et-l-abbaye-de-conques-episode-3-5-du-podcas",
+    "titre": "Pierre Soulages et l'abbaye de Conques : épisode 3/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/l-abbaye-de-conques-serie-pierre-soulages-episode-3-9954172",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/2a5121cb-ab8d-4471-a40f-3de42a27cc68/1200x680",
+    "datePublication": "2019-12-25",
+    "description": "C’est à Conques, au cœur de l’Aveyron, que Pierre Soulages découvre très jeune une révélation artistique dans la beauté de l’art roman. Des décennies plus tard, il revient dans cette abbatiale Sainte-Foy pour y concevoir des vitraux qui dialoguent avec l’architecture médiévale sans jamais chercher à la reproduire. Cet épisode revient sur cette commande exceptionnelle, fruit de longues années de recherches autour du verre, de la lumière et de la transparence. Une rencontre entre un monument millénaire et l’un des plus grands artistes contemporains, qui donne naissance à une œuvre où la lumière devient un matériau à part entière.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-et-le-rugby-episode-2-5-du-podcast-pierre-so",
+    "titre": "Pierre Soulages et le rugby : épisode 2/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/pierre-soulages-et-le-rugby-episode-2-2792269",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/83084cfe-ba2e-4650-b03b-54949e5259f3/1200x680",
+    "datePublication": "2019-12-24",
+    "description": "Avant de devenir le peintre de l’Outrenoir, Pierre Soulages fut un passionné de rugby, sport qu’il pratiqua dans sa jeunesse à Rodez et auquel il resta profondément attaché toute sa vie. Cet épisode explore les liens inattendus entre ces deux univers, que l’artiste rapprochait volontiers : le goût du jeu, le refus des automatismes et la place essentielle laissée au hasard. Sur un terrain comme dans son atelier, Soulages recherchait avant tout l’imprévu, ce moment où un nouvel ordre surgit du désordre. Une autre manière de comprendre son œuvre, à travers une passion sportive qui a durablement nourri sa conception de la création.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-l-enfant-de-rodez-episode-1-5-du-podcast-pie",
+    "titre": "Pierre Soulages, l'enfant de Rodez : épisode 1/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/pierre-soulages-avant-l-outrenoir-episode-1-1272930",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/e5d52238-d16b-44a4-bc97-c84934be4410/1200x680",
+    "datePublication": "2019-12-23",
+    "description": "Bien avant l’invention de l’Outrenoir, Pierre Soulages explore déjà les possibilités expressives du noir et les rapports entre matière, geste et lumière. De ses premières recherches au brou de noix à ses expérimentations sur de grands formats, cet épisode revient sur la genèse d’un langage pictural singulier, nourri notamment par son intérêt pour l’art préhistorique et l’art roman. À travers le parcours d’un artiste qui n’a cessé de chercher sa propre voie, il éclaire les étapes d’une œuvre dont l’Outrenoir constituera, en 1979, un aboutissement décisif.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Expressionnisme abstrait",
+      "Art contemporain"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-le-noir-est-une-couleur-episode-5-5-du-podca",
+    "titre": "Pierre Soulages, le noir est une couleur : épisode 5/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/lumiere-sur-le-noir-serie-pierre-soulages-episode-5-7318323",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/55910f5c-1ae8-42c2-9aff-7d23b96dadcd/1200x680",
+    "datePublication": "2019-12-27",
+    "description": "À l’occasion du centenaire de Pierre Soulages, inventeur de l’Outrenoir, l’historien Michel Pastoureau nous invite à remonter aux origines symboliques de la couleur noire. Longtemps associée à des significations ambivalentes, celle-ci entretient une relation étroite avec le bleu, autre couleur dont l’histoire et les représentations ont profondément évolué au fil des siècles. Une exploration de l’imaginaire des couleurs qui permet d’éclairer autrement l’œuvre de Soulages et de comprendre toute la richesse culturelle et symbolique du noir.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "postimpressionnisme-la-fin-d-une-aventure-le-debut-de-beauco",
     "titre": "Postimpressionnisme, la fin d'une aventure, le début de beaucoup d'autres : épisode 4/4 du podcast Une histoire de l'impressionnisme | France Culture",
     "type": "podcast",
@@ -1773,6 +1864,20 @@ export const CONTENUS_VEILLE: ContenuVeille[] = [
 
 export const DERNIERS_AJOUTS: ContenuVeille[] = [
   {
+    "id": "christian-bobin-le-visiteur-de-sete-episode-4-5-du-podcast-p",
+    "titre": "Christian Bobin, le visiteur de Sète : épisode 4/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/christian-bobin-le-visiteur-de-sete-serie-pierre-soulages-episode-4-1947650",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/85b0b782-110d-49f4-b02a-03984bbb8dfa/1200x680",
+    "datePublication": "2019-12-26",
+    "description": "Pour célébrer le centenaire de Pierre Soulages, l’écrivain Christian Bobin entreprend un voyage nocturne en train jusqu’à Sète, où vit le peintre. De cette rencontre naît un portrait singulier, loin de la biographie classique : à travers les souvenirs, les conversations et les impressions du voyage, Bobin cherche à saisir ce qui fait la présence d’un homme et la puissance de son œuvre. Loin de s’en tenir à l’Outrenoir, il révèle un Soulages intime, profondément humain, dont la peinture devient le point de départ d’une méditation poétique sur l’amitié, la beauté et le mystère de l’existence.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "d-un-fleuve-a-l-autre-de-l-arno-a-la-loire-episode-5-10-du-p",
     "titre": "D’un fleuve à l’autre, de l’Arno à la Loire : épisode 5/10 du podcast La Joconde sort du silence | France Culture",
     "type": "podcast",
@@ -1832,6 +1937,23 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     ],
     "mouvements": [
       "Post-impressionnisme"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "georges-kars-1882-1945-un-peintre-du-monde-d-hier",
+    "titre": "Georges Kars (1882-1945), un peintre du monde d’hier",
+    "type": "podcast",
+    "source": "France Culture - Une vie, une œuvre",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/georges-kars-1882-1945-un-peintre-du-monde-d-hier-4618060",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/9456d9c8-3b5a-4e51-a2f8-2a5b709d8df0/1200x680",
+    "datePublication": "2026-11-15",
+    "description": "Proche de Picasso, Braque, Juan Gris ou encore Modigliani, Georges Kars fut un acteur reconnu de la scène artistique parisienne et pragoise avant de sombrer dans l’oubli. Né dans une famille juive de l’Empire austro-hongrois, ce peintre cosmopolite traverse les bouleversements de la première moitié du XXe siècle, jusqu’à ce que la persécution nazie vienne briser sa carrière et sa vie. À travers ses autoportraits, ses paysages et ses dessins, cette émission tente de retrouver la trace d’un artiste dont l’œuvre porte l’écho d’un monde disparu, emporté par la guerre, la Shoah et l’effacement de la mémoire.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Ecole de Paris"
     ],
     "statut": "valide"
   },
@@ -2002,6 +2124,66 @@ export const DERNIERS_AJOUTS: ContenuVeille[] = [
     "museesIds": [
       "louvre"
     ],
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-et-l-abbaye-de-conques-episode-3-5-du-podcas",
+    "titre": "Pierre Soulages et l'abbaye de Conques : épisode 3/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/l-abbaye-de-conques-serie-pierre-soulages-episode-3-9954172",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/2a5121cb-ab8d-4471-a40f-3de42a27cc68/1200x680",
+    "datePublication": "2019-12-25",
+    "description": "C’est à Conques, au cœur de l’Aveyron, que Pierre Soulages découvre très jeune une révélation artistique dans la beauté de l’art roman. Des décennies plus tard, il revient dans cette abbatiale Sainte-Foy pour y concevoir des vitraux qui dialoguent avec l’architecture médiévale sans jamais chercher à la reproduire. Cet épisode revient sur cette commande exceptionnelle, fruit de longues années de recherches autour du verre, de la lumière et de la transparence. Une rencontre entre un monument millénaire et l’un des plus grands artistes contemporains, qui donne naissance à une œuvre où la lumière devient un matériau à part entière.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-et-le-rugby-episode-2-5-du-podcast-pierre-so",
+    "titre": "Pierre Soulages et le rugby : épisode 2/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/pierre-soulages-et-le-rugby-episode-2-2792269",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/83084cfe-ba2e-4650-b03b-54949e5259f3/1200x680",
+    "datePublication": "2019-12-24",
+    "description": "Avant de devenir le peintre de l’Outrenoir, Pierre Soulages fut un passionné de rugby, sport qu’il pratiqua dans sa jeunesse à Rodez et auquel il resta profondément attaché toute sa vie. Cet épisode explore les liens inattendus entre ces deux univers, que l’artiste rapprochait volontiers : le goût du jeu, le refus des automatismes et la place essentielle laissée au hasard. Sur un terrain comme dans son atelier, Soulages recherchait avant tout l’imprévu, ce moment où un nouvel ordre surgit du désordre. Une autre manière de comprendre son œuvre, à travers une passion sportive qui a durablement nourri sa conception de la création.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-l-enfant-de-rodez-episode-1-5-du-podcast-pie",
+    "titre": "Pierre Soulages, l'enfant de Rodez : épisode 1/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/pierre-soulages-avant-l-outrenoir-episode-1-1272930",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/e5d52238-d16b-44a4-bc97-c84934be4410/1200x680",
+    "datePublication": "2019-12-23",
+    "description": "Bien avant l’invention de l’Outrenoir, Pierre Soulages explore déjà les possibilités expressives du noir et les rapports entre matière, geste et lumière. De ses premières recherches au brou de noix à ses expérimentations sur de grands formats, cet épisode revient sur la genèse d’un langage pictural singulier, nourri notamment par son intérêt pour l’art préhistorique et l’art roman. À travers le parcours d’un artiste qui n’a cessé de chercher sa propre voie, il éclaire les étapes d’une œuvre dont l’Outrenoir constituera, en 1979, un aboutissement décisif.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Expressionnisme abstrait",
+      "Art contemporain"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-le-noir-est-une-couleur-episode-5-5-du-podca",
+    "titre": "Pierre Soulages, le noir est une couleur : épisode 5/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/lumiere-sur-le-noir-serie-pierre-soulages-episode-5-7318323",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/55910f5c-1ae8-42c2-9aff-7d23b96dadcd/1200x680",
+    "datePublication": "2019-12-27",
+    "description": "À l’occasion du centenaire de Pierre Soulages, inventeur de l’Outrenoir, l’historien Michel Pastoureau nous invite à remonter aux origines symboliques de la couleur noire. Longtemps associée à des significations ambivalentes, celle-ci entretient une relation étroite avec le bleu, autre couleur dont l’histoire et les représentations ont profondément évolué au fil des siècles. Une exploration de l’imaginaire des couleurs qui permet d’éclairer autrement l’œuvre de Soulages et de comprendre toute la richesse culturelle et symbolique du noir.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
     "statut": "valide"
   },
   {
@@ -3700,6 +3882,20 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "statut": "brouillon"
   },
   {
+    "id": "christian-bobin-le-visiteur-de-sete-episode-4-5-du-podcast-p",
+    "titre": "Christian Bobin, le visiteur de Sète : épisode 4/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/christian-bobin-le-visiteur-de-sete-serie-pierre-soulages-episode-4-1947650",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/85b0b782-110d-49f4-b02a-03984bbb8dfa/1200x680",
+    "datePublication": "2019-12-26",
+    "description": "Pour célébrer le centenaire de Pierre Soulages, l’écrivain Christian Bobin entreprend un voyage nocturne en train jusqu’à Sète, où vit le peintre. De cette rencontre naît un portrait singulier, loin de la biographie classique : à travers les souvenirs, les conversations et les impressions du voyage, Bobin cherche à saisir ce qui fait la présence d’un homme et la puissance de son œuvre. Loin de s’en tenir à l’Outrenoir, il révèle un Soulages intime, profondément humain, dont la peinture devient le point de départ d’une méditation poétique sur l’amitié, la beauté et le mystère de l’existence.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
     "id": "claude-monet-a-venise-c-est-trop-beau-pour-etre-peint",
     "titre": "Claude Monet à Venise : « C’est trop beau pour être peint ! »",
     "type": "podcast",
@@ -3944,6 +4140,23 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "compteurConsultations": 0,
     "mouvements": [
       "Expressionnisme allemand"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "georges-kars-1882-1945-un-peintre-du-monde-d-hier",
+    "titre": "Georges Kars (1882-1945), un peintre du monde d’hier",
+    "type": "podcast",
+    "source": "France Culture - Une vie, une œuvre",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/toute-une-vie/georges-kars-1882-1945-un-peintre-du-monde-d-hier-4618060",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/9456d9c8-3b5a-4e51-a2f8-2a5b709d8df0/1200x680",
+    "datePublication": "2026-11-15",
+    "description": "Proche de Picasso, Braque, Juan Gris ou encore Modigliani, Georges Kars fut un acteur reconnu de la scène artistique parisienne et pragoise avant de sombrer dans l’oubli. Né dans une famille juive de l’Empire austro-hongrois, ce peintre cosmopolite traverse les bouleversements de la première moitié du XXe siècle, jusqu’à ce que la persécution nazie vienne briser sa carrière et sa vie. À travers ses autoportraits, ses paysages et ses dessins, cette émission tente de retrouver la trace d’un artiste dont l’œuvre porte l’écho d’un monde disparu, emporté par la guerre, la Shoah et l’effacement de la mémoire.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Ecole de Paris"
     ],
     "statut": "valide"
   },
@@ -4989,6 +5202,66 @@ export const PLUS_CONSULTES: ContenuVeille[] = [
     "description": "À la Renaissance, l'invention de la perspective transforme la manière dont les peintres représentent l'espace, mais elle devient aussi un formidable outil de narration et de symbolisme. Dans les scènes d'Annonciation, la construction géométrique des décors, la profondeur des architectures et la disposition des personnages donnent une nouvelle dimension à l'événement biblique. Comment les artistes ont-ils utilisé cette révolution picturale pour représenter l'irruption du divin dans le monde des hommes ? Cet épisode d'Une histoire de nous invite à explorer les liens fascinants entre innovations techniques, composition artistique et iconographie religieuse.",
     "rubrique": "Curiosités",
     "dateAjout": "2026-12-18",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-et-l-abbaye-de-conques-episode-3-5-du-podcas",
+    "titre": "Pierre Soulages et l'abbaye de Conques : épisode 3/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/l-abbaye-de-conques-serie-pierre-soulages-episode-3-9954172",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/2a5121cb-ab8d-4471-a40f-3de42a27cc68/1200x680",
+    "datePublication": "2019-12-25",
+    "description": "C’est à Conques, au cœur de l’Aveyron, que Pierre Soulages découvre très jeune une révélation artistique dans la beauté de l’art roman. Des décennies plus tard, il revient dans cette abbatiale Sainte-Foy pour y concevoir des vitraux qui dialoguent avec l’architecture médiévale sans jamais chercher à la reproduire. Cet épisode revient sur cette commande exceptionnelle, fruit de longues années de recherches autour du verre, de la lumière et de la transparence. Une rencontre entre un monument millénaire et l’un des plus grands artistes contemporains, qui donne naissance à une œuvre où la lumière devient un matériau à part entière.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-et-le-rugby-episode-2-5-du-podcast-pierre-so",
+    "titre": "Pierre Soulages et le rugby : épisode 2/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/pierre-soulages-et-le-rugby-episode-2-2792269",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/83084cfe-ba2e-4650-b03b-54949e5259f3/1200x680",
+    "datePublication": "2019-12-24",
+    "description": "Avant de devenir le peintre de l’Outrenoir, Pierre Soulages fut un passionné de rugby, sport qu’il pratiqua dans sa jeunesse à Rodez et auquel il resta profondément attaché toute sa vie. Cet épisode explore les liens inattendus entre ces deux univers, que l’artiste rapprochait volontiers : le goût du jeu, le refus des automatismes et la place essentielle laissée au hasard. Sur un terrain comme dans son atelier, Soulages recherchait avant tout l’imprévu, ce moment où un nouvel ordre surgit du désordre. Une autre manière de comprendre son œuvre, à travers une passion sportive qui a durablement nourri sa conception de la création.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-l-enfant-de-rodez-episode-1-5-du-podcast-pie",
+    "titre": "Pierre Soulages, l'enfant de Rodez : épisode 1/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter - La Marche de l'histoire",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/pierre-soulages-avant-l-outrenoir-episode-1-1272930",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/e5d52238-d16b-44a4-bc97-c84934be4410/1200x680",
+    "datePublication": "2019-12-23",
+    "description": "Bien avant l’invention de l’Outrenoir, Pierre Soulages explore déjà les possibilités expressives du noir et les rapports entre matière, geste et lumière. De ses premières recherches au brou de noix à ses expérimentations sur de grands formats, cet épisode revient sur la genèse d’un langage pictural singulier, nourri notamment par son intérêt pour l’art préhistorique et l’art roman. À travers le parcours d’un artiste qui n’a cessé de chercher sa propre voie, il éclaire les étapes d’une œuvre dont l’Outrenoir constituera, en 1979, un aboutissement décisif.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
+    "compteurConsultations": 0,
+    "mouvements": [
+      "Expressionnisme abstrait",
+      "Art contemporain"
+    ],
+    "statut": "valide"
+  },
+  {
+    "id": "pierre-soulages-le-noir-est-une-couleur-episode-5-5-du-podca",
+    "titre": "Pierre Soulages, le noir est une couleur : épisode 5/5 du podcast Pierre Soulages, le noir est une couleur | France Inter",
+    "type": "podcast",
+    "source": "France Inter",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/la-marche-de-l-histoire/lumiere-sur-le-noir-serie-pierre-soulages-episode-5-7318323",
+    "imageUrl": "https://www.radiofrance.fr/pikapi/images/55910f5c-1ae8-42c2-9aff-7d23b96dadcd/1200x680",
+    "datePublication": "2019-12-27",
+    "description": "À l’occasion du centenaire de Pierre Soulages, inventeur de l’Outrenoir, l’historien Michel Pastoureau nous invite à remonter aux origines symboliques de la couleur noire. Longtemps associée à des significations ambivalentes, celle-ci entretient une relation étroite avec le bleu, autre couleur dont l’histoire et les représentations ont profondément évolué au fil des siècles. Une exploration de l’imaginaire des couleurs qui permet d’éclairer autrement l’œuvre de Soulages et de comprendre toute la richesse culturelle et symbolique du noir.",
+    "rubrique": "Artistes",
+    "dateAjout": "2026-12-28",
     "compteurConsultations": 0,
     "statut": "valide"
   },

@@ -1411,6 +1411,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q107438399",
+    "titre": "Virgin at the fountain",
+    "artiste": "Jan van Eyck",
+    "annee": "1450",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%2C%20%28Nachfolger%29%20-%20Die%20Madonna%20am%20Springbrunnen%2C%20obj02556013.jpg",
+    "technique": "peinture",
+    "dimensions": "59.3 × 43 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q107445209",
     "titre": "Les Mangeurs de pois",
     "artiste": "Georges de La Tour",
@@ -1779,6 +1794,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q109621099",
+    "titre": "Tigre dans la neige",
+    "artiste": "Hokusai",
+    "annee": "1849",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokusai%2C%20Tiger%20in%20the%20Snow.jpg",
+    "technique": "soie",
+    "dimensions": "39 × 50 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q109969400",
     "titre": "Pifferaro",
     "artiste": "Jean-Léon Gérôme",
@@ -2032,6 +2062,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q111042707",
+    "titre": "Glorification de saint François",
+    "artiste": "Giotto",
+    "annee": "1334",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%2C%20Lower%20Church%20Assisi%2C%20Franciscan%20Allegories-St%20Francis%20in%20Glory%2001.jpg",
+    "lieuConservation": "église inférieure",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q111104433",
     "titre": "Adam et Eve",
     "artiste": "Claude Marie Dubufe",
@@ -2100,6 +2143,51 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1113824",
+    "titre": "Gaspar de Guzmán, comte-duc d'Olivares, à cheval",
+    "artiste": "Diego Vélasquez",
+    "annee": "1636",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vel%C3%A1zquez%20-%20Conde%20Duque%20de%20Olivares%20%28Museo%20del%20Prado%2C%201634-35%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "313 × 239 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1113846",
+    "titre": "La Tentation de saint Thomas d’Aquin",
+    "artiste": "Diego Vélasquez",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Velazquez-Oriola.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "244 × 203 cm",
+    "lieuConservation": "cathédrale d'Orihuela",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1114361",
+    "titre": "Le Bouffon don Juan d'Autriche",
+    "artiste": "Diego Vélasquez",
+    "annee": "1632",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vel%C3%A1zquez%20-%20El%20buf%C3%B3n%20llamado%20Don%20Juan%20de%20Austria%20%28Museo%20del%20Prado%2C%201632%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "210 × 123 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -2533,6 +2621,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q112181467",
+    "titre": "Prophet Zechariah",
+    "artiste": "Hubert van Eyck",
+    "annee": "1432",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert%20van%20Eyck%20008.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "hôtel de ville de Gand",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q112262597",
     "titre": "L'église Saint-Michel d’Étaples",
     "artiste": "Henri Le Sidaner",
@@ -2651,6 +2753,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1130759",
+    "titre": "L'Infante Marguerite d'Autriche",
+    "artiste": "Juan Bautista Martínez del Mazo",
+    "annee": "1665",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20026.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "212 × 147 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1131110",
     "titre": "L'Agonie dans le jardin des oliviers",
     "artiste": "Giovanni Bellini",
@@ -2711,6 +2828,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1133420",
+    "titre": "La Reddition de Bréda",
+    "artiste": "Diego Vélasquez",
+    "annee": "1634",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Velazquez-The%20Surrender%20of%20Breda.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "307 × 367 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1133821",
     "titre": "La Mort de Sardanapale",
     "artiste": "Eugène Delacroix",
@@ -2719,6 +2851,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "392 × 496 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1133875",
+    "titre": "Repos de Mars",
+    "artiste": "Diego Vélasquez",
+    "annee": "1638",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vel%C3%A1zquez%20-%20Dios%20Marte%20%28Museo%20del%20Prado%2C%201639-41%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "179 × 95 cm",
+    "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -3760,6 +3907,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Jacquemart-André",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q116955599",
+    "titre": "Deux saints apôtres",
+    "artiste": "Taddeo Gaddi",
+    "annee": "1320",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tr%C3%A9sors%20de%20Venise003.jpg",
+    "technique": "or",
+    "dimensions": "47.8 × 37 cm",
+    "lieuConservation": "Galerie du Palais Cini",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -5829,6 +5991,33 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q123935",
+    "titre": "Le Triomphe de Bacchus",
+    "artiste": "Diego Vélasquez",
+    "annee": "1628",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vel%C3%A1zquez%20-%20El%20Triunfo%20de%20Baco%20o%20Los%20Borrachos%20%28Museo%20del%20Prado%2C%201628-29%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "165 × 225 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q123941628",
+    "titre": "Un marchant faisant ses comptes",
+    "artiste": "Hokusai",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20merchant%20making%20up%20the%20account.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q123985174",
     "titre": "Sur la falaise de Dieppe",
     "artiste": "Claude Monet",
@@ -5854,6 +6043,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1240092",
+    "titre": "Innocent X",
+    "artiste": "Diego Vélasquez",
+    "annee": "1649",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%2C%20Portrait%20du%20pape%20Innocent%20X%2C%201650%2C%20huile%20sur%20toile%2C%20140%20%C3%97%20120%20cm%2C%20Rome%2C%20Galleria%20Doria%20Pamphilj%20%28inv.%20237%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "141 × 119 cm",
+    "lieuConservation": "Galerie Doria-Pamphilj",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -6116,6 +6320,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "61.2 × 50.8 cm",
     "lieuConservation": "musée Orientaliste",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q125592044",
+    "titre": "Mt. Fuji and Mt. Ashigara from Numazu from the series Vertical Tokaido (or \"Famous Places of the Fifty-three Stations of the Tōkaidō\")",
+    "artiste": "Hiroshige",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ando%20Hiroshige%20-%20Mt.%20Fuji%20and%20Mr.%20Ashigara%20from%20Numazu%20from%20the%20series%20Vertical%20Tokaido%20-%20Google%20Art%20Project.jpg",
+    "dimensions": "37.1 × 25.3 cm",
+    "lieuConservation": "musée des Beaux-Arts de Houston",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -6793,6 +7010,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q133504973",
+    "titre": "Calvaire avec saint François d'Assise",
+    "artiste": "Giotto",
+    "annee": "1315",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Calvaire%20avec%20saint%20Fran%C3%A7ois%20d%27Assise%2C%20par%20Giotto.jpg",
+    "technique": "or",
+    "dimensions": "31 × 23 cm",
+    "lieuConservation": "musée des Beaux-Arts et d'Archéologie de Troyes",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q133814886",
     "titre": "Tiger Observing Cranes",
     "artiste": "Jean-Léon Gérôme",
@@ -6864,6 +7096,18 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée des Beaux-Arts de Lyon",
     "ville": "Lyon",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134348591",
+    "titre": "Angel of Annunciation",
+    "artiste": "Jan van Eyck",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghent%20Altarpiece%20-%20Angel%20of%20the%20Annunciation.jpg",
+    "lieuConservation": "cathédrale Saint-Bavon de Gand",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -7252,6 +7496,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Mauritshuis",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q137599158",
+    "titre": "Portrait d'un moine",
+    "artiste": "Jan van Eyck",
+    "annee": "1441",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Ingres-Bourdelle%20-%20Portrait%20d%27un%20moine%20-%20Jan%20Van%20Eyck.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "27 × 18 cm",
+    "lieuConservation": "musée Ingres-Bourdelle",
+    "ville": "Montauban",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -8389,6 +8648,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "55 × 45 cm",
     "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1516449",
+    "titre": "La Vierge du chancelier Rolin",
+    "artiste": "Jan van Eyck",
+    "annee": "1432",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Vierge%20du%20chancelier%20Rolin%20-%20Jan%20van%20Eyck%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%201271%20%3B%20MR%20705.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "66 × 62 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -18605,6 +18879,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18609191",
+    "titre": "La Crucifixion",
+    "artiste": "Giotto",
+    "annee": "1330",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Crucifixion%20-%20Atelier%20de%20Giotto%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%201999%2011.jpg",
+    "technique": "tempera",
+    "dimensions": "136 × 118 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18611118",
     "titre": "Danseuses sur la scène",
     "artiste": "Edgar Degas",
@@ -20959,6 +21248,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19186089",
+    "titre": "Portrait de Jan de Leeuw",
+    "artiste": "Jan van Eyck",
+    "annee": "1436",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Portrait%20of%20the%20Goldsmith%20Jan%20de%20Leeuw.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "24.5 × 19 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19208943",
     "titre": "Les Cantilènes",
     "artiste": "Émile Bernard",
@@ -22538,6 +22842,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19912002",
+    "titre": "A Benedictine Monk",
+    "artiste": "Artiste inconnu",
+    "annee": "1478",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Benedictine%20Monk%20%28by%20Hugo%20van%20der%20Goes%29%20-%20Metropolitan%20Museum%20of%20Art%2C%20New%20York%20City.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "25.1 × 18.7 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19912041",
     "titre": "Place Saint-Marc",
     "artiste": "Francesco Guardi",
@@ -23297,6 +23616,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20050620",
+    "titre": "Polyptyque : volet extérieur de gauche : face. Eve.",
+    "artiste": "Jan van Eyck",
+    "annee": "1432",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghent%20Altarpiece%20-%20Eve.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "204.3 × 32.3 cm",
+    "lieuConservation": "cathédrale Saint-Bavon de Gand",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20087471",
     "titre": "La Résurrection",
     "artiste": "Cecco del Caravaggio",
@@ -23349,6 +23684,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacchus%20by%20Caravaggio%201.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "95 × 85 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2016193",
+    "titre": "Vierge d'Ognissanti",
+    "artiste": "Giotto",
+    "annee": "1300",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madonna%20di%20Ognissanti%20by%20Giotto.jpg",
+    "technique": "tempera",
+    "dimensions": "325 × 204 cm",
     "lieuConservation": "galerie des Offices",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -26798,6 +27148,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q208758",
+    "titre": "Les Ménines",
+    "artiste": "Diego Vélasquez",
+    "annee": "1656",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "318 × 276 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20880895",
     "titre": "Portrait of Madame Paul Duchesne-Fournet",
     "artiste": "Jean-Jacques Henner",
@@ -27439,6 +27804,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q21804550",
+    "titre": "La Pentecôte",
+    "artiste": "Giotto",
+    "annee": "1310",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto.%20Pentecost.%201320-25%20National%20Gallery%2C%20London..jpg",
+    "technique": "bois",
+    "dimensions": "45.5 × 44 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q219271",
     "titre": "Lumière et Couleur",
     "artiste": "William Turner",
@@ -27678,6 +28058,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2264914",
+    "titre": "L'Infante Marguerite en bleu",
+    "artiste": "Diego Vélasquez",
+    "annee": "1659",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Rodriguez%20de%20Silva%20y%20Vel%C3%A1zquez%20-%20Infanta%20Margarita%20Teresa%20in%20a%20Blue%20Dress%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "1270 × 1070 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q22662301",
     "titre": "Portrait de Bruyas",
     "artiste": "Gustave Courbet",
@@ -27867,6 +28262,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "415 × 541 cm",
     "lieuConservation": "Galeries de l'Académie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2273943",
+    "titre": "Adoration des Mages",
+    "artiste": "Diego Vélasquez",
+    "annee": "1619",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vel%C3%A1zquez%20-%20Adoraci%C3%B3n%20de%20los%20Reyes%20%28Museo%20del%20Prado%2C%201619%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "203 × 125 cm",
+    "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -28475,6 +28885,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q23904",
+    "titre": "Saint François d'Assise recevant les stigmates",
+    "artiste": "Giotto",
+    "annee": "1297",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Fran%C3%A7ois%20d%27Assise%20recevant%20les%20stigmates%20-%20Giotto%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%20309%20%3B%20MR%20253%20-%20detoure%20fond%20blanc.jpg",
+    "technique": "or",
+    "dimensions": "313 × 163 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q23922",
     "titre": "La Femme au miroir",
     "artiste": "Titien",
@@ -28831,6 +29256,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2471800",
+    "titre": "Vieille faisant frire des œufs",
+    "artiste": "Diego Vélasquez",
+    "annee": "1618",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Velazquez%20-%20An%20Old%20Woman%20Cooking%20Eggs%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100.5 × 119.5 cm",
+    "lieuConservation": "Galeries nationales d'Écosse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2472983",
     "titre": "La Cène",
     "artiste": "Le Tintoret",
@@ -28854,6 +29294,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "143 × 154.7 cm",
     "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2480921",
+    "titre": "La Vierge au chanoine Van der Paele",
+    "artiste": "Jan van Eyck",
+    "annee": "1436",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eyck%2C%20Jan%20van%20-%20Madonna%20with%20Canon%20van%20der%20Paele.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "124.5 × 160 cm",
+    "lieuConservation": "musée Groeninge",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -29007,6 +29462,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2528741",
+    "titre": "Christ crucifié",
+    "artiste": "Diego Vélasquez",
+    "annee": "1632",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristo%20crucificado.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "248 × 169 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -29665,6 +30135,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "105.7 × 130.8 cm",
     "lieuConservation": "musée d'Art Kimbell",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27016143",
+    "titre": "Le Dernier Repas",
+    "artiste": "Giotto",
+    "annee": "1450",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20-%20The%20Last%20Supper.jpg",
+    "technique": "tempera",
+    "dimensions": "42.5 × 43 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27019831",
+    "titre": "La Crucifixion",
+    "artiste": "Giotto",
+    "annee": "1308",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20di%20Bondonde%20%281270-1337%29%20-%20Kreuzigung%20Christi%20-%20667%20-%20Bavarian%20State%20Painting%20Collections.jpg",
+    "technique": "tempera",
+    "dimensions": "45 × 43.7 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -31705,6 +32205,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3044873",
+    "titre": "Déposition de la Croix",
+    "artiste": "Giotto",
+    "annee": "1291",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20di%20Bondone%20-%20Scenes%20from%20the%20New%20Testament%20-%20Lamentation%20-%20WGA09159.jpg",
+    "technique": "fresque",
+    "dimensions": "300 × 300 cm",
+    "lieuConservation": "basilique Saint-François",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q30728276",
     "titre": "Le Khalife de Constantine",
     "artiste": "Théodore Chassériau",
@@ -31715,6 +32230,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée de l’Histoire de France",
     "ville": "Versailles",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3075292",
+    "titre": "Saint Paul",
+    "artiste": "Diego Vélasquez",
+    "annee": "1619",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20-%20Saint%20Paul%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "99.5 × 80 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3076680",
+    "titre": "Philippe IV à cheval",
+    "artiste": "Diego Vélasquez",
+    "annee": "1634",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20053.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "303 × 317 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -32200,6 +32745,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3207931",
+    "titre": "La Couturière",
+    "artiste": "Diego Vélasquez",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20023.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74 × 60 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -33091,6 +33651,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3276180",
+    "titre": "Vierge à l'Enfant riant",
+    "artiste": "Giotto",
+    "annee": "1291",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%2C%20madonna%20col%20bambino%20ridente%2C%20assisi.jpg",
+    "dimensions": "110 × 110 cm",
+    "lieuConservation": "basilique Saint-François",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q328079",
     "titre": "La Madone Sixtine",
     "artiste": "Raphaël",
@@ -33176,6 +33750,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3292964",
+    "titre": "Marie d’Autriche",
+    "artiste": "Diego Vélasquez",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vel%C3%A1zquez%20-%20Mar%C3%ADa%20de%20Hungr%C3%ADa%20%28Museo%20del%20Prado%2C%201630%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59.5 × 44.5 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -33290,6 +33879,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3399413",
+    "titre": "Portrait de Baudoin de Lannoy",
+    "artiste": "Jan van Eyck",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20%28um%201390-1400%20-%201441%29%20-%20Baudouin%20de%20Lannoy%20-%20525G%20-%20Gem%C3%A4ldegalerie.jpg",
+    "technique": "peinture",
+    "dimensions": "26 × 19.5 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3399451",
     "titre": "Portrait de Pablo Picasso",
     "artiste": "Juan Gris",
@@ -33300,6 +33904,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3399452",
+    "titre": "Portrait de Margareta van Eyck",
+    "artiste": "Jan van Eyck",
+    "annee": "1439",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Portrait%20of%20Margaret%20van%20Eyck%20%281439%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "32.6 × 25.8 cm",
+    "lieuConservation": "musée Groeninge",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -33345,6 +33964,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Jacquemart-André",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3399498",
+    "titre": "Portrait du cardinal Niccolò Albergati",
+    "artiste": "Jan van Eyck",
+    "annee": "1438",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Kardinal%20Niccol%C3%B2%20Albergati%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34 × 27.5 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -33411,6 +34045,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3464027",
+    "titre": "Saint Pierre",
+    "artiste": "Giotto",
+    "annee": "1291",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20di%20Bondone%20-%20St%20Peter%201%20-%20WGA09157.jpg",
+    "technique": "fresque",
+    "dimensions": "50 × 50 cm",
+    "lieuConservation": "basilique Saint-François",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3464529",
     "titre": "Sainte Marguerite",
     "artiste": "Francisco de Zurbarán",
@@ -33421,6 +34070,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3472935",
+    "titre": "Saint Étienne",
+    "artiste": "Giotto",
+    "annee": "1320",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto.%20saint-stephen-1320-25%20Florence%2C%20Museo%20Horne.jpg",
+    "technique": "tempera",
+    "dimensions": "84 × 54 cm",
+    "lieuConservation": "musée Horne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -33449,6 +34113,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "90 × 72 cm",
     "lieuConservation": "Galerie Doria-Pamphilj",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3500414",
+    "titre": "Déjeuner de paysans",
+    "artiste": "Diego Vélasquez",
+    "annee": "1618",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20005.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "96 × 112 cm",
+    "lieuConservation": "musée des Beaux-Arts de Budapest",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33494,6 +34173,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "or",
     "dimensions": "138 × 162 cm",
     "lieuConservation": "Neue Galerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3553389",
+    "titre": "L'Homme au chaperon bleu",
+    "artiste": "Jan van Eyck",
+    "annee": "1435",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Man%20in%20a%20Blue%20Cap%20%28c.1430%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "19.1 × 13.2 cm",
+    "lieuConservation": "musée national Brukenthal",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -34286,6 +34980,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3698217",
+    "titre": "Crucifixion de Berlin",
+    "artiste": "Giotto",
+    "annee": "1317",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Kreuzigung%20Christi%20-%20Gem%C3%A4ldegalerie%20Berlin%20-%203817331.jpg",
+    "technique": "tempera",
+    "dimensions": "59.7 × 36.2 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3698227",
+    "titre": "Crucifixion de Strasbourg",
+    "artiste": "Giotto",
+    "annee": "1315",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto.%20Crucifiction.%201330s.%20Mus%C3%A9e%20des%20Beaux-Arts%2C%20Strasbourg.jpg",
+    "technique": "tempera",
+    "dimensions": "45.3 × 32.7 cm",
+    "lieuConservation": "musée des Beaux-Arts de Strasbourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3701418",
     "titre": "Danaé",
     "artiste": "Artemisia Gentileschi",
@@ -34403,6 +35127,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "81 × 54 cm",
     "lieuConservation": "musée d'Art moderne de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3714311",
+    "titre": "Assomption",
+    "artiste": "Giotto",
+    "annee": "1310",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20-%20The%20Entombment%20of%20Mary%20-%20Google%20Art%20Project.jpg",
+    "technique": "tempera",
+    "dimensions": "75 × 179 cm",
+    "lieuConservation": "Gemäldegalerie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -36061,6 +36800,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q389198",
+    "titre": "Trois musiciens",
+    "artiste": "Diego Vélasquez",
+    "annee": "1618",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Rodr%C3%ADguez%20de%20Silva%20y%20Vel%C3%A1zquez%20%281599%20-%201660%29%20-%20The%20Three%20Musicians%20-%20413F%20-%20Gem%C3%A4ldegalerie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "88 × 111 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3897512",
     "titre": "Pastorale",
     "artiste": "Paul Cézanne",
@@ -36447,6 +37201,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937546",
+    "titre": "Portrait de Giovanni Arnolfini",
+    "artiste": "Jan van Eyck",
+    "annee": "1438",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20%28um%201390-1400%20-%201441%29%20-%20Portrait%20of%20a%20man%20%28from%20the%20Arnolfini%20family%5E%29%20Around%201440%20-%20523A%20-%20Gem%C3%A4ldegalerie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "29 × 20 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -38513,6 +39282,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4717953",
+    "titre": "Portrait de Juan de Pareja",
+    "artiste": "Diego Vélasquez",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20de%20Juan%20Pareja%2C%20by%20Diego%20Vel%C3%A1zquez.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81.3 × 69.9 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4726754",
     "titre": "Aline Chassériau",
     "artiste": "Théodore Chassériau",
@@ -38551,6 +39335,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "tempera",
     "dimensions": "54 × 40.3 cm",
     "lieuConservation": "musée Czartoryski",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q474409",
+    "titre": "Vierge de Lucques",
+    "artiste": "Jan van Eyck",
+    "annee": "1437",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucca%20Madonna%20%28SM%20944%29.png",
+    "technique": "technique mixte",
+    "dimensions": "65.7 × 49.6 cm",
+    "lieuConservation": "musée Städel",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -41683,6 +42482,70 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q61390796",
+    "titre": "Dragon passant au-dessus du mont Fuji",
+    "artiste": "Hokusai",
+    "annee": "1849",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokusai-fuji-koryuu.png",
+    "lieuConservation": "Musée Hokusai",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q61391743",
+    "titre": "Shōki riding a shishi lion",
+    "artiste": "Hokusai",
+    "annee": "1844",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokusai%20Shoki%20riding%20a%20shishi%20lion.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q61394670",
+    "titre": "Matsuri Yatai Dragon",
+    "artiste": "Hokusai",
+    "annee": "1844",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokusai%20Dragon.jpg",
+    "lieuConservation": "Musée Hokusai",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q61395113",
+    "titre": "Masculine wave",
+    "artiste": "Hokusai",
+    "annee": "1845",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Masculine%20wave.jpg",
+    "lieuConservation": "Musée Hokusai",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q61395998",
+    "titre": "Portrait of a woman holding a fan",
+    "artiste": "Hokusai",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokusai%20Portrait%20of%20a%20woman%20holding%20a%20fan.jpg",
+    "lieuConservation": "Bibliothèque nationale de France",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q614047",
     "titre": "La Fille au chapeau rouge",
     "artiste": "Johannes Vermeer",
@@ -43089,6 +43952,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q68792163",
+    "titre": "Shono from the Fifty-three Stations on Tokaido Highway, Hoeido version",
+    "artiste": "Hiroshige",
+    "annee": "1827",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Utagawa%20Hiroshige%20%28the%20first%29%20-%20Shono%20from%20the%20Fifty-three%20Stations%20on%20Tokaido%20Highway%2C%20Hoeido%20version%20-%20Google%20Art%20Project.jpg",
+    "dimensions": "250 × 365 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6885900",
     "titre": "Mnemosyne",
     "artiste": "Dante Gabriel Rossetti",
@@ -43553,6 +44430,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q729194",
+    "titre": "El bufón el Primo",
+    "artiste": "Diego Vélasquez",
+    "annee": "1644",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20%E2%80%93%20El%20buf%C3%B3n%20el%20Primo%20%28Museo%20del%20Prado%2C%201644%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106.5 × 82.5 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q73119846",
     "titre": "Portrait d'Emile de Girardin, journaliste et homme politique",
     "artiste": "Carolus-Duran",
@@ -43606,6 +44498,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "12.75 × 18 cm",
     "lieuConservation": "National Museum of Women in the Arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q734197",
+    "titre": "La Visitation",
+    "artiste": "Giotto",
+    "annee": "1306",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20di%20Bondone%20-%20No.%2016%20Scenes%20from%20the%20Life%20of%20the%20Virgin%20-%207.%20Visitation%20-%20WGA09192.jpg",
+    "technique": "fresque",
+    "dimensions": "150 × 140 cm",
+    "lieuConservation": "chapelle des Scrovegni",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q734834",
+    "titre": "L'Agneau mystique",
+    "artiste": "Jan van Eyck",
+    "annee": "1432",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghent%20Altarpiece%20by%20Jan%20van%20Eyck%20ALL.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "3.4 × 5.2 cm",
+    "lieuConservation": "Bode-Museum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44290,6 +45212,19 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q78837004",
+    "titre": "Fisherman",
+    "artiste": "Hokusai",
+    "annee": "1824",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katsushika%20Hokusai%20-%20Fisherman%20-%2029.100.507%20-%20Metropolitan%20Museum%20of%20Art.jpg",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -45993,6 +46928,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q984058",
+    "titre": "Les Fileuses",
+    "artiste": "Diego Vélasquez",
+    "annee": "1655",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Velazquez-las%20hilanderas.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "220 × 289 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q98410461",
     "titre": "Manifestation du 17 octobre 1905",
     "artiste": "Ilia Répine",
@@ -46182,7 +47132,7 @@ export const FACETTES = {
   "artistes": [
     {
       "valeur": "Artiste inconnu",
-      "nombre": 147
+      "nombre": 148
     },
     {
       "valeur": "Claude Monet",
@@ -46279,6 +47229,10 @@ export const FACETTES = {
     {
       "valeur": "Caspar David Friedrich",
       "nombre": 29
+    },
+    {
+      "valeur": "Diego Vélasquez",
+      "nombre": 28
     },
     {
       "valeur": "Paul Signac",
@@ -46397,6 +47351,10 @@ export const FACETTES = {
       "nombre": 17
     },
     {
+      "valeur": "Jan van Eyck",
+      "nombre": 17
+    },
+    {
       "valeur": "Alexandre Cabanel",
       "nombre": 17
     },
@@ -46407,6 +47365,10 @@ export const FACETTES = {
     {
       "valeur": "Jean Siméon Chardin",
       "nombre": 17
+    },
+    {
+      "valeur": "Giotto",
+      "nombre": 16
     },
     {
       "valeur": "Raphaël",
@@ -46561,6 +47523,10 @@ export const FACETTES = {
       "nombre": 8
     },
     {
+      "valeur": "Hokusai",
+      "nombre": 8
+    },
+    {
       "valeur": "Marc Chagall",
       "nombre": 8
     },
@@ -46598,10 +47564,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Eugène Fromentin",
-      "nombre": 7
-    },
-    {
-      "valeur": "Diego Vélasquez",
       "nombre": 7
     },
     {
@@ -46741,10 +47703,6 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "Jan van Eyck",
-      "nombre": 3
-    },
-    {
       "valeur": "Le Greco",
       "nombre": 3
     },
@@ -46866,6 +47824,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Annibale Carracci",
+      "nombre": 2
+    },
+    {
+      "valeur": "Hiroshige",
       "nombre": 2
     },
     {
@@ -47137,6 +48099,14 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Hubert van Eyck",
+      "nombre": 1
+    },
+    {
+      "valeur": "Juan Bautista Martínez del Mazo",
+      "nombre": 1
+    },
+    {
       "valeur": "Gustave Le Gray",
       "nombre": 1
     },
@@ -47190,6 +48160,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Adèle Romany",
+      "nombre": 1
+    },
+    {
+      "valeur": "Taddeo Gaddi",
       "nombre": 1
     },
     {
@@ -48172,7 +49146,7 @@ export const FACETTES = {
     },
     {
       "valeur": "National Gallery",
-      "nombre": 274
+      "nombre": 275
     },
     {
       "valeur": "Art Institute of Chicago",
@@ -48184,26 +49158,26 @@ export const FACETTES = {
     },
     {
       "valeur": "Metropolitan Museum of Art",
-      "nombre": 77
+      "nombre": 80
     },
     {
       "valeur": "département des peintures du musée du Louvre",
-      "nombre": 64
+      "nombre": 67
     },
     {
       "valeur": "À compléter",
-      "nombre": 61
+      "nombre": 65
     },
     {
       "valeur": "Galerie Tretiakov",
       "nombre": 49
     },
     {
-      "valeur": "musée Jacquemart-André",
-      "nombre": 44
+      "valeur": "National Gallery of Art",
+      "nombre": 45
     },
     {
-      "valeur": "National Gallery of Art",
+      "valeur": "musée Jacquemart-André",
       "nombre": 44
     },
     {
@@ -48212,6 +49186,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Musée national d'Art moderne",
+      "nombre": 31
+    },
+    {
+      "valeur": "musée du Prado",
       "nombre": 31
     },
     {
@@ -48239,20 +49217,16 @@ export const FACETTES = {
       "nombre": 18
     },
     {
-      "valeur": "musée du Prado",
-      "nombre": 18
+      "valeur": "Alte Nationalgalerie",
+      "nombre": 17
     },
     {
-      "valeur": "Alte Nationalgalerie",
+      "valeur": "galerie des Offices",
       "nombre": 17
     },
     {
       "valeur": "musée J. Paul Getty",
       "nombre": 17
-    },
-    {
-      "valeur": "galerie des Offices",
-      "nombre": 16
     },
     {
       "valeur": "Philadelphia Museum of Art",
@@ -48264,6 +49238,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Nationalmuseum",
+      "nombre": 13
+    },
+    {
+      "valeur": "Gemäldegalerie",
       "nombre": 13
     },
     {
@@ -48287,7 +49265,15 @@ export const FACETTES = {
       "nombre": 10
     },
     {
+      "valeur": "Collection de peintures de l'État de Bavière",
+      "nombre": 10
+    },
+    {
       "valeur": "musée Thyssen-Bornemisza",
+      "nombre": 10
+    },
+    {
+      "valeur": "Galeries nationales d'Écosse",
       "nombre": 10
     },
     {
@@ -48311,15 +49297,15 @@ export const FACETTES = {
       "nombre": 9
     },
     {
-      "valeur": "Galeries nationales d'Écosse",
-      "nombre": 9
-    },
-    {
       "valeur": "Cleveland Museum of Art",
       "nombre": 9
     },
     {
       "valeur": "Musée Fabre",
+      "nombre": 8
+    },
+    {
+      "valeur": "musée d'Histoire de l'art de Vienne",
       "nombre": 8
     },
     {
@@ -48331,11 +49317,15 @@ export const FACETTES = {
       "nombre": 8
     },
     {
-      "valeur": "Collection de peintures de l'État de Bavière",
+      "valeur": "musée des Beaux-Arts de Houston",
       "nombre": 8
     },
     {
       "valeur": "collection Jean-Walter-et-Paul-Guillaume",
+      "nombre": 8
+    },
+    {
+      "valeur": "musée Städel",
       "nombre": 8
     },
     {
@@ -48359,10 +49349,6 @@ export const FACETTES = {
       "nombre": 7
     },
     {
-      "valeur": "Gemäldegalerie",
-      "nombre": 7
-    },
-    {
       "valeur": "The Frick Collection",
       "nombre": 7
     },
@@ -48376,14 +49362,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée Sorolla",
-      "nombre": 7
-    },
-    {
-      "valeur": "musée Städel",
-      "nombre": 7
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Houston",
       "nombre": 7
     },
     {
@@ -48419,7 +49397,7 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "musée d'Histoire de l'art de Vienne",
+      "valeur": "musée national d'Art de Catalogne",
       "nombre": 5
     },
     {
@@ -48492,10 +49470,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Petit Palais / Musée d'art moderne",
-      "nombre": 4
-    },
-    {
-      "valeur": "musée national d'Art de Catalogne",
       "nombre": 4
     },
     {
@@ -48572,6 +49546,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'Israël",
+      "nombre": 4
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Budapest",
       "nombre": 4
     },
     {
@@ -48655,6 +49633,10 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Galerie Doria-Pamphilj",
+      "nombre": 3
+    },
+    {
       "valeur": "galerie Courtauld",
       "nombre": 3
     },
@@ -48711,6 +49693,10 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "musée Groeninge",
+      "nombre": 3
+    },
+    {
       "valeur": "Musée de l'Orangerie",
       "nombre": 3
     },
@@ -48727,7 +49713,7 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "musée des Beaux-Arts de Budapest",
+      "valeur": "basilique Saint-François",
       "nombre": 3
     },
     {
@@ -48748,6 +49734,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Institut Courtauld",
+      "nombre": 3
+    },
+    {
+      "valeur": "Musée Hokusai",
       "nombre": 3
     },
     {
@@ -48871,6 +49861,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "cathédrale Saint-Bavon de Gand",
+      "nombre": 2
+    },
+    {
       "valeur": "musée d'Art Dahesh",
       "nombre": 2
     },
@@ -48987,7 +49981,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Galerie Doria-Pamphilj",
+      "valeur": "musée des Beaux-Arts de Strasbourg",
       "nombre": 2
     },
     {
@@ -49195,6 +50189,14 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "église inférieure",
+      "nombre": 1
+    },
+    {
+      "valeur": "cathédrale d'Orihuela",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/884cf75dfc104cd6185e2fc4c99fbdcd",
       "nombre": 1
     },
@@ -49216,6 +50218,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Paisley Museum",
+      "nombre": 1
+    },
+    {
+      "valeur": "hôtel de ville de Gand",
       "nombre": 1
     },
     {
@@ -49284,6 +50290,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'Art et d'Histoire de Dreux",
+      "nombre": 1
+    },
+    {
+      "valeur": "Galerie du Palais Cini",
       "nombre": 1
     },
     {
@@ -49443,6 +50453,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée des Beaux-Arts et d'Archéologie de Troyes",
+      "nombre": 1
+    },
+    {
       "valeur": "National Museum of Wildlife Art",
       "nombre": 1
     },
@@ -49472,6 +50486,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée des Beaux-Arts du Liechtenstein",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Ingres-Bourdelle",
       "nombre": 1
     },
     {
@@ -49711,10 +50729,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée Groeninge",
-      "nombre": 1
-    },
-    {
       "valeur": "musée du Mont-de-Piété de Bergues",
       "nombre": 1
     },
@@ -49891,11 +50905,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée Horne",
+      "nombre": 1
+    },
+    {
       "valeur": "musée de Picardie",
       "nombre": 1
     },
     {
       "valeur": "Neue Galerie",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée national Brukenthal",
       "nombre": 1
     },
     {
@@ -50127,6 +51149,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Bibliothèque nationale de France",
+      "nombre": 1
+    },
+    {
       "valeur": "Musée Picasso",
       "nombre": 1
     },
@@ -50207,6 +51233,14 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "chapelle des Scrovegni",
+      "nombre": 1
+    },
+    {
+      "valeur": "Bode-Museum",
+      "nombre": 1
+    },
+    {
       "valeur": "château de Weimar",
       "nombre": 1
     },
@@ -50240,10 +51274,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Sheffield Galleries and Museums Trust",
-      "nombre": 1
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Strasbourg",
       "nombre": 1
     },
     {
@@ -50290,7 +51320,7 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 3083
+      "nombre": 3148
     },
     {
       "valeur": "Impressionnisme",
@@ -50358,7 +51388,7 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 1729
+      "nombre": 1736
     },
     {
       "valeur": "XXe siècle",
@@ -50366,7 +51396,7 @@ export const FACETTES = {
     },
     {
       "valeur": "XVIIe siècle",
-      "nombre": 201
+      "nombre": 223
     },
     {
       "valeur": "XVIe siècle",
@@ -50378,15 +51408,15 @@ export const FACETTES = {
     },
     {
       "valeur": "XVe siècle",
-      "nombre": 80
+      "nombre": 96
     },
     {
       "valeur": "XIVe siècle",
-      "nombre": 3
+      "nombre": 14
     },
     {
       "valeur": "XIIIe siècle",
-      "nombre": 1
+      "nombre": 6
     }
   ]
 } as {

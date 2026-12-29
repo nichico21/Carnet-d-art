@@ -8,7 +8,9 @@ canvas{display:block;width:100%;height:100%}
 #msg{position:fixed;left:0;right:0;top:0;padding:10px 14px;background:rgba(0,0,0,.55);font-size:14px;text-align:center}
 #joy{position:fixed;left:22px;bottom:34px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);touch-action:none}
 #knob{position:absolute;left:37px;top:37px;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.55)}
-#voir{position:fixed;right:20px;bottom:50px;max-width:56vw;padding:14px 18px;border:0;border-radius:14px;background:#f3d9a0;color:#222;font-size:16px;font-weight:700;display:none}
+#voir{position:fixed;right:18px;bottom:52px;max-width:58vw;padding:10px 14px;border:1px solid rgba(255,255,255,.4);border-radius:12px;background:rgba(20,20,24,.55);color:#fff;font-size:14px;line-height:1.3;display:none;text-align:left;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#voir small{display:block;opacity:.75;font-size:12px}
+.pt{position:fixed;top:56px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(20,20,24,.5);color:#fff;font-size:18px;padding:0}
 #fiche{position:fixed;inset:0;background:rgba(15,15,18,.96);display:none;overflow:auto;padding:18px}
 #fiche img{width:100%;max-height:55vh;object-fit:contain;border-radius:8px;background:#000}
 #fiche h2{margin:14px 0 2px;font-size:22px}#fiche p{margin:4px 0;color:#ccc}
@@ -20,6 +22,7 @@ canvas{display:block;width:100%;height:100%}
 <div id="msg">Chargement…</div>
 <div id="joy"><div id="knob"></div></div>
 <button id="voir"></button>
+<button class="pt" id="mus" style="right:14px">♪</button><button class="pt" id="sens" style="right:62px">⇄</button>
 <div id="fiche"><img id="fimg" alt=""><h2 id="ft"></h2><p id="fa"></p><p id="fd"></p><p id="fl"></p><p id="fs"></p><button id="fx">Fermer</button></div>
 <script type="module">
 import * as THREE from 'three';
@@ -115,9 +118,11 @@ joy.addEventListener('pointerdown',function(e){jid=e.pointerId;joy.setPointerCap
 joy.addEventListener('pointermove',function(e){if(e.pointerId===jid)jmove(e)});
 function jend(e){if(e.pointerId===jid){jid=null;jx=jy=0;knob.style.transform='none'}}
 joy.addEventListener('pointerup',jend);joy.addEventListener('pointercancel',jend);
-var cv=$('c'),lid=null,lx=0,ly=0;
+var cv=$('c'),lid=null,lx=0,ly=0,dir=1;
+try{if(localStorage.getItem('dir')==='-1')dir=-1}catch(e){}
+$('sens').addEventListener('click',function(){dir=-dir;try{localStorage.setItem('dir',String(dir))}catch(e){}$('msg').style.display='block';$('msg').textContent=dir===1?'Regard : tu tires le doigt à l\'opposé de la direction souhaitée':'Regard : tu glisses le doigt dans la direction souhaitée';setTimeout(function(){$('msg').style.display='none'},2500)});
 cv.addEventListener('pointerdown',function(e){lid=e.pointerId;lx=e.clientX;ly=e.clientY;cv.setPointerCapture(lid)});
-cv.addEventListener('pointermove',function(e){if(e.pointerId!==lid)return;yaw-=(e.clientX-lx)*0.005;pitch-=(e.clientY-ly)*0.005;pitch=Math.max(-1,Math.min(1,pitch));lx=e.clientX;ly=e.clientY});
+cv.addEventListener('pointermove',function(e){if(e.pointerId!==lid)return;yaw+=dir*(e.clientX-lx)*0.005;pitch+=dir*(e.clientY-ly)*0.005;pitch=Math.max(-1,Math.min(1,pitch));lx=e.clientX;ly=e.clientY});
 cv.addEventListener('pointerup',function(e){if(e.pointerId===lid)lid=null});
 cv.addEventListener('pointercancel',function(e){if(e.pointerId===lid)lid=null});
 var keys={};window.addEventListener('keydown',function(e){keys[e.key.toLowerCase()]=1});window.addEventListener('keyup',function(e){keys[e.key.toLowerCase()]=0});
@@ -142,18 +147,34 @@ function proche(){
     if(da<0.7&&d<bd){bd=d;best=t}
   });
   cible=best;var b=$('voir');
-  if(best&&!ouvert){b.style.display='block';b.textContent='Voir la fiche · '+D[best.i][0]}else b.style.display='none';
+  var id=(best&&!ouvert)?best.i:-1;
+  if(id!==dernier){dernier=id;
+    if(id<0)b.style.display='none';
+    else{b.innerHTML='Voir la fiche<small></small>';b.lastChild.textContent=D[id][0];b.style.display='block'}}
 }
-$('voir').addEventListener('click',function(){
-  if(!cible)return;var d=D[cible.i];ouvert=true;
+var dernier=-2;
+function ouvrir(e){
+  if(e&&e.preventDefault)e.preventDefault();
+  if(!cible||ouvert)return;var d=D[cible.i];ouvert=true;
   var t=objs[cible.i].p.material.map;$('fimg').src=t&&t.image?t.image.src:'';
   $('ft').textContent=d[0];$('fa').textContent=d[1]+', '+d[2];
   $('fd').textContent=d[6]+' · '+d[7];
   $('fl').textContent='Dimensions réelles : '+String(d[3]).replace('.',',')+' × '+String(d[4]).replace('.',',')+' cm (hauteur × largeur)';
   $('fs').textContent='(aperçu : la vraie fiche de l\'appli s\'ouvrira ici)';
-  $('fiche').style.display='block';$('voir').style.display='none';
-});
-$('fx').addEventListener('click',function(){ouvert=false;$('fiche').style.display='none'});
+  $('fiche').style.display='block';$('voir').style.display='none';dernier=-1;
+}
+function fermer(){if(!ouvert)return;ouvert=false;$('fiche').style.display='none'}
+$('voir').addEventListener('pointerdown',ouvrir);$('voir').addEventListener('click',ouvrir);
+$('fx').addEventListener('pointerup',fermer);$('fx').addEventListener('click',fermer);
+
+var PISTES=[{t:'Satie – Gymnopédie n° 1 (Musopen, domaine public)',u:'https://commons.wikimedia.org/wiki/Special:FilePath/Erik%20Satie%20-%20gymnopedies%20-%20la%201%20ere.%20lent%20et%20douloureux.ogg'}];
+var audio=new Audio();audio.loop=true;audio.volume=0.35;audio.src=PISTES[0].u;
+var musOn=true;try{musOn=localStorage.getItem('mus')!=='0'}catch(e){}
+function majMus(){$('mus').textContent=musOn?'♪':'✕';$('mus').style.opacity=musOn?1:.6}
+function lancer(){if(musOn&&audio.paused){var p=audio.play();if(p&&p.catch)p.catch(function(){})}}
+document.addEventListener('pointerdown',lancer);
+$('mus').addEventListener('click',function(){musOn=!musOn;try{localStorage.setItem('mus',musOn?'1':'0')}catch(x){}if(musOn)lancer();else audio.pause();majMus()});
+majMus();
 
 var last=performance.now();
 function boucle(now){

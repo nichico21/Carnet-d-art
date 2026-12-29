@@ -1,0 +1,85 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q587078",
+      "description": "peintre français (1833-1900)",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "antoine-vollon",
+  "nom": "Antoine Vollon",
+  "alias": [
+    "A. Vollon",
+    "Ant. Vollon",
+    "Vollon A.",
+    "Vollon",
+    "Vollon Antoine"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q587078",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine_Vollon",
+  "ulanId": "500014118",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vollon%20by%20Petit-1900.png?width=1200",
+  "naissance": "1833-04-20",
+  "deces": "1900-08-27",
+  "datesApproximatives": null,
+  "villeNaissance": "Lyon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Antoine Vollon"
+  ]
+}

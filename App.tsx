@@ -14,8 +14,8 @@ import {
   Inter_500Medium,
   Inter_600SemiBold,
 } from '@expo-google-fonts/inter';
-import { CarnetProvider } from './src/store/CarnetContext';
-import { RootTabs } from './src/navigation/RootTabs';
+import { useEffect, useState } from 'react';
+import { chargerDonneesDistantes } from './src/data/remote';
 
 export default function App() {
   const [fontsLoaded] = useFonts({
@@ -28,7 +28,16 @@ export default function App() {
     Inter_600SemiBold,
   });
 
-  if (!fontsLoaded) return null;
+    const [donneesPretes, setDonneesPretes] = useState(false);
+  useEffect(() => {
+    chargerDonneesDistantes().finally(() => setDonneesPretes(true));
+  }, []);
+
+  if (!fontsLoaded || !donneesPretes) return null;
+
+  // Chargés ici (et non en haut du fichier) pour que les écrans lisent les données déjà mises à jour.
+  const { CarnetProvider } = require('./src/store/CarnetContext');
+  const { RootTabs } = require('./src/navigation/RootTabs');
 
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>

@@ -122,6 +122,7 @@ textarea { width:100%; height:200px; font:12.5px/1.4 ui-monospace, Menlo, Consol
     <div class="boutons">
       <button class="principal" id="copier" type="button">Copier le texte</button>
       <a id="ticket" target="_blank" rel="noopener">Ouvrir un ticket GitHub (coller le texte dedans)</a>
+      <a id="lotsuivant" target="_blank" rel="noopener">Charger 100 œuvres de plus (nouveau lot)</a>
       <button id="fermer" type="button">Fermer</button>
       <button id="raz" type="button">Tout remettre à zéro</button>
     </div>
@@ -440,6 +441,7 @@ textarea { width:100%; height:200px; font:12.5px/1.4 ui-monospace, Menlo, Consol
       : 'Aucune œuvre validée pour l’instant.';
     document.getElementById('texte').value = sortie();
     document.getElementById('ticket').href = 'https://github.com/' + D.repo + '/issues/new?title=' + encodeURIComponent('Qualifications ' + D.nom);
+    document.getElementById('lotsuivant').href = 'https://github.com/' + D.repo + '/issues/new?title=' + encodeURIComponent('Lot 100') + '&body=' + encodeURIComponent('Valide simplement ce ticket : un nouveau lot de 100 œuvres à qualifier va être préparé. Le lien de la page sera donné en réponse.');
     document.getElementById('voile').classList.add('ouvert');
   };
   document.getElementById('fermer').onclick = function () { document.getElementById('voile').classList.remove('ouvert'); };

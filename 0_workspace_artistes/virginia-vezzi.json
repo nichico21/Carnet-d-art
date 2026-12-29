@@ -1,0 +1,84 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "mouvements",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q4014505",
+      "description": "peintre italienne (1601-1638)",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "mouvements",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "virginia-vezzi",
+  "nom": "Virginia Vezzi",
+  "alias": [
+    "Virginia da Vezzo",
+    "Vezzi, Virginia",
+    "Virginia Vouet"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q4014505",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Virginia_Vezzi",
+  "ulanId": null,
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Virginia%20Vezzi%20-%20Self-Portrait%20as%20Saint%20Catherine%20of%20Alexandria.jpg?width=1200",
+  "naissance": "1600-06-24",
+  "deces": "1638-10-18",
+  "datesApproximatives": null,
+  "villeNaissance": "Velletri",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Virginia Vezzi"
+  ]
+}

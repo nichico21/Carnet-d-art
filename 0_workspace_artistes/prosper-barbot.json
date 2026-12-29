@@ -1,0 +1,72 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q3407757",
+      "description": "peintre français (1798-1878)",
+      "champs_remplis": [
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "prosper-barbot",
+  "nom": "Prosper Barbot",
+  "alias": [],
+  "nomNaissance": null,
+  "wikidataId": "Q3407757",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Prosper_Barbot",
+  "ulanId": "500021968",
+  "imageUrl": null,
+  "naissance": "1798-05-21",
+  "deces": "1878-10-12",
+  "datesApproximatives": null,
+  "villeNaissance": "Nantes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Prosper Barbot"
+  ]
+}

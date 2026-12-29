@@ -1,0 +1,86 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q2897585",
+      "description": "peintre, graveur et sculpteur français",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "créateur ou créatrice de bijoux",
+        "aquafortiste",
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "bernard-boutet-de-monvel",
+  "nom": "Bernard Boutet de Monvel",
+  "alias": [
+    "Boutet de Monvel",
+    "Charles Boutet de Monvel"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q2897585",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Bernard_Boutet_de_Monvel",
+  "ulanId": "500019513",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernard%20Boutet%20de%20Monvel.jpg?width=1200",
+  "naissance": "1881-08-09",
+  "deces": "1949-10-28",
+  "datesApproximatives": null,
+  "villeNaissance": "Paris Centre",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Sculpture",
+    "Architecture"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Bernard Boutet de Monvel"
+  ]
+}

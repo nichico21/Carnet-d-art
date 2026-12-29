@@ -61,7 +61,7 @@ test('le vrai fichier source est bien formé, sans doublon, et conserve le nombr
   assert.deepEqual(verifierArbre(arbre), []);
   assert.equal(arbre.length, 9);
   const t = (nom) => arbre.find((x) => x.theme === nom);
-  assert.equal(t('Religion et spiritualité').sousThemes.length, 6);
+  assert.equal(t('Religion et spiritualité').sousThemes.length, 7);
   assert.equal(t('Religion et spiritualité').sousThemes[1].tags.length, 14);
   const myth = t('Mythologie et imaginaire').sousThemes;
   assert.deepEqual(myth.map((s) => s.nom), ['Mythologie', 'Divinités de l\'Olympe', 'Héros', 'Allégorie', 'Littérature et contes', 'Rêve et fantastique']);
@@ -70,7 +70,7 @@ test('le vrai fichier source est bien formé, sans doublon, et conserve le nombr
   const hist = t('Histoire').sousThemes;
   assert.equal(hist[0].tags.length, 21);
   assert.equal(hist[1].tags.length, 49);
-  assert.equal(t('Nature et paysages').sousThemes.length, 16);
+  assert.equal(t('Nature et paysages').sousThemes.length, 19);
   // les 16 thèmes de l'ancien vocabulaire existent encore, après renommage de deux d'entre eux
   const valeurs = new Set(aplatir(arbre));
   for (const v of ['Femmes puissantes', 'Baisers', 'Larmes', 'Natures mortes et vanités', 'Mythologie', 'Portraits', 'Paysage', 'Scène religieuse', 'Scène de vie quotidienne', 'Guerres et batailles', 'Autoportraits d\'artistes', 'Scène historique', 'Abstraction', 'Architecture', 'Marine']) assert.ok(valeurs.has(v), v);

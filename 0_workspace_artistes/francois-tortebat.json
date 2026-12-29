@@ -1,0 +1,80 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q21638792",
+      "description": "peintre et graveur français (1616-1690)",
+      "champs_remplis": [
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [
+        "plusieurs dates de naissance (1616, 1621) : 1616 retenue"
+      ],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "independent publisher",
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "francois-tortebat",
+  "nom": "François Tortebat",
+  "alias": [],
+  "nomNaissance": null,
+  "wikidataId": "Q21638792",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Tortebat",
+  "ulanId": "500111901",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Tortebat%20MET%20DP832582.jpg?width=1200",
+  "naissance": "1616",
+  "deces": "1690-06-04",
+  "datesApproximatives": null,
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Arts graphiques",
+    "Peinture"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Simon Vouet"
+  ]
+}

@@ -40,6 +40,13 @@ jobs:
           ARTISTES_SANS_RESEAU: '1'
         run: node scripts/ticket-oeuvre.mjs
 
+      # Les pages de saisie (Veille, Nouvelle œuvre) embarquent la liste des œuvres : on les remet à jour avec les nouvelles.
+      - name: Mettre à jour les pages de saisie
+        if: steps.appliquer.outputs.ok == '1'
+        run: |
+          node scripts/creer-page-veille.mjs --repo "${{ github.repository }}"
+          node scripts/creer-page-oeuvre.mjs --repo "${{ github.repository }}"
+
       - name: Enregistrer sur la branche
         if: steps.appliquer.outputs.ok == '1'
         env:
@@ -48,7 +55,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Seulement ces fichiers : les brouillons d'artistes et de musées que build-app-data crée sur le serveur ne sont pas enregistrés.
-          git add scripts/catalog/artworks src/data/artworks.generated.ts docs/data
+          git add scripts/catalog/artworks src/data/artworks.generated.ts docs/data docs/veille docs/oeuvre
           if git diff --cached --quiet; then
             echo "Rien à enregistrer."
           else

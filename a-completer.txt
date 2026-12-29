@@ -1,0 +1,564 @@
+Q1028282	Apollon et Daphné	Piero Pollaiuolo
+Q1056007	Annonciation	Fra Filippo Lippi
+Q1065493	Ophélie	John Everett Millais
+Q107224322	Le Génie des Arts	Antonin Mercié
+Q1087226	Christ dans la maison de Marthe et Marie	Diego Vélasquez
+Q1090371	Philippe IV	Diego Vélasquez
+Q1090837	Une baignade à Asnières	Georges Seurat
+Q1112863	Vierge Aldobrandini	Titien
+Q1114571	Les Parapluies	Auguste Renoir
+Q1114718	Danse à la campagne	Auguste Renoir
+Q1115613	Madonna del prato	Giovanni Bellini
+Q1118295	La Chaise de Vincent avec sa pipe	Vincent van Gogh
+Q1118456	La Balançoire	Auguste Renoir
+Q1119387	Poseuse de dos	Georges Seurat
+Q1125919	Après le bain, femme nue s'essuyant la nuque	Edgar Degas
+Q1131110	L'Agonie dans le jardin des oliviers	Giovanni Bellini
+Q1133103	Portrait de la famille Vendramin	Titien
+Q114646470	Q114646470	Artiste inconnu
+Q1150782	Léal Souvenir	Jan van Eyck
+Q115356343	Portrait du graveur Jean-Georges Wille	Jean-Baptiste Greuze
+Q1165042	Les Joueurs de cartes	Paul Cézanne
+Q1167178	L'Atelier du peintre	Gustave Courbet
+Q1167796	Une Expérience sur un oiseau dans une pompe à air	Joseph Wright of Derby
+Q1167912	Le Déjeuner sur l'herbe	Claude Monet
+Q1167932	Le Festin de Balthazar	Rembrandt
+Q116819047	Portrait of Edouard André (1833-1894) with uniform of the imperial guard	Franz Xaver Winterhalter
+Q116819049	L'Ambassade qu'Hippolyte, la reine des Amazones envoie à Thésée, roi d'Athènes	Vittore Carpaccio
+Q116819050	Portrait of emperor Maximilian I	Artiste inconnu
+Q116953348	Portrait de femme en buste	Adèle Romany
+Q117193762	Vierge à l'Enfant	Cima da Conegliano
+Q117196581	Vierge à l'Enfant sur un trône	Giovanni Bellini
+Q117196927	Vierge à l'Enfant	Sandro Botticelli
+Q117197151	Vierge à l'Enfant	Le Pérugin
+Q117199655	La Fuite en Égypte	Sandro Botticelli
+Q117459768	La Bataille de Pydna	Andrea del Verrocchio
+Q117459806	Le Triomphe d'Æmilius Paulus avec le triomphe de l'Amour	Artiste inconnu
+Q1206860	Bacchus et Ariane	Titien
+Q1212084	Le Pont d'Argenteuil	Claude Monet
+Q1212861	La Naissance de Vénus	Alexandre Cabanel
+Q1212937	Les Ambassadeurs	Hans Holbein le Jeune
+Q1213160	La Mise au tombeau	Michel-Ange Buronarroti
+Q1213453	Le Supplice de Jane Grey	Paul Delaroche
+Q1213917	L'Église d'Auvers-sur-Oise	Vincent van Gogh
+Q121461514	Gérôme exécutant Les Gladiateurs. Monument à Gérôme	Jean-Léon Gérôme
+Q1215604	La Source	Jean-Auguste-Dominique Ingres
+Q122459501	Porträt des Nicolas Beaujon (1718-1786)	Louis-Michel van Loo
+Q1227679	Domine, quo vadis?	Annibale Carracci
+Q1230842	La Madone de Cimabue portée en procession à Florence	Frederic Leighton
+Q1238886	Portrait de L'Arioste	Titien
+Q1239065	Ecce Homo	Andrea Mantegna
+Q1239950	L'Absinthe	Edgar Degas
+Q1245388	La Madone aux œillets	Raphaël
+Q124565126	La Vierge et l'Enfant	Alesso Baldovinetti
+Q126467	Portrait de M. et Mme Auguste Manet	Édouard Manet
+Q1283024	La Naissance de Vénus	William Bouguereau
+Q12878468	Caïn	Fernand Cormon
+Q12900049	Georges Clemenceau	Édouard Manet
+Q12902282	Le Tepidarium	Théodore Chassériau
+Q13107489	Moisson	Charles-François Daubigny
+Q13575429	Une loge aux Italiens	Eva Gonzalès
+Q136394382	Portrait de Frédéric II de Gonzague, cinquième marquis et premier duc de Mantoue	Artiste inconnu
+Q1368055	Des glaneuses	Jean-François Millet
+Q138312766	Portrait de femme	Giovanni Cariani
+Q138412291	Les attributs des Sciences	Jean Siméon Chardin
+Q138412296	Les attributs des arts	Jean Siméon Chardin
+Q138412969	Q138412969	Jean Siméon Chardin
+Q1410866	Le Martyre de saint Sébastien	Antonio Pollaiuolo
+Q1422666	Vairumati	Paul Gauguin
+Q1430990	Allégorie du triomphe de Vénus	Bronzino
+Q1451508	Femme à l'ombrelle tournée vers la gauche	Claude Monet
+Q1464531	La Nuit étoilée	Vincent van Gogh
+Q1523473	Amour d'avril	Arthur Hughes
+Q152509	Le Déjeuner sur l'herbe	Édouard Manet
+Q1551926	portrait de Stéphane Mallarmé	Édouard Manet
+Q1560719	Œillet, Lys, Lys, Rose	Q155626 (à corriger)
+Q1585399	Portrait d'Isabelle Porcel	Francisco de Goya
+Q15876329	L'Ambulance improvisée	Frédéric Bazille
+Q15877622	L'Atelier de la rue de la Condamine	Frédéric Bazille
+Q15879053	Manda Lamétrie, fermière	Alfred Philippe Roll
+Q15917726	La Serveuse de bocks	Édouard Manet
+Q15973357	L'Asperge	Édouard Manet
+Q15973382	Autoportrait au chevalet	Gustave Caillebotte
+Q15974183	Carrières-Saint-Denis	Claude Monet
+Q16038630	Louveciennes. Sentier de la Mi-côte	Alfred Sisley
+Q16038645	Portrait de Françoise-Renée de Carbonnel de Canisy, marquise d’Antin	Jean-Marc Nattier
+Q16038699	Portrait d'homme	Frans Hals
+Q1619527	Les Époux Andrews	Thomas Gainsborough
+Q1626128	Hommage à Delacroix	Henri Fantin-Latour
+Q1633898	La Schiavona	Titien
+Q1635039	Tobie et l'Ange	Artiste inconnu
+Q16372213	Les Oréades	William Bouguereau
+Q1652056	Lever de soleil avec monstres marins	William Turner
+Q16547914	Roses dans un vase	Auguste Renoir
+Q16648934	L'Évasion de Rochefort	Édouard Manet
+Q16696928	Les Foins	Jules Bastien-Lepage
+Q16709550	La Dame aux éventails	Édouard Manet
+Q1684762	Madone de Manchester	Michel-Ange Buronarroti
+Q17004235	Le Faune	Shaun Greenhalgh
+Q17017753	Omnibus Life in London	William Maw Egley
+Q17027477	Henry Samary de la Comédie-Française	Henri de Toulouse-Lautrec
+Q1706136	Joseph en Égypte	Pontormo
+Q17189312	La Galerie du HMS Calcutta (Portsmouth)	James Tissot
+Q17190953	Portrait de Mademoiselle L.L.	James Tissot
+Q17275748	Juda et Tamar	Arent de Gelder
+Q17281106	La Rencontre d'Henri III et du duc de Guise	Pierre-Charles Comte
+Q17324366	Landscape in Brazil	Frans Post
+Q17435911	Eton College	Canaletto
+Q17490648	Abel	Camille-Félix Bellanger
+Q17490655	Adam et Ève	Émile Bernard
+Q17490693	Anguille et Rouget	Édouard Manet
+Q17490698	Antoinette David-Weill et son neveu Maurice Lambiotte à Mareil-le-Guyon, projet	Édouard Vuillard
+Q17490699	Antonietta	Ernest Hébert
+Q17490706	Apothéose de Delacroix	Paul Cézanne
+Q17490709	Apothéose de la canaille	Louis-Maurice Boutet de Monvel
+Q17490716	Après le bain, les nymphes	Émile Bernard
+Q17490717	Après le repas	Édouard Vuillard
+Q17490718	Après-midi à Pardigon	Henri-Edmond Cross
+Q17490719	Arbre dans la lande	Odilon Redon
+Q17490724	Arbre sur un fond jaune	Odilon Redon
+Q17490827	Baigneuses aux voiles blancs	Paul Sérusier
+Q17490832	Bal costumé au palais des Tuileries	Jean-Baptiste Carpeaux
+Q17490837	Baronne Robert de Domecy	Odilon Redon
+Q17490841	Barques à Concarneau	Eugène Lawrence Vail
+Q17490843	Barques de pêche à Dieppe	Marie-Auguste Flameng
+Q17490844	Barrès devant Tolède	Ignacio Zuloaga
+Q17490847	Bateaux à l'écluse de Bougival	Alfred Sisley
+Q17490849	Bateaux de pêche	Peder Severin Krøyer
+Q17490850	Bateaux de plaisance	Claude Monet
+Q17490851	Bateaux en mer, soleil couchant	Édouard Manet
+Q17490865	Berthe Morisot à l'éventail	Édouard Manet
+Q17490867	Bethsabée	Paul Cézanne
+Q17490874	Biche morte	Gustave Courbet
+Q17490875	Blanche Hoschedé enfant	Claude Monet
+Q17490878	Bœufs allant au labour, effet de matin	Constant Troyon
+Q17490880	Bohémiens en marche	Alfred Dehodencq
+Q17490885	Boqueteau	Odilon Redon
+Q17490895	Bords de la Seine à Poissy	Ernest Meissonier
+Q17490900	Bords de l'Oise, près de Pontoise, temps gris	Camille Pissarro
+Q17490903	Bords de rivière, la Seine à Herblay	Paul Signac
+Q17491178	Dans la serre	Albert Bartholomé
+Q17491182	Dans les blés	Berthe Morisot
+Q17491192	Danse orientale	Ernest Hébert
+Q17491195	Danseuse debout derrière un portant de coulisse	Jean-Louis Forain
+Q17491196	Danseuses	Pierre Bonnard
+Q17491197	Danseuses	Henri Fantin-Latour
+Q17491198	Danseuses bleues	Edgar Degas
+Q17491199	Danseuses montant un escalier	Edgar Degas
+Q17491200	Daphnis et Chloé	François-Louis Français
+Q17491204	Décor méridional, le Cannet	Pierre Bonnard
+Q17491205	Degas et Évariste de Valernes	Edgar Degas
+Q17491206	Degas et son modèle	Maurice Denis
+Q17491208	Délivrance des emmurés de Carcassonne	Jean-Paul Laurens
+Q17491210	Demoiselle lisant	Albert André
+Q17491211	Départ de la flotte normande pour la conquête de l'Angleterre, Dives 1066	Albert Maignan
+Q17491213	Le Bûcheron	Ferdinand Hodler
+Q17491222	Deux fillettes	Vincent van Gogh
+Q17491308	En correctionnelle	Jean-Louis Forain
+Q17492962	Le Goûter des cueilleuses d'œillettes	Désiré François Laugée
+Q17510059	Après le bain, femme s'essuyant	Edgar Degas
+Q17511117	All Hands to the Pumps	Henry Scott Tuke
+Q1751164	La Vierge à l'Enfant	Andrea Mantegna
+Q17519105	Le Jugement de Pâris	Pierre Paul Rubens
+Q17519113	Le Jugement de Pâris	Pierre Paul Rubens
+Q1759759	portrait du doge Leonardo Loredan	Giovanni Bellini
+Q1760564	Portrait de jeune homme	Sandro Botticelli
+Q17651293	The Dead Christ Mourned ('The Three Maries')	Annibale Carracci
+Q1766454	Les Raboteurs de parquet	Gustave Caillebotte
+Q17855742	portrait d'un homme inconnu	Frans Hals
+Q17904794	Portrait de (possible) Maria Larp ( -1675)	Frans Hals
+Q17907497	Portrait de Jean de la Chambre (1605- )	Frans Hals
+Q17985764	portrait d'une femme inconnue	Frans Hals
+Q17986760	Portrait d'une femme	Frans Hals
+Q18009980	Portrait d'homme	Frans Hals
+Q18010861	Portrait de famille dans un paysage	Frans Hals
+Q1813497	Diptyque de Wilton	Artiste inconnu
+Q18162507	Une vue de Delft	Carel Fabritius
+Q18178091	Monsieur Pivot à cheval	Camille Corot
+Q18178111	Le Chêne dans la vallée	Camille Corot
+Q18210290	Autoportrait avec bonnet de fourrure et cuirasse	Carel Fabritius
+Q18397539	La Fille d'Hérode	Sebastiano del Piombo
+Q18508787	Portrait d'un homme	Robert Campin
+Q18508788	Portrait d'une femme	Robert Campin
+Q18522875	Pièce de banquet	Floris Claesz van Dijck
+Q1853880	Nu bleu IV	Henri Matisse
+Q18542665	Trois Dames ornant un terme de l'Hymen	Joshua Reynolds
+Q18564234	Niccolo Mauruzi da Tolentino à la tête de ses troupes	Paolo Uccello
+Q1857132	Vue de toits	Gustave Caillebotte
+Q18602470	Paysage d'hiver avec église	Caspar David Friedrich
+Q18608264	Copie de la Ronde de nuit montrant le cadrage initial	Gerrit Lundens
+Q18608272	La Ratification du traité de Münster	Gerard ter Borch
+Q18654839	A Young Astronomer	Olivier van Deuren
+Q18683035	Sainte Marie Madeleine au désert.	Adriaen Isenbrant
+Q18683042	Blossoms	Albert Joseph Moore
+Q18683046	Les Adieux du Christ à sa mère	Albrecht Altdorfer
+Q18683060	Man with a Long Beard	Alessandro Bonvicino
+Q18683063	An Adoring Angel	Alessandro Bonvicino
+Q18683064	An Adoring Angel	Alessandro Bonvicino
+Q18683066	Saint Jérôme	Alessandro Bonvicino
+Q18683067	Saint Joseph	Alessandro Bonvicino
+Q18683097	Cupid and Psyche	Alphonse Legros
+Q18683099	Le portement de croix	Altobello Melone
+Q18683101	The Road to Emmaus	Altobello Melone
+Q18683110	Salvator Mundi	Andrea Previtali
+Q18683111	The Virgin and Child with a Shoot of Olive	Andrea Previtali
+Q18683163	Portrait of a Man	Artiste inconnu
+Q18683165	Saint Luke painting the Virgin and Child	Artiste inconnu
+Q18683182	The Protonotary Giovanni Giuliano	Artiste inconnu
+Q18683345	Vierge à l'enfant avec Saint Jean-Baptiste	Antonio Solario
+Q18683353	La Vigile de la Saint-Agnès	Arthur Hughes
+Q18683376	Sheerness and the Isle of Sheppey (after J.M.W. Turner)	Augustus Wall Callcott
+Q18683396	Jose Angelo Maltini Aldana	Bartolomeo Veneto
+Q18683405	Pylades and Orestes Brought as Victims before Iphigenia	Benjamin West
+Q18683411	Mort de Saint Pierre martyr	Bernardino da Asola
+Q18684845	Vespertina Quies	Edward Burne-Jones
+Q18685487	The Two Crowns	Frank Bernard Dicksee
+Q18685536	Le Bain de Psyché	Frederic Leighton
+Q18685560	The Vagrants	Frederick Walker
+Q18685593	Christ sortant triomphant de son tombeau	Gaudenzio Ferrari
+Q18685597	Saint Andrew	Gaudenzio Ferrari
+Q18685617	Le Minotaure	George Frederic Watts
+Q18685738	Le mariage mystique de Sainte Catherine, par Gérard David	Gérard David
+Q18685744	The Adoration of the Magi	Gérard David
+Q18685752	Canon Bernardijn Salviati and Three Saints	Gérard David
+Q18685756	Christ Nailed to the Cross	Gérard David
+Q18685761	Lamentation	Gérard David
+Q18685836	A Knight with his Jousting Helmet (Count Faustino Avogardo (?))	Giovanni Battista Moroni
+Q18685840	Portrait of a Lady	Giovanni Battista Moroni
+Q18685847	Bust Portrait of a Young Man with an Inscription	Giovanni Battista Moroni
+Q18685851	Canon Ludovico di Terzi	Giovanni Battista Moroni
+Q18685858	Portrait d'un gentilhomme	Giovanni Battista Moroni
+Q18685865	Left-Handed Gentleman with Two Quartos and a Letter	Giovanni Battista Moroni
+Q18685873	Man holding a Letter	Giovanni Battista Moroni
+Q18685880	Portrait of a Man with Raised Eyebrows	Giovanni Battista Moroni
+Q18685887	The Vestal Virgin Tuccia	Giovanni Battista Moroni
+Q18685925	Saint Jerome	Giovanni Gerolamo Savoldo
+Q18685962	The Trinity and Mystic Pietà	Hans Baldung
+Q18685963	Portrait d'homme	Hans Baldung
+Q18685969	A Lady with a Squirrel and a Starling (Anne Lovell?)	Hans Holbein le Jeune
+Q18685987	The Amazement of the Gods	Hans von Aachen
+Q18685990	Summer	Hans Wertinger
+Q18686015	Chatterton	Henry Wallis
+Q18686226	The Way to Calvary	Jacopo Bassano
+Q18686379	Gordale Scar	James Ward
+Q18686580	les Quatre Éléments	Joachim Bueckelaer
+Q18686585	les Quatre Éléments	Joachim Bueckelaer
+Q18686590	les Quatre Éléments	Joachim Bueckelaer
+Q18688151	Christ presented to the People: Left Hand Panel	Maître de Delft
+Q18688152	The Crucifixion: Central Panel	Maître de Delft
+Q18688153	The Deposition: Right Hand Panel	Maître de Delft
+Q18688228	Young Lady	Nicolas Neufchâtel
+Q18688231	Céphale et Aurore	Nicolas Poussin
+Q18688288	Portrait of a Poet	Palma le Vieux
+Q18688290	Une femme blonde	Palma le Vieux
+Q18688292	Saint Roch	Paolo Morando
+Q18688294	The Virgin and Child, Saint John the Baptist and an Angel	Paolo Morando
+Q18688295	Christ as 'The Light of the World'	Pâris Bordone
+Q18688334	L'Enlèvement d'Europe	Paul Véronèse
+Q18688335	The Dream of Saint Helena	Paul Véronèse
+Q18688336	The Consecration of Saint Nicholas	Paul Véronèse
+Q18688338	L'Heureuse union	Paul Véronèse
+Q18688339	Le Respect	Paul Véronèse
+Q18688340	Le Dédain	Paul Véronèse
+Q1884998	Portrait de l'artiste au fond rose	Paul Cézanne
+Q18891273	Saint Georges terrassant le dragon	Paolo Uccello
+Q1910985	Un mur à Naples	Thomas Jones
+Q19208943	Les Cantilènes	Émile Bernard
+Q1952284	L'Adoration des Mages	Jan Mabuse
+Q19681547	View of Pirna, from Sonnestein Castle	Bernardo Bellotto
+Q1984131	Saint Georges et le Dragon	Le Tintoret
+Q1994442	Portrait d'une femme inspirée par Lucrèce	Lorenzo Lotto
+Q1996494	Newton	William Blake
+Q20261379	Appel des dernières victimes de la Terreur	Charles Müller
+Q20261490	Table at a Café	Juan Gris
+Q20261533	An Italian Comedy in Verona	Marco Marcola
+Q20261697	Arcadian Landscape with Figures	Alessandro Magnasco
+Q20262293	Nude	Q123740 (à corriger)
+Q20262344	Portrait of Henry Field	Léon Bonnat
+Q20262365	Andromeda	Odilon Redon
+Q20263686	The Artist's Daughter	Augustin Théodule Ribot
+Q20263979	Le pont Saint-Michel (AIC)	Albert Marquet
+Q20264064	Alexander N. Fullerton	James Grellier Forbes
+Q20264090	Homer Dictating	Pier Francesco Mola
+Q20264648	Portrait of Mrs. Charles L. Hutchinson	Jules-Élie Delaunay
+Q20264712	The Dance	Pietro Longhi
+Q20264735	Democritus, the Laughing Philosopher	Artiste inconnu
+Q20264750	Heraclitus, the Weeping Philosopher	Artiste inconnu
+Q20264880	Portrait Study of a Man	Anders Zorn
+Q20265081	Ruined Archway	Francesco Guardi
+Q20265181	Young Woman	Jean-François Millet
+Q20265950	In the Woods	Artiste inconnu
+Q20265962	Head of a Woman	Artiste inconnu
+Q20265984	Mother and Child on a Seashore	Jozef Israëls
+Q20265995	Praying Virgin	Artiste inconnu
+Q20266011	Shipwreck	Artiste inconnu
+Q20266025	Study for The Horse Fair	Rosa Bonheur
+Q20266043	St. Cecilia	Antoine Wiertz
+Q20266060	Mother and Two Children with Still Life	Adriaan de Lelie
+Q20266072	A Family Meal	Evert Pieters
+Q20266082	At the Fountain	Cesare Augusto Detti
+Q20266094	Arabian Horses	Eugène Fromentin
+Q20266107	Adam and Eve in Paradise	Francesco Solimena
+Q20266125	The Boathouse	Luigi Loir
+Q20266137	Italian Landscape	Artiste inconnu
+Q20266151	Paysage le long de la Seine avec l'Institut de France et le Pont des Arts	Alfred Sisley
+Q20266229	Portrait de femme	Artiste inconnu
+Q20266249	Saint John the Baptist in the Wilderness	Denis Calvaert
+Q20266267	Paysages	Eugène Bléry
+Q20266332	Madame Arthur Fontaine in a Pink Shawl	Édouard Vuillard
+Q20266348	Hercules and Hesione	Artiste inconnu
+Q20266351	Portrait of a Gentleman	Artiste inconnu
+Q20266352	Landscape with Figures Crossing a Bridge	George Morland
+Q20266353	Landscape with Fisherman and Washerwoman	George Morland
+Q20266354	Canal in Venice	Martín Rico
+Q20266355	Portrait of the Honorable George Canning, M.P.	Thomas Lawrence
+Q20266389	The Capture of Samson	Pierre Paul Rubens
+Q20266427	La Seine à Triel	Albert Marquet
+Q20266522	Man in Black	Artiste inconnu
+Q20267079	Kauterskill Clove, Catskill Mountains	Sanford Robinson Gifford
+Q20267910	Vierge à l'enfant avec deux anges	Sandro Botticelli
+Q20267949	The Destruction of Pharaoh's Army	Philippe-Jacques de Loutherbourg
+Q20856047	Les ruines de Huis près de Haarlem	Jacob van Ruisdael
+Q210277	La Musique aux Tuileries	Édouard Manet
+Q2105253	La Dame au gant	Carolus-Duran
+Q21401849	Portrait du docteur Arnold Tholinx	Rembrandt
+Q21401882	Les pélerins d'Emmaüs	Rembrandt
+Q21401888	Portrait de la princesse Amélie de Solms	Rembrandt
+Q2165279	Sainte Catherine d'Alexandrie	Raphaël
+Q219271	Lumière et Couleur	William Turner
+Q220859	Les Époux Arnolfini	Jan van Eyck
+Q2267440	Jeune Femme jouant du virginal	Johannes Vermeer
+Q2269047	L'Italienne	Vincent van Gogh
+Q2270028	La Gare Saint-Lazare	Claude Monet
+Q2272625	Le champ de maïs	John Constable
+Q2274267	L'Origine de la Voie lactée	Le Tintoret
+Q2275610	Le Cirque	Georges Seurat
+Q2293953	Vénus et Mars	Sandro Botticelli
+Q23047624	Autoportrait	Nélie Jacquemart
+Q2318325	Salomé avec la tête de saint Jean-Baptiste	Le Caravage
+Q2339059	Pluie, Vapeur et Vitesse	William Turner
+Q2366825	La Charrette de foin	John Constable
+Q2392901	Portrait d'un homme (autoportrait?)	Jan van Eyck
+Q2425901	Ecce Ancilla Domini	Dante Gabriel Rossetti
+Q2445726	The Lady of Shalott	John William Waterhouse
+Q2457026	La Mort de Procris	Piero di Cosimo
+Q2471531	La Vierge, l'Enfant Jésus avec sainte Anne et saint Jean-Baptiste	Léonard de Vinci
+Q2503581	La Madone Aldobrandini	Raphaël
+Q2528145	Allégorie du Temps gouverné par la Prudence	Titien
+Q2528177	Diane et Actéon	Titien
+Q257580	Le Dernier Voyage du Téméraire	William Turner
+Q2594673	Samson et Dalila	Pierre Paul Rubens
+Q2624258	Une dame debout au virginal	Johannes Vermeer
+Q26250	Le Fifre	Édouard Manet
+Q2632688	Le Baptême du Christ	Piero della Francesca
+Q2680589	L'Agonie dans le jardin	Le Greco
+Q2706250	Vieille Femme grotesque	Quentin Metsys
+Q27068580	Portrait d'un vieillard	Quentin Metsys
+Q2712679	Beata Beatrix	Dante Gabriel Rossetti
+Q2713620	Retable Ansidei	Raphaël
+Q2715353	Saint Jérôme dans son étude	Antonello de Messine
+Q27219520	Virgin and Child with inkwell	Maître de la Madone André
+Q2733729	Le Couronnement d'épines	Jérôme Bosch
+Q275349	Vénus à son miroir	Diego Vélasquez
+Q2805058	Vénus avec Cupidon le voleur de miel	Lucas Cranach l'Ancien
+Q28113766	Stag Hunt	Jan Wildens
+Q2898121	La Mort d'Actéon	Titien
+Q2899286	Berthe Morisot au bouquet de violettes	Édouard Manet
+Q2912117	Le Tub	Edgar Degas
+Q29160339	Moïse fait jaillir l'eau du rocher	Giovanni Francesco Romanelli
+Q2925575	Brindis de l'espasa	Marià Fortuny
+Q2943415	La Cour du tailleur de pierre	Canaletto
+Q2974978	Clair de lune sur le port de Boulogne	Édouard Manet
+Q2984952	Combat de taureaux	Édouard Manet
+Q3012259	Whistlejacket	George Stubbs
+Q3027255	Didon construisant Carthage ou l'Ascension de l'Empire carthaginois	William Turner
+Q3039856	Marie Madeleine lisant	Rogier van der Weyden
+Q3089617	Frédéric Bazille peignant à son chevalet	Auguste Renoir
+Q3108260	Trois Baigneuses	Paul Cézanne
+Q3137278	Madame Moitessier	Jean-Auguste-Dominique Ingres
+Q3139726	Hommage à Cézanne	Maurice Denis
+Q3146246	Hôtel des Roches Noires, Trouville	Claude Monet
+Q3149023	Immaculée Conception	Diego Vélasquez
+Q3178029	Jeune Fille de Mégare	Louis-Ernest Barrias
+Q3178376	La Lecture	Édouard Manet
+Q318947	Le Souper à Emmaüs	Le Caravage
+Q3202172	L'Apparition de la Vierge à saint Bernard	Fra Filippo Lippi
+Q3202254	L'Archange Michel	Le Pérugin
+Q3202258	L'Archange Raphaël et Tobie	Le Pérugin
+Q3204212	L'Inondation à Port-Marly	Alfred Sisley
+Q3204269	L'Introduction du culte de Cybèle à Rome	Andrea Mantegna
+Q3205326	L'Énigme	Gustave Doré
+Q3206709	La Blonde aux seins nus	Édouard Manet
+Q3207251	La Charmeuse de serpents	Henri Rousseau
+Q3208129	La Danse	Jean-Baptiste Carpeaux
+Q3210258	La Madone Mackintosh	Raphaël
+Q3211055	La Nativité	Piero della Francesca
+Q3211900	La Première Sortie	Auguste Renoir
+Q3212334	La Rivière	Aristide Maillol
+Q3212360	La Robe rose	Frédéric Bazille
+Q3212522	La Rue Montorgueil	Claude Monet
+Q3213037	La Table de cuisine	Paul Cézanne
+Q3213272	La Traversée du ruisseau	William Turner
+Q3213761	La Vierge de Lorette	Le Pérugin
+Q3213792	La Vierge à l'Enfant et Anges	Le Pérugin
+Q3214068	La foire aux servantes	Charles-François Marchal
+Q3220338	Le Bassin aux Nymphéas, harmonie verte	Claude Monet
+Q3220784	Le Canal Saint-Martin	Alfred Sisley
+Q3226360	Le Repos au bord d'un ruisseau. Lisière de bois	Alfred Sisley
+Q3227509	Le Talisman	Paul Sérusier
+Q3231771	Les Coquelicots	Claude Monet
+Q3232117	Les Disciples Pierre et Jean courant au sépulcre le matin de la Résurrection	Eugène Burnand
+Q3232204	Les Débuts du modèle	Jean-Honoré Fragonard
+Q3235227	Les Régates à Molesey	Alfred Sisley
+Q3236211	Les Yeux clos	Odilon Redon
+Q323753	Assumption of the Virgin	Francesco Botticini
+Q325981	Réunion de famille	Frédéric Bazille
+Q3290768	Marguerite de Conflans	Édouard Manet
+Q334138	L'Origine du monde	Gustave Courbet
+Q3356655	Orphée	Gustave Moreau
+Q3358957	Oviri	Paul Gauguin
+Q3399385	Portrait d'Eugène Boch	Vincent van Gogh
+Q3399490	Portrait du comte Antoine Français de Nantes	Jacques-Louis David
+Q3451370	Rue de la Chaussée à Argenteuil	Alfred Sisley
+Q3454959	Régates à Argenteuil	Claude Monet
+Q3463880	Saint Jean Baptiste	Auguste Rodin
+Q3505997	Madame Manet au piano	Édouard Manet
+Q3558973	Village de Voisins	Alfred Sisley
+Q3563746	Vue du canal Saint-Martin	Alfred Sisley
+Q3602905	À droite. Moyenne distance. Étude pour la Grande-Jatte	Georges Seurat
+Q3607971	Arbres, hiver	Georges Seurat
+Q3614243	Ludovic Halévy et Albert Boulanger-Cavé dans les coulisses de l'Opéra	Edgar Degas
+Q3622074	Arearea	Paul Gauguin
+Q3630720	Portrait de l'artiste	Paul Cézanne
+Q3630723	Portrait de l'artiste	Edgar Degas
+Q3630735	Portrait de l'artiste	Vincent van Gogh
+Q3632882	Les Baigneurs	Paul Cézanne
+Q3632883	Baigneurs	Paul Cézanne
+Q3633412	Fin d'arabesque	Edgar Degas
+Q3633456	Danse à la ville	Auguste Renoir
+Q3660766	Le champ de courses. Jockeys amateurs près d'une voiture	Edgar Degas
+Q3661658	maisons au bord de la mer	Edgar Degas
+Q3661863	Chaumes de Cordeville	Vincent van Gogh
+Q3663927	Le Défilé	Edgar Degas
+Q3694813	Cour de ferme à Auvers	Paul Cézanne
+Q369582	Maestà	Masaccio
+Q3703013	Hôpital Saint-Paul à Saint-Rémy-de-Provence	Vincent van Gogh
+Q3713907	Femme dans son bain s'épongeant la jambe	Edgar Degas
+Q3713909	Femme à sa toilette essuyant son pied gauche	Edgar Degas
+Q3713911	Femme se coiffant	Edgar Degas
+Q377810	L'Adoration du Veau d'or	Nicolas Poussin
+Q3795766	Chemin montant dans les hautes herbes	Auguste Renoir
+Q3807752	Jeantaud, Linet et Lainé	Edgar Degas
+Q3808227	Jeunes Filles au piano	Auguste Renoir
+Q3818018	Le Golfe de Marseille vu de l'Estaque	Paul Cézanne
+Q3819310	Femme assoupie sur un lit	Pierre Bonnard
+Q3819661	L'Orchestre de l'Opéra	Edgar Degas
+Q3820704	La Cathédrale de Rouen, le Portail, Soleil matinal ; Harmonie bleue	Claude Monet
+Q3820705	La Cathédrale de Rouen, le Portail et la Tour Saint-Romain, Plein soleil	Claude Monet
+Q3820706	La Cathédrale de Rouen, le Portail et la Tour Saint-Romain, Effet du matin	Claude Monet
+Q3820951	La Madeleine	Paul Cézanne
+Q3821170	Bras de Seine près de Giverny	Claude Monet
+Q3821171	La Seine à Argenteuil	Auguste Renoir
+Q3821388	En norvégienne	Claude Monet
+Q3821557	Le corsage à carreaux	Pierre Bonnard
+Q3821651	La Maison du docteur Gachet	Paul Cézanne
+Q3842434	Vierge à l'Enfant avec trois saints	Andrea Mantegna
+Q3842511	La Vierge à l'Enfant entre saint Jérôme et saint Louis de Toulouse	Andrea Mantegna
+Q3859805	Poseuse de face	Georges Seurat
+Q3859806	Poseuse de profil	Georges Seurat
+Q3873319	Nature Morte, le quartier de viande	Claude Monet
+Q3873324	Nature morte aux oignons	Paul Cézanne
+Q3873326	Pommes et Oranges	Paul Cézanne
+Q3873330	Pot vert et bouilloire d'étain	Paul Cézanne
+Q387377	Jeunes Spartiates à l'entraînement	Edgar Degas
+Q3875097	La Neige à Louveciennes	Alfred Sisley
+Q3879260	Torse, effet de soleil	Auguste Renoir
+Q3879267	Nu couché, vu de dos	Auguste Renoir
+Q3882034	Paysage avec ''Le Pauvre Pêcheur'' de Puvis de Chavannes	Georges Seurat
+Q3888838	Paysage à Grandcamp	Georges Seurat
+Q3888853	Paysage de l'Île-de-France	Georges Seurat
+Q3888858	Paysage rose	Georges Seurat
+Q3897512	Pastorale	Paul Cézanne
+Q3907489	Polyptyque de l'Assomption	Alessandro Bonvicino
+Q3908651	Port-en-Bessin, avant-port, marée haute	Georges Seurat
+Q3921662	Le Printemps	Jean-François Millet
+Q3936368	Le Repos pendant la fuite en Égypte	Titien
+Q3937370	Le Retour d'Ulysse	Pinturicchio
+Q3937397	Portrait d’homme	Antonello de Messine
+Q3937451	Père d'Albrecht Dürer	Artiste inconnu
+Q3937481	Portrait équestre de Charles Ier	Antoine van Dyck
+Q3937501	Portrait de Cornelis van der Geest	Antoine van Dyck
+Q3937508	Lady Elizabeth Thimbelby and her Sister	Antoine van Dyck
+Q3937529	Portrait of a Young Man (Fortunato Martinengo Cesaresco?)	Alessandro Bonvicino
+Q3937545	The Physician Giovanni Agostino della Torre and his Son, Niccolò	Lorenzo Lotto
+Q3937550	Portrait of Giovanni della Volta with his Wife and Children	Lorenzo Lotto
+Q3937551	Portrait of Girolamo Fracastoro	Titien
+Q3937593	Lord John Stuart et son frère, lord Bernard Stuart	Antoine van Dyck
+Q3937688	Portrait de Fra Teodoro d'Urbino en saint Dominique	Giovanni Bellini
+Q3937708	Portrait de jeune homme	Titien
+Q3937716	Portrait of a Young Man holding a Letter	Rosso Fiorentino
+Q3937763	Portrait of a Collector	Parmigianino
+Q3937793	Portrait d'un gentilhomme	Alessandro Bonvicino
+Q4012247	La Villa Malte à Rome	Frederic Leighton
+Q41433015	Portrait de la Comtesse Catherine Skavronskaïa	Élisabeth Vigée Le Brun
+Q4146206	The Boyhood of Raleigh	John Everett Millais
+Q4161055	Diane et Callisto	Titien
+Q4164272	La Marchande de crevettes	William Hogarth
+Q4231876	Un concert	Lorenzo Costa
+Q4233234	Cornard Wood, près de Sudbury, Suffolk	Thomas Gainsborough
+Q4274886	Scène de cuisine	Diego Vélasquez
+Q428985	Un coin de table	Henri Fantin-Latour
+Q4373334	Portrait de Christine de Danemark	Hans Holbein le Jeune
+Q43932494	Allégorie de la Chasteté	Hans Memling
+Q44124	Lola de Valence	Édouard Manet
+Q4473607	Christ contemplé par l’âme chrétienne	Diego Vélasquez
+Q4515121	The Four Ages of Man	Valentin de Boulogne
+Q4556646	Saint Jean Baptiste dans le désert	Diego Vélasquez
+Q4656515	A Distinguished Member of the Humane Society	Edwin Landseer
+Q4680634	L'Adoration des mages	Pieter Brueghel l'Ancien
+Q4684626	L'Adoration des bergers	Louis Le Nain
+Q470541	La Vallée du repos	John Everett Millais
+Q47534662	La Bohémienne	Cornelis Visscher
+Q4820652	August Blue	Henry Scott Tuke
+Q5164607	Consultation de l'Oracle	John William Waterhouse
+Q540488	Un enterrement à Ornans	Gustave Courbet
+Q54770036	Personnage à barbe châtain, pourpoint noir à crevés cerise, toquet noir	Corneille de Lyon
+Q54772523	Ecclésiastique à barbe châtain, robe noire, barrette noire	Corneille de Lyon
+Q552040	Le Songe du chevalier	Raphaël
+Q5561848	Le Tailleur	Giovanni Battista Moroni
+Q5637936	Hadleigh Castle (sketch)	John Constable
+Q570163	La Femme adultère	Rembrandt
+Q582428	Héraklès archer	Q314350 (à corriger)
+Q585437	Garçon mordu par un lézard	Le Caravage
+Q589002	Nocturne en bleu et or - le Vieux Pont de Battersea	James Abbott McNeill Whistler
+Q5968478	Henri III reçu à la Villa Contarini	Giambattista Tiepolo
+Q598913	La Crucifixion Mond	Raphaël
+Q6011091	Goûter champêtre	Francisco de Goya
+Q6106762	Lady Cockburn et ses enfants	Joshua Reynolds
+Q611583	Minerve protégeant la paix de Mars	Pierre Paul Rubens
+Q614986	Une moderne Olympia	Paul Cézanne
+Q636001	Les Romains de la décadence	Thomas Couture
+Q642198	Annonciation d'Ascoli	Carlo Crivelli
+Q651579	Candelabra Angels	Donatello
+Q656132	Le Cercle de la rue Royale	James Tissot
+Q669872	La Vision de saint Eustache	Pisanello
+Q683274	Bal du moulin de la Galette	Auguste Renoir
+Q687182	Arrangement en gris et noir n°1	James Abbott McNeill Whistler
+Q737062	Olympia	Édouard Manet
+Q75387404	Couple à cheval	Vassily Kandinsky
+Q775407	Le Balcon	Édouard Manet
+Q780466	Saint Georges et le Dragon	Paolo Uccello
+Q787883	Fontaine des Grands Lacs	Lorado Taft
+Q822541	L'Ordre d'élargissement	John Everett Millais
+Q843044	Portrait du Dr Gachet avec branche de digitale	Vincent van Gogh
+Q85502878	Le Temps coupant les ailes de l'Amour	Antoine van Dyck
+Q871812	Pleurs pour Icare	Herbert Draper
+Q88483146	Portrait d'homme	Antoine van Dyck
+Q89696442	Portrait of Enrico Concini, Count de Peña	Antoine van Dyck
+Q930535	Femmes de Tahiti	Paul Gauguin
+Q951954	La clownesse Cha-U-Kao	Henri de Toulouse-Lautrec
+Q955670	La Femme à la cafetière	Paul Cézanne
+Q960157	Le Christ dans la maison de ses parents	John Everett Millais
+Q960383	La Baie de Weymouth : Bowleaze Cove et Jordon Hill	John Constable
+Q960447	Surpris !	Henri Rousseau
+Q974674	La Nativité mystique	Sandro Botticelli

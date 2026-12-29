@@ -1,0 +1,85 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "mouvements",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q472235",
+      "description": "peintre français",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "mouvements",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "hippolyte-flandrin",
+  "nom": "Hippolyte Flandrin",
+  "alias": [
+    "Jean Hippolyte Flandrin",
+    "Hippolyte-Jean Flandrin",
+    "Flandrin"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q472235",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hippolyte_Flandrin",
+  "ulanId": "500115336",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flandrin%2C%20Hippolyte%2C%20BNF%20Gallica%20Reutlinger.jpg?width=1200",
+  "naissance": "1809-03-23",
+  "deces": "1864-03-21",
+  "datesApproximatives": null,
+  "villeNaissance": "Lyon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Néo-classicisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Hippolyte Flandrin"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "nomNaissance",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "mouvements",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q270629",
+      "description": "peintre et lithographe allemande, naturalisée suisse",
+      "champs_remplis": [
+        "alias",
+        "nomNaissance",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "mouvements",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "pastelliste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "louise-catherine-breslau",
+  "nom": "Louise Catherine Breslau",
+  "alias": [
+    "Louise Breslau",
+    "Maria Luise Katharina Breslau",
+    "Marie Louise Catherine Breslau",
+    "Louise C. Breslau",
+    "Louise Caterine Breslau",
+    "L. Breslau",
+    "L. C. Breslau"
+  ],
+  "nomNaissance": "Maria Luise Katharina Breslau",
+  "wikidataId": "Q270629",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Louise_Catherine_Breslau",
+  "ulanId": "500002133",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louise%20Catherine%20Breslau.jpg?width=1200",
+  "naissance": "1856-12-06",
+  "deces": "1927-05-12",
+  "datesApproximatives": null,
+  "villeNaissance": "Munich",
+  "paysNaissance": "Allemagne",
+  "nationalites": [
+    "Suisse",
+    "Allemagne"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Louise Catherine Breslau"
+  ]
+}

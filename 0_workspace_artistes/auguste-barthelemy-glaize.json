@@ -1,0 +1,79 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q719990",
+      "description": "peintre d'histoire et de genre français (1807-1893)",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "auguste-barthelemy-glaize",
+  "nom": "Auguste-Barthélemy Glaize",
+  "alias": [
+    "Glaize"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q719990",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Auguste-Barth%C3%A9lemy_Glaize",
+  "ulanId": "500003102",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste-Barth%C3%A9lemy%20Glaize.jpg?width=1200",
+  "naissance": "1807-12-15",
+  "deces": "1893-08-08",
+  "datesApproximatives": null,
+  "villeNaissance": "Montpellier",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Auguste-Barthélemy Glaize"
+  ]
+}

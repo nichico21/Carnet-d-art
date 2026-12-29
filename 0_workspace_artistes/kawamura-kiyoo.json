@@ -1,0 +1,82 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q11478804",
+      "description": "peintre japonais",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [],
+      "mouvements": [
+        "Yō-ga"
+      ],
+      "nationalites": []
+    }
+  },
+  "id": "kawamura-kiyoo",
+  "nom": "Kawamura Kiyoo",
+  "alias": [
+    "Kiyoo Kawamura",
+    "Kiyo-o Kawamura"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q11478804",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Kawamura_Kiyoo",
+  "ulanId": "500340674",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kawamura%20Kiyoo%20(1929).jpg?width=1200",
+  "naissance": "1852-06-13",
+  "deces": "1934-05-16",
+  "datesApproximatives": null,
+  "villeNaissance": "Banchō",
+  "paysNaissance": "Japon",
+  "nationalites": [
+    "Japon"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Kawamura Kiyoo"
+  ]
+}

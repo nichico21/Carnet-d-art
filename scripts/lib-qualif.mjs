@@ -27,15 +27,25 @@ function aleatoire(graine) {
   };
 }
 
-/** Choisit au hasard (mais de façon reproductible) `nombre` œuvres pas encore qualifiées et dotées d'une image. */
-export function choisirLot(fiches, nombre, graine = 'lot') {
-  const candidates = fiches.filter((f) => /^Q\d+$/.test(f?.id ?? '') && f.image && !f.qualifieLe).map((f) => f.id).sort();
+/**
+ * Choisit au hasard (mais de façon reproductible) `nombre` œuvres pas encore qualifiées et dotées d'une image.
+ * `exclus` : identifiants déjà proposés dans un autre lot (on ne les reprend pas).
+ */
+export function choisirLot(fiches, nombre, graine = 'lot', exclus = new Set()) {
+  const candidates = fiches.filter((f) => /^Q\d+$/.test(f?.id ?? '') && f.image && !f.qualifieLe && !exclus.has(f.id)).map((f) => f.id).sort();
   const rnd = aleatoire(graine);
   for (let i = candidates.length - 1; i > 0; i--) {
     const j = Math.floor(rnd() * (i + 1));
     [candidates[i], candidates[j]] = [candidates[j], candidates[i]];
   }
   return candidates.slice(0, nombre);
+}
+
+/** Nom du prochain lot : « lot » suivi du plus grand numéro déjà utilisé + 1 (au minimum lot2). test1 → lot2 ; lot2, lot7 → lot8. */
+export function prochainNomLot(noms) {
+  let max = 1;
+  for (const n of noms) { const m = /(\d+)$/.exec(String(n)); if (m) max = Math.max(max, Number(m[1])); }
+  return `lot${max + 1}`;
 }
 
 /** Lit un fichier de lot : un identifiant par ligne (commentaires # et lignes vides ignorés). */

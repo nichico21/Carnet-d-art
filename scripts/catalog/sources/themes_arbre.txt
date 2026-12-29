@@ -24,6 +24,8 @@ Vierge à l'Enfant
 Saints et Martyrs
 -
 Diable
+-
+Église
 /
 Mythologie et imaginaire
 Mythologie
@@ -175,6 +177,8 @@ Ville et vie moderne
 Enfance
 -
 Femmes puissantes
+-
+Famille
 /
 Portraits et corps
 Sport
@@ -184,6 +188,10 @@ Portraits
 Autoportraits d'artistes
 -
 Nu
+-
+Portraits d'artistes
+-
+Sommeil
 /
 Amour, mort et émotions
 Baisers
@@ -200,6 +208,10 @@ Chiens
 Chats
 -
 Chevaux
+-
+Fauves
+-
+Animaux de la forêt
 /
 Nature et paysages
 Paysage
@@ -233,6 +245,14 @@ Ruines
 Montagne
 -
 Natures mortes et vanités
+Fruits et légumes
+Autres aliments
+-
+Bateaux
+-
+Bord de mer
+-
+Scène champêtre
 /
 Autres
 Abstraction

@@ -1,0 +1,84 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q3164608",
+      "description": "peintre et lithographe français (1795-1875)",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "jean-charles-joseph-remond",
+  "nom": "Jean-Charles-Joseph Rémond",
+  "alias": [
+    "Charles Rémond",
+    "Charles Redmond",
+    "Jean Charles Joseph Redmond",
+    "Redmond"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q3164608",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Charles-Joseph_R%C3%A9mond",
+  "ulanId": "500000064",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph-D%C3%A9sir%C3%A9%20Court%20-%20Portrait%20de%20Jean-Charles%20Joseph%20R%C3%A9mond.jpg?width=1200",
+  "naissance": "1795-04-19",
+  "deces": "1875-07-09",
+  "datesApproximatives": null,
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Jean-Charles-Joseph Rémond"
+  ]
+}

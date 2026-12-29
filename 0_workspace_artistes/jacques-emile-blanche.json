@@ -1,0 +1,93 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 3,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q936710",
+      "description": "peintre et graveur français (1861-1942)",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "écrivain ou écrivaine",
+        "critique d'art",
+        "collectionneur ou collectionneuse d'œuvres d'art"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "jacques-emile-blanche",
+  "nom": "Jacques-Émile Blanche",
+  "alias": [
+    "Jacques Blanche",
+    "Emile Blanche",
+    "Émile Jacque",
+    "Emil Jacques Blanche",
+    "Jacque Emile Blanche",
+    "Blanche J.",
+    "Blanche",
+    "Jacques E. Blanche",
+    "Jaques Emile Blanche"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q936710",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacques-%C3%89mile_Blanche",
+  "ulanId": "500019208",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-%C3%89mile%20Blanche%20-%20Portrait%20de%20l'artiste%20-%20PPP3738%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg?width=1200",
+  "naissance": "1861-01-31",
+  "deces": "1942-09-30",
+  "datesApproximatives": null,
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Photographie"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Jacques-Émile Blanche"
+  ]
+}

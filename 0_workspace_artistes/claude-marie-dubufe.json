@@ -1,0 +1,82 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 2,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q509454",
+      "description": "peintre français",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "claude-marie-dubufe",
+  "nom": "Claude Marie Dubufe",
+  "alias": [
+    "Charles Marie Dubufe",
+    "Claude Marie Paul Dubufe",
+    "Claude Marie Dubuffe",
+    "Dubufe",
+    "Dubuffe père"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q509454",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Claude-Marie_Dubufe",
+  "ulanId": "500025725",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Marie%20Dubufe%20-%20Self-Portrait%20c%201818.jpg?width=1200",
+  "naissance": "1790",
+  "deces": "1864-04-24",
+  "datesApproximatives": null,
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Claude Marie Dubufe"
+  ]
+}

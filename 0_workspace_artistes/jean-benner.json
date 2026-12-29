@@ -1,0 +1,81 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 2,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q866077",
+      "description": "peintre français (1836-1906)",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "designer ou designeuse"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "jean-benner",
+  "nom": "Jean Benner",
+  "alias": [
+    "Jean Benner the Younger"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q866077",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_Benner",
+  "ulanId": "500040632",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Benner%2C%20ca.%201900.png?width=1200",
+  "naissance": "1836-03-28",
+  "deces": "1906-10-28",
+  "datesApproximatives": null,
+  "villeNaissance": "Mulhouse",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France",
+    "Suisse"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Jean Benner"
+  ]
+}

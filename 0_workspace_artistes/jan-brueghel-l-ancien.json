@@ -1,0 +1,96 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q209050",
+      "description": "peintre flamand (1568–1625)",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste",
+        "artiste visuel ou artiste visuelle"
+      ],
+      "mouvements": [
+        "peinture baroque flamande"
+      ],
+      "nationalites": []
+    }
+  },
+  "id": "jan-brueghel-l-ancien",
+  "nom": "Jan Brueghel l'Ancien",
+  "alias": [
+    "Bruegel de Velours",
+    "Jan Bruegel l'ancien",
+    "Jan Bruegel I",
+    "Jan I Brueghel",
+    "Jan Brueghel I",
+    "Old Brueghel",
+    "Jan, il vecchio Brucoli",
+    "Jan Broeghel",
+    "Flower Breughel",
+    "Velvet Brueghel",
+    "Jan Breughal",
+    "Fluwelen Breugel"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q209050",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jan_Brueghel_l'Ancien",
+  "ulanId": "500007095",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20(possibly)%20-%20Portrait%20of%20Jan%20Brueghel%20the%20Elder.jpg?width=1200",
+  "naissance": "1568",
+  "deces": "1625-01-13",
+  "datesApproximatives": null,
+  "villeNaissance": "Bruxelles",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XVIe siècle",
+    "XVIIe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Jan Brueghel l'Ancien"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q390581",
+      "description": "peintre et graveur français (1804-1867)",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "jacques-raymond-brascassat",
+  "nom": "Jacques Raymond Brascassat",
+  "alias": [
+    "Jacques Raymond Bracassat",
+    "Jaques Brascassat",
+    "Bracassat",
+    "Brascassat",
+    "J.R. Brascassat"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q390581",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacques_Raymond_Brascassat",
+  "ulanId": "500011452",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20(1849).jpg?width=1200",
+  "naissance": "1804-08-30",
+  "deces": "1867-02-28",
+  "datesApproximatives": null,
+  "villeNaissance": "Bordeaux",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Jacques Raymond Brascassat"
+  ]
+}

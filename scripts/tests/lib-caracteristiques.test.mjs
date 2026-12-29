@@ -16,7 +16,7 @@ test('la définition est cohérente : valeurs uniques, palette alignée sur l\'a
   for (const c of plat) assert.equal(new Set(c.valeurs).size, c.valeurs.length, c.libelle);
   const palette = plat.find((c) => c.chemin[0] === 'palette').valeurs;
   assert.deepEqual(COULEURS.map((n) => PALETTE_DEPUIS_ANALYSE[n]).sort(), [...palette].sort());
-  assert.equal(plat.find((c) => c.chemin[1] === 'types').valeurs.length, 11);
+  assert.equal(plat.find((c) => c.chemin[1] === 'types').valeurs.length, 14);
 });
 test('verifierCaracteristiques : conforme, absent, partiel', () => {
   assert.deepEqual(verifierCaracteristiques(undefined, DEF), []);

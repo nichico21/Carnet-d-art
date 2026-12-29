@@ -1,0 +1,89 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "mouvements",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q259946",
+      "description": "peintre et sculpteur italien",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "mouvements",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "compositeur ou compositrice"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "ettore-tito",
+  "nom": "Ettore Tito",
+  "alias": [
+    "Tito",
+    "Tito Ettore"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q259946",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ettore_Tito",
+  "ulanId": "500024844",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20(1919)%2C%20by%20Ettore%20Tito.jpg?width=1200",
+  "naissance": "1859-12-17",
+  "deces": "1941-06-26",
+  "datesApproximatives": null,
+  "villeNaissance": "Castellammare di Stabia",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Réalisme",
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Ettore Tito"
+  ]
+}

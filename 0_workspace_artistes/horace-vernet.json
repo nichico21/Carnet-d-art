@@ -1,0 +1,95 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "mouvements",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q161145",
+      "description": "peintre français",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "mouvements",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "militaire"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "horace-vernet",
+  "nom": "Horace Vernet",
+  "alias": [
+    "Emile Jean Horace Vernet",
+    "Hor. Vernet",
+    "fils Vernet",
+    "E. J. Horace Vernet",
+    "H. Vernet",
+    "Vernet Horace",
+    "Vernet",
+    "Emil Jean Horace Vernet",
+    "E. J. H. Vernet",
+    "M. Verne"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q161145",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Horace_Vernet",
+  "ulanId": "500024243",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Horace%20Vernet%20Adrien%20Nadar%201858.jpg?width=1200",
+  "naissance": "1789-06-30",
+  "deces": "1863-01-17",
+  "datesApproximatives": null,
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Photographie",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Romantisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Horace Vernet"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 2,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q2980727",
+      "description": "peintre française",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "clementine-helene-dufau",
+  "nom": "Clémentine-Hélène Dufau",
+  "alias": [
+    "Hélène Dufau",
+    "Catherine-Hélène Dufau",
+    "Cl. dufau"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q2980727",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Cl%C3%A9mentine-H%C3%A9l%C3%A8ne_Dufau",
+  "ulanId": "500004666",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dufau%203276246511%20f4596fca43%20o.jpg?width=1200",
+  "naissance": "1869-08-18",
+  "deces": "1937-03-18",
+  "datesApproximatives": null,
+  "villeNaissance": "Quinsac",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Clémentine-Hélène Dufau"
+  ]
+}

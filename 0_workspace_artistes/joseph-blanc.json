@@ -1,0 +1,84 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "nomNaissance",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q3184619",
+      "description": "peintre français",
+      "champs_remplis": [
+        "alias",
+        "nomNaissance",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "joseph-blanc",
+  "nom": "Joseph Blanc",
+  "alias": [
+    "Paul-Joseph Blanc",
+    "Joseph-Paul Blanc"
+  ],
+  "nomNaissance": "Joseph Paul Blanc",
+  "wikidataId": "Q3184619",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Joseph_Blanc_(peintre)",
+  "ulanId": "500072025",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph-Paul%20Blanc%20photo.jpg?width=1200",
+  "naissance": "1846-01-25",
+  "deces": "1904-07-05",
+  "datesApproximatives": null,
+  "villeNaissance": "Montmartre",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Joseph Blanc"
+  ]
+}

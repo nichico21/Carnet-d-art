@@ -40,6 +40,10 @@
       {
         "nom": "Diable",
         "tags": []
+      },
+      {
+        "nom": "Église",
+        "tags": []
       }
     ]
   },
@@ -243,6 +247,10 @@
       {
         "nom": "Femmes puissantes",
         "tags": []
+      },
+      {
+        "nom": "Famille",
+        "tags": []
       }
     ]
   },
@@ -263,6 +271,14 @@
       },
       {
         "nom": "Nu",
+        "tags": []
+      },
+      {
+        "nom": "Portraits d'artistes",
+        "tags": []
+      },
+      {
+        "nom": "Sommeil",
         "tags": []
       }
     ]
@@ -301,6 +317,14 @@
       },
       {
         "nom": "Chevaux",
+        "tags": []
+      },
+      {
+        "nom": "Fauves",
+        "tags": []
+      },
+      {
+        "nom": "Animaux de la forêt",
         "tags": []
       }
     ]
@@ -370,6 +394,21 @@
       },
       {
         "nom": "Natures mortes et vanités",
+        "tags": [
+          "Fruits et légumes",
+          "Autres aliments"
+        ]
+      },
+      {
+        "nom": "Bateaux",
+        "tags": []
+      },
+      {
+        "nom": "Bord de mer",
+        "tags": []
+      },
+      {
+        "nom": "Scène champêtre",
         "tags": []
       }
     ]

@@ -1,0 +1,84 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 2,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q714875",
+      "description": "sculpteur français",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [
+        "plusieurs dates de naissance (1827-10-19, 1827-11-01) : 1827-10-19 retenue",
+        "plusieurs dates de décès (1905-04-29, 1905-04-30, 1905-05-30) : 1905-04-29 retenue"
+      ],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "charles-cordier",
+  "nom": "Charles Cordier",
+  "alias": [
+    "Charles Henri Joseph Cordier"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q714875",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Charles_Cordier",
+  "ulanId": "500062076",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Cordier%20sculpteur%20BNF%20Gallica.jpg?width=1200",
+  "naissance": "1827-10-19",
+  "deces": "1905-04-29",
+  "datesApproximatives": null,
+  "villeNaissance": "Cambrai",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Photographie"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Charles Cordier"
+  ]
+}

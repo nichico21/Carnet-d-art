@@ -1,0 +1,78 @@
+name: Nouveau lot de qualification
+
+# Se déclenche quand tu ouvres un ticket « Lot 100 » depuis la page de qualification (bouton « Charger 100 œuvres de plus »).
+# Ce fichier doit être sur la branche par défaut ; le travail est fait sur la branche de développement.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+env:
+  BRANCHE: claude/dazzling-einstein-jt77mm
+
+jobs:
+  preparer:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Lot')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    concurrency:
+      group: depot-ecriture
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.BRANCHE }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Analyse des couleurs : « sharp » est installé hors du dépôt, puis relié, pour ne pas toucher à package.json.
+      - name: Installer sharp
+        run: |
+          mkdir -p "$RUNNER_TEMP/outils" && cd "$RUNNER_TEMP/outils"
+          npm init -y >/dev/null && npm install sharp >/dev/null
+          mkdir -p "$GITHUB_WORKSPACE/node_modules"
+          ln -sfn "$RUNNER_TEMP/outils/node_modules/sharp" "$GITHUB_WORKSPACE/node_modules/sharp"
+          for d in "$RUNNER_TEMP"/outils/node_modules/@img; do [ -d "$d" ] && ln -sfn "$d" "$GITHUB_WORKSPACE/node_modules/@img"; done || true
+
+      - name: Préparer le lot
+        id: lot
+        env:
+          TITRE: ${{ github.event.issue.title }}
+          RAPPORT: ${{ runner.temp }}/rapport.txt
+        run: node scripts/ticket-lot.mjs
+
+      - name: Enregistrer sur la branche
+        if: steps.lot.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/qualif scripts/catalog/artworks docs/qualif
+          if git diff --cached --quiet; then
+            echo "Rien à enregistrer."
+          else
+            git commit -m "Nouveau lot de qualification (ticket #${{ github.event.issue.number }})"
+            git pull --rebase --autostash origin "${BRANCHE}"
+            git push origin "HEAD:${BRANCHE}"
+            gh api --method POST "/repos/${{ github.repository }}/pages/builds" >/dev/null || echo "Publication Pages non demandée (ignoré)"
+          fi
+
+      - name: Répondre dans le ticket et le fermer
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          if [ -f "${{ runner.temp }}/rapport.txt" ]; then
+            gh issue comment "$NUMERO" --repo "${{ github.repository }}" --body-file "${{ runner.temp }}/rapport.txt"
+          else
+            gh issue comment "$NUMERO" --repo "${{ github.repository }}" --body "L'action a rencontré une erreur avant d'écrire son compte rendu. Voir l'onglet Actions."
+          fi
+          gh issue close "$NUMERO" --repo "${{ github.repository }}"

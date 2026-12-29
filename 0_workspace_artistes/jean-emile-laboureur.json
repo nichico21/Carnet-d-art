@@ -1,0 +1,83 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 2,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q2682738",
+      "description": "peintre, dessinateur et graveur français",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "aquafortiste",
+        "artiste visuel ou artiste visuelle"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "jean-emile-laboureur",
+  "nom": "Jean Émile Laboureur",
+  "alias": [
+    "J-E Laboureur",
+    "Émile Laboureur"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q2682738",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_%C3%89mile_Laboureur",
+  "ulanId": "500024072",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/J%20E%20Laboureur%20et%20ses%20eleves.jpg?width=1200",
+  "naissance": "1877-08-16",
+  "deces": "1943-06-16",
+  "datesApproximatives": null,
+  "villeNaissance": "Nantes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Jean Émile Laboureur"
+  ]
+}

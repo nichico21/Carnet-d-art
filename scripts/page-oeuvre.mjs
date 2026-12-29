@@ -138,7 +138,7 @@ footer .valider { flex:1; }
       <input id="terme" type="search" placeholder="Titre, artiste ou code Q…" aria-label="Rechercher une œuvre" autocomplete="off">
       <button id="chercher" type="button">Chercher</button>
     </div>
-    <div class="chips" style="margin-top:10px"><button class="chip on" id="peintures" type="button" aria-pressed="true">Peintures seulement</button></div>
+    <div class="chips" style="margin-top:10px"><button class="chip on" id="type-peinture" type="button" aria-pressed="true">Peintures</button><button class="chip" id="type-sculpture" type="button" aria-pressed="false">Sculptures</button><button class="chip" id="type-tout" type="button" aria-pressed="false">Tous types</button></div>
     <p class="aide" id="aide-recherche"></p>
     <div id="resultats"></div>
   </section>
@@ -166,10 +166,12 @@ footer .valider { flex:1; }
   var D = __DONNEES__;
   var CLE = 'oeuvre:liste';
   var API = 'https://www.wikidata.org/w/api.php';
-  var S = { liste: [], peintures: true, mode: 'oeuvre' };
+  var S = { liste: [], type: 'peinture', mode: 'oeuvre' };
+  var CLASSES = { peinture: ['Q3305213'], sculpture: ['Q860861', 'Q179700'], tout: [] };
+  var NOMS_TYPE = { peinture: 'peinture(s)', sculpture: 'sculpture(s)', tout: 'œuvre(s)' };
   var enCours = 0;
   var deja = {}; D.deja.forEach(function (q) { deja[q] = true; });
-  function lire() { try { var t = localStorage.getItem(CLE); if (t) S = JSON.parse(t) || S; } catch (e) { /* mémoire seulement */ } if (!S.liste) S.liste = []; if (!S.mode) S.mode = 'oeuvre'; }
+  function lire() { try { var t = localStorage.getItem(CLE); if (t) S = JSON.parse(t) || S; } catch (e) { /* mémoire seulement */ } if (!S.liste) S.liste = []; if (!S.mode) S.mode = 'oeuvre'; if (!S.type) S.type = (S.peintures === false ? 'tout' : 'peinture'); }
   function sauver() { try { localStorage.setItem(CLE, JSON.stringify(S)); } catch (e) { /* ignoré */ } }
   function el(tag, classe, texte) { var e = document.createElement(tag); if (classe) e.className = classe; if (texte != null) e.textContent = texte; return e; }
   function prevenir(msg) {
@@ -187,9 +189,16 @@ footer .valider { flex:1; }
   function chercherCodes(texte) {
     var q = codeSaisi(texte);
     if (q) return Promise.resolve([q]);
-    var terme = texte.trim() + (S.peintures ? ' haswbstatement:P31=Q3305213' : '');
-    return appeler({ action: 'query', list: 'search', srsearch: terme, srnamespace: '0', srlimit: '12' }).then(function (r) {
-      return ((r.query && r.query.search) || []).map(function (x) { return x.title; }).filter(function (t) { return /^Q\d+$/.test(t); });
+    var classes = CLASSES[S.type] || [];
+    var variantes = classes.length ? classes.map(function (c) { return texte.trim() + ' haswbstatement:P31=' + c; }) : [texte.trim()];
+    return Promise.all(variantes.map(function (terme) {
+      return appeler({ action: 'query', list: 'search', srsearch: terme, srnamespace: '0', srlimit: '12' }).then(function (r) {
+        return ((r.query && r.query.search) || []).map(function (x) { return x.title; }).filter(function (s) { return /^Q\d+$/.test(s); });
+      });
+    })).then(function (groupes) {
+      var vus = {}, out = [];
+      groupes.forEach(function (g) { g.forEach(function (q) { if (!vus[q]) { vus[q] = true; out.push(q); } }); });
+      return out;
     });
   }
   function details(codes) {
@@ -232,7 +241,7 @@ footer .valider { flex:1; }
     var mon = ++enCours; zone.appendChild(el('p', 'aide', 'Recherche sur Wikidata…'));
     chercherCodes(texte).then(details).then(function (liste) {
       if (mon !== enCours) return; zone.textContent = '';
-      if (!liste.length) { zone.appendChild(el('p', 'aide', 'Aucun résultat.' + (S.peintures ? ' Essaie en décochant « Peintures seulement », ou avec le code Q.' : ''))); return; }
+      if (!liste.length) { zone.appendChild(el('p', 'aide', 'Aucun résultat.' + (S.type !== 'tout' ? ' Essaie avec « Tous types », ou avec le code Q.' : ''))); return; }
       liste.forEach(function (o) { zone.appendChild(carte(o)); });
     }).catch(function (e) { if (mon !== enCours) return; zone.textContent = ''; zone.appendChild(el('p', 'aide', 'Wikidata ne répond pas (' + e.message + '). Réessaie dans un instant.')); });
   }
@@ -259,7 +268,7 @@ footer .valider { flex:1; }
         b.appendChild(el('div', 'titre', a.label || a.id));
         if (a.description) b.appendChild(el('div', 'desc', a.description));
         b.appendChild(el('div', 'qid', a.id));
-        var bt = el('button', 'act', 'Voir ses peintures'); bt.type = 'button';
+        var bt = el('button', 'act', 'Voir ses œuvres'); bt.type = 'button';
         bt.onclick = function () { voirPeintures(a.id, a.label || a.id); };
         b.appendChild(bt); c.appendChild(b); zone.appendChild(c);
       });
@@ -285,9 +294,16 @@ footer .valider { flex:1; }
 
   function voirPeintures(qid, nom) {
     var zone = document.getElementById('resultats'); zone.textContent = '';
-    var mon = ++enCours; zone.appendChild(el('p', 'aide', 'Recherche des peintures de ' + nom + '…'));
-    appeler({ action: 'query', list: 'search', srsearch: 'haswbstatement:P170=' + qid + ' haswbstatement:P31=Q3305213 haswbstatement:P18', srnamespace: '0', srlimit: '300' }).then(function (r) {
-      var ids = ((r.query && r.query.search) || []).map(function (x) { return x.title; }).filter(function (s) { return /^Q\d+$/.test(s); });
+    var mon = ++enCours; zone.appendChild(el('p', 'aide', 'Recherche des œuvres de ' + nom + '…'));
+    var classes = CLASSES[S.type] || [];
+    var variantes = classes.length ? classes.map(function (c) { return 'haswbstatement:P170=' + qid + ' haswbstatement:P31=' + c + ' haswbstatement:P18'; }) : ['haswbstatement:P170=' + qid + ' haswbstatement:P18'];
+    Promise.all(variantes.map(function (terme) {
+      return appeler({ action: 'query', list: 'search', srsearch: terme, srnamespace: '0', srlimit: '300' }).then(function (r) {
+        return ((r.query && r.query.search) || []).map(function (x) { return x.title; }).filter(function (s) { return /^Q\d+$/.test(s); });
+      });
+    })).then(function (groupes) {
+      var vus = {}, ids = [];
+      groupes.forEach(function (g) { g.forEach(function (q) { if (!vus[q]) { vus[q] = true; ids.push(q); } }); });
       var lots = []; for (var k = 0; k < ids.length; k += 50) lots.push(ids.slice(k, k + 50));
       var tout = []; var suite = Promise.resolve();
       lots.forEach(function (l) { suite = suite.then(function () { if (mon !== enCours) return; return lot(l).then(function (x) { tout = tout.concat(x); }); }); });
@@ -303,8 +319,8 @@ footer .valider { flex:1; }
   function dessinerPeintures() {
     var zone = document.getElementById('resultats'); zone.textContent = '';
     var nouvelles = peintures.filter(function (o) { return !deja[o.q]; });
-    zone.appendChild(el('p', 'bilan', artisteCourant + ' : ' + peintures.length + ' peinture(s) avec image sur Wikidata, ' + (peintures.length - nouvelles.length) + ' déjà dans ton catalogue.'));
-    if (!peintures.length) return;
+    zone.appendChild(el('p', 'bilan', artisteCourant + ' : ' + peintures.length + ' ' + NOMS_TYPE[S.type] + ' avec image sur Wikidata, ' + (peintures.length - nouvelles.length) + ' déjà dans ton catalogue.'));
+    if (!peintures.length) { zone.appendChild(el('p', 'aide', 'Aucune œuvre avec une image libre. Si l’artiste est mort il y a moins de 70 ans (Picasso, Matisse…), ses œuvres sont protégées par le droit d’auteur : Wikidata n’a pas d’image libre et elles ne peuvent pas être ajoutées. Essaie un autre type (Sculptures, Tous types) si l’artiste en a aussi.')); return; }
     var montrees = peintures.slice(0, affiche);
     var ajoutables = montrees.filter(function (o) { return !deja[o.q] && !dansListe(o.q); });
     var barre = el('div', 'barre');
@@ -324,10 +340,9 @@ footer .valider { flex:1; }
     var mo = document.getElementById('mode-oeuvre'); var ma = document.getElementById('mode-artiste');
     mo.className = 'chip' + (ar ? '' : ' on'); mo.setAttribute('aria-pressed', ar ? 'false' : 'true');
     ma.className = 'chip' + (ar ? ' on' : ''); ma.setAttribute('aria-pressed', ar ? 'true' : 'false');
-    document.getElementById('peintures').parentNode.style.display = ar ? 'none' : 'flex';
-    document.getElementById('terme').placeholder = ar ? 'Nom de l’artiste…' : 'Titre, artiste ou code Q…';
+        document.getElementById('terme').placeholder = ar ? 'Nom de l’artiste…' : 'Titre, artiste ou code Q…';
     document.getElementById('aide-recherche').textContent = ar
-      ? 'Ex. « Caillebotte ». Tu vois ses peintures qui ont une image, des plus célèbres aux moins célèbres, et tu les ajoutes d’un coup ou une par une.'
+      ? 'Ex. « Caillebotte » ou « Rodin ». Choisis d’abord le type (peintures, sculptures…). Tu vois ses œuvres qui ont une image, des plus célèbres aux moins célèbres, et tu les ajoutes d’un coup ou une par une.'
       : 'Ex. « Pont de l’Europe Caillebotte », ou directement le code (Q3589090) ou l’adresse de la page Wikidata.';
   }
   document.getElementById('mode-oeuvre').onclick = function () { S.mode = 'oeuvre'; sauver(); majMode(); document.getElementById('resultats').textContent = ''; };
@@ -350,9 +365,14 @@ footer .valider { flex:1; }
 
   document.getElementById('chercher').onclick = lancer;
   document.getElementById('terme').onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); lancer(); } };
-  var pe = document.getElementById('peintures');
-  pe.onclick = function () { S.peintures = !S.peintures; sauver(); majPe(); };
-  function majPe() { pe.className = 'chip' + (S.peintures ? ' on' : ''); pe.setAttribute('aria-pressed', S.peintures ? 'true' : 'false'); }
+  ['peinture', 'sculpture', 'tout'].forEach(function (k) {
+    document.getElementById('type-' + k).onclick = function () { S.type = k; sauver(); majType(); if (S.mode === 'artiste' && artisteCourant) { document.getElementById('resultats').textContent = ''; } };
+  });
+  function majType() {
+    ['peinture', 'sculpture', 'tout'].forEach(function (k) {
+      var b = document.getElementById('type-' + k); b.className = 'chip' + (S.type === k ? ' on' : ''); b.setAttribute('aria-pressed', S.type === k ? 'true' : 'false');
+    });
+  }
 
   function sortie() {
     var l = ['# Œuvres (' + D.date + ')'];
@@ -377,7 +397,7 @@ footer .valider { flex:1; }
     S.liste = []; sauver(); document.getElementById('voile').classList.remove('ouvert'); dessinerListe(); lancerSiRecherche();
   };
 
-  lire(); majPe(); majMode(); dessinerListe();
+  lire(); majType(); majMode(); dessinerListe();
 })();
 </script>
 </body>

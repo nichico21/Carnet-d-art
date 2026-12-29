@@ -1,0 +1,81 @@
+Q107224322	Le Génie des Arts	Antonin Mercié	Wikidata ne connaît ni la hauteur ni la largeur
+Q114646470	Q114646470	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q138412291	Les attributs des Sciences	Jean Siméon Chardin	Wikidata ne connaît ni la hauteur ni la largeur
+Q138412296	Les attributs des arts	Jean Siméon Chardin	Wikidata ne connaît ni la hauteur ni la largeur
+Q138412969	Q138412969	Jean Siméon Chardin	Wikidata ne connaît ni la hauteur ni la largeur
+Q15917726	La Serveuse de bocks	Édouard Manet	plusieurs valeurs différentes sur Wikidata (hauteur 77.5 / 77 · largeur 64.5 / 65)
+Q17004235	Le Faune	Shaun Greenhalgh	une seule mesure sur Wikidata (hauteur 47 seulement)
+Q17490699	Antonietta	Ernest Hébert	Wikidata ne connaît ni la hauteur ni la largeur
+Q17490724	Arbre sur un fond jaune	Odilon Redon	plusieurs valeurs différentes sur Wikidata (hauteur 249.5 / 247 · largeur 185.5 / 173)
+Q17490841	Barques à Concarneau	Eugène Lawrence Vail	plusieurs valeurs différentes sur Wikidata (hauteur 139 / 132 · largeur 197 / 190)
+Q17490851	Bateaux en mer, soleil couchant	Édouard Manet	plusieurs valeurs différentes sur Wikidata (hauteur 42 / 43 · largeur 94)
+Q17490874	Biche morte	Gustave Courbet	plusieurs valeurs différentes sur Wikidata (hauteur 33 · largeur 41.5 / 42)
+Q17492962	Le Goûter des cueilleuses d'œillettes	Désiré François Laugée	Wikidata ne connaît ni la hauteur ni la largeur
+Q18685851	Canon Ludovico di Terzi	Giovanni Battista Moroni	plusieurs valeurs différentes sur Wikidata (hauteur 101.5 / 100.5 · largeur 82.7)
+Q18688151	Christ presented to the People: Left Hand Panel	Maître de Delft	plusieurs valeurs différentes sur Wikidata (hauteur 102.2 / 104.7 · largeur 49.3 / 51.9)
+Q18688152	The Crucifixion: Central Panel	Maître de Delft	plusieurs valeurs différentes sur Wikidata (hauteur 98.2 / 101 · largeur 105 / 107.5)
+Q1884998	Portrait de l'artiste au fond rose	Paul Cézanne	plusieurs valeurs différentes sur Wikidata (hauteur 66 · largeur 55 / 55.2)
+Q19208943	Les Cantilènes	Émile Bernard	Wikidata ne connaît ni la hauteur ni la largeur
+Q19681547	View of Pirna, from Sonnestein Castle	Bernardo Bellotto	Wikidata ne connaît ni la hauteur ni la largeur
+Q20261379	Appel des dernières victimes de la Terreur	Charles Müller	Wikidata ne connaît ni la hauteur ni la largeur
+Q20261490	Table at a Café	Juan Gris	Wikidata ne connaît ni la hauteur ni la largeur
+Q20261533	An Italian Comedy in Verona	Marco Marcola	Wikidata ne connaît ni la hauteur ni la largeur
+Q20261697	Arcadian Landscape with Figures	Alessandro Magnasco	Wikidata ne connaît ni la hauteur ni la largeur
+Q20262293	Nude	Q123740 (à corriger)	Wikidata ne connaît ni la hauteur ni la largeur
+Q20262344	Portrait of Henry Field	Léon Bonnat	Wikidata ne connaît ni la hauteur ni la largeur
+Q20262365	Andromeda	Odilon Redon	Wikidata ne connaît ni la hauteur ni la largeur
+Q20263686	The Artist's Daughter	Augustin Théodule Ribot	Wikidata ne connaît ni la hauteur ni la largeur
+Q20263979	Le pont Saint-Michel (AIC)	Albert Marquet	Wikidata ne connaît ni la hauteur ni la largeur
+Q20264064	Alexander N. Fullerton	James Grellier Forbes	Wikidata ne connaît ni la hauteur ni la largeur
+Q20264090	Homer Dictating	Pier Francesco Mola	Wikidata ne connaît ni la hauteur ni la largeur
+Q20264648	Portrait of Mrs. Charles L. Hutchinson	Jules-Élie Delaunay	Wikidata ne connaît ni la hauteur ni la largeur
+Q20264712	The Dance	Pietro Longhi	Wikidata ne connaît ni la hauteur ni la largeur
+Q20264735	Democritus, the Laughing Philosopher	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20264750	Heraclitus, the Weeping Philosopher	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20264880	Portrait Study of a Man	Anders Zorn	Wikidata ne connaît ni la hauteur ni la largeur
+Q20265081	Ruined Archway	Francesco Guardi	Wikidata ne connaît ni la hauteur ni la largeur
+Q20265181	Young Woman	Jean-François Millet	Wikidata ne connaît ni la hauteur ni la largeur
+Q20265950	In the Woods	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20265962	Head of a Woman	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20265984	Mother and Child on a Seashore	Jozef Israëls	Wikidata ne connaît ni la hauteur ni la largeur
+Q20265995	Praying Virgin	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266011	Shipwreck	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266025	Study for The Horse Fair	Rosa Bonheur	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266043	St. Cecilia	Antoine Wiertz	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266060	Mother and Two Children with Still Life	Adriaan de Lelie	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266072	A Family Meal	Evert Pieters	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266082	At the Fountain	Cesare Augusto Detti	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266094	Arabian Horses	Eugène Fromentin	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266107	Adam and Eve in Paradise	Francesco Solimena	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266125	The Boathouse	Luigi Loir	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266137	Italian Landscape	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266151	Paysage le long de la Seine avec l'Institut de France et le Pont des Arts	Alfred Sisley	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266229	Portrait de femme	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266249	Saint John the Baptist in the Wilderness	Denis Calvaert	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266267	Paysages	Eugène Bléry	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266332	Madame Arthur Fontaine in a Pink Shawl	Édouard Vuillard	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266348	Hercules and Hesione	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266351	Portrait of a Gentleman	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266352	Landscape with Figures Crossing a Bridge	George Morland	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266353	Landscape with Fisherman and Washerwoman	George Morland	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266354	Canal in Venice	Martín Rico	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266355	Portrait of the Honorable George Canning, M.P.	Thomas Lawrence	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266389	The Capture of Samson	Pierre Paul Rubens	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266427	La Seine à Triel	Albert Marquet	Wikidata ne connaît ni la hauteur ni la largeur
+Q20266522	Man in Black	Artiste inconnu	Wikidata ne connaît ni la hauteur ni la largeur
+Q20267079	Kauterskill Clove, Catskill Mountains	Sanford Robinson Gifford	Wikidata ne connaît ni la hauteur ni la largeur
+Q20267910	Vierge à l'enfant avec deux anges	Sandro Botticelli	Wikidata ne connaît ni la hauteur ni la largeur
+Q20267949	The Destruction of Pharaoh's Army	Philippe-Jacques de Loutherbourg	Wikidata ne connaît ni la hauteur ni la largeur
+Q3208129	La Danse	Jean-Baptiste Carpeaux	Wikidata ne connaît ni la hauteur ni la largeur
+Q3212522	La Rue Montorgueil	Claude Monet	plusieurs valeurs différentes sur Wikidata (hauteur 81 / 50 · largeur 50 / 82)
+Q3907489	Polyptyque de l'Assomption	Alessandro Bonvicino	Wikidata ne connaît ni la hauteur ni la largeur
+Q4274886	Scène de cuisine	Diego Vélasquez	une seule mesure sur Wikidata (hauteur 55 seulement)
+Q4556646	Saint Jean Baptiste dans le désert	Diego Vélasquez	Wikidata ne connaît ni la hauteur ni la largeur
+Q4680634	L'Adoration des mages	Pieter Brueghel l'Ancien	plusieurs valeurs différentes sur Wikidata (hauteur 112.1 / 109 · largeur 83.9 / 82.5)
+Q47534662	La Bohémienne	Cornelis Visscher	Wikidata ne connaît ni la hauteur ni la largeur
+Q54770036	Personnage à barbe châtain, pourpoint noir à crevés cerise, toquet noir	Corneille de Lyon	Wikidata ne connaît ni la hauteur ni la largeur
+Q54772523	Ecclésiastique à barbe châtain, robe noire, barrette noire	Corneille de Lyon	Wikidata ne connaît ni la hauteur ni la largeur
+Q582428	Héraklès archer	Q314350 (à corriger)	Wikidata ne connaît ni la hauteur ni la largeur
+Q5968478	Henri III reçu à la Villa Contarini	Giambattista Tiepolo	Wikidata ne connaît ni la hauteur ni la largeur
+Q651579	Candelabra Angels	Donatello	Wikidata ne connaît ni la hauteur ni la largeur
+Q787883	Fontaine des Grands Lacs	Lorado Taft	Wikidata ne connaît ni la hauteur ni la largeur

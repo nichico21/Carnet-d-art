@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { aplatirCaracteristiques, appliquerQualification, choisirLot, construireDonnees, imbriquerCaracteristiques, lireExportQualif, lireLot, mouvementsDeFiche, mouvementsDeQualification, verifierQualification } from '../lib-qualif.mjs';
+import { aplatirCaracteristiques, appliquerQualification, choisirLot, construireDonnees, imbriquerCaracteristiques, lireExportQualif, lireLot, mouvementsDeFiche, mouvementsDeQualification, prochainNomLot, verifierQualification } from '../lib-qualif.mjs';
 import { lireArbre } from '../lib-themes.mjs';
 
 const ici = path.dirname(fileURLToPath(import.meta.url));
@@ -105,4 +105,18 @@ test('mouvements multiples : contrôle (liste, doublon, 3 au plus) et applicatio
   assert.deepEqual([n.mouvement, n.mouvements], ['Maniérisme', ['Maniérisme', 'Ecole vénitienne']]);
   const ancien = appliquerQualification({ id: 'Q1' }, { id: 'Q1', mouvement: 'Baroque' }, '2026-12-12');
   assert.deepEqual([ancien.mouvement, ancien.mouvements], ['Baroque', ['Baroque']]);
+});
+
+test('choisirLot : exclut les œuvres déjà proposées dans un autre lot', () => {
+  const fiches = Array.from({ length: 10 }, (_, i) => ({ id: `Q${i + 1}`, image: 'x.jpg' }));
+  const premier = choisirLot(fiches, 4, 'a');
+  const second = choisirLot(fiches, 4, 'b', new Set(premier));
+  assert.equal(second.length, 4);
+  for (const id of second) assert.equal(premier.includes(id), false);
+  assert.equal(choisirLot(fiches, 50, 'c', new Set(premier)).length, 6);
+});
+test('prochainNomLot : numéro suivant, au minimum lot2', () => {
+  assert.equal(prochainNomLot([]), 'lot2');
+  assert.equal(prochainNomLot(['test1']), 'lot2');
+  assert.equal(prochainNomLot(['test1', 'lot2', 'lot7']), 'lot8');
 });

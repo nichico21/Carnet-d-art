@@ -1,0 +1,96 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "mouvements",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q495110",
+      "description": "peintre italien",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "mouvements",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste visuel ou artiste visuelle",
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "andrea-solari",
+  "nom": "Andrea Solari",
+  "alias": [
+    "Andrea Solario",
+    "Andrea di Bartolo",
+    "Andrea Salario",
+    "Di Milano Solari",
+    "Andrea, di Milano Solario",
+    "Di Milano Solario",
+    "Andrea Solaria",
+    "Andrea Desalario",
+    "Andrea Solaro",
+    "Andrea del Gobbo",
+    "André Salario",
+    "André Solario"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q495110",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Andrea_Solari",
+  "ulanId": "500412762",
+  "imageUrl": null,
+  "naissance": "1460",
+  "deces": "1524",
+  "datesApproximatives": null,
+  "villeNaissance": "Milan",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie",
+    "Suisse"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle",
+    "XVIe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Andrea Solari"
+  ]
+}

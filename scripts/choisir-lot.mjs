@@ -11,7 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { choisirLot } from './lib-qualif.mjs';
+import { choisirLot, lireLot } from './lib-qualif.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -29,7 +29,14 @@ const fiches = [];
 for (const f of fs.readdirSync(dossier).filter((n) => /^Q\d+\.json$/.test(n))) {
   try { fiches.push(JSON.parse(fs.readFileSync(path.join(dossier, f), 'utf-8'))); } catch { console.warn(`⚠ illisible : ${f}`); }
 }
-const ids = choisirLot(fiches, nombre, graine);
+const dejaPris = new Set();
+const dossierLots = path.join(__dirname, 'qualif');
+if (fs.existsSync(dossierLots)) {
+  for (const f of fs.readdirSync(dossierLots).filter((n) => n.endsWith('.lot.txt') && n !== `${nom}.lot.txt`)) {
+    for (const id of lireLot(fs.readFileSync(path.join(dossierLots, f), 'utf-8'))) dejaPris.add(id);
+  }
+}
+const ids = choisirLot(fiches, nombre, graine, dejaPris);
 const sortie = path.join(__dirname, 'qualif', `${nom}.lot.txt`);
 fs.mkdirSync(path.dirname(sortie), { recursive: true });
 fs.writeFileSync(sortie, `# Lot « ${nom} » — ${ids.length} œuvres (graine : ${graine})\n${ids.join('\n')}\n`, 'utf-8');

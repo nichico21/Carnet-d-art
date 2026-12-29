@@ -1,0 +1,97 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "mouvements",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q367360",
+      "description": "peintre italien",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "mouvements",
+        "epoques"
+      ],
+      "avertissements": [
+        "plusieurs dates de naissance (1563-07-19, 1563-07-09) : 1563-07-19 retenue",
+        "plusieurs dates de décès (1639-02-07, 1640) : 1639-02-07 retenue"
+      ],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "orazio-gentileschi",
+  "nom": "Orazio Gentileschi",
+  "alias": [
+    "Lomi Orazio Gentileschi",
+    "Orazio Lami Gentileschi",
+    "Orazio Lomi",
+    "Oratio Gentileschi",
+    "Horace Gentileschi",
+    "Orazio Gentileschi Lomi",
+    "Orazio Lomi Gentileschi",
+    "Horatio Gentilisco",
+    "Cavalier Gentileschi",
+    "Oratio Gentilesco",
+    "Geutileschi",
+    "H. Gentilescus"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q367360",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Orazio_Gentileschi",
+  "ulanId": "500115545",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orazio%20Gentileschi%20by%20Anthony%20van%20Dyck%20ca.%201635.jpg?width=1200",
+  "naissance": "1563-07-19",
+  "deces": "1639-02-07",
+  "datesApproximatives": null,
+  "villeNaissance": "Pise",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Maniérisme"
+  ],
+  "epoques": [
+    "XVIe siècle",
+    "XVIIe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Orazio Gentileschi"
+  ]
+}

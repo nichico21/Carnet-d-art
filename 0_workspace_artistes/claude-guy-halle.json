@@ -1,0 +1,84 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q1118436",
+      "description": "peintre français",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [
+        "artiste"
+      ],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "claude-guy-halle",
+  "nom": "Claude-Guy Hallé",
+  "alias": [
+    "Claude Gui Hallé",
+    "Claude Hallé",
+    "le pere Claude Hallé",
+    "G. Hallé"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q1118436",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Claude_Guy_Hall%C3%A9",
+  "ulanId": "500115708",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Guy%20Hall%C3%A9.jpg?width=1200",
+  "naissance": "1652-01-17",
+  "deces": "1736-11-05",
+  "datesApproximatives": null,
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [],
+  "epoques": [
+    "XVIIe siècle",
+    "XVIIIe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Claude-Guy Hallé"
+  ]
+}

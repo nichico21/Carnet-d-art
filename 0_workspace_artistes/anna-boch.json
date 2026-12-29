@@ -1,0 +1,85 @@
+{
+  "_aide": {
+    "a_completer": [],
+    "oeuvres_au_catalogue": 1,
+    "note_description": "Écris la description en tes propres mots (2 à 3 phrases).",
+    "a_verifier": [
+      "alias",
+      "wikidataId",
+      "wikipediaUrl",
+      "ulanId",
+      "imageUrl",
+      "naissance",
+      "deces",
+      "villeNaissance",
+      "paysNaissance",
+      "nationalites",
+      "disciplines",
+      "mouvements",
+      "epoques"
+    ],
+    "wikidata": {
+      "id": "Q466668",
+      "description": "artiste peintre impressionniste, puis luministe, et mécène belge",
+      "champs_remplis": [
+        "alias",
+        "wikidataId",
+        "wikipediaUrl",
+        "ulanId",
+        "imageUrl",
+        "naissance",
+        "deces",
+        "villeNaissance",
+        "paysNaissance",
+        "nationalites",
+        "disciplines",
+        "mouvements",
+        "epoques"
+      ],
+      "avertissements": [],
+      "date": "2026-12-05"
+    },
+    "non_reconnus": {
+      "professions": [],
+      "mouvements": [],
+      "nationalites": []
+    }
+  },
+  "id": "anna-boch",
+  "nom": "Anna Boch",
+  "alias": [
+    "Anna Rosalie Boch"
+  ],
+  "nomNaissance": null,
+  "wikidataId": "Q466668",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Anna_Boch",
+  "ulanId": "500022508",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20Boch%20in%20Her%20Studio%201893.jpg?width=1200",
+  "naissance": "1848-02-10",
+  "deces": "1936-02-23",
+  "datesApproximatives": null,
+  "villeNaissance": "Saint-Vaast",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "France",
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Pointillisme",
+    "Impressionnisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "description": null,
+  "anecdote": null,
+  "incontournable": null,
+  "oeuvresIncontournablesIds": [],
+  "nomsCatalogue": [
+    "Anna Boch"
+  ]
+}

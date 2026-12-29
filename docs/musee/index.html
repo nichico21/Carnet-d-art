@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Mon musée – prototype</title>
+<style>
+html,body{margin:0;height:100%;background:#111;overflow:hidden;touch-action:none;font-family:system-ui,sans-serif;color:#fff;-webkit-user-select:none;user-select:none}
+canvas{display:block;width:100%;height:100%}
+#msg{position:fixed;left:0;right:0;top:0;padding:10px 14px;background:rgba(0,0,0,.55);font-size:14px;text-align:center}
+#joy{position:fixed;left:22px;bottom:34px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);touch-action:none}
+#knob{position:absolute;left:37px;top:37px;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.55)}
+#voir{position:fixed;right:20px;bottom:50px;max-width:56vw;padding:14px 18px;border:0;border-radius:14px;background:#f3d9a0;color:#222;font-size:16px;font-weight:700;display:none}
+#fiche{position:fixed;inset:0;background:rgba(15,15,18,.96);display:none;overflow:auto;padding:18px}
+#fiche img{width:100%;max-height:55vh;object-fit:contain;border-radius:8px;background:#000}
+#fiche h2{margin:14px 0 2px;font-size:22px}#fiche p{margin:4px 0;color:#ccc}
+#fiche button{margin-top:18px;padding:12px 20px;border:0;border-radius:12px;background:#f3d9a0;color:#222;font-size:16px;font-weight:700}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head><body>
+<canvas id="c"></canvas>
+<div id="msg">Chargement…</div>
+<div id="joy"><div id="knob"></div></div>
+<button id="voir"></button>
+<div id="fiche"><img id="fimg" alt=""><h2 id="ft"></h2><p id="fa"></p><p id="fd"></p><p id="fl"></p><p id="fs"></p><button id="fx">Fermer</button></div>
+<script type="module">
+import * as THREE from 'three';
+var D=[["La Liberté guidant le peuple", "Eugène Delacroix", "1830", 260.0, 325.0, "La%20Libert%C3%A9%20guidant%20le%20peuple%20-%20Eug%C3%A8ne%20Delacroix%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%20129%20-%20apr%C3%A8s%20restauration%202024.jpg", "peinture à l'huile", "département des peintures du musée du Louvre"], ["Le Déjeuner sur l'herbe", "Édouard Manet", "1863", 208.0, 264.5, "Edouard%20Manet%20-%20Luncheon%20on%20the%20Grass%20-%20Google%20Art%20Project.jpg", "peinture à l'huile", "Musée d'Orsay"], ["Le Baiser", "Gustav Klimt", "1907", 180.0, 180.0, "The%20Kiss%20-%20Gustav%20Klimt%20-%20Google%20Cultural%20Institute.jpg", "peinture à l'huile", "Österreichische Galerie Belvedere"], ["Le Déjeuner des canotiers", "Auguste Renoir", "1880", 130.2, 175.6, "Pierre-Auguste%20Renoir%20-%20Luncheon%20of%20the%20Boating%20Party%20-%20Google%20Art%20Project.jpg", "peinture à l'huile", "Phillips Collection"], ["Les Parapluies", "Auguste Renoir", "1881", 180.3, 114.9, "Pierre-Auguste%20Renoir%2C%20The%20Umbrellas%2C%20ca.%201881-86.jpg", "peinture à l'huile", "National Gallery"], ["Des glaneuses", "Jean-François Millet", "1857", 83.5, 110.0, "Jean-Fran%C3%A7ois%20Millet%20-%20Des%20glaneuses.jpg", "peinture à l'huile", "Musée d'Orsay"], ["Les Mangeurs de pommes de terre", "Vincent van Gogh", "1885", 82.0, 114.0, "De%20aardappeleters%20-%20s0005V1962%20-%20Van%20Gogh%20Museum.jpg", "peinture à l'huile", "musée Van-Gogh"], ["La Nuit étoilée", "Vincent van Gogh", "1889", 73.7, 92.1, "Van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg", "peinture à l'huile", "Museum of Modern Art"], ["L'Angélus", "Jean-François Millet", "1858", 55.5, 66.0, "JEAN-FRAN%C3%87OIS%20MILLET%20-%20El%20%C3%81ngelus%20%28Museo%20de%20Orsay%2C%201857-1859.%20%C3%93leo%20sobre%20lienzo%2C%2055.5%20x%2066%20cm%29.jpg", "peinture à l'huile", "Musée d'Orsay"], ["Le Cri", "Edvard Munch", "1893", 91.0, 73.5, "Edvard%20Munch%20-%20The%20Scream.jpg", "craie de cire", "Musée national de Norvège"], ["L'Absinthe", "Edgar Degas", "1875", 92.0, 68.0, "Edgar%20Degas%20-%20In%20a%20Caf%C3%A9%20-%20Google%20Art%20Project%202.jpg", "peinture à l'huile", "Musée d'Orsay"], ["La Joconde", "Léonard de Vinci", "1503", 79.4, 53.4, "Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg", "peinture à l'huile", "département des peintures du musée du Louvre"], ["La Jeune Fille à la perle", "Johannes Vermeer", "1665", 44.5, 39.0, "1665%20Girl%20with%20a%20Pearl%20Earring.jpg", "peinture à l'huile", "Mauritshuis"], ["La Laitière", "Johannes Vermeer", "1660", 45.5, 41.0, "Johannes%20Vermeer%20-%20Het%20melkmeisje%20-%20Google%20Art%20Project.jpg", "peinture à l'huile", "Rijksmuseum"], ["La Dentellière", "Johannes Vermeer", "1669", 24.5, 21.0, "Johannes%20Vermeer%20-%20The%20lacemaker%20%28c.1669-1671%29.jpg", "peinture à l'huile", "département des peintures du musée du Louvre"]];
+var RW=16,RD=10,RH=4.5,EYE=1.65;
+var $=function(i){return document.getElementById(i)};
+var renderer=new THREE.WebGLRenderer({canvas:$('c'),antialias:true});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+var scene=new THREE.Scene();scene.background=new THREE.Color(0x1a1a1e);
+var camera=new THREE.PerspectiveCamera(70,1,0.05,60);camera.rotation.order='YXZ';
+function resize(){var w=window.innerWidth,h=window.innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+window.addEventListener('resize',resize);resize();
+scene.add(new THREE.HemisphereLight(0xffffff,0x998877,1.1));
+var sun=new THREE.DirectionalLight(0xffffff,0.8);sun.position.set(3,8,4);scene.add(sun);
+
+function parquet(){
+  var c=document.createElement('canvas');c.width=c.height=512;var x=c.getContext('2d');
+  var rows=16,bh=512/rows;
+  for(var r=0;r<rows;r++){var off=(r%2)*128;
+    for(var k=-1;k<3;k++){var bw=256;
+      var l=40+Math.random()*14;x.fillStyle='hsl(28,45%,'+l+'%)';
+      x.fillRect(off+k*bw,r*bh,bw-2,bh-2);}
+  }
+  var t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(8,5);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return t;
+}
+var floor=new THREE.Mesh(new THREE.PlaneGeometry(RW,RD),new THREE.MeshStandardMaterial({map:parquet(),roughness:.55}));
+floor.rotation.x=-Math.PI/2;scene.add(floor);
+var ceil=new THREE.Mesh(new THREE.PlaneGeometry(RW,RD),new THREE.MeshStandardMaterial({color:0xf2eee6}));
+ceil.rotation.x=Math.PI/2;ceil.position.y=RH;scene.add(ceil);
+var sky=new THREE.Mesh(new THREE.PlaneGeometry(7,3),new THREE.MeshBasicMaterial({color:0xffffff}));
+sky.rotation.x=Math.PI/2;sky.position.y=RH-0.01;scene.add(sky);
+function mur(w,col,rot,x,z){var m=new THREE.Mesh(new THREE.PlaneGeometry(w,RH),new THREE.MeshStandardMaterial({color:col,roughness:.9}));m.position.set(x,RH/2,z);m.rotation.y=rot;scene.add(m);
+  var p=new THREE.Mesh(new THREE.BoxGeometry(w,0.18,0.06),new THREE.MeshStandardMaterial({color:0x2a2018}));p.position.set(x,0.09,z);p.rotation.y=rot;p.translateZ(0.03);scene.add(p);}
+mur(RW,0x2f4a3a,0,0,-RD/2);
+mur(RW,0x2f4a3a,Math.PI,0,RD/2);
+mur(RD,0xe3d8c3,Math.PI/2,-RW/2,0);
+mur(RD,0xe3d8c3,-Math.PI/2,RW/2,0);
+var obst=[];
+function banc(x,z,l){var g=new THREE.Mesh(new THREE.BoxGeometry(l,0.45,0.6),new THREE.MeshStandardMaterial({color:0x3b2a1e,roughness:.6}));g.position.set(x,0.225,z);scene.add(g);obst.push([x-l/2-0.3,x+l/2+0.3,z-0.6,z+0.6]);}
+banc(-3,0,2.2);banc(3,0,2.2);
+
+var gold=new THREE.MeshStandardMaterial({color:0xb08a3a,roughness:.45,metalness:.25});
+var tableaux=[];
+function cadre(i,tex){
+  var d=D[i],h=d[3]/100,w=d[4]/100,fb=0.07,dp=0.06;
+  var g=new THREE.Group();
+  var pm=tex?new THREE.MeshBasicMaterial({map:tex}):new THREE.MeshBasicMaterial({color:0x888888});
+  var p=new THREE.Mesh(new THREE.PlaneGeometry(w,h),pm);p.position.z=0.035;g.add(p);
+  function b(bw,bh,x,y){var m=new THREE.Mesh(new THREE.BoxGeometry(bw,bh,dp),gold);m.position.set(x,y,dp/2);g.add(m)}
+  b(w+2*fb,fb,0,h/2+fb/2);b(w+2*fb,fb,0,-h/2-fb/2);b(fb,h,-w/2-fb/2,0);b(fb,h,w/2+fb/2,0);
+  return {g:g,p:p,w:w,h:h};
+}
+var murs={n:{rot:0,pt:[0,-RD/2],L:RW,ids:[0,1,2,3]},s:{rot:Math.PI,pt:[0,RD/2],L:RW,ids:[4,5,6,7,8]},o:{rot:Math.PI/2,pt:[-RW/2,0],L:RD,ids:[12,13,14]},e:{rot:-Math.PI/2,pt:[RW/2,0],L:RD,ids:[9,10,11]}};
+var objs={};
+Object.keys(murs).forEach(function(k){
+  var m=murs[k],tot=0;m.ids.forEach(function(i){tot+=D[i][4]/100});
+  var gap=(m.L-tot)/(m.ids.length+1),cur=-m.L/2+gap;
+  m.ids.forEach(function(i){
+    var c=cadre(i,null),w=c.w;
+    c.g.position.set(m.pt[0],1.5,m.pt[1]);c.g.rotation.y=m.rot;c.g.translateX(cur+w/2);c.g.translateZ(0.01);
+    cur+=w+gap;scene.add(c.g);objs[i]=c;
+    var pos=new THREE.Vector3();c.g.getWorldPosition(pos);tableaux.push({i:i,pos:pos,w:w,h:c.h});
+  });
+});
+
+// textures via l'API Commons (CORS autorisé)
+async function charger(){
+  var noms=D.map(function(d){return 'File:'+decodeURIComponent(d[5])});
+  var url='https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=url&iiurlwidth=1024&redirects=1&titles='+encodeURIComponent(noms.join('|'));
+  var r=await fetch(url);var j=await r.json();var pages=j.query.pages,map={};
+  var norm={};(j.query.normalized||[]).forEach(function(n){norm[n.from]=n.to});
+  var red={};(j.query.redirects||[]).forEach(function(n){red[n.from]=n.to});
+  Object.keys(pages).forEach(function(k){var pg=pages[k];if(pg.imageinfo)map[pg.title]=pg.imageinfo[0].thumburl||pg.imageinfo[0].url});
+  var loader=new THREE.TextureLoader();loader.setCrossOrigin('anonymous');
+  var fait=0;
+  await Promise.all(D.map(function(d,i){
+    var n='File:'+decodeURIComponent(d[5]);n=norm[n]||n;n=red[n]||n;
+    var u=map[n];if(!u){fait++;return}
+    return new Promise(function(ok){loader.load(u,function(t){t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;objs[i].p.material.map=t;objs[i].p.material.color.set(0xffffff);objs[i].p.material.needsUpdate=true;fait++;$('msg').textContent='Chargement des tableaux '+fait+'/'+D.length;ok()},undefined,function(){fait++;ok()})});
+  }));
+  $('msg').textContent='Joystick à gauche pour avancer · glisse ailleurs pour regarder';
+  setTimeout(function(){$('msg').style.display='none'},6000);
+}
+charger().catch(function(e){$('msg').textContent='Images indisponibles : '+e.message});
+
+// déplacement
+var yaw=0,pitch=0,px=0,pz=3.8,jx=0,jy=0,ouvert=false,cible=null;
+var joy=$('joy'),knob=$('knob'),jid=null;
+function jmove(e){var r=joy.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+  var dx=e.clientX-cx,dy=e.clientY-cy,L=Math.sqrt(dx*dx+dy*dy),R=50;if(L>R){dx=dx*R/L;dy=dy*R/L}
+  jx=dx/R;jy=-dy/R;knob.style.transform='translate('+dx+'px,'+dy+'px)'}
+joy.addEventListener('pointerdown',function(e){jid=e.pointerId;joy.setPointerCapture(jid);jmove(e);e.preventDefault()});
+joy.addEventListener('pointermove',function(e){if(e.pointerId===jid)jmove(e)});
+function jend(e){if(e.pointerId===jid){jid=null;jx=jy=0;knob.style.transform='none'}}
+joy.addEventListener('pointerup',jend);joy.addEventListener('pointercancel',jend);
+var cv=$('c'),lid=null,lx=0,ly=0;
+cv.addEventListener('pointerdown',function(e){lid=e.pointerId;lx=e.clientX;ly=e.clientY;cv.setPointerCapture(lid)});
+cv.addEventListener('pointermove',function(e){if(e.pointerId!==lid)return;yaw-=(e.clientX-lx)*0.005;pitch-=(e.clientY-ly)*0.005;pitch=Math.max(-1,Math.min(1,pitch));lx=e.clientX;ly=e.clientY});
+cv.addEventListener('pointerup',function(e){if(e.pointerId===lid)lid=null});
+cv.addEventListener('pointercancel',function(e){if(e.pointerId===lid)lid=null});
+var keys={};window.addEventListener('keydown',function(e){keys[e.key.toLowerCase()]=1});window.addEventListener('keyup',function(e){keys[e.key.toLowerCase()]=0});
+
+function bloque(x,z){for(var k=0;k<obst.length;k++){var o=obst[k];if(x>o[0]&&x<o[1]&&z>o[2]&&z<o[3])return true}return false}
+function pas(dt){
+  var ax=jx+((keys['d']||keys['arrowright'])?1:0)-((keys['q']||keys['a']||keys['arrowleft'])?1:0);
+  var ay=jy+((keys['z']||keys['w']||keys['arrowup'])?1:0)-((keys['s']||keys['arrowdown'])?1:0);
+  var m=Math.sqrt(ax*ax+ay*ay);if(m>1){ax/=m;ay/=m}
+  var v=1.7*dt;
+  var fx=-Math.sin(yaw),fz=-Math.cos(yaw),rx=Math.cos(yaw),rz=-Math.sin(yaw);
+  var nx=px+(fx*ay+rx*ax)*v,nz=pz+(fz*ay+rz*ax)*v;
+  nx=Math.max(-RW/2+0.5,Math.min(RW/2-0.5,nx));nz=Math.max(-RD/2+0.5,Math.min(RD/2-0.5,nz));
+  if(!bloque(nx,pz))px=nx;if(!bloque(px,nz))pz=nz;
+}
+function proche(){
+  var best=null,bd=99;
+  tableaux.forEach(function(t){
+    var dx=t.pos.x-px,dz=t.pos.z-pz,d=Math.sqrt(dx*dx+dz*dz);
+    var lim=2.4+Math.max(t.w,t.h)*0.6;if(d>lim)return;
+    var a=Math.atan2(-dx,-dz);var da=Math.abs(((a-yaw+Math.PI*3)%(Math.PI*2))-Math.PI);
+    if(da<0.7&&d<bd){bd=d;best=t}
+  });
+  cible=best;var b=$('voir');
+  if(best&&!ouvert){b.style.display='block';b.textContent='Voir la fiche · '+D[best.i][0]}else b.style.display='none';
+}
+$('voir').addEventListener('click',function(){
+  if(!cible)return;var d=D[cible.i];ouvert=true;
+  var t=objs[cible.i].p.material.map;$('fimg').src=t&&t.image?t.image.src:'';
+  $('ft').textContent=d[0];$('fa').textContent=d[1]+', '+d[2];
+  $('fd').textContent=d[6]+' · '+d[7];
+  $('fl').textContent='Dimensions réelles : '+String(d[3]).replace('.',',')+' × '+String(d[4]).replace('.',',')+' cm (hauteur × largeur)';
+  $('fs').textContent='(aperçu : la vraie fiche de l\'appli s\'ouvrira ici)';
+  $('fiche').style.display='block';$('voir').style.display='none';
+});
+$('fx').addEventListener('click',function(){ouvert=false;$('fiche').style.display='none'});
+
+var last=performance.now();
+function boucle(now){
+  var dt=Math.min(0.05,(now-last)/1000);last=now;
+  if(!ouvert)pas(dt);
+  camera.position.set(px,EYE,pz);camera.rotation.set(pitch,yaw,0);
+  proche();renderer.render(scene,camera);requestAnimationFrame(boucle);
+}
+requestAnimationFrame(boucle);
+</script></body></html>

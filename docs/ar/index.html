@@ -120,7 +120,13 @@ function buildGLB(wm,hm,jpg){
 async function preparer(){
   var d=D[cur],b=$('prep');b.disabled=true;$('etat').textContent='Téléchargement de l\'image…';
   try{
-    var r=await fetch(src(cur,2000));
+    var nom=decodeURIComponent(D[cur][5].split('Special:FilePath/')[1]);
+    var api='https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=url&iiurlwidth=2000&titles='+encodeURIComponent('File:'+nom);
+    var ra=await fetch(api);if(!ra.ok)throw new Error('API '+ra.status);
+    var ja=await ra.json(),pg=ja.query.pages,ii=pg[Object.keys(pg)[0]].imageinfo;
+    if(!ii)throw new Error('fichier introuvable');
+    $('etat').textContent='Téléchargement de l\'image (peut prendre quelques secondes)…';
+    var r=await fetch(ii[0].thumburl||ii[0].url);
     if(!r.ok)throw new Error('image '+r.status);
     var jpg=new Uint8Array(await r.arrayBuffer());
     var glb=buildGLB(d[4]/100,d[3]/100,jpg);

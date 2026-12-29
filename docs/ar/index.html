@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taille réelle – Carnet d'Art</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#17171b;color:#eee;font:16px/1.45 system-ui,sans-serif;padding:14px 14px 60px}
+h1{font-size:22px;margin:4px 0 2px}h2{font-size:17px;margin:26px 0 6px;color:#f3d9a0}
+p.s{color:#aaa;font-size:14px;margin:2px 0 8px}
+#choix{display:flex;gap:8px;overflow-x:auto;padding:8px 0}
+#choix button{flex:0 0 auto;background:#2a2a31;color:#eee;border:1px solid #444;border-radius:18px;padding:8px 12px;font-size:14px}
+#choix button.on{background:#f3d9a0;color:#222;border-color:#f3d9a0}
+#fiche{margin:6px 0;font-size:15px}
+#scene{position:relative;width:100%;background:linear-gradient(#e8e2d6,#d6cfc0);border-radius:10px;overflow:hidden}
+#sol{position:absolute;left:0;right:0;bottom:0;height:12px;background:#8a7a64}
+#tab{position:absolute;box-shadow:0 4px 14px rgba(0,0,0,.45);background:#999}
+#tab img{width:100%;height:100%;display:block}
+#pers{position:absolute}
+#cal{margin:8px 0}
+#carte{background:linear-gradient(135deg,#3b5b8c,#6a8fc4);border-radius:8px;height:80px;width:300px;color:#fff;font-size:12px;padding:6px;margin:8px 0}
+input[type=range]{width:100%}
+#rc{overflow:auto;max-height:70vh;border:1px solid #444;border-radius:8px;background:#000}
+#rc div{position:relative}#rc img{width:100%;height:100%;display:block}
+button.go{background:#f3d9a0;color:#222;border:0;border-radius:10px;padding:12px 16px;font-size:16px;font-weight:600}
+button.go[disabled]{opacity:.5}
+model-viewer{width:100%;height:300px;background:#25252b;border-radius:10px;margin-top:10px}
+#etat{font-size:14px;color:#9fd;margin:8px 0;min-height:20px}
+</style></head><body>
+<h1>Taille réelle</h1>
+<p class="s">Page de test · choisis un tableau</p>
+<div id="choix"></div>
+<div id="fiche"></div>
+
+<h2>1. À l'échelle d'une personne</h2>
+<p class="s">Silhouette de 1,75 m à côté du tableau.</p>
+<div id="scene"><div id="sol"></div><div id="pers"></div><div id="tab"><img id="im1" alt=""></div></div>
+<p id="ratio" class="s"></p>
+
+<h2>2. Sur mon écran, à la vraie taille</h2>
+<p class="s">Pose une carte bancaire sur l'écran, puis règle le curseur jusqu'à ce que le rectangle bleu ait exactement la largeur de ta carte (8,56 cm).</p>
+<div id="carte">carte bancaire</div>
+<input type="range" id="cur" min="150" max="800" value="320">
+<p class="s">Fais défiler dans le cadre pour parcourir les grandes toiles.</p>
+<div id="rc"><div id="rb"><img id="im2" alt=""></div></div>
+
+<h2>3. Sur mon mur (réalité augmentée)</h2>
+<p class="s">Android : Chrome et « Services Google Play pour la RA ». Vise un mur bien éclairé, bouge doucement le téléphone, puis touche pour placer.</p>
+<button class="go" id="prep">Préparer l'œuvre en 3D</button>
+<div id="etat"></div>
+<model-viewer id="mv" ar ar-modes="webxr scene-viewer quick-look" ar-placement="wall" ar-scale="fixed" camera-controls interaction-prompt="none" shadow-intensity="0">
+<button slot="ar-button" class="go" style="position:absolute;bottom:12px;left:50%;transform:translateX(-50%)">Voir sur mon mur</button>
+</model-viewer>
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<script>
+var D=[["La Joconde", "Léonard de Vinci", "1503", 79.4, 53.4, "https://commons.wikimedia.org/wiki/Special:FilePath/Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg"], ["La Jeune Fille à la perle", "Johannes Vermeer", "1665", 44.5, 39.0, "https://commons.wikimedia.org/wiki/Special:FilePath/1665%20Girl%20with%20a%20Pearl%20Earring.jpg"], ["La Laitière", "Johannes Vermeer", "1660", 45.5, 41.0, "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Het%20melkmeisje%20-%20Google%20Art%20Project.jpg"], ["La Dentellière", "Johannes Vermeer", "1669", 24.5, 21.0, "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20The%20lacemaker%20%28c.1669-1671%29.jpg"], ["Le Cri", "Edvard Munch", "1893", 91.0, 73.5, "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%20-%20The%20Scream.jpg"], ["La Nuit étoilée", "Vincent van Gogh", "1889", 73.7, 92.1, "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg"], ["Les Mangeurs de pommes de terre", "Vincent van Gogh", "1885", 82.0, 114.0, "https://commons.wikimedia.org/wiki/Special:FilePath/De%20aardappeleters%20-%20s0005V1962%20-%20Van%20Gogh%20Museum.jpg"], ["Des glaneuses", "Jean-François Millet", "1857", 83.5, 110.0, "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois%20Millet%20-%20Des%20glaneuses.jpg"], ["L'Angélus", "Jean-François Millet", "1858", 55.5, 66.0, "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN-FRAN%C3%87OIS%20MILLET%20-%20El%20%C3%81ngelus%20%28Museo%20de%20Orsay%2C%201857-1859.%20%C3%93leo%20sobre%20lienzo%2C%2055.5%20x%2066%20cm%29.jpg"], ["L'Absinthe", "Edgar Degas", "1875", 92.0, 68.0, "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20In%20a%20Caf%C3%A9%20-%20Google%20Art%20Project%202.jpg"], ["Les Parapluies", "Auguste Renoir", "1881", 180.3, 114.9, "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%2C%20The%20Umbrellas%2C%20ca.%201881-86.jpg"], ["Le Baiser", "Gustav Klimt", "1907", 180.0, 180.0, "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Kiss%20-%20Gustav%20Klimt%20-%20Google%20Cultural%20Institute.jpg"], ["Le Déjeuner sur l'herbe", "Édouard Manet", "1863", 208.0, 264.5, "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20Luncheon%20on%20the%20Grass%20-%20Google%20Art%20Project.jpg"], ["Le Déjeuner des canotiers", "Auguste Renoir", "1880", 130.2, 175.6, "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%20-%20Luncheon%20of%20the%20Boating%20Party%20-%20Google%20Art%20Project.jpg"], ["Le Retour du fils prodigue", "Rembrandt", "1668", 262.0, 205.0, "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20Harmensz%20van%20Rijn%20-%20Return%20of%20the%20Prodigal%20Son%20-%20Google%20Art%20Project.jpg"], ["La Liberté guidant le peuple", "Eugène Delacroix", "1830", 260.0, 325.0, "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Libert%C3%A9%20guidant%20le%20peuple%20-%20Eug%C3%A8ne%20Delacroix%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%20129%20-%20apr%C3%A8s%20restauration%202024.jpg"], ["Le Radeau de la Méduse", "Théodore Géricault", "1819", 491.0, 716.0, "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20%28Museo%20del%20Louvre%2C%201818-19%29.jpg"], ["Le Sacre de Napoléon", "Jacques-Louis David", "1807", 621.0, 979.0, "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sacre%20de%20Napol%C3%A9on%20-%20Jacques-Louis%20David%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%203699%20%3B%20MR%201437.jpg"]];
+var cur=0,pxcm=0;
+function $(i){return document.getElementById(i)}
+function fr(n){return String(Math.round(n*10)/10).replace('.',',')}
+function src(i,w){return D[i][5]+'?width='+w}
+function personSVG(w,h){
+  return '<svg width="'+w+'" height="'+h+'" viewBox="0 0 45 175"><g fill="#3a3a44"><circle cx="22.5" cy="11" r="10"/><rect x="9" y="23" width="27" height="68" rx="12"/><rect x="11" y="85" width="10" height="90" rx="4"/><rect x="24" y="85" width="10" height="90" rx="4"/></g></svg>';
+}
+function choisir(i){
+  cur=i;var d=D[i];
+  var bs=$('choix').children;for(var k=0;k<bs.length;k++)bs[k].className=k==i?'on':'';
+  $('fiche').innerHTML='<b>'+d[0]+'</b> — '+d[1]+', '+d[2]+'<br>'+fr(d[3])+' cm de haut × '+fr(d[4])+' cm de large (sans cadre)';
+  scene();reel();$('etat').textContent='';$('mv').removeAttribute('src');
+}
+function scene(){
+  var d=D[cur],h=d[3],w=d[4],W=$('scene').clientWidth;
+  var bas=Math.max(0,145-h/2),Hcm=Math.max(bas+h,190)+10;
+  var totCm=45+40+w;
+  var s=Math.min((W-24)/totCm,380/Hcm);
+  var Hpx=Hcm*s+12;$('scene').style.height=Hpx+'px';
+  var x0=(W-totCm*s)/2;
+  var p=$('pers');p.style.left=x0+'px';p.style.bottom='12px';p.innerHTML=personSVG(45*s,175*s);
+  var t=$('tab');t.style.left=(x0+85*s)+'px';t.style.bottom=(12+bas*s)+'px';t.style.width=w*s+'px';t.style.height=h*s+'px';
+  $('im1').src=src(cur,1000);
+  $('ratio').textContent='Le tableau fait '+fr(h/175)+' fois la hauteur de la silhouette et '+fr(w/45)+' fois sa largeur.';
+}
+function reel(){
+  var d=D[cur];pxcm=parseInt($('cur').value,10)/8.56;
+  $('carte').style.width=$('cur').value+'px';$('carte').style.height=($('cur').value*5.398/8.56)+'px';
+  var b=$('rb');b.style.width=d[4]*pxcm+'px';b.style.height=d[3]*pxcm+'px';
+  $('im2').src=src(cur,1400);
+  try{localStorage.setItem('calib',$('cur').value)}catch(e){}
+}
+function u32(v,n,o){v.setUint32(o,n,true)}
+function buildGLB(wm,hm,jpg){
+  var pos=new Float32Array([-wm/2,-hm/2,0,wm/2,-hm/2,0,wm/2,hm/2,0,-wm/2,hm/2,0]);
+  var nor=new Float32Array([0,0,1,0,0,1,0,0,1,0,0,1]);
+  var uv=new Float32Array([0,1,1,1,1,0,0,0]);
+  var idx=new Uint16Array([0,1,2,0,2,3]);
+  var pad=(4-jpg.length%4)%4;
+  var binLen=48+48+32+12+jpg.length+pad;
+  var bin=new Uint8Array(binLen);
+  bin.set(new Uint8Array(pos.buffer),0);bin.set(new Uint8Array(nor.buffer),48);
+  bin.set(new Uint8Array(uv.buffer),96);bin.set(new Uint8Array(idx.buffer),128);
+  bin.set(jpg,140);
+  var j={asset:{version:'2.0'},extensionsUsed:['KHR_materials_unlit'],scene:0,scenes:[{nodes:[0]}],nodes:[{mesh:0}],
+    meshes:[{primitives:[{attributes:{POSITION:0,NORMAL:1,TEXCOORD_0:2},indices:3,material:0}]}],
+    materials:[{doubleSided:true,pbrMetallicRoughness:{baseColorTexture:{index:0},metallicFactor:0,roughnessFactor:1},extensions:{KHR_materials_unlit:{}}}],
+    textures:[{source:0,sampler:0}],images:[{bufferView:4,mimeType:'image/jpeg'}],
+    samplers:[{magFilter:9729,minFilter:9987,wrapS:33071,wrapT:33071}],
+    buffers:[{byteLength:binLen}],
+    bufferViews:[{buffer:0,byteOffset:0,byteLength:48,target:34962},{buffer:0,byteOffset:48,byteLength:48,target:34962},{buffer:0,byteOffset:96,byteLength:32,target:34962},{buffer:0,byteOffset:128,byteLength:12,target:34963},{buffer:0,byteOffset:140,byteLength:jpg.length}],
+    accessors:[{bufferView:0,componentType:5126,count:4,type:'VEC3',min:[-wm/2,-hm/2,0],max:[wm/2,hm/2,0]},{bufferView:1,componentType:5126,count:4,type:'VEC3'},{bufferView:2,componentType:5126,count:4,type:'VEC2'},{bufferView:3,componentType:5123,count:6,type:'SCALAR'}]};
+  var js=new TextEncoder().encode(JSON.stringify(j));
+  var jp=(4-js.length%4)%4;
+  var jb=new Uint8Array(js.length+jp);jb.set(js);for(var k=js.length;k<jb.length;k++)jb[k]=32;
+  var tot=12+8+jb.length+8+bin.length;
+  var out=new Uint8Array(tot),v=new DataView(out.buffer);
+  u32(v,0x46546C67,0);u32(v,2,4);u32(v,tot,8);
+  u32(v,jb.length,12);u32(v,0x4E4F534A,16);out.set(jb,20);
+  var o=20+jb.length;
+  u32(v,bin.length,o);u32(v,0x004E4942,o+4);out.set(bin,o+8);
+  return out;
+}
+async function preparer(){
+  var d=D[cur],b=$('prep');b.disabled=true;$('etat').textContent='Téléchargement de l\'image…';
+  try{
+    var r=await fetch(src(cur,2000));
+    if(!r.ok)throw new Error('image '+r.status);
+    var jpg=new Uint8Array(await r.arrayBuffer());
+    var glb=buildGLB(d[4]/100,d[3]/100,jpg);
+    var url=URL.createObjectURL(new Blob([glb],{type:'model/gltf-binary'}));
+    $('mv').setAttribute('src',url);
+    $('etat').textContent='Prêt : '+fr(d[4])+' × '+fr(d[3])+' cm. Touche « Voir sur mon mur ».';
+  }catch(e){$('etat').textContent='Échec : '+e.message}
+  b.disabled=false;
+}
+D.forEach(function(d,i){var b=document.createElement('button');b.textContent=d[0];b.onclick=function(){choisir(i)};$('choix').appendChild(b)});
+try{var c=localStorage.getItem('calib');if(c)$('cur').value=c}catch(e){}
+$('cur').oninput=reel;$('prep').onclick=preparer;
+window.addEventListener('resize',scene);
+$('mv').addEventListener('load',function(){if(!$('mv').canActivateAR)$('etat').textContent+=' (RA indisponible sur ce navigateur : tu peux quand même tourner le tableau en 3D.)'});
+choisir(0);
+</script></body></html>

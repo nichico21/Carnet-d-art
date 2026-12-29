@@ -4,5 +4,41 @@
   "role": "buste",
   "hauteur": 0.55,
   "fichier": "marble_bust_01/marble_bust_01.gltf"
+ },
+ {
+  "id": "ArmChair_01",
+  "role": "fauteuil",
+  "hauteur": 0.95,
+  "styles": [
+   "hotel"
+  ],
+  "fichier": "ArmChair_01/ArmChair_01.gltf"
+ },
+ {
+  "id": "mid_century_lounge_chair",
+  "role": "fauteuil",
+  "hauteur": 0.8,
+  "styles": [
+   "contemporain"
+  ],
+  "fichier": "mid_century_lounge_chair/mid_century_lounge_chair.gltf"
+ },
+ {
+  "id": "bar_chair_round_01",
+  "role": "tabouret",
+  "hauteur": 0.8,
+  "styles": [
+   "loft"
+  ],
+  "fichier": "bar_chair_round_01/bar_chair_round_01.gltf"
+ },
+ {
+  "id": "Chandelier_01",
+  "role": "lustre",
+  "largeur": 0.9,
+  "styles": [
+   "hotel"
+  ],
+  "fichier": "Chandelier_01/Chandelier_01.gltf"
  }
 ]

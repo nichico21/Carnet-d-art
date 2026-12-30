@@ -84,8 +84,23 @@ export const FACETTES = ${JSON.stringify(facettes, null, 2)} as {
   fs.writeFileSync(OUT_FILE, contenu, 'utf-8');
   console.log(`${artworks.length} œuvre(s) écrite(s) dans src/data/artworks.generated.ts`);
 
+  ecrireMouvements();
   synchroniserMusees();
   synchroniserArtistes();
+}
+
+/** La liste des mouvements de la grille d'analyse (vocabulaire), pour la vue « Mouvements » du catalogue. */
+function ecrireMouvements() {
+  const source = path.join(__dirname, 'catalog', 'vocabularies', 'mouvements.json');
+  if (!fs.existsSync(source)) return;
+  const mouvements = JSON.parse(fs.readFileSync(source, 'utf-8'));
+  const contenu = `// Fichier généré automatiquement par scripts/build-app-data.mjs (liste : scripts/catalog/vocabularies/mouvements.json).
+// Ne pas éditer à la main — c'est la liste des mouvements de la grille d'analyse, dans l'ordre chronologique.
+
+export const MOUVEMENTS: string[] = ${JSON.stringify(mouvements, null, 2)};
+`;
+  fs.writeFileSync(path.join(__dirname, '..', 'src', 'data', 'mouvements.generated.ts'), contenu, 'utf-8');
+  console.log(`${mouvements.length} mouvement(s) écrit(s) dans src/data/mouvements.generated.ts`);
 }
 
 /**

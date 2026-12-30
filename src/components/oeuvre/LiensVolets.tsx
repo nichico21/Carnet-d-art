@@ -1,5 +1,5 @@
-import React, { useMemo } from 'react';
-import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import React, { useMemo, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { ARTWORKS } from '../../data/artworks.generated';
 import { CONTENUS_VEILLE } from '../../data/veille.generated';
@@ -19,21 +19,46 @@ const HAUTEUR_RANGEE_LIEES = 140;
 
 // ───────────────────────────── Œuvres liées ─────────────────────────────
 
-/** Les œuvres du même artiste, puis du même mouvement, en rangées à leurs vraies proportions. Toucher une œuvre l'ouvre. */
+/**
+ * Trois sous-onglets : les œuvres du même artiste, du même mouvement, de mêmes thèmes (en rangées à leurs vraies proportions).
+ * Toucher une œuvre l'ouvre. Le sous-onglet ouvert au départ est le premier qui contient des œuvres.
+ */
+const SOUS_ONGLETS_LIEES = [
+  { cle: 'artiste', titre: 'Du même artiste', vide: "Pas d'autre œuvre de cet artiste dans le catalogue pour l'instant." },
+  { cle: 'mouvement', titre: 'Du même mouvement', vide: "Pas d'autre œuvre de ce mouvement pour l'instant (ou mouvement pas encore défini)." },
+  { cle: 'theme', titre: 'De mêmes thèmes', vide: "Pas d'œuvre aux thèmes proches pour l'instant (ou thèmes pas encore définis)." },
+] as const;
+type CleLiees = (typeof SOUS_ONGLETS_LIEES)[number]['cle'];
+
 export function OeuvresLieesVolet({ artwork, onOuvrir }: { artwork: Artwork; onOuvrir: (oeuvre: Artwork) => void }) {
   const { width } = useWindowDimensions();
   const liees = useMemo(() => oeuvresLiees(artwork, ARTWORKS), [artwork]);
-  const groupes = [
-    { cle: 'artiste', titre: 'Du même artiste', liste: liees.memeArtiste },
-    { cle: 'mouvement', titre: 'Du même mouvement', liste: liees.memeMouvement },
-  ].filter((g) => g.liste.length > 0);
+  const listes: Record<CleLiees, Artwork[]> = { artiste: liees.memeArtiste, mouvement: liees.memeMouvement, theme: liees.memeTheme };
+  const premier = (SOUS_ONGLETS_LIEES.find((s) => listes[s.cle].length > 0) ?? SOUS_ONGLETS_LIEES[0]).cle;
+  const [choix, setChoix] = useState<CleLiees>(premier);
+  const actif = SOUS_ONGLETS_LIEES.find((s) => s.cle === choix) ?? SOUS_ONGLETS_LIEES[0];
+  const liste = listes[actif.cle];
 
-  if (groupes.length === 0) return <Text style={styles.vide}>Aucune autre œuvre liée pour l'instant.</Text>;
   return (
-    <View style={styles.volet}>
-      {groupes.map((g) => (
-        <GroupeOeuvres key={g.cle} titre={g.titre} liste={g.liste} largeur={width - 2 * MARGE} onOuvrir={onOuvrir} />
-      ))}
+    <View>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.pastilles}>
+        {SOUS_ONGLETS_LIEES.map((s) => {
+          const on = s.cle === actif.cle;
+          return (
+            <Pressable key={s.cle} onPress={() => setChoix(s.cle)} style={[styles.pastille, on && styles.pastilleActive]} accessibilityRole="tab" accessibilityState={{ selected: on }}>
+              <Text style={[styles.pastilleTexte, on && styles.pastilleTexteActif]}>{s.titre}</Text>
+              <Text style={[styles.pastilleNombre, on && styles.pastilleTexteActif]}>{listes[s.cle].length}</Text>
+            </Pressable>
+          );
+        })}
+      </ScrollView>
+      {liste.length === 0 ? (
+        <Text style={styles.vide}>{actif.vide}</Text>
+      ) : (
+        <View style={styles.volet}>
+          <GroupeOeuvres key={actif.cle} titre="" liste={liste} largeur={width - 2 * MARGE} onOuvrir={onOuvrir} />
+        </View>
+      )}
     </View>
   );
 }
@@ -41,8 +66,8 @@ export function OeuvresLieesVolet({ artwork, onOuvrir }: { artwork: Artwork; onO
 function GroupeOeuvres({ titre, liste, largeur, onOuvrir }: { titre: string; liste: Artwork[]; largeur: number; onOuvrir: (oeuvre: Artwork) => void }) {
   const rangees = useMemo(() => construireRangees(liste, { largeur, ecart: ECART_GRILLE, hauteurCible: HAUTEUR_RANGEE_LIEES }), [liste, largeur]);
   return (
-    <View style={styles.groupe}>
-      <Text style={styles.titreGroupe}>{titre}</Text>
+    <View style={styles.groupeLiees}>
+      {titre ? <Text style={styles.titreGroupe}>{titre}</Text> : null}
       {rangees.map((r) => (
         <RangeeOeuvres key={r.key} rangee={r} ecart={ECART_GRILLE} onPressItem={onOuvrir} />
       ))}
@@ -103,6 +128,13 @@ const styles = StyleSheet.create({
   volet: { paddingHorizontal: MARGE, paddingTop: 8 },
   vide: { paddingHorizontal: MARGE, paddingTop: 8, fontFamily: fonts.ui, fontSize: 15, lineHeight: 22, color: colors.textSecondary },
   groupe: { marginTop: 18 },
+  groupeLiees: { marginTop: 10 },
+  pastilles: { paddingHorizontal: MARGE, paddingTop: 14, paddingBottom: 6, gap: 8 },
+  pastille: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 14, paddingVertical: 8, borderRadius: 20, backgroundColor: colors.stone },
+  pastilleActive: { backgroundColor: colors.textPrimary },
+  pastilleTexte: { fontFamily: fonts.uiMedium, fontSize: 14, color: colors.textPrimary },
+  pastilleNombre: { fontFamily: fonts.ui, fontSize: 12, color: colors.textSecondary },
+  pastilleTexteActif: { color: colors.surface },
   titreGroupe: { marginBottom: 10, fontFamily: fonts.display, fontSize: 21, color: colors.textPrimary },
   promo: { flexDirection: 'row', gap: 10, marginTop: 14, padding: 14, borderRadius: 14, backgroundColor: colors.accentSoft },
   promoTextes: { flex: 1 },

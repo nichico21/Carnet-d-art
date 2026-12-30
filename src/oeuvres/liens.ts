@@ -55,13 +55,17 @@ export function anneeDe(annee?: string | null): number | null {
 export interface OeuvresLiees {
   memeArtiste: Artwork[];
   memeMouvement: Artwork[];
+  memeTheme: Artwork[];
 }
 
 /**
- * Les œuvres à proposer à partir d'une œuvre : d'abord celles du même artiste, puis celles du même mouvement (d'autres artistes).
- * Dans chaque groupe, les plus proches dans le temps passent en premier.
+ * Les œuvres à proposer à partir d'une œuvre, en trois groupes :
+ *  - du même artiste ;
+ *  - du même mouvement (d'autres artistes) ;
+ *  - de mêmes thèmes (d'autres artistes) : celles qui partagent au moins un thème, les plus semblables d'abord.
+ * Dans chaque groupe, les plus proches dans le temps passent en premier (pour les thèmes, après le nombre de thèmes en commun).
  */
-export function oeuvresLiees(artwork: Artwork, toutes: readonly Artwork[], max = 6): OeuvresLiees {
+export function oeuvresLiees(artwork: Artwork, toutes: readonly Artwork[], max = 12): OeuvresLiees {
   const annee = anneeDe(artwork.annee);
   const ecart = (a: Artwork) => {
     const x = anneeDe(a.annee);
@@ -75,7 +79,18 @@ export function oeuvresLiees(artwork: Artwork, toutes: readonly Artwork[], max =
     mouvement && mouvement !== 'non determine'
       ? trier(toutes.filter((a) => a.id !== artwork.id && normaliserNom(a.artiste) !== artiste && normaliserNom(a.mouvement) === mouvement)).slice(0, max)
       : [];
-  return { memeArtiste, memeMouvement };
+  const themes = new Set((artwork.themes ?? []).map(normaliserNom).filter(Boolean));
+  const enCommun = (a: Artwork) => (a.themes ?? []).reduce((n, t) => n + (themes.has(normaliserNom(t)) ? 1 : 0), 0);
+  const memeTheme =
+    themes.size > 0
+      ? toutes
+          .filter((a) => a.id !== artwork.id && normaliserNom(a.artiste) !== artiste && enCommun(a) > 0)
+          .map((a) => ({ a, n: enCommun(a) }))
+          .sort((x, y) => y.n - x.n || ecart(x.a) - ecart(y.a) || x.a.id.localeCompare(y.a.id))
+          .slice(0, max)
+          .map((x) => x.a)
+      : [];
+  return { memeArtiste, memeMouvement, memeTheme };
 }
 
 export interface ContenusLies<T> {

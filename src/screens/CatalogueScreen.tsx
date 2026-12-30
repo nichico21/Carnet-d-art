@@ -4,6 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
 import { ARTWORKS, FACETTES } from '../data/artworks.generated';
 import { ARTISTES } from '../data/artistes.generated';
+import { MOUVEMENTS } from '../data/mouvements.generated';
 import { MUSEES } from '../data/musees.generated';
 import { Artiste } from '../types/artiste';
 import { Artwork } from '../types/artwork';
@@ -12,12 +13,14 @@ import { ArtisteDetail } from '../components/artistes/ArtisteDetail';
 import { ArtistesView } from '../components/artistes/ArtistesView';
 import { ArtworkDetail } from '../components/ArtworkDetail';
 import { ECART_GRILLE, MARGE_LISTE, Rangee, RangeeOeuvres, useRangees } from '../components/RangeeOeuvres';
-import { CategoryList } from '../components/CategoryList';
+import { MouvementsView } from '../components/MouvementsView';
+import { RechercheOeuvres } from '../components/RechercheOeuvres';
 import { FilterBar, FiltresActifs } from '../components/FilterBar';
 import { MuseeDetail } from '../components/musees/MuseeDetail';
 import { MuseesView } from '../components/musees/MuseesView';
 import { TriOeuvres } from '../components/TriOeuvres';
 import { correspondEpoque, trierEpoques } from '../oeuvres/epoque';
+import { filtrerParRecherche } from '../oeuvres/recherche';
 import { OrdreOeuvres, trierParAnnee } from '../oeuvres/tri';
 import { FiltreCatalogue, consommerFiltreEnAttente, ecouterFiltreCatalogue } from '../store/filtreCatalogue';
 import { colors } from '../theme/colors';
@@ -45,7 +48,8 @@ export function CatalogueScreen() {
   const [vue, setVue] = useState<(typeof VUES)[number]>('Œuvres');
   const [filtres, setFiltres] = useState<FiltresActifs>({});
   const [ordre, setOrdre] = useState<OrdreOeuvres>('aleatoire');
-    const liste = useRef<FlatList<Rangee>>(null);
+  const [recherche, setRecherche] = useState('');
+  const liste = useRef<FlatList<Rangee>>(null);
   // les époques de la liste de filtres sont classées du plus ancien siècle au plus récent
   const facettes = useMemo(() => ({ ...FACETTES, epoques: trierEpoques(FACETTES.epoques) }), []);
   const { notes, favoris, setNote, toggleFavori } = useCarnet();
@@ -73,7 +77,9 @@ export function CatalogueScreen() {
 
   // « Aléatoire » garde la liste mélangée ci-dessus ; les deux autres ordres sont chronologiques
   const affichees = useMemo(() => (ordre === 'aleatoire' ? data : trierParAnnee(data, ordre)), [data, ordre]);
-      const rangees = useRangees(affichees);
+  // La recherche par nom réduit la liste sans la remélanger : l'ordre reste stable pendant la frappe
+  const visibles = useMemo(() => filtrerParRecherche(affichees, recherche), [affichees, recherche]);
+  const rangees = useRangees(visibles);
 
   // Une fiche d'œuvre peut demander d'ouvrir le catalogue filtré sur un artiste ou un musée
   useEffect(() => {
@@ -86,6 +92,11 @@ export function CatalogueScreen() {
     if (enAttente) appliquer(enAttente);
     return ecouterFiltreCatalogue(appliquer);
   }, []);
+
+  const changerRecherche = (texte: string) => {
+    setRecherche(texte);
+    liste.current?.scrollToOffset({ offset: 0, animated: false });
+  };
 
   const changerOrdre = (o: OrdreOeuvres) => {
     setOrdre(o);
@@ -117,17 +128,21 @@ export function CatalogueScreen() {
         ))}
       </View>
 
-      {vue !== 'Musées' && vue !== 'Artistes' && <FilterBar facettes={facettes} filtres={filtres} onChange={setFiltres} />}
+      {vue === 'Œuvres' && <FilterBar facettes={facettes} filtres={filtres} onChange={setFiltres} />}
 
-      {vue === 'Œuvres' && data.length > 0 && <TriOeuvres nombre={data.length} ordre={ordre} onChange={changerOrdre} />}
+      {vue === 'Œuvres' && <RechercheOeuvres valeur={recherche} onChange={changerRecherche} />}
+
+      {vue === 'Œuvres' && data.length > 0 && <TriOeuvres nombre={visibles.length} ordre={ordre} onChange={changerOrdre} />}
 
       {vue === 'Œuvres' && (
-        data.length === 0 ? (
-          <Text style={styles.vide}>Aucune œuvre ne correspond à ces filtres.</Text>
+        visibles.length === 0 ? (
+          <Text style={styles.vide}>
+            {recherche.trim() ? `Aucune œuvre ou aucun artiste ne correspond à « ${recherche.trim()} ».` : 'Aucune œuvre ne correspond à ces filtres.'}
+          </Text>
         ) : (
           <FlatList
             ref={liste}
-                        data={rangees}
+            data={rangees}
             keyExtractor={(r) => r.key}
             renderItem={({ item }) => <RangeeOeuvres rangee={item} ecart={ECART_GRILLE} onPressItem={setSelected} />}
             contentContainerStyle={styles.list}
@@ -135,12 +150,14 @@ export function CatalogueScreen() {
             maxToRenderPerBatch={4}
             windowSize={7}
             removeClippedSubviews
+            keyboardShouldPersistTaps="handled"
+            keyboardDismissMode="on-drag"
           />
         )
       )}
 
       {vue === 'Mouvements' && (
-        <CategoryList items={FACETTES.mouvements} onSelect={(v) => { setFiltres({ mouvement: v }); setVue('Œuvres'); }} />
+        <MouvementsView mouvements={MOUVEMENTS} facettes={FACETTES.mouvements} onSelect={(v) => { setFiltres({ mouvement: v }); setVue('Œuvres'); }} />
       )}
       {vue === 'Artistes' && (
         <ArtistesView
@@ -206,6 +223,8 @@ export function CatalogueScreen() {
           setSelected(null);
           (navigation.navigate as (name: string, params?: object) => void)('Boutique', { artworkId });
         }}
+        liste={visibles}
+        onChangerOeuvre={setSelected}
       />
     </SafeAreaView>
   );

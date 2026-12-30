@@ -156,6 +156,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q104032530",
+    "titre": "Still Life with Fish",
+    "artiste": "William Merritt Chase",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Still%20Life%20with%20Fish%20-%20Vanderbilt%20Fine%20Arts%20Gallery%20-%201979.0203P.tif",
+    "technique": "peinture à l'huile",
+    "dimensions": "17.5 × 21.5 cm",
+    "lieuConservation": "Vanderbilt University Fine Arts Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q104061291",
     "titre": "Portrait of Ria Munch III",
     "artiste": "Gustav Klimt",
@@ -275,6 +289,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q104443895",
+    "titre": "Portrait de Léon Ohnet",
+    "artiste": "Thomas Couture",
+    "annee": "1841",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Couture%20-%20Portrait%20de%20L%C3%A9on%20Ohnet%20-%20PPP2124%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117 × 89.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q104443969",
     "titre": "Roses de Trianon",
     "artiste": "Henri Le Sidaner",
@@ -320,6 +349,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q104445389",
+    "titre": "Le Verrier",
+    "artiste": "Fernand Cormon",
+    "annee": "1893",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20Cormon%20-%20Le%20Verrier%20-%20PDUT1398%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56 × 38 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q104445496",
     "titre": "Eugénie-Marie Gadiffet-Caillard dite Germaine Dawis",
     "artiste": "Jean-Jacques Henner",
@@ -327,6 +371,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Jacques%20Henner%20-%20Eug%C3%A9nie-Marie%20Gadiffet-Caillard%20dite%20Germaine%20Dawis%20-%20PPP190%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "55 × 33.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q104445508",
+    "titre": "Portrait de Carrier-Belleuse",
+    "artiste": "Fernand Cormon",
+    "annee": "1877",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20Cormon%20-%20Portrait%20de%20Carrier-Belleuse%20-%20PPP2118%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81.5 × 66 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q104445510",
+    "titre": "L'âge de Fer",
+    "artiste": "Fernand Cormon",
+    "annee": "1914",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20Cormon%20-%20L%27%C3%A2ge%20de%20Fer%20-%20PPP2119%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 80.5 cm",
     "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -448,6 +522,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Carolus-Duran.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "116.8 × 96 cm",
+    "lieuConservation": "Clark Art Institute",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q104773715",
+    "titre": "Malvern Hall",
+    "artiste": "John Constable",
+    "annee": "1821",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20Malvern%20Hall.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54.1 × 78.3 cm",
     "lieuConservation": "Clark Art Institute",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -708,6 +797,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q105296824",
+    "titre": "Portrait de Cosme I de Médicis en armure.",
+    "artiste": "Bronzino",
+    "annee": "1545",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronzino%20Cosimo%20de%27%20Medici.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 59 cm",
+    "lieuConservation": "musée national de Poznań",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q105444311",
     "titre": "Petite danseuse de quatorze ans",
     "artiste": "Edgar Degas",
@@ -727,6 +831,57 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1929",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peder%20m%C3%B8rk%20m%C3%B8nsted%20a%20village%20in%20the%20snow093636%29.jpg",
     "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105477202",
+    "titre": "Rue Droite, in Old Nice",
+    "artiste": "Frederick Arthur Bridgman",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20arthur%20bridgman%20rue%20droite%20dans%20le%20vieux%20nice%20105510%29.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105477270",
+    "titre": "Arab Women's Day in the Cemetery, Bou-Kobrine",
+    "artiste": "Frederick Arthur Bridgman",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20arthur%20bridgman%20arab%20womens%20day%20in%20the%20cemetery%20bou-kobrine105955%29.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105497827",
+    "titre": "Woman Of Algiers On A Balcony",
+    "artiste": "Frederick Arthur Bridgman",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/WOMAN%20OF%20ALGIERS%20ON%20A%20BALCONY%20%28A%20VARIANT%29%20.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q105534853",
+    "titre": "Damoclès",
+    "artiste": "Thomas Couture",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Damocl%C3%A8s%2C%20par%20Thomas%20Couture.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "205 × 155.7 cm",
+    "lieuConservation": "musée des Beaux-Arts de Caen",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -1459,6 +1614,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q106729681",
+    "titre": "Portrait de Madame Cormon",
+    "artiste": "Fernand Cormon",
+    "annee": "1887",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beaux-Arts%20de%20Carcassonne%20-%20Portrait%20de%20Madame%20Cormon%20%281887%29%20-%20Fernand%20Cormon.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "32 × 24 cm",
+    "lieuConservation": "musée des Beaux-Arts de Carcassonne",
+    "ville": "Carcassonne",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q106767637",
     "titre": "La plage à Trouville",
     "artiste": "Eugène Boudin",
@@ -1514,6 +1684,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée des Beaux-Arts de Mulhouse",
     "ville": "Mulhouse",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106839876",
+    "titre": "Rébecca à la fontaine",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1848",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebecca%20%C3%A0%20la%20fontaine%20-%20Decamps%20-%20Mus%C3%A9e%20Cond%C3%A9.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30 × 41 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106856413",
+    "titre": "George Washington (1732-1799)",
+    "artiste": "John Trumbull",
+    "annee": "1793",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Trumbull%20-%20George%20Washington%20%281732-1799%29%20-%20H54%20-%20Harvard%20Art%20Museums.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76.8 × 61 cm",
+    "lieuConservation": "musées d'art de Harvard",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -1575,6 +1775,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q107170599",
+    "titre": "Sœur carmélite donnant l’aumône",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Narbonne%29%20Soeur%20carm%C3%A9lite%20donnant%20l%27aumone%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20Narbonne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 73 cm",
+    "lieuConservation": "musée d'art et d'histoire de Narbonne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -1744,6 +1959,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q10749451",
+    "titre": "Le Sacrifice d'Isaac",
+    "artiste": "Rembrandt",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20Harmensz.%20van%20Rijn%20035.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "193 × 132 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q107526701",
     "titre": "Le devin Tirésias se métamorphosant en femme",
     "artiste": "Pietro della Vecchia",
@@ -1862,6 +2092,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q107863397",
+    "titre": "Le harem, scène des Mille et Une nuits",
+    "artiste": "Fernand Cormon",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cormon%20Fernand%20Le%20harem%20Oil%20On%20Canvas.jpg",
+    "technique": "toile",
+    "dimensions": "53 × 64 cm",
+    "lieuConservation": "musée d'art et d'histoire de Narbonne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q108157771",
     "titre": "Impressions de Londres",
     "artiste": "Anders Zorn",
@@ -1918,6 +2163,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q108441534",
+    "titre": "Crucifiement de saint Pierre",
+    "artiste": "Guido Reni",
+    "annee": "1604",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%2C%20Crocifissione%20di%20San%20Pietro%2C%201604-05%20-FG.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "305 × 175 cm",
+    "lieuConservation": "Pinacothèque vaticane",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -2011,6 +2271,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q109051113",
+    "titre": "Ariadne",
+    "artiste": "Guido Reni",
+    "annee": "1639",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20%281575-1642%29%20-%20Arianna%20%281640%29%20-%20Bologna%20Pinacoteca%20Nazionale%20-%2026-04-2012%209-26-02.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Pinacothèque nationale de Bologne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q109078177",
     "titre": "Rêverie en la Nuit",
     "artiste": "Alphonse Osbert",
@@ -2048,6 +2323,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1091086",
+    "titre": "Tres de mayo",
+    "artiste": "Francisco de Goya",
+    "annee": "1814",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Goya%20y%20Lucientes%20-%20Los%20fusilamientos%20del%20tres%20de%20mayo%20-%201814.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "268 × 347 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1091213",
+    "titre": "Le Christ mort avec les instruments de la Passion",
+    "artiste": "Annibale Carracci",
+    "annee": "1582",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annibale%20carracci%2C%20salma%20di%20cristo.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "70.7 × 88.8 cm",
+    "lieuConservation": "Staatsgalerie Stuttgart",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -2098,6 +2403,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q109925916",
+    "titre": "Saint Michel Archange terrassant le démon",
+    "artiste": "Guido Reni",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GuidoReni%20MichaelDefeatsSatan.jpg",
+    "technique": "soie",
+    "dimensions": "293 × 202 cm",
+    "lieuConservation": "église Santa Maria della Concezione dei Cappuccini",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q109969400",
     "titre": "Pifferaro",
     "artiste": "Jean-Léon Gérôme",
@@ -2123,6 +2443,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q110015681",
+    "titre": "Saint John the Baptist",
+    "artiste": "Bronzino",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnolo%20di%20Cosimo%20detto%20Bronzino%20%28Firenze%201503%20-%201572%29%20-%20San%20Giovanni%20Battista%20%28Ritratto%20di%20Giovanni%20de%E2%80%99%20Medici%29%20-%20444%20-%20Galleria%20Borghese.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "120 × 92 cm",
+    "lieuConservation": "collection Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q110089963",
+    "titre": "Hussard fumant la pipe",
+    "artiste": "Édouard Detaille",
+    "annee": "1910",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20Detaille%20-%20Hussard%20fumant%20la%20pipe%2002.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "61.5 × 50.5 cm",
+    "lieuConservation": "musée Massey",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -2165,6 +2515,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "175 × 125 cm",
     "lieuConservation": "musée Unterlinden",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q110389626",
+    "titre": "Fighting Putti",
+    "artiste": "Guido Reni",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Putti%20fighting%20-%20Guido%20Reni%20%281575-1642%29%20-%20Galleria%20Doria-Pamphili%20-%20Rome.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "120 × 152 cm",
+    "lieuConservation": "Galerie Doria-Pamphilj",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -2305,6 +2670,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q11092366",
+    "titre": "Le Déjeuner",
+    "artiste": "François Boucher",
+    "annee": "0173",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Boucher%20002.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81.5 × 65.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1109340",
     "titre": "La Force",
     "artiste": "Sandro Botticelli",
@@ -2381,6 +2761,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q110975429",
+    "titre": "The Autumn",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1572",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arcimboldo%20Autumn%201572%20%28private%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92.71 × 71.76 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/0747fe1232cbce9eb073cf0e8e6e533b",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q111042707",
     "titre": "Glorification de saint François",
     "artiste": "Giotto",
@@ -2438,6 +2833,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q111132791",
+    "titre": "Portrait of the Sculptor Nicolas Le Brun",
+    "artiste": "Charles Le Brun",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Le%20Brun%20003.jpg",
+    "technique": "toile",
+    "dimensions": "87 × 69 cm",
+    "lieuConservation": "Residenzgalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q111182814",
     "titre": "Summer Evening",
     "artiste": "Anders Zorn",
@@ -2467,6 +2877,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q111381253",
+    "titre": "Vierge à l'Enfant avec sainte Élisabeth et saint Jean-Baptiste",
+    "artiste": "Bronzino",
+    "annee": "1542",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgin%20and%20Child%20with%20Saint%20Elizabeth%20and%20Saint%20John%20the%20Baptist%20-2019.116%20The%20J.%20Paul%20Getty%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "102.7 × 83.4 cm",
+    "lieuConservation": "musée J. Paul Getty",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1113824",
     "titre": "Gaspar de Guzmán, comte-duc d'Olivares, à cheval",
     "artiste": "Diego Vélasquez",
@@ -2490,6 +2915,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "244 × 203 cm",
     "lieuConservation": "cathédrale d'Orihuela",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1114329",
+    "titre": "Saint Augustin dans son cabinet de travail",
+    "artiste": "Sandro Botticelli",
+    "annee": "1480",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20botticelli%2C%20sant%27agostino%20nello%20studio%2C%201480%20circa%2C%20dall%27ex-coro%20dei%20frati%20umiliati%2C%2001.jpg",
+    "technique": "tempera",
+    "dimensions": "152 × 112 cm",
+    "lieuConservation": "église Ognissanti",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -2542,6 +2982,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1114913",
+    "titre": "L'Adoration des bergers",
+    "artiste": "Le Greco",
+    "annee": "1612",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20adoraci%C3%B3n%20de%20los%20pastores%20%28El%20Greco%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "319 × 180 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q111496870",
     "titre": "Winter on the Balcony",
     "artiste": "Harald Sohlberg",
@@ -2550,6 +3005,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "69.3 × 91.5 cm",
     "lieuConservation": "Musée national de Norvège",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1115413",
+    "titre": "Histoire de Virginie Romana",
+    "artiste": "Sandro Botticelli",
+    "annee": "1505",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/VirginiaBotticelli.jpg",
+    "technique": "tempera",
+    "dimensions": "83.3 × 165.5 cm",
+    "lieuConservation": "Académie Carrara",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -2671,6 +3141,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "81.3 × 65.4 cm",
     "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q111821633",
+    "titre": "Apostles James the Younger and Bartholomew",
+    "artiste": "Duccio di Buoninsegna",
+    "annee": "1309",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Duccio%20di%20Buoninsegna%20051.jpg",
+    "lieuConservation": "Museo dell'Opera del Duomo",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -2887,6 +3370,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q112056949",
+    "titre": "Moïse présentant les tables de la Loi",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1663",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mo%C3%AFse%20pr%C3%A9sentant%20les%20tables%20de%20la%20Loi.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117.6 × 89.5 cm",
+    "lieuConservation": "musée de Picardie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q112074854",
     "titre": "Ophélie",
     "artiste": "Odilon Redon",
@@ -2895,6 +3393,19 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Ian Woodner Family Collection",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q112080503",
+    "titre": "Le Sacrifice de Manué",
+    "artiste": "Eustache Le Sueur",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Ingres-Bourdelle%20-%20Le%20Sacrifice%20de%20Manu%C3%A9%20-%20Eustache%20Lesueur%20-%20MI.867.10.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "musée Ingres-Bourdelle",
+    "ville": "Montauban",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -2947,6 +3458,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert%20van%20Eyck%20008.jpg",
     "technique": "peinture à l'huile",
     "lieuConservation": "hôtel de ville de Gand",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q112185951",
+    "titre": "La Tentation de saint Antoine",
+    "artiste": "Paul Véronèse",
+    "annee": "1552",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Temptation%20of%20St%20Anthony%20by%20Paolo%20Veronese.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "198.2 × 149.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de Caen",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -3117,6 +3643,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1131272",
+    "titre": "Les Tentations du Christ",
+    "artiste": "Sandro Botticelli",
+    "annee": "1480",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/05%20Tentaciones%20de%20Cristo%20%28Botticelli%29.jpg",
+    "technique": "fresque",
+    "dimensions": "345 × 555 cm",
+    "lieuConservation": "chapelle Sixtine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1132723",
     "titre": "La Ronde des prisonniers",
     "artiste": "Vincent van Gogh",
@@ -3207,6 +3748,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1134060",
+    "titre": "Suzanne et les vieillards",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1606",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Susanna%20and%20the%20Elders%20%28Galleria%20Borghese%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "94 × 66 cm",
+    "lieuConservation": "collection Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q113415821",
     "titre": "Psamathe",
     "artiste": "Frederic Leighton",
@@ -3229,6 +3786,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "109.2 × 158.1 cm",
     "lieuConservation": "Royal Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q11345762",
+    "titre": "Jupiter et Callisto",
+    "artiste": "François Boucher",
+    "annee": "1744",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Boucher%20-%20Jupiter%20et%20Callisto.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 72 cm",
+    "lieuConservation": "musée des Beaux-Arts Pouchkine",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -3394,6 +3966,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1140358",
+    "titre": "Les Bergers d'Arcadie",
+    "artiste": "Nicolas Poussin",
+    "annee": "1638",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Bergers%20d%27Arcadie%20-%20Nicolas%20Poussin%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%207300%20%3B%20MR%202339.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "85 × 121 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q114038451",
     "titre": "Le triomphe de Marie de Médicis",
     "artiste": "Carolus-Duran",
@@ -3417,6 +4004,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/87da276809fd6e272ffbe2e52b5a2064",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q114354191",
+    "titre": "Lecture à l'Hôtel de Ville de Paris de la Déclaration des Députés et de la Proclamation du Duc d'Orléans, lieutenant général du Royaume (31 juillet 1830)",
+    "artiste": "François Gérard",
+    "annee": "1836",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9rard%20-%20Lecture%20%C3%A0%20l%27h%C3%B4tel%20de%20ville%20de%20la%20proclamation%20des%20d%C3%A9put%C3%A9s%20%2831%20juillet%201830%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "550 × 442 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -3450,6 +4052,21 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1144620",
+    "titre": "Bacchus",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1497",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20Bacchus.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Musée national du Bargello",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -3510,6 +4127,47 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q114648680",
+    "titre": "L'Entrée du Christ à Jérusalem",
+    "artiste": "Charles Le Brun",
+    "annee": "1688",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Brun%20Entr%C3%A9e%20du%20Christ%20%C3%A0%20J%C3%A9rusalem%20Saint-Etienne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "153 × 214 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q114863423",
+    "titre": "Desert Travelers",
+    "artiste": "Frederick Arthur Bridgman",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Desert%20Travelers%27%20by%20Fredrick%20Arthur%20Bridgman.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q114878058",
+    "titre": "Les Tailleurs de pierre",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1825",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Tailleurs%20de%20pierre%20%28Gabriel%20Decamps%29.jpg",
+    "technique": "toile",
+    "lieuConservation": "musée d'art moderne André-Malraux",
+    "ville": "Le Havre",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q115047419",
     "titre": "L'orientale",
     "artiste": "Eugène Fromentin",
@@ -3549,6 +4207,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1150997",
+    "titre": "Saturne dévorant un de ses enfants",
+    "artiste": "Francisco de Goya",
+    "annee": "1820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Goya%2C%20Saturno%20devorando%20a%20su%20hijo%20%281819-1823%29.jpg",
+    "technique": "mur",
+    "dimensions": "143.5 × 81.4 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -3778,6 +4451,80 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q115669584",
+    "titre": "Junon au milieu des nuées",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1735",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Junon%20au%20milieu%20des%20nu%C3%A9es%2C%20par%20Giambattista%20Tiepolo.jpg",
+    "dimensions": "350 × 210 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115669905",
+    "titre": "L'Élévation de la Croix",
+    "artiste": "Charles Le Brun",
+    "annee": "1685",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27%C3%89l%C3%A9vation%20de%20la%20Croix%2C%20par%20Charles%20Le%20Brun.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "155 × 197 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115673670",
+    "titre": "La Marchande d'amours",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1763",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph-Marie%20Vien%20-%20La%20Marchande%20d%27Amours%201763.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 122 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115675911",
+    "titre": "L'Assomption",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Champaigne%20Assomption%20Grenoble.jpg",
+    "technique": "toile",
+    "dimensions": "354 × 179 cm",
+    "lieuConservation": "musée de Grenoble",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115676120",
+    "titre": "La Résurrection de Lazare",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Champaigne%20R%C3%A9surrection%20de%20Lazare%20Grenoble.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "384 × 302 cm",
+    "lieuConservation": "musée de Grenoble",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q115676601",
     "titre": "Saint Jean-Baptiste",
     "artiste": "Guido Reni",
@@ -3831,6 +4578,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/DINET%20%C3%89tienne%20La%20Balan%C3%A7oire%20Huile%20sur%20toile.jpg",
     "technique": "toile",
     "dimensions": "130.6 × 109.7 cm",
+    "lieuConservation": "musée des Beaux-Arts de Reims",
+    "ville": "Reims",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q115748709",
+    "titre": "Saint Jérôme",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1751",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/VIEN%20Joseph-Marie%20%28Attribu%C3%A9%20%C3%A0%29%20Saint%20J%C3%A9r%C3%B4me%20Huile%20sur%20toile.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98.7 × 135.8 cm",
     "lieuConservation": "musée des Beaux-Arts de Reims",
     "ville": "Reims",
     "pays": "France",
@@ -4289,6 +5051,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q11695670",
+    "titre": "Jeune Fille au cadre",
+    "artiste": "Rembrandt",
+    "annee": "1641",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20Girl%20in%20a%20Picture%20Frame.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "105.5 × 76 cm",
+    "lieuConservation": "palais royal de Varsovie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1169874",
     "titre": "La Jeune Fille au verre de vin",
     "artiste": "Johannes Vermeer",
@@ -4297,6 +5074,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "78 × 67.5 cm",
     "lieuConservation": "musée Herzog Anton Ulrich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1170194",
+    "titre": "La Vierge de la fête du rosaire",
+    "artiste": "Artiste inconnu",
+    "annee": "1506",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%20Das%20Rosenkranzfest%20%281506%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "162 × 192 cm",
+    "lieuConservation": "Galerie nationale de Prague",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -4342,6 +5134,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "191.5 × 279 cm",
     "lieuConservation": "Rijksmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q11710021",
+    "titre": "Homère",
+    "artiste": "Rembrandt",
+    "annee": "1663",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20Harmensz.%20van%20Rijn%20061.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "107 × 82 cm",
+    "lieuConservation": "Mauritshuis",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -4453,6 +5260,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q11729455",
+    "titre": "Danae and Jupiter",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1736",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Danae%20e%20Giove%20-%20Giambattista%20Tiepolo%20c.1736%20-%20Universitet%20Konsthistoriska%20Institutionen%2C%20Stockholm.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "41 × 53 cm",
+    "lieuConservation": "université de Stockholm",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q11740522",
     "titre": "La Femme à la puce",
     "artiste": "Georges de La Tour",
@@ -4512,6 +5334,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q11750116",
+    "titre": "L'Empire de Flore",
+    "artiste": "Nicolas Poussin",
+    "annee": "1631",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20L%27Empire%20de%20Flore.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "131 × 181 cm",
+    "lieuConservation": "Collections d'Art d'État de Dresde",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1175910",
+    "titre": "Le Sauvetage",
+    "artiste": "John Everett Millais",
+    "annee": "1855",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20The%20rescue%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "121.5 × 83.6 cm",
+    "lieuConservation": "musée national du Victoria",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q117815479",
     "titre": "La Joconde aux clés",
     "artiste": "Fernand Léger",
@@ -4556,6 +5408,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q11784782",
+    "titre": "Moïse et le Serpent d'airain",
+    "artiste": "Antoine van Dyck",
+    "annee": "1618",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20-%20The%20Brazen%20Serpent.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "205 × 235 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q11791202",
     "titre": "Visiteur inattendu",
     "artiste": "Ilia Répine",
@@ -4564,6 +5431,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "160.5 × 167.5 cm",
     "lieuConservation": "Galerie Tretiakov",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q11798846",
+    "titre": "Déposition de Croix",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1528",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%20Fiorentino%20-%20Deposition%20from%20the%20Cross%20-%20WGA20130.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "270 × 201 cm",
+    "lieuConservation": "église San Lorenzo de Sansepolcro",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -4611,6 +5493,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée d'art de São Paulo",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q118174111",
+    "titre": "Femme sur une plage",
+    "artiste": "Fernand Cormon",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Albi%29%20Femme%20sur%20une%20plage%20-%20Fernand%20Cormon%20-%20vers%201874.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "28.5 × 34.5 cm",
+    "lieuConservation": "musée Toulouse-Lautrec",
+    "ville": "Albi",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -4767,6 +5664,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q118859377",
+    "titre": "Portrait de Henri VIII d'Angleterre",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1540",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%20%28attributed%29%2C%20Portrait%20of%20Henry%20VIII%2C%20c.%201537.%20Oil%20on%20panel.%20Palazzo%20Barberini%2C%20Galleria%20Nazionale%20d%E2%80%99Arte%20Antica%2C%20Rome.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "88.5 × 74.5 cm",
+    "lieuConservation": "Galerie nationale d'art ancien",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q119072372",
     "titre": "Omnia vanitas",
     "artiste": "William Dyce",
@@ -4790,6 +5702,51 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "65 × 54.5 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119081133",
+    "titre": "A Bashi-Bazouk",
+    "artiste": "John Frederick Lewis",
+    "annee": "1854",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20A%20Bashi-Bazouk%20-%20PRSMG%20%2C%20P374%20-%20Harris%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "29.8 × 24.7 cm",
+    "lieuConservation": "Harris Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119083403",
+    "titre": "Spring (Apple Blossoms)",
+    "artiste": "John Everett Millais",
+    "annee": "1859",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20Spring%20%28Apple%20Blossoms%29.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "113 × 176.3 cm",
+    "lieuConservation": "Lady Lever Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119086004",
+    "titre": "Virgin and Child",
+    "artiste": "Cimabue",
+    "annee": "1870",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cimabue%20%28c.1240-1302%29%20%28forgery%20of%29%20-%20Virgin%20and%20Child%20-%20P.1947.LF.63%20-%20Courtauld%20Gallery.jpg",
+    "technique": "tempera",
+    "dimensions": "59.9 × 45.1 cm",
+    "lieuConservation": "galerie Courtauld",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -4834,6 +5791,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Briton%20Riviere%20%281840-1920%29%20-%20Daniel%20in%20the%20Lion%27s%20Den%20-%20WAG%202700%20-%20Walker%20Art%20Gallery.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "98.5 × 152.5 cm",
+    "lieuConservation": "Walker Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119117759",
+    "titre": "Indoor Gossip, Cairo",
+    "artiste": "John Frederick Lewis",
+    "annee": "1873",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20Indoor%20Gossip%2C%20Cairo%20-%20O.1961.1%20-%20Whitworth%20Art%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30.4 × 20.2 cm",
+    "lieuConservation": "Whitworth Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119118206",
+    "titre": "The Diligence",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1873",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Arthur%20Bridgman%20%281847-1928%29%20-%20The%20Diligence%20-%20WAG%201777%20-%20Walker%20Art%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 130.5 cm",
     "lieuConservation": "Walker Art Gallery",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -4909,6 +5896,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Briton%20Riviere%20%281840-1920%29%20-%20An%20Anxious%20Moment%20-%20THC0062%20-%20Royal%20Holloway%2C%20University%20of%20London.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "66 × 101.5 cm",
+    "lieuConservation": "Royal Holloway",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119126662",
+    "titre": "Princess Elizabeth in Prison at St James’s",
+    "artiste": "John Everett Millais",
+    "annee": "1879",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20%281829-1896%29%20-%20Princess%20Elizabeth%20in%20Prison%20at%20St%20James%E2%80%99s%20-%20THC0045%20-%20Royal%20Holloway%2C%20University%20of%20London.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "144.7 × 101.5 cm",
     "lieuConservation": "Royal Holloway",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -5143,6 +6145,48 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q119456002",
+    "titre": "Madonna and Child",
+    "artiste": "Rosso Fiorentino",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%20Fiorentino%20%281494-1540%29%20-%20Madonna%20and%20Child%20-%201968-014%20-%20Cartwright%20Hall%20Art%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73.5 × 53.5 cm",
+    "lieuConservation": "Cartwright Hall Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119457479",
+    "titre": "The Sense of Smell",
+    "artiste": "Giuseppe Arcimboldo",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Arcimboldo%20%28c.1527-1593%29%20%28follower%20of%29%20-%20The%20Sense%20of%20Smell%20-%2017-1963%20-%20Southampton%20City%20Art%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91.5 × 71.7 cm",
+    "lieuConservation": "Southampton City Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119457510",
+    "titre": "Summer",
+    "artiste": "Giuseppe Arcimboldo",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Arcimboldo%20%28c.1527-1593%29%20-%20Summer%20-%2018-1963%20-%20Southampton%20City%20Art%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "97.7 × 73 cm",
+    "lieuConservation": "Southampton City Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1195035",
     "titre": "Le Baiser",
     "artiste": "Francesco Hayez",
@@ -5173,6 +6217,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q119617317",
+    "titre": "Portrait de l'Impératrice Joséphine",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Imp%C3%A9ratrice%20Jos%C3%A9phine%20Portrait%20-%20Mus%C3%A9e%20Mass%C3%A9na%20Nice.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "215 × 140 cm",
+    "lieuConservation": "musée Masséna",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q119628936",
     "titre": "Les Soleils, jardin du Petit Gennevilliers",
     "artiste": "Gustave Caillebotte",
@@ -5183,6 +6242,49 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119647120",
+    "titre": "William Shakespeare (c.1564–1616)",
+    "artiste": "William Blake",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20%281757-1827%29%20-%20William%20Shakespeare%20%28c.1564%E2%80%931616%29%20-%201885.2%20-%20Manchester%20Art%20Gallery.jpg",
+    "technique": "tempera",
+    "dimensions": "41 × 79.5 cm",
+    "lieuConservation": "Manchester City Art Galleries",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119752008",
+    "titre": "Persian Interior",
+    "artiste": "John Frederick Lewis",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20%28after%29%20-%20Persian%20Interior%20-%20VIS.4%20-%20Sheffield%20Galleries%20and%20Museums%20Trust.jpg",
+    "dimensions": "29.1 × 24 cm",
+    "lieuConservation": "Sheffield Galleries and Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1197593",
+    "titre": "La rêve de Joachim",
+    "artiste": "Giotto",
+    "annee": "1300",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20di%20Bondone%20-%20Joachims%20Dream%20-%20Capella%20degli%20Scrovegni.jpg",
+    "technique": "fresque",
+    "dimensions": "200 × 185 cm",
+    "lieuConservation": "musées civiques de Padoue",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -5246,6 +6348,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q119891345",
+    "titre": "The Lioness",
+    "artiste": "John Frederick Lewis",
+    "annee": "1825",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20The%20Lioness%20-%20TWCMS%20%2C%20B6695%20-%20Laing%20Art%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "102 × 127.6 cm",
+    "lieuConservation": "Laing Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q12015473",
     "titre": "Le Lit",
     "artiste": "Henri de Toulouse-Lautrec",
@@ -5256,6 +6373,20 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q120204229",
+    "titre": "Portrait of Marie Casimire Sobieska with a crown and sceptre.",
+    "artiste": "Charles Le Brun",
+    "annee": "1676",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Brun%20Marie%20Casimire%20Sobieska%20with%20a%20crown%20and%20sceptre%2002.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "résidence de Munich",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -5300,6 +6431,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q12088934",
+    "titre": "Fêtards du Mardi Gras",
+    "artiste": "Frans Hals",
+    "annee": "1610",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%2C%20Merrymakers%20at%20Shrovetide%2C%20The%20Metropolitan%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "131.4 × 99.7 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -5380,6 +6526,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q121071421",
+    "titre": "Vierge à l'Enfant endormi",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1654",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Agen%29%20Vierge%20et%20l%27Enfant%20J%C3%A9sus%20endormi%2080x60%20-%20Charles-Alphonse%20Dufresnoy%20ou%20Philippe%20de%20Champaigne%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20d%27Agen.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "83 × 60 cm",
+    "lieuConservation": "musée des Beaux-Arts d'Agen",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q121081527",
     "titre": "Le 14 Juillet",
     "artiste": "Fernand Léger",
@@ -5435,6 +6596,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q12123145",
+    "titre": "Maecenas Presenting the Liberal Arts to Emperor Augustus",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1743",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20-%20Maecenas%20Presenting%20the%20Liberal%20Arts%20-%201743.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "69.5 × 89 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -5511,6 +6687,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1213151",
+    "titre": "La Mise au tombeau",
+    "artiste": "Le Caravage",
+    "annee": "1603",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Entombment%20of%20Christ-Caravaggio%20%28c.1602-3%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "300 × 203 cm",
+    "lieuConservation": "Pinacothèque vaticane",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -5770,6 +6961,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1214779",
+    "titre": "Une sirène",
+    "artiste": "John William Waterhouse",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20William%20Waterhouse%20-%20MermaidFXD.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "96.5 × 66.6 cm",
+    "lieuConservation": "Royal Academy",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q121504274",
     "titre": "Le Café du commerce",
     "artiste": "Jean Émile Laboureur",
@@ -5862,6 +7068,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1217288",
+    "titre": "La Tentation de saint Antoine",
+    "artiste": "Jérôme Bosch",
+    "annee": "1501",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Temptation%20of%20Saint%20Anthony.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "131.5 × 238 cm",
+    "lieuConservation": "Musée national d'Art ancien",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1218349",
     "titre": "La Vache jaune",
     "artiste": "Franz Marc",
@@ -5900,6 +7121,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "papier",
     "dimensions": "76 × 54 cm",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/8a524cab677c23139022155b6fce562a",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1220013",
+    "titre": "L'Ouverture du cinquième sceau",
+    "artiste": "Le Greco",
+    "annee": "1610",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%2C%20The%20Vision%20of%20Saint%20John%20%281608-1614%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "222.3 × 193 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -5973,6 +7209,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "77 × 119 cm",
     "lieuConservation": "musées royaux des Beaux-Arts de Belgique",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122253129",
+    "titre": "Jupiter and Callisto",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1760",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jupiter%20and%20Callisto%203.%20Angelica%20Kauffman.jpg",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -6295,6 +7544,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1232131",
+    "titre": "Le Mangeur de haricots",
+    "artiste": "Annibale Carracci",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carracci%20-%20Der%20Bohnenesser.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "57 × 68 cm",
+    "lieuConservation": "palais Colonna",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q123338551",
     "titre": "Le Pardon",
     "artiste": "Émile Bernard",
@@ -6601,6 +7865,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q124252795",
+    "titre": "Adam et Ève au Paradis",
+    "artiste": "Guido Reni",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam%20et%20Eve%20Guido%20Reni.jpg",
+    "technique": "toile",
+    "dimensions": "277 × 196 cm",
+    "lieuConservation": "musée des Beaux-Arts de Dijon",
+    "ville": "Dijon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q124326591",
     "titre": "Portrait de Léon Tolstoï",
     "artiste": "Ivan Kramskoï",
@@ -6638,6 +7917,19 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Duel%20-%20Rosa%20Bonheur%2001.webp",
     "technique": "peinture à l'huile",
     "dimensions": "149.9 × 243.8 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q124340406",
+    "titre": "Après le bain",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/After-the-Bath-Frederick-Arthur-Bridgeman.jpg",
     "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -6748,6 +8040,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1246440",
+    "titre": "Judith et Holopherne",
+    "artiste": "Donatello",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sala%20dei%20gigli%2C%20giuditta%20e%20oloferne%2001.JPG",
+    "technique": "bronze",
+    "lieuConservation": "palais de la Seigneurie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q124645628",
     "titre": "Thamar",
     "artiste": "Alexandre Cabanel",
@@ -6793,6 +8099,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q124878891",
+    "titre": "Charles X, roi de France",
+    "artiste": "François Gérard",
+    "annee": "1824",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20G%C3%A9rard%2C%20Portrait%20de%20Charles%20X%20en%20costume%20de%20sacre%2C%201824%2C%20ch%C3%A2teau%20de%20Versailles%2C%20inv.%20MV%204793.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "276 × 202 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q125320610",
     "titre": "La Luxure et la Mort",
     "artiste": "Georges-Antoine Rochegrosse",
@@ -6815,6 +8136,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "72 × 91 cm",
     "lieuConservation": "musée d'Art moderne de Troyes",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q125470555",
+    "titre": "An Afternoon in Algiers",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1893",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/An%20Afternoon%20in%20Algiers%20%28c.1893%29%2C%20by%20Frederick%20Arthur%20Bridgman.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "77 × 95 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/26a47497fb968789b30a4e1fc46d1d5d",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -6858,6 +8194,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ando%20Hiroshige%20-%20Mt.%20Fuji%20and%20Mr.%20Ashigara%20from%20Numazu%20from%20the%20series%20Vertical%20Tokaido%20-%20Google%20Art%20Project.jpg",
     "dimensions": "37.1 × 25.3 cm",
     "lieuConservation": "musée des Beaux-Arts de Houston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q125760078",
+    "titre": "David vainqueur de Goliath.",
+    "artiste": "Guido Reni",
+    "annee": "1605",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20with%20the%20Head%20of%20Goliath%20%28by%20Guido%20Reni%29%20-%20Uffizi%20Gallery%2C%20Florence.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "222 × 147 cm",
+    "lieuConservation": "galerie des Offices",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -6938,6 +8289,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1282978",
+    "titre": "Bonaparte au pont d'Arcole",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1796",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1801%20Antoine-Jean%20Gros%20-%20Bonaparte%20on%20the%20Bridge%20at%20Arcole.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 94 cm",
+    "lieuConservation": "château de Compiègne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1283024",
     "titre": "La Naissance de Vénus",
     "artiste": "William Bouguereau",
@@ -6955,6 +8321,21 @@ export const ARTWORKS: Artwork[] = [
     "anecdote": "La Naissance de Vénus de Bouguereau est souvent rapprochée de celle de Sandro Botticelli, peinte vers 1485-1486 et conservée aux Offices de Florence. Les deux artistes représentent la déesse surgissant des flots, debout sur une coquille. Mais leurs interprétations sont sensiblement différentes : chez Botticelli, Vénus apparaît seule face au rivage, accueillie par une figure féminine qui lui tend un manteau ; chez Bouguereau, elle est entourée d'une multitude de créatures marines et célestes. Le tableau évoque également le Triomphe de Galatée de Raphaël, dont la composition est animée par une ronde de personnages mythologiques et de petits amours autour d'une figure féminine centrale. Bouguereau reprend ainsi plusieurs grands modèles de la Renaissance pour créer une composition qui lui est propre. \n\n La posture de Vénus est elle-même héritée d'une longue tradition antique. Son corps légèrement déhanché, avec le poids porté sur une jambe et les épaules qui compensent ce mouvement, reprend le principe du contrapposto, utilisé depuis la sculpture grecque classique pour donner à la figure une apparence naturelle et harmonieuse. Cette position rappelle notamment les représentations de Vénus anadyomène, où la déesse apparaît au sortir des eaux en arrangeant sa chevelure. Bouguereau transforme ce modèle sculptural en une figure peinte d'une grande sensualité, dont la perfection anatomique semble suspendue entre réalité humaine et idéal divin. \n\n L'œuvre a connu un parcours assez étonnant après sa création. Acquise par l'État en 1879, elle entre dans les collections du musée du Luxembourg, où elle demeure jusqu'en 1920. Elle est ensuite déposée au musée de Nantes, où elle reste près de soixante ans, avant d'être affectée au musée d'Orsay en 1979. Elle y est aujourd'hui exposée parmi les grandes œuvres du XIXe siècle. Cette histoire permet également de mesurer l'évolution du regard porté sur Bouguereau : très célèbre de son vivant, il est longtemps déconsidéré au XXe siècle, lorsque l'histoire de l'art privilégie les avant-gardes et les ruptures avec l'académisme. Son œuvre connaît toutefois un regain d'intérêt à partir de la seconde moitié du XXe siècle, notamment grâce aux recherches et aux expositions consacrées à la peinture académique.",
     "pourquoiCaCompte": "La Naissance de Vénus constitue l'une des grandes démonstrations de virtuosité de la peinture académique française du XIXe siècle. Bouguereau y rassemble les qualités qui ont fait sa réputation : un dessin d'une grande précision, une connaissance approfondie de l'anatomie, une maîtrise exceptionnelle du modelé et une surface picturale si lisse que les traces du pinceau semblent disparaître. La composition s'inspire des grands modèles de la Renaissance et de l'Antiquité, tout en proposant une interprétation adaptée aux attentes du public de son époque. L'œuvre illustre ainsi la volonté de maintenir vivante une tradition classique au moment même où de nouvelles formes de peinture cherchent à s'en affranchir.\n\n Le tableau est également révélateur des rapports entre beauté, idéal et sensualité dans l'art du XIXe siècle. En représentant une femme nue sous les traits d'une déesse antique, Bouguereau inscrit son sujet dans une tradition mythologique qui permet de donner une légitimité culturelle et artistique à la représentation du corps féminin. La nudité n'est plus celle d'un modèle contemporain, mais celle d'une figure divine, élevée au rang d'idéal esthétique. Pourtant, derrière cette justification mythologique, la sensualité de l'image demeure manifeste : la pose, la lumière qui souligne les courbes du corps et les regards admiratifs des créatures qui entourent Vénus invitent le spectateur à contempler sa beauté. Le tableau révèle ainsi toute l'ambiguïté du nu académique, à la fois exercice de virtuosité artistique et célébration de la beauté féminine.\n\n Enfin, cette œuvre permet de comprendre les tensions artistiques qui traversent la France de la fin du XIXe siècle. Tandis que les impressionnistes explorent la lumière, les sensations fugitives et de nouvelles manières de représenter le réel, Bouguereau défend une peinture soigneusement construite, inspirée des maîtres anciens et attachée à la permanence des idéaux classiques. Son succès institutionnel montre que l'avant-garde ne constitue pas encore le seul horizon de la création artistique : les peintres académiques demeurent alors très recherchés et occupent une place majeure dans les collections publiques et privées. Longtemps éclipsée par les récits de la modernité artistique, la peinture de Bouguereau retrouve aujourd'hui une place plus nuancée dans l'histoire de l'art, notamment pour sa maîtrise technique et pour ce qu'elle révèle des goûts et des valeurs de la société du XIXe siècle.",
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q12841555",
+    "titre": "Madame de Pompadour",
+    "artiste": "François Boucher",
+    "annee": "1756",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madame%20de%20Pompadour.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "201 × 157 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -7003,6 +8384,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q12860070",
+    "titre": "Le Bain de Vénus",
+    "artiste": "François Boucher",
+    "annee": "1751",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus%20Consoling%20Love%2C%20Fran%C3%A7ois%20Boucher%2C%201751.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "107 × 84.8 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q12878041",
     "titre": "Jason",
     "artiste": "Gustave Moreau",
@@ -7028,6 +8424,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q128910",
+    "titre": "La Cène",
+    "artiste": "Léonard de Vinci",
+    "annee": "1490",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20-%20The%20Last%20Supper%20%281495-1498%29.jpg",
+    "technique": "tempera",
+    "dimensions": "700 × 880 cm",
+    "lieuConservation": "église Santa Maria delle Grazie de Milan",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -7092,6 +8503,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q12899862",
+    "titre": "Un conte du Décaméron",
+    "artiste": "John William Waterhouse",
+    "annee": "1916",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1916-a-tale-from-the-decameron-.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "101 × 159 cm",
+    "lieuConservation": "Lady Lever Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q12900049",
     "titre": "Georges Clemenceau",
     "artiste": "Édouard Manet",
@@ -7102,6 +8528,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q12900239",
+    "titre": "Hercule et Omphale",
+    "artiste": "François Boucher",
+    "annee": "1732",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francois%20Boucher%20Heracles%20and%20Omphale.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "900 × 740 cm",
+    "lieuConservation": "musée des Beaux-Arts Pouchkine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q12901025",
+    "titre": "La courtisane moderne",
+    "artiste": "Thomas Couture",
+    "annee": "1873",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Couture%2C%20The%20Thorny%20Path%20%281873%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "51.5 × 75 cm",
+    "lieuConservation": "Philadelphia Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -7151,6 +8607,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q130304474",
+    "titre": "Le Christ mort sur la Croix",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1655",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Champaigne%20Christ%20en%20croix%20Grenoble.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "227 × 202 cm",
+    "lieuConservation": "musée de Grenoble",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q130304475",
+    "titre": "Saint Jean-Baptiste",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1656",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Champaigne%20Saint%20Jean%20Baptiste%20Grenoble.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "131 × 98 cm",
+    "lieuConservation": "musée de Grenoble",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q130321444",
     "titre": "Un café parisien",
     "artiste": "Ilia Répine",
@@ -7187,6 +8673,49 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1880",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9B%D0%B5%D0%B2%D0%B8%D1%82%D0%B0%D0%BD%20%D0%90%D0%BB%D0%BB%D0%B5%D1%8F.jpg",
     "lieuConservation": "Rostov-sur-le-Don",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q130369461",
+    "titre": "Napoleon I, Emperor",
+    "artiste": "François Gérard",
+    "annee": "1807",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleone%20I%2C%20imperatore%2C%20G%C3%A9rard%20001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "224 × 146 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q130379434",
+    "titre": "L'Assomption de la Vierge",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1643",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Assomption%20de%20la%20Vierge%2C%20par%20Philippe%20de%20Champaigne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "131 × 112 cm",
+    "lieuConservation": "musée Thomas-Henry",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q130446251",
+    "titre": "Jeune femme de Tlemcen, Algérie",
+    "artiste": "Frederick Arthur Bridgman",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Bridgman%20Jeune%20femme%20de%20Tlemcen.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -7246,6 +8775,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée d'art de la préfecture d'Aichi",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q131310360",
+    "titre": "Sacre de Charles X à Reims",
+    "artiste": "François Gérard",
+    "annee": "1825",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20G%C3%A9rard%20-%20The%20Coronation%20of%20Charles%20X%20-%20WGA08603.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "514 × 972 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -7368,6 +8912,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q131468734",
+    "titre": "Glycère",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1762",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Glyc%C3%A8re%2C%20par%20Joseph-Marie%20Vien.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91 × 67 cm",
+    "lieuConservation": "musée des Beaux-Arts et d'Archéologie de Troyes",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q131550802",
     "titre": "Portrait de Maurice Utrillo",
     "artiste": "Suzanne Valadon",
@@ -7470,6 +9029,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q131741885",
+    "titre": "Portrait de Charles Perrault",
+    "artiste": "Charles Le Brun",
+    "annee": "1665",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20de%20Charles%20Perrault%20par%20Charles%20Le%20Brun.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "135.5 × 97.5 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/aff23b82819f6b2b40e3031e2e9d71f8",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q132172808",
+    "titre": "Moïse brisant les Tables de la Loi",
+    "artiste": "Guido Reni",
+    "annee": "1624",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses%20Breaking%20the%20Tablets%20of%20the%20Law%2C%20by%20Guido%20Reni.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "173 × 134 cm",
+    "lieuConservation": "Galerie Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1327676",
     "titre": "Madone Litta",
     "artiste": "Léonard de Vinci",
@@ -7478,6 +9067,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "tempera",
     "dimensions": "42 × 33 cm",
     "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1328065",
+    "titre": "Portrait d'Éléonore de Tolède et son fils Giovanni de' Medici",
+    "artiste": "Bronzino",
+    "annee": "1544",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eleanor%20of%20Toledo%20with%20her%20son%20Giovanni%20de%27%20Medici%20by%20Agnolo%20Bronzino.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "115 × 96 cm",
+    "lieuConservation": "galerie des Offices",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -7510,6 +9114,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Wallraf-Richartz",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q133251884",
+    "titre": "Portrait de Louis-Philippe Ier",
+    "artiste": "François Gérard",
+    "annee": "1834",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Louis%20Philippe%20I%2C%20King%20of%20the%20French%20%281773%E2%80%931850%29%2C%20by%20Fran%C3%A7ois%20G%C3%A9rard%20-%20Palace%20of%20Versailles.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "222 × 157 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -7617,6 +9236,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q133522097",
+    "titre": "Saint Cecilia",
+    "artiste": "Guido Reni",
+    "annee": "1606",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/St.%20Cecilia%20by%20Guido%20Reni.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "95.9 × 74.9 cm",
+    "lieuConservation": "Norton Simon Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q133814886",
     "titre": "Tiger Observing Cranes",
     "artiste": "Jean-Léon Gérôme",
@@ -7625,6 +9259,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "81.3 × 64.1 cm",
     "lieuConservation": "National Museum of Wildlife Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q133834651",
+    "titre": "Sibyl",
+    "artiste": "Guido Reni",
+    "annee": "1636",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sibilla%20Guido%20Reni.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74 × 58 cm",
+    "lieuConservation": "Pinacothèque nationale de Bologne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -7750,6 +9399,131 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q134579670",
+    "titre": "La Leçon de géographie",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1803",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Girodet%20-%20Docteur%20Trioson%20montargis.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "103.5 × 81.5 cm",
+    "lieuConservation": "musée Girodet",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134881799",
+    "titre": "Arab Street Scene",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arab%20Street%20Scene%20by%20Fredrick%20Arthur%20Bridgman.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "The Knohl Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134881821",
+    "titre": "An evening gathering at an Algerian encampment",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1923",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgman%20north-african-encampment.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "93 × 130 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134881827",
+    "titre": "Return from the festival, Algiers",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgman%20Fredick%20Arthur%20The%20Harem%20Boats.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134881837",
+    "titre": "L'Indolence",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgman%20Frederick%20Arthur%20L-Indolence.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134881844",
+    "titre": "The Procession of the Sacred Bull Anubis",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgman%20F%20The%20Procession%20of%20the%20Sacred%20Bull%20Anubis.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134881887",
+    "titre": "Scène de halage sur le Nil",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1875",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Towing%20on%20the%20Nile%20by%20Frederick%20Arthur%20Bridgman%2C%201875.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "88.9 × 149.8 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/bc1f7a4d58f03c9402cea713bd6f5311",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134881936",
+    "titre": "The Procession of the Bull Apis",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1879",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Procession%20of%20the%20Bull%20Apis%20by%20Frederick%20Arthur%20Bridgman%2C%201879.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134881950",
+    "titre": "Reception of an Ambassador (Palace of Constantine), Algeria.",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reception%20of%20an%20Ambassador%20%28Palace%20of%20Constantine%29.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q134888506",
     "titre": "Aphrodite",
     "artiste": "Artiste inconnu",
@@ -7770,6 +9544,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Briton%20Rivi%C3%A8re%20-%20Una%20and%20the%20Lion.jpg",
     "technique": "peinture à l'huile",
     "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q134889108",
+    "titre": "Un Indien",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1807",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Un%20Indien%2C%20par%20Anne-Louis%20Girodet.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "145 × 113 cm",
+    "lieuConservation": "musée Girodet",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -7866,6 +9655,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q13571594",
+    "titre": "L'Enlèvement d'Europe",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1628",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubens%20-%20El%20rapto%20de%20Europa.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "182.5 × 201.5 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q13575429",
     "titre": "Une loge aux Italiens",
     "artiste": "Eva Gonzalès",
@@ -7876,6 +9680,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q135995467",
+    "titre": "Portrait d'Antoine Girodet du Verger, frère de l'artiste",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1784",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20d%27Antoine%20Girodet%20du%20Verger%2C%20fr%C3%A8re%20de%20l%27artiste%2C%20par%20Anne-Louis%20Girodet.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54.6 × 45.7 cm",
+    "lieuConservation": "musée Girodet",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -8100,6 +9919,35 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "33.5 × 22.8 cm",
     "lieuConservation": "Mauritshuis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q13739936",
+    "titre": "Julie Bonaparte as Queen of Spain with her Daughters, Zénaïde and Charlotte",
+    "artiste": "François Gérard",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baron%20fran%C3%A7ois%20g%C3%A9rard%2C%20giulia%20bonaparte%20come%20regina%20di%20spagna%20e%20le%20sue%20figlie%20zenaide%20e%20carlotta%2C%201808-09.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "200 × 144 cm",
+    "lieuConservation": "Galerie nationale d'Irlande",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q137438730",
+    "titre": "Pot Pourri",
+    "artiste": "John Everett Millais",
+    "annee": "1856",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20Pot%20pourri.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -8533,6 +10381,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1387483",
+    "titre": "Le Jugement dernier",
+    "artiste": "Jérôme Bosch",
+    "annee": "1506",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hieronymus%20Bosch%20-%20The%20Last%20Judgment%20%28Academy%20of%20Fine%20Arts%20Vienna%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "163.7 × 60 cm",
+    "lieuConservation": "Académie des beaux-arts de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q138777826",
+    "titre": "La Madeleine pénitente",
+    "artiste": "Guido Reni",
+    "annee": "1631",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reni%20-%20Maddalena%20penitente%2C%201631-1632%20ca.%2C%20Inv%201437.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "234 × 151 cm",
+    "lieuConservation": "Galerie nationale d'art ancien",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q138816276",
     "titre": "Nature morte aux pommes et citrons",
     "artiste": "Émile Bernard",
@@ -8584,6 +10462,20 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sargent%20-%20Head%20of%20a%20Male%20Model%2C%20c.%201878%2C%20nr.%20625.jpg",
     "technique": "toile",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/23cd6c0724917046ae9a6367d82bcc80",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q139323445",
+    "titre": "Une gitane",
+    "artiste": "Fernand Cormon",
+    "annee": "1897",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cormon%2C%20Fernand-Anne%20Piestre%20%281845-1924%29%20-%20Gitane%2C%201897.%20Oil%20on%20canvas%2C%2062%20x%2044%20cm.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -8756,6 +10648,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q141263929",
+    "titre": "Portrait d'Alphonse de Lamartine",
+    "artiste": "François Gérard",
+    "annee": "1831",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20de%20Lamartine%20par%20Fran%C3%A7ois%20G%C3%A9rard.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "118 × 91 cm",
+    "lieuConservation": "château de Versailles",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q14127232",
     "titre": "Labourage nivernais",
     "artiste": "Rosa Bonheur",
@@ -8829,6 +10736,36 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1890",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9B%D0%B5%D0%B2%D0%B8%D1%82%D0%B0%D0%BD%20%D0%AE%D1%80%D1%8C%D0%B5%D0%B2%D0%B5%D1%86.%20%D0%9F%D0%B0%D1%81%D0%BC%D1%83%D1%80%D0%BD%D1%8B%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%20%D0%BD%D0%B0%20%D0%92%D0%BE%D0%BB%D0%B3%D0%B5.jpg",
     "lieuConservation": "musée d'art et d'histoire de Serpoukhov",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q141570535",
+    "titre": "La Reine Hortense et le Prince Napoléon-Charles",
+    "artiste": "François Gérard",
+    "annee": "1806",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Reine%20Hortense%20et%20le%20Prince%20Napol%C3%A9on-Charles%2C%20par%20Fran%C3%A7ois%20G%C3%A9rard.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "200 × 145 cm",
+    "lieuConservation": "musée Napoléon-Ier",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q141571064",
+    "titre": "Louis Napoléon, connétable de l'Empire",
+    "artiste": "François Gérard",
+    "annee": "1806",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Napol%C3%A9on%2C%20conn%C3%A9table%20de%20l%27Empire%2C%20par%20Fran%C3%A7ois%20G%C3%A9rard.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "200 × 145 cm",
+    "lieuConservation": "musée Napoléon-Ier",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -9179,6 +11116,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q14613481",
+    "titre": "L'Odalisque",
+    "artiste": "Marià Fortuny",
+    "annee": "1862",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mariano%20Fortuny%20Odalisca.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54 × 62 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/733cd3dd6be422aac6acd2ad5bbec12f",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1464531",
     "titre": "La Nuit étoilée",
     "artiste": "Vincent van Gogh",
@@ -9204,6 +11157,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1473546",
+    "titre": "Tondo Doni",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tondo%20Doni%202015.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "120 × 120 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -9255,6 +11223,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q14914880",
+    "titre": "Le Parnasse",
+    "artiste": "Nicolas Poussin",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Parnaso%20%28Poussin%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "145 × 197 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q14940735",
     "titre": "Job raillé par sa femme",
     "artiste": "Georges de La Tour",
@@ -9300,6 +11283,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q15074981",
+    "titre": "Le Repas chez Simon",
+    "artiste": "Paul Véronèse",
+    "annee": "1570",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Veronese%2C%20Paolo%20-%20Feast%20at%20the%20House%20of%20Simon%20-%201567-1570.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "275 × 710 cm",
+    "lieuConservation": "pinacothèque de Brera",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q151047",
     "titre": "La Naissance de Vénus",
     "artiste": "Sandro Botticelli",
@@ -9326,6 +11324,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Gemäldegalerie",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15149679",
+    "titre": "Canal de Chichester",
+    "artiste": "William Turner",
+    "annee": "1828",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chichester%20Canal%20%281828%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65.4 × 134.6 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -9430,6 +11443,22 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q152867",
+    "titre": "La Maja nue",
+    "artiste": "Francisco de Goya",
+    "annee": "1795",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maja%20desnuda%20%28museo%20del%20Prado%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 191 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
@@ -9617,6 +11646,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q15648184",
+    "titre": "Deux Femmes au bain",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1763",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Deux%20femmes%20au%20bain%20Joseph-Marie%20Vien%20mus%C3%A9e%20de%20Cahors%20Henri-Martin%20Ca.1.32.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "musée de Cahors Henri-Martin",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1566690",
     "titre": "Habacuc et l'Ange",
     "artiste": "Le Bernin",
@@ -9624,6 +11668,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Maria%20del%20Popolo%20Capella%20Chigi%20Bernini%20Habakuk.jpg",
     "technique": "marbre",
     "lieuConservation": "chapelle Chigi",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15707397",
+    "titre": "Portrait du cardinal de Richelieu",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1637",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippe%20de%20Champaigne%20-%20Portrait%20de%20Cardinal%20Richelieu%20%28Louvre%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "222 × 155 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15707415",
+    "titre": "Louis XIII couronné par la Victoire",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20XIII%20%28crowned%20by%20victory%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "228.5 × 175 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -9691,6 +11765,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q15844756",
+    "titre": "Autoportrait à vingt-quatre ans",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1804",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Auguste-Dominique%20Ingres%20-%20Autoportrait%20%C3%A0%20vingt-quatre%20ans%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "770 × 610 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1585399",
     "titre": "Portrait d'Isabelle Porcel",
     "artiste": "Francisco de Goya",
@@ -9701,6 +11790,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15868155",
+    "titre": "Le Christ au Roseau",
+    "artiste": "Guido Reni",
+    "annee": "1639",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reni%20-%20Le%20Christ%20au%20roseau%2C%20dit%20aussi%20Ecce%20Homo%2C%20INV%20528%20%3B%20MR%20280.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62 × 48 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -9870,6 +11974,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q15918393",
+    "titre": "La Belle Zélie",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1806",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Rouen%29%20Portrait%20de%20femme%20dit%20la%20%27Belle%20Z%C3%A9lie%27%20par%20Ingres%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20Rouen.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59 × 49 cm",
+    "lieuConservation": "musée des Beaux-Arts de Rouen",
+    "ville": "Rouen",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15934578",
+    "titre": "Les Forges de Vulcain",
+    "artiste": "François Boucher",
+    "annee": "1757",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20forges%20de%20Vulcain%20-%20Fran%C3%A7ois%20Boucher%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%202707%20bis%20-%20photo%202.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "320 × 320 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q15943274",
     "titre": "Saint Elizabeth of Portugal",
     "artiste": "Francisco de Zurbarán",
@@ -9893,6 +12027,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "22 × 30 cm",
     "lieuConservation": "musée Folkwang",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15973132",
+    "titre": "Les Acteurs de la Comédie-Française",
+    "artiste": "Antoine Watteau",
+    "annee": "1710",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine%20Watteau%20062.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "20 × 25 cm",
+    "lieuConservation": "musée de l'Ermitage",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -9960,6 +12109,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q15974329",
+    "titre": "Annonciation",
+    "artiste": "Paul Véronèse",
+    "annee": "1556",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Veronese%20-%20Annunciazione%2C%201185100%2C%20Uffizi.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "143 × 291 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15974343",
+    "titre": "Madonna and Child with Saint John the Baptist, Saint Peter, and Two Angels",
+    "artiste": "Artiste inconnu",
+    "annee": "1280",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artista%20fiorentino%20influenzato%20da%20cimabue%2C%20madonna%20kress.jpg",
+    "technique": "or",
+    "dimensions": "36 × 26 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q15974352",
     "titre": "Renée",
     "artiste": "Amedeo Modigliani",
@@ -9968,6 +12147,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "61 × 38 cm",
     "lieuConservation": "musée d'art de São Paulo",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15974358",
+    "titre": "Autoportrait",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sofonisba%20Anguissola%20-%20Portrait%20of%20Minerva%20Anguissola%20-%20WGA0700.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "36 × 29 cm",
+    "lieuConservation": "pinacothèque de Brera",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -9985,6 +12179,51 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "palais des Beaux-Arts de Lille",
     "ville": "Lille",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16020875",
+    "titre": "Achille recevant les ambassadeurs d'Agamemnon",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1801",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Envoys%20of%20Agamemnon%20by%20Ingres.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "110 × 155 cm",
+    "lieuConservation": "École nationale supérieure des beaux-arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16038417",
+    "titre": "Bateaux hollandais dans la tempête",
+    "artiste": "William Turner",
+    "annee": "1801",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20-%20Dutch%20Boats%20in%20a%20Gale%20-%20WGA23163.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "163 × 221 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16038514",
+    "titre": "Portrait équestre du duc de Lerme",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1603",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20ecuestre%20del%20duque%20de%20Lerma%20%28Rubens%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "290.5 × 207.5 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -10019,6 +12258,21 @@ export const ARTWORKS: Artwork[] = [
     "themes": [
       "Paysage"
     ],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16038633",
+    "titre": "Madame Moitessier",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1851",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Moitessier%20%28Ingres%2C%201851%29%20NGA.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "147 × 100 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -10067,6 +12321,81 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q16038711",
+    "titre": "La Proposition embarrassante",
+    "artiste": "Antoine Watteau",
+    "annee": "1715",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine%20Watteau%20014.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 84.5 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16038717",
+    "titre": "La Rue et la mosquée El Ghouri au Caire",
+    "artiste": "John Frederick Lewis",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20rue%20et%20la%20mosqu%C3%A9e%20al-Ghouri%20au%20Caire.jpg",
+    "technique": "aquarelle",
+    "dimensions": "76 × 103 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16038731",
+    "titre": "Tempête de neige - Bateau à vapeur au large de l'embouchure d'un port",
+    "artiste": "William Turner",
+    "annee": "1842",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20-%20Snow%20Storm%20-%20Steam-Boat%20off%20a%20Harbour%27s%20Mouth%20-%20WGA23178.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91 × 122 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16038758",
+    "titre": "Vénus persuadant Hélène d'aimer Pâris",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1790",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelica%20Kauffmann%20-%20Venus%20Induces%20Helen%20to%20Fall%20in%20Love%20with%20Paris%20-%20WGA12099.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "102 × 127.5 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16038763",
+    "titre": "La Vierge et l'Enfant Jésus sous le pommier",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1530",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27The%20Virgin%20and%20Child%20under%20an%20Apple%20Tree%27%20by%20Lucas%20Cranach%20the%20Elder%2C%201530s%2C%20Hermitage.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "87 × 59 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q16038768",
     "titre": "Vue de la vallée de l'Elbe",
     "artiste": "Caspar David Friedrich",
@@ -10103,6 +12432,66 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20Pope%20Gregory%20XV%20by%20Bernini%201621.jpg",
     "technique": "marbre",
     "lieuConservation": "Musée des beaux-arts de l'Ontario",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1608116",
+    "titre": "La Vierge et l'Enfant en majesté entourés de six anges",
+    "artiste": "Cimabue",
+    "annee": "1300",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Vierge%20et%20l%27Enfant%20en%20majest%C3%A9%20entour%C3%A9s%20de%20six%20anges%20-%20Cimabue%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%20254%20%3B%20MR%20159.jpg",
+    "technique": "tempera",
+    "dimensions": "427 × 280 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16152096",
+    "titre": "Agonie dans le jardin",
+    "artiste": "William Blake",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20%281757-1827%29%20-%20The%20Agony%20in%20the%20Garden%20-%20N05894%20-%20National%20Gallery.jpg",
+    "technique": "fer",
+    "dimensions": "27 × 38 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16154306",
+    "titre": "Nativité",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Burne-Jones%20-%20Nativity%20-%20IMG%200732.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "236.86 × 346.71 cm",
+    "lieuConservation": "Carnegie Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16155993",
+    "titre": "L'Entrée du Christ à Jérusalem",
+    "artiste": "Antoine van Dyck",
+    "annee": "1617",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Entry%20of%20Christ%20into%20Jerusalem%20by%20Anthony%20van%20Dyck.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59.5 × 90.25 cm",
+    "lieuConservation": "Musée d'Art d'Indianapolis",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -10155,6 +12544,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q16268699",
+    "titre": "Renaud et Armide",
+    "artiste": "Annibale Carracci",
+    "annee": "1601",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rinaldo%20e%20Armida%2C%20Annibale%20Carracci%20001.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "154 × 233 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1627187",
     "titre": "Eh quoi, tu es jalouse ?",
     "artiste": "Paul Gauguin",
@@ -10201,6 +12605,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q16327457",
+    "titre": "Atalante et Hippomène",
+    "artiste": "Guido Reni",
+    "annee": "1618",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hip%C3%B3menes%20y%20Atalanta%20%28Reni%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "206 × 297 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q16331419",
     "titre": "Le Soir",
     "artiste": "Caspar David Friedrich",
@@ -10226,6 +12646,18 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1634112",
+    "titre": "Danaé et la Pluie d'or",
+    "artiste": "Titien",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tizian%20011.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -10274,6 +12706,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1638622",
+    "titre": "L'Adoration des mages",
+    "artiste": "Léonard de Vinci",
+    "annee": "1482",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%2C%20Adoration%2C%20c1481%2C%20Uffizi.jpg",
+    "technique": "dessin",
+    "dimensions": "243 × 246 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -10352,6 +12799,66 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q16556250",
+    "titre": "La Flagellation du Christ",
+    "artiste": "Cimabue",
+    "annee": "1280",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cimabue%20-%20Flagellation.jpg",
+    "technique": "tempera",
+    "dimensions": "24.7 × 20 cm",
+    "lieuConservation": "The Frick Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16571134",
+    "titre": "Portrait d'un homme",
+    "artiste": "Paul Véronèse",
+    "annee": "1555",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Veronese%20-%20Portrait%20of%20a%20Man%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "120 × 102 cm",
+    "lieuConservation": "musée des Beaux-Arts de Budapest",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16574861",
+    "titre": "Vierge à l'Enfant",
+    "artiste": "Cimabue",
+    "annee": "1283",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cimabue%20madonna%20castefliorentino.jpg",
+    "technique": "or",
+    "dimensions": "69 × 51 cm",
+    "lieuConservation": "Musée de Sainte-Verdiana",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1659359",
+    "titre": "Dans les jardins du Bey",
+    "artiste": "John Frederick Lewis",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/In%20the%20beys%20garden.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106.5 × 68.5 cm",
+    "lieuConservation": "Harris Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q16593738",
     "titre": "Purple and Rose: The Lange Leizen of the Six Marks",
     "artiste": "James Abbott McNeill Whistler",
@@ -10375,6 +12882,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "85 × 59 cm",
     "lieuConservation": "Alte Nationalgalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16599636",
+    "titre": "Samson trahi par Dalila",
+    "artiste": "Rembrandt",
+    "annee": "1628",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Simson%20und%20Delila%20-%20Gem%C3%A4ldegalerie%20Berlin%20-%205227355.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "61.3 × 50.1 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16599917",
+    "titre": "Saint François en extase",
+    "artiste": "Guido Reni",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SacrestiaGirolamini4.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "198 × 133 cm",
+    "lieuConservation": "Picture gallery of the Girolamini",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -10455,6 +12992,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q16690724",
+    "titre": "Portrait de l'artiste",
+    "artiste": "Nicolas Poussin",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20078.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 74 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16691214",
+    "titre": "Lamentation sous la Croix",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1503",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%C3%84.%20-%20Klage%20unter%20dem%20Kreuz%2C%201503%20%28Alte%20Pinakothek%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "138 × 99.3 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q166937",
     "titre": "La Femme en bleu lisant une lettre",
     "artiste": "Johannes Vermeer",
@@ -10515,6 +13082,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q16712385",
+    "titre": "Le Peintre Martin Ryckaert",
+    "artiste": "Antoine van Dyck",
+    "annee": "1631",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20dyck-el%20pintor%20martin%20ryckaert-prado.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "148 × 113 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q167605",
     "titre": "La Laitière",
     "artiste": "Johannes Vermeer",
@@ -10523,6 +13105,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "45.5 × 41 cm",
     "lieuConservation": "Rijksmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1679544",
+    "titre": "La Bénédiction des fils de Joseph par Jacob",
+    "artiste": "Rembrandt",
+    "annee": "1656",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20van%20Rijn%20-%20Jacob%20blessing%20Ephraim%20and%20Manasseh%20%28Gem%C3%A4ldegalerie%20Alte%20Meister%20Kassel%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "173 × 209 cm",
+    "lieuConservation": "Gemäldegalerie Alte Meister",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -10712,6 +13309,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q16944352",
+    "titre": "Prométhée supplicié",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1610",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%2C%20Flemish%20%28active%20Italy%2C%20Antwerp%2C%20and%20England%29%20-%20Prometheus%20Bound%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "242.6 × 209.6 cm",
+    "lieuConservation": "Philadelphia Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q16987108",
     "titre": "Le Cerveau de l'enfant",
     "artiste": "Giorgio De Chirico",
@@ -10755,6 +13368,19 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17000146",
+    "titre": "Terrace at the Mall",
+    "artiste": "William Merritt Chase",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chase%20William%20Merritt%20Terrace%20at%20the%20Mall%201890.jpg",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/015d4b3db9319d710842f198a1dae391",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -10846,6 +13472,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17038842",
+    "titre": "Idle Hours",
+    "artiste": "William Merritt Chase",
+    "annee": "1894",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chase%20William%20Merritt%20Idle%20Hours%201894.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "64.8 × 90.2 cm",
+    "lieuConservation": "musée Amon Carter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1706136",
     "titre": "Joseph en Égypte",
     "artiste": "Pontormo",
@@ -10892,6 +13533,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1713754",
+    "titre": "Nymphe et Satyre",
+    "artiste": "Antoine Watteau",
+    "annee": "1716",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nymphe%20et%20satyre%20-%20Jean-Antoine%20Watteau%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20MI%201129.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73.5 × 107.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17146928",
     "titre": "La Lagune de Saint-Marc, Venise",
     "artiste": "Paul Signac",
@@ -10917,6 +13574,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17176642",
+    "titre": "Corinne au Cap Misène",
+    "artiste": "François Gérard",
+    "annee": "1819",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corinne%20au%20Cap%20Mis%C3%A8ne%20-%20Francois%20G%C3%A9rard.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "266 × 277 cm",
+    "lieuConservation": "Musée des Beaux-Arts de Lyon",
+    "ville": "Lyon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17189258",
+    "titre": "La Vicomtesse d'Haussonville",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1845",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Auguste-Dominique%20Ingres%20-%20Comtesse%20d%27Haussonville%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "131.8 × 92 cm",
+    "lieuConservation": "The Frick Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -11028,6 +13715,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17304998",
+    "titre": "Pygmalion amoureux de sa statue",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1819",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pygmalion%20et%20Galat%C3%A9e%20-%20Anne-Louis%20Girodet%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%202002%204.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "253 × 202 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17305026",
     "titre": "Le Travail du marbre",
     "artiste": "Jean-Léon Gérôme",
@@ -11105,6 +13808,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17324382",
+    "titre": "Ecce homo",
+    "artiste": "Monogrammiste de Brunswick",
+    "annee": "1545",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Braunschweig%20Monogrammist%20%28%3F%29-%20Ecce%20Homo.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "55 × 89.5 cm",
+    "lieuConservation": "Rijksmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17328099",
     "titre": "Marie Madeleine",
     "artiste": "Lawrence Alma-Tadema",
@@ -11133,6 +13851,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17341457",
+    "titre": "Portrait of Hortense de Beauharnais, Queen of Holland",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1805",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hortense%20de%20Beauharnais.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60.9 × 49.8 cm",
+    "lieuConservation": "Rijksmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -11176,6 +13909,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17418641",
+    "titre": "Le Jeune Pêcheur",
+    "artiste": "Frans Hals",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20I%20-%20Vissersjongen%20-%20188%20-%20Royal%20Museum%20of%20Fine%20Arts%20Antwerp.tiff",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 64.5 cm",
+    "lieuConservation": "musée royal des Beaux-Arts d'Anvers",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -11298,6 +14046,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17484810",
+    "titre": "Descente de croix",
+    "artiste": "Charles Le Brun",
+    "annee": "1679",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Brun%20Descente%20de%20Croix.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "545 × 329 cm",
+    "lieuConservation": "musée des Beaux-Arts de Rennes",
+    "ville": "Rennes",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -14217,6 +16980,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17491666",
+    "titre": "Homme poussant un canon : étude pour \"L'enrôlement des volontaires de 1792\"",
+    "artiste": "Thomas Couture",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Enr%C3%B4lement%20des%20volontaires%20de%201792%20etude%20canon.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 65 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17491728",
     "titre": "Jane Avril dansant",
     "artiste": "Henri de Toulouse-Lautrec",
@@ -14555,6 +17332,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste%20Renoir%20-%20Julie%20Manet%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "65.5 × 53.5 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17491837",
+    "titre": "Juliette",
+    "artiste": "Thomas Couture",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustins%20-%20Juliette%20-%20Thomas%20Couture%20D%201966%201.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "46 × 38 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
@@ -17355,6 +20147,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17495418",
+    "titre": "Princesse Sabra",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Burne-Jones-%20Princess%20Sabra%20%28the%20King%27s%20Daughter%29.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "107.2 × 61.5 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17495452",
     "titre": "Régates à Perros-Guirec",
     "artiste": "Maurice Denis",
@@ -17407,6 +20214,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joaqu%C3%ADn%20Sorolla%20y%20Bastida%20-%20La%20vuelta%20de%20la%20pesca.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "265 × 403.5 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17495475",
+    "titre": "Retour d'une chasse à l'ours. Age de la pierre polie",
+    "artiste": "Fernand Cormon",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20Cormon-%C3%A2ge%20de%20pierre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "146 × 190 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
@@ -17549,6 +20371,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17496026",
+    "titre": "Une forge",
+    "artiste": "Fernand Cormon",
+    "annee": "1893",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Forge%201894%20Fernand%20Cormon.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "70 × 90 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17496028",
     "titre": "Une matinée, la danse des nymphes",
     "artiste": "Camille Corot",
@@ -17586,6 +20423,20 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilien%20Luce%20-%20A%20Street%20in%20Paris%20in%20May%201871%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "1510 × 2250 cm",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17496060",
+    "titre": "Vase de pivoines",
+    "artiste": "Thomas Couture",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Ingres-Bourdelle%20-%20Vase%20de%20pivoines%20-%20Thomas%20Couture%20MID%2053-2-1%20-%20JocondeMNR00175.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 65 cm",
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
@@ -17859,6 +20710,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée russe",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17582425",
+    "titre": "Hercule et Diomède",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1835",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean-Gros%20Hercule%20et%20Diom%C3%A8de.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "426 × 324 cm",
+    "lieuConservation": "musée des Augustins de Toulouse",
+    "ville": "Toulouse",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17583496",
+    "titre": "La Douce Mélancolie",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1758",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vien%20M%C3%A9lancolie%20%282002%202%201%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73 × 63.5 cm",
+    "lieuConservation": "musée des Augustins de Toulouse",
+    "ville": "Toulouse",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -18342,6 +21223,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17630850",
+    "titre": "Jacob's Ladder",
+    "artiste": "William Blake",
+    "annee": "1805",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blake%20jacobsladder.jpg",
+    "technique": "papier",
+    "dimensions": "37 × 29.2 cm",
+    "lieuConservation": "British Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17633041",
+    "titre": "Les Deux Cousines",
+    "artiste": "Antoine Watteau",
+    "annee": "1716",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20deux%20Cousines%20-%20Jean-Antoine%20Watteau%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%201990%208.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30.5 × 36 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17633117",
     "titre": "Les Licornes",
     "artiste": "Gustave Moreau",
@@ -18350,6 +21261,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "115 × 90 cm",
     "lieuConservation": "collection du musée Gustave-Moreau",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17635065",
+    "titre": "Mezzetin",
+    "artiste": "Antoine Watteau",
+    "annee": "1717",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Antoine%20Watteau%20-%20Mezzetin.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "55.2 × 45.2 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -18382,6 +21308,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17647822",
+    "titre": "Portrait d'un garçon avec une flûte",
+    "artiste": "Frans Hals",
+    "annee": "1623",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hals%2C%20Frans%20-%20Knabe%20mit%20Fl%C3%B6te.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68.8 × 55.2 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17651291",
+    "titre": "Pietà",
+    "artiste": "Annibale Carracci",
+    "annee": "1603",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annibale%20Carracci%20-%20Piet%C3%A0%20-%20GG%20230%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "41 × 60.8 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -18432,6 +21388,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1772871",
+    "titre": "La Bataille de Trafalgar",
+    "artiste": "William Turner",
+    "annee": "1823",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner%2C%20The%20Battle%20of%20Trafalgar%20%281822%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "259 × 365.8 cm",
+    "lieuConservation": "Royal Museums Greenwich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17739206",
     "titre": "Retour du bal",
     "artiste": "Alfred Roll",
@@ -18442,6 +21413,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17816771",
+    "titre": "Une prairie avec des chevaux",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1845",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SA%201766-Een%20wei%20met%20paarden.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "13 × 19 cm",
+    "lieuConservation": "musée d'Amsterdam",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -18577,6 +21563,37 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q179900",
+    "titre": "David",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%27s%20David%20-%20right%20view%202.jpg",
+    "technique": "marbre de Carrare",
+    "dimensions": "517 × 199 cm",
+    "lieuConservation": "Galleria dell'Accademia de Florence",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18002417",
+    "titre": "Le Rapt d'Europe",
+    "artiste": "Titien",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tizian%20085.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "185 × 205 cm",
+    "lieuConservation": "musée Isabella-Stewart-Gardner",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -18791,6 +21808,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18167078",
+    "titre": "Le Banquet de Cléopâtre",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1743",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giambattista%20Tiepolo%20-%20The%20Banquet%20of%20Cleopatra%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "250.3 × 357 cm",
+    "lieuConservation": "musée national du Victoria",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18177375",
     "titre": "Gênes, vue de la promenade Acqua Sola",
     "artiste": "Camille Corot",
@@ -18911,6 +21943,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18203817",
+    "titre": "La Baigneuse à mi-corps",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1807",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Auguste%20Dominique%20Ingres%20-%20La%20Baigneuse.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "51 × 42.5 cm",
+    "lieuConservation": "musée Bonnat-Helleu",
+    "ville": "Bayonne",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18209644",
     "titre": "La Sentinelle",
     "artiste": "Carel Fabritius",
@@ -18955,6 +22003,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18214552",
+    "titre": "Diogène",
+    "artiste": "John William Waterhouse",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Waterhouse%20-%20Diogenes%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "2490 × 1774 cm",
+    "lieuConservation": "Galerie d'art de Nouvelle-Galles du Sud",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18222055",
     "titre": "La Princesse de Broglie",
     "artiste": "Jean-Auguste-Dominique Ingres",
@@ -18970,6 +22033,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18222088",
+    "titre": "Raphaël et la Fornarina",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1814",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Auguste-Dominique%20Ingres%20-%20Raphael%20and%20the%20Fornarina%20-%201943.252%20-%20Fogg%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "64.8 × 53.3 cm",
+    "lieuConservation": "Fogg Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18223037",
     "titre": "Une botte d'asperges",
     "artiste": "Édouard Manet",
@@ -18978,6 +22056,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "46 × 55 cm",
     "lieuConservation": "musée Wallraf-Richartz",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18224327",
+    "titre": "Pietà avec saint François et sainte Marie Madeleine",
+    "artiste": "Annibale Carracci",
+    "annee": "1602",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annibale%20Carracci%20-%20Piet%C3%A0%20with%20Sts%20Francis%20and%20Mary%20Magdalen%20-%20WGA4443.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "277 × 187 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -19348,6 +22441,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18415088",
+    "titre": "Portrait de François-Marius Granet",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1807",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Auguste%20Dominique%20Ingres%20018.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "75 × 53 cm",
+    "lieuConservation": "musée Granet",
+    "ville": "Aix-en-Provence",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18415089",
+    "titre": "Portrait de Joseph Ingres, père de l'artiste",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1804",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Ingres-Bourdelle%20-%20Portrait%20du%20p%C3%A8re%20de%20l%27artiste%20-%20Ingres%20-%20Joconde06070001296.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "55 × 47 cm",
+    "lieuConservation": "musée Ingres-Bourdelle",
+    "ville": "Montauban",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18420689",
+    "titre": "La Bacchante",
+    "artiste": "Annibale Carracci",
+    "annee": "1588",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annibale%20carracci%2C%20venere%2C%20satiro%2C%20satiretto%20e%20amorino%2C%201587-88%2C%2001%20%28cropped%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "112 × 142 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1848811",
     "titre": "L'Homme au gant",
     "artiste": "Titien",
@@ -19356,6 +22494,81 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "100 × 89 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18508775",
+    "titre": "Vierge d'Humilité",
+    "artiste": "Robert Campin",
+    "annee": "1422",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RobertCampin-MarededeuBancGespa.jpg",
+    "technique": "panneau de chêne",
+    "dimensions": "39 × 27 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18508777",
+    "titre": "La Sainte Trinité",
+    "artiste": "Robert Campin",
+    "annee": "1433",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RobertCampin-Trinity.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34.3 × 24.5 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18508778",
+    "titre": "Vierge à l'Enfant devant la cheminée",
+    "artiste": "Robert Campin",
+    "annee": "1433",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Campin%20009.jpg",
+    "technique": "panneau de bois",
+    "dimensions": "34.3 × 24.5 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18508779",
+    "titre": "Mariage de la Vierge",
+    "artiste": "Robert Campin",
+    "annee": "1420",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Los%20Desposorios%20de%20la%20Virgen%2C%20por%20Robert%20Campin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "77 × 88 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18508785",
+    "titre": "Portrait d'un homme gros",
+    "artiste": "Maître de Flémalle",
+    "annee": "1425",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Campin%20Bildnis%20eines%20feisten%20Mannes%20ca.%201425.jpg",
+    "technique": "panneau de bois",
+    "dimensions": "35.4 × 23.7 cm",
+    "lieuConservation": "Gemäldegalerie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -19393,6 +22606,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18508794",
+    "titre": "Le Mauvais Larron",
+    "artiste": "Maître de Flémalle",
+    "annee": "1430",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Bad%20Thief%20to%20the%20Left%20of%20Christ%3B%20former%20exterior%20wing%20of%20the%20triptych-%20Saint%20John%20the%20Baptist%20%28fragment%29%20%28SM%20886%29.png",
+    "technique": "panneau de chêne",
+    "dimensions": "134.2 × 92.5 cm",
+    "lieuConservation": "musée Städel",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18522875",
     "titre": "Pièce de banquet",
     "artiste": "Floris Claesz van Dijck",
@@ -19403,6 +22631,35 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18522888",
+    "titre": "La Déification d'Énée",
+    "artiste": "Charles Le Brun",
+    "annee": "1642",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Le%20Brun%2C%20La%20d%C3%A9ification%20d%27%C3%89n%C3%A9e.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Musée des beaux-arts de Montréal",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18522901",
+    "titre": "Alexandre le Grand et Campaspe à l'atelier d'Apelle",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1725",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20002.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54 × 74 cm",
+    "lieuConservation": "Musée des beaux-arts de Montréal",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -19527,6 +22784,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18552705",
+    "titre": "Madame de Pompadour",
+    "artiste": "François Boucher",
+    "annee": "1759",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madame%20de%20Pompadour%201759%20-%20Fran%C3%A7ois%20Boucher.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91 × 68 cm",
+    "lieuConservation": "Wallace Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18564234",
     "titre": "Niccolo Mauruzi da Tolentino à la tête de ses troupes",
     "artiste": "Paolo Uccello",
@@ -19557,6 +22829,158 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18572243",
+    "titre": "La Sainte Famille avec sainte Élisabeth et le petit saint Jean Baptiste",
+    "artiste": "Bronzino",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronzino%20-%20La%20Sainte%20Famille%20avec%20sainte%20Anne%20et%20le%20petit%20saint%20Jean-Baptiste%2002.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "133 × 101 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18572283",
+    "titre": "Le Printemps",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1573",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arcimboldo%20-%20Les%20saisons%20-%20Le%20printemps%20-%20Sans%20cadre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 63.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18572287",
+    "titre": "L'Automne",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1573",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arcimboldo%20-%20Les%20saisons%20-%20L%27automne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 63.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18572291",
+    "titre": "L'Hiver",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1573",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arcimboldo%20-%20Les%20saisons%20-%20L%27hiver.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 63.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18572299",
+    "titre": "David vainqueur de Goliath",
+    "artiste": "Guido Reni",
+    "annee": "1604",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%2C%20Reni%20%28Louvre%20INV%20519%29%2002.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "220 × 145 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18572318",
+    "titre": "L'Eté",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1573",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arcimboldo%20-%20Les%20saisons%20-%20L%27%C3%A9t%C3%A9.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 63.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18572424",
+    "titre": "Hercule et Achéloüs",
+    "artiste": "Guido Reni",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reni%20-%20Hercule%20et%20Achelo%C3%BCs%2C%20INV%20536%20%3B%20MR%20285.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "261 × 192 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18572426",
+    "titre": "Hercule sur le bûcher",
+    "artiste": "Guido Reni",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reni%20-%20Hercule%20sur%20le%20b%C3%BBcher%2C%20INV%20538%20%3B%20MR%20287.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "260 × 192 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18572427",
+    "titre": "L'Enlèvement d'Hélène",
+    "artiste": "Guido Reni",
+    "annee": "1631",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Enl%C3%A8vement%20d%27H%C3%A9l%C3%A8ne%20-%20Guido%20Reni%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%20539%20%3B%20MR%20288%20-%20photo%202.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "253 × 265 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18572637",
+    "titre": "Voler le perchoir du pigeon",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1868",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robbing%20the%20Pigeon%20Roost%20-%20Frederick%20Arthur%20Bridgman.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "66 × 55.9 cm",
+    "lieuConservation": "Musée d'Art de Birmingham",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18573258",
     "titre": "Autoportrait",
     "artiste": "Le Tintoret",
@@ -19580,6 +23004,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "73 × 61 cm",
     "lieuConservation": "Nationalmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18573906",
+    "titre": "Apollon et Daphné",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1743",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20-%20Apollo%20and%20Daphne%20-%20WGA22293.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "96 × 79 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -19630,6 +23069,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18589150",
+    "titre": "Wivenhoe Park",
+    "artiste": "John Constable",
+    "annee": "1816",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20Wivenhoe%20Park%2C%20Essex%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56.1 × 101.2 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -19694,6 +23148,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18599876",
+    "titre": "Isabelle de Médicis",
+    "artiste": "Bronzino",
+    "annee": "1552",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isabella%20de%20Medici%20%281542-1576%29%20%28Agnolo%20Bronzino%29%20-%20Nationalmuseum%20-%2017348.tif",
+    "technique": "peinture à l'huile",
+    "dimensions": "44 × 36 cm",
+    "lieuConservation": "Nationalmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18601560",
     "titre": "Omnibus",
     "artiste": "Anders Zorn",
@@ -19716,6 +23185,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Little%20Brewery%20%28Anders%20Zorn%29%20-%20Nationalmuseum%20-%2023924.tif",
     "technique": "peinture à l'huile",
     "dimensions": "47.5 × 78 cm",
+    "lieuConservation": "Nationalmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18602136",
+    "titre": "La Marchande de modes",
+    "artiste": "François Boucher",
+    "annee": "1746",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Milliner%20%28Fran%C3%A7ois%20Boucher%29%20-%20Nationalmuseum%20-%2017775.tif",
+    "technique": "peinture à l'huile",
+    "dimensions": "64 × 53 cm",
     "lieuConservation": "Nationalmuseum",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -19818,6 +23302,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18609058",
+    "titre": "Portrait de jeune homme tenant une statuette",
+    "artiste": "Bronzino",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronzino%20-%20Portrait%20d%27homme%20tenant%20une%20statuette%2002.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "99 × 79 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18609191",
     "titre": "La Crucifixion",
     "artiste": "Giotto",
@@ -19847,6 +23346,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18613324",
+    "titre": "La mise au tombeau",
+    "artiste": "Annibale Carracci",
+    "annee": "1595",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Burial%20of%20Christ%20by%20Annibale%20Carracci.jpg",
+    "technique": "cuivre",
+    "dimensions": "43.8 × 34.9 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18620351",
     "titre": "Le Printemps",
     "artiste": "Édouard Manet",
@@ -19855,6 +23369,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "74 × 51.5 cm",
     "lieuConservation": "musée J. Paul Getty",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1863885",
+    "titre": "Moïse défend les filles de Jethro",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%20Fiorentino%20-%20Moses%20defending%20the%20Daughters%20of%20Jethro%20-%20Web%20Gallery%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "160 × 117 cm",
+    "lieuConservation": "galerie des Offices",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -19961,6 +23490,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18683039",
+    "titre": "Portrait d'un jeune en Saint-Sébastien",
+    "artiste": "Bronzino",
+    "annee": "1533",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronzino%20-%20Saint%20Sebastian%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "87 × 76.5 cm",
+    "lieuConservation": "musée Thyssen-Bornemisza",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -20328,6 +23872,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18684494",
+    "titre": "The Meeting of Anthony and Cleopatra",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1747",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20-%20The%20Meeting%20of%20Anthony%20and%20Cleopatra%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "66.8 × 38.4 cm",
+    "lieuConservation": "Galeries nationales d'Écosse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18684845",
     "titre": "Vespertina Quies",
     "artiste": "Edward Burne-Jones",
@@ -20338,6 +23897,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18685466",
+    "titre": "Portrait de Bonaparte, Premier Consul",
+    "artiste": "François Gérard",
+    "annee": "1803",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20G%C3%A9rard%20-%20Napol%C3%A9on%20Bonaparte%20Premier%20Consul%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "620 × 530 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -20748,6 +24322,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18685972",
+    "titre": "Charles de Solier, Sieur de Morette",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1534",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%20-%20Charles%20de%20Solier%2C%20Sieur%20de%20Morette%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92.5 × 75.5 cm",
+    "lieuConservation": "Collections d'Art d'État de Dresde",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18685987",
     "titre": "The Amazement of the Gods",
     "artiste": "Hans von Aachen",
@@ -20883,6 +24472,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18686750",
+    "titre": "The Yeoman of the Guard",
+    "artiste": "John Everett Millais",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20The%20Yeoman%20of%20the%20Guard%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "139.7 × 111.8 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18686761",
+    "titre": "Hearts are Trumps",
+    "artiste": "John Everett Millais",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20Hearts%20are%20Trumps%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "165.7 × 219.7 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18687778",
     "titre": "Violon et guitare",
     "artiste": "Juan Gris",
@@ -20966,6 +24585,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18688230",
+    "titre": "La Naissance de Vénus",
+    "artiste": "Nicolas Poussin",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%2C%20French%20-%20The%20Birth%20of%20Venus%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "97.2 × 108 cm",
+    "lieuConservation": "Philadelphia Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -21225,6 +24859,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q186953",
+    "titre": "L'École d'Athènes",
+    "artiste": "Raphaël",
+    "annee": "1512",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The%20School%20of%20Athens%22%20by%20Raffaello%20Sanzio%20da%20Urbino.jpg",
+    "technique": "fresque",
+    "dimensions": "550 × 770 cm",
+    "lieuConservation": "palais du Vatican",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18705518",
     "titre": "Trame noire",
     "artiste": "Vassily Kandinsky",
@@ -21340,6 +24989,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18711755",
+    "titre": "Marie-Madeleine en mélancolie",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/3415%20Mar%C3%ADa%20Magdalena%20como%20melancol%C3%ADa.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "136.5 × 100 cm",
+    "lieuConservation": "musée Soumaya",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -21642,6 +25306,96 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18762443",
+    "titre": "Christine Boyer",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean%20Gros%20-%20Portrait%20of%20Christine%20Boyer.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "214 × 134 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18782296",
+    "titre": "Joséphine, impératrice des Français",
+    "artiste": "François Gérard",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9phine%2C%20imp%C3%A9ratrice%20des%20Fran%C3%A7ais%2C%20par%20Fran%C3%A7ois%20G%C3%A9rard.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "33 × 25.5 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18783426",
+    "titre": "Portrait de Joseph, roi d'Espagne",
+    "artiste": "François Gérard",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph-Bonaparte.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "244 × 162 cm",
+    "lieuConservation": "musée national du Château de Fontainebleau",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18783512",
+    "titre": "L'Odalisque",
+    "artiste": "François Boucher",
+    "annee": "1740",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Odalisque%20-%20Fran%C3%A7ois%20Boucher%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%202140%20-%20version%202.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "53.5 × 64.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1878666",
+    "titre": "Pietà Rondanini",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1564",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20piet%C3%A0%20rondanini.jpg",
+    "technique": "marbre",
+    "lieuConservation": "château des Sforza",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18818939",
+    "titre": "Embarquement de la duchesse d'Angoulême à Pauillac",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1818",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angoul%C3%AAme%20at%20Pauillac.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "326 × 504 cm",
+    "lieuConservation": "musée des Beaux-Arts de Bordeaux",
+    "ville": "Bordeaux",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -21962,6 +25716,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18920643",
+    "titre": "The Sleeping Beauty",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Coley%20Burne-Jones%2C%20The%20Sleeping%20Beauty%20from%20the%20small%20Briar%20Rose%20series%2C%20Museo%20de%20Arte%20de%20Ponce.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "musée d'Art de Ponce",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18921184",
     "titre": "Le Verre de porto",
     "artiste": "Artiste inconnu",
@@ -22113,6 +25881,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1896483",
+    "titre": "Vierge à l'Enfant",
+    "artiste": "Parmigianino",
+    "annee": "1528",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27The%20Madonna%20and%20Child%27%2C%20oil%20on%20panel%20painting%20by%20Parmigianino%20%28Girolamo%20Francesco%20Maria%20Mazzola%29.jpg",
+    "technique": "bois",
+    "dimensions": "44.8 × 34 cm",
+    "lieuConservation": "musée d'Art Kimbell",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1899740",
     "titre": "L'Assomption de la Vierge",
     "artiste": "Titien",
@@ -22150,6 +25933,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89lisabeth-Louise%20Vig%C3%A9e-Le%20Brun%20-%20La%20comtesse%20Skavronskaia%20%281796%29.JPG",
     "technique": "peinture à l'huile",
     "dimensions": "80 × 66 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19005358",
+    "titre": "Jeunes filles parant de fleurs l'amour endormi",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1773",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph-Marie%20Vien%20-%20Greek%20Maidens%20Adorning%20a%20Sleeping%20Cupid%20with%20Flowers%20-%20WGA25070.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "335 × 194 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19008624",
+    "titre": "Bonaparte au pont d'Arcole",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1796",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonaparte%20au%20pont%20d%27Arcole%20-%20Jacques-Louis%20David%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%20361.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73 × 59 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -22212,6 +26025,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19119891",
+    "titre": "L'Enrôlement des volontaires de 1792",
+    "artiste": "Thomas Couture",
+    "annee": "1848",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%20enrolement%20des%20volontaires.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "480 × 915 cm",
+    "lieuConservation": "musée départemental de l'Oise",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -22559,6 +26387,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19521336",
+    "titre": "Scène du déluge",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1806",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Une%20Sc%C3%A8ne%20de%20D%C3%A9luge%20Girodet.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "441.5 × 341 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1952284",
     "titre": "L'Adoration des Mages",
     "artiste": "Jan Mabuse",
@@ -22596,6 +26440,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Galerie Doria-Pamphilj",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19574577",
+    "titre": "The Conversion of Mary Magdalene",
+    "artiste": "Paul Véronèse",
+    "annee": "1548",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Veronese%2C%20The%20Conversion%20of%20Mary%20Magdalene.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117.5 × 163.5 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -22704,6 +26563,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19753132",
+    "titre": "Le Sommeil d'Endymion",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1791",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Endymion.%20Effet%20de%20lune%2C%20dit%20aussi%20Le%20Sommeil%20d%27Endymion%20-%20Anne-Louis%20Girodet%20INV%204935%20%3B%20L%203587.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "198 × 261 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1978815",
     "titre": "La Grande Odalisque",
     "artiste": "Jean-Auguste-Dominique Ingres",
@@ -22758,6 +26633,123 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "69 × 93 cm",
     "lieuConservation": "musée Städel",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19820692",
+    "titre": "Pan et Psyché",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Edward%20Burne-Jones%20-%20Pan%20and%20Psyche.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65.1 × 53.3 cm",
+    "lieuConservation": "Fogg Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19822328",
+    "titre": "La Tête funeste",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Baleful%20Head%20-%20Edward%20Burne-Jones.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "155 × 130 cm",
+    "lieuConservation": "Staatsgalerie Stuttgart",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19822331",
+    "titre": "L'Arbre de l'oubli",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1881",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Edward%20Burne%20Jones%20-%20The%20tree%20of%20forgiveness.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "195.5 × 106.7 cm",
+    "lieuConservation": "National Museums Liverpool",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19826735",
+    "titre": "Sidonia von Borcke",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1860",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Burne-Jones%20Sidonia%20von%20Bork.jpg",
+    "technique": "gouache",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19826775",
+    "titre": "Le Jardin de Pan",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Burne-Jones%20-%20The%20garden%20of%20Pan%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "152.5 × 186.9 cm",
+    "lieuConservation": "musée national du Victoria",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19826789",
+    "titre": "The Depths of the Sea",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1887",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Burne-Jones%20-%20The%20Depths%20of%20the%20Sea.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19826801",
+    "titre": "The Mill",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Mill%20by%20Edward%20Burne-Jones.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91 × 197 cm",
+    "lieuConservation": "Victoria and Albert Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19826806",
+    "titre": "Flamma Vestalis",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1896",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Edward%20Coley%20Burne-Jones%20Flamma%20Vestalis.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 43 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/dc679f82c92d83b7e06fac54711b2253",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -22837,6 +26829,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19857192",
+    "titre": "Lodovico Capponi",
+    "artiste": "Bronzino",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelo%20Bronzino%20055.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117 × 86 cm",
+    "lieuConservation": "The Frick Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19857203",
+    "titre": "Le Cheval blanc",
+    "artiste": "John Constable",
+    "annee": "1819",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20White%20Horse%20by%20John%20Constable.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "131.4 × 188.3 cm",
+    "lieuConservation": "The Frick Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19857299",
     "titre": "Régate à Venise",
     "artiste": "Francesco Guardi",
@@ -22844,6 +26866,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guardi%2C%20Francesco%20-%20Regatta%20in%20Venice%20-%20Frick%20Collection.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "48.6 × 78.4 cm",
+    "lieuConservation": "The Frick Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19857305",
+    "titre": "Portrait de Thomas Cromwell",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1532",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cromwell%2CThomas%281EEssex%2901.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "78.1 × 64.1 cm",
     "lieuConservation": "The Frick Collection",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -22874,6 +26911,20 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Caillebotte%20-%20The%20Seine%20and%20the%20Railroad%20Bridge%20at%20Argenteuil%20%28La%20Seine%20et%20le%20pont%20du%20chemin%20de%20fer%20dArgenteuil%29%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "115.6 × 154.9 cm",
+    "lieuConservation": "Brooklyn Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19859141",
+    "titre": "The Great Red Dragon and the Woman Clothed with the Sun (Rev. 12: 1-4)",
+    "artiste": "William Blake",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn%20Museum%20-%20The%20Great%20Red%20Dragon%20and%20the%20Woman%20Clothed%20with%20the%20Sun%20%28Rev.%2012%201-4%29%20-%20William%20Blake.jpg",
+    "dimensions": "43.7 × 34.8 cm",
     "lieuConservation": "Brooklyn Museum",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -23466,6 +27517,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19890778",
+    "titre": "La Mort de Cléopâtre",
+    "artiste": "Guido Reni",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Reni%20-%20Der%20Selbstmord%20der%20Kleopatra%2C%201626.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "124 × 94 cm",
+    "lieuConservation": "Bildergalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19890804",
     "titre": "Cléopâtre",
     "artiste": "Artemisia Gentileschi",
@@ -23507,6 +27573,35 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée Fabre",
     "ville": "Montpellier",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1989744",
+    "titre": "Moïse",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1510",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%27s%20Moses%20%28Rome%29.jpg",
+    "technique": "marbre",
+    "lieuConservation": "basilique Saint-Pierre-aux-Liens",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19897951",
+    "titre": "The Day Dream",
+    "artiste": "Dante Gabriel Rossetti",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante%20Gabriel%20Rossetti%20-%20The%20Day%20Dream%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "157.5 × 92.7 cm",
+    "lieuConservation": "Victoria and Albert Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -23764,6 +27859,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1990128",
+    "titre": "Portrait de Lucrezia Panciatichi",
+    "artiste": "Bronzino",
+    "annee": "1545",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnolo%20di%20Cosimo%20Tori%20detto%20Bronzino%20%28Firenze%2C%201503-1572%29%20-%20Ritratto%20di%20Lucrezia%20Panciatichi%20-%20736%20-%20Uffizi%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "102 × 85 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19904831",
+    "titre": "La Baleinière",
+    "artiste": "William Turner",
+    "annee": "1845",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Whalers%20MET%20DP169567.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91.8 × 122.6 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19904853",
     "titre": "The Dream of the Shepherd (Der Traum des Hirten)",
     "artiste": "Ferdinand Hodler",
@@ -23786,6 +27911,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Vase%20of%20Roses.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "93 × 74 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19905106",
+    "titre": "Le Sacrifice de Polyxène",
+    "artiste": "Charles Le Brun",
+    "annee": "1647",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Le%20Brun%20-%20The%20Sacrifice%20of%20Polyxena.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "177.8 × 131.4 cm",
     "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -23869,6 +28009,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19905273",
+    "titre": "Portia",
+    "artiste": "John Everett Millais",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais%20-%20Portia.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "125.1 × 83.8 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19905274",
     "titre": "Bouquet de tournesols",
     "artiste": "Claude Monet",
@@ -23884,6 +28039,111 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19905399",
+    "titre": "Jean-Baptiste Colbert (1619–1683)",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1655",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste%20Colbert%20%281619%E2%80%931683%29%20MET%20DT223758.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92.1 × 72.4 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19905615",
+    "titre": "Charles Maurice de Talleyrand Périgord (1754–1838), Prince de Bénévent",
+    "artiste": "François Gérard",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Maurice%20de%20Talleyrand-P%C3%A9rigord%20by%20Fran%C3%A7ois%20G%C3%A9rard%2C%201808.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "213 × 147 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911426",
+    "titre": "Le Martyre de sainte Barbara",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1510",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%C3%84.%20-%20Das%20Martyrium%20der%20Heiligen%20Barbara.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "150.8 × 134.9 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911450",
+    "titre": "Paysage avec Orion aveugle cherchant le soleil",
+    "artiste": "Nicolas Poussin",
+    "annee": "1658",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Poussin%2C%20Nicolas%20-%20Paysage%20avec%20Orion%20aveugle%20cherchant%20le%20soleil%20-%201658.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "119.1 × 182.9 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911452",
+    "titre": "Le Jugement de Pâris",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1528",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%C3%84.%20-%20Das%20Urteil%20des%20Paris.jpg",
+    "technique": "peinture",
+    "dimensions": "101.9 × 71.1 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911476",
+    "titre": "Midas se lavant dans le Pactole",
+    "artiste": "Nicolas Poussin",
+    "annee": "1627",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Midas%20Washing%20at%20the%20Source%20of%20the%20Pactolus%20MET%20DP123854.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "97.5 × 72.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911592",
+    "titre": "L'Annonciation",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1644",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Annunciation%20MET%20DT5656.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "69.2 × 70.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19911594",
     "titre": "L'Enlèvement de Rebecca",
     "artiste": "Eugène Delacroix",
@@ -23891,6 +28151,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Delacroix%2C%20Eug%C3%A8ne%20-%20The%20Abduction%20of%20Rebecca%20-%201846.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "100.3 × 81.9 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911647",
+    "titre": "Vénus et Adonis",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1638",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubens%20-%20Venus%20and%20Adonis.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "197 × 243 cm",
     "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -23921,6 +28196,81 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Soap%20Bubbles%20MET%20DP356133.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "61 × 63.2 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911765",
+    "titre": "Allégorie des planètes et des continents",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1752",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20-%20Allegory%20of%20the%20Planets%20and%20Continents.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "185.4 × 139.4 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911778",
+    "titre": "La Charité",
+    "artiste": "Guido Reni",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charity%20MET%20DT10776.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "137.2 × 106 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911797",
+    "titre": "Lukas Spielhausen",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1532",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%C3%84.%20-%20Bildnis%20des%20Lukas%20Spielhausen.jpg",
+    "technique": "or",
+    "dimensions": "50.8 × 36.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911802",
+    "titre": "La Toilette de Vénus",
+    "artiste": "François Boucher",
+    "annee": "1751",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Toilet%20of%20Venus%2C%20by%20Fran%C3%A7ois%20Boucher.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "108.3 × 85.1 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19911811",
+    "titre": "La Lettre d'amour",
+    "artiste": "Jean-Honoré Fragonard",
+    "annee": "1770",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20La%20lettre%20d%27amour.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "83.2 × 67 cm",
     "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -24004,6 +28354,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19912157",
+    "titre": "Télémaque et les nymphes de Calypso",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1782",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Telemachus%20and%20the%20Nymphs%20of%20Calypso%20MET%20DP169393.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "82.6 × 112.4 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19912225",
     "titre": "Mäda Primavesi",
     "artiste": "Gustav Klimt",
@@ -24041,6 +28406,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Morning%2C%20Interior%20-%20Luce.jpeg",
     "technique": "peinture à l'huile",
     "dimensions": "64.8 × 81 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19912314",
+    "titre": "Portrait de Madame Reiset",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1823",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madame%20Jacques-Louis-%C3%89tienne%20Reizet%20%28Colette-D%C3%A9sir%C3%A9e-Th%C3%A9r%C3%A8se%20Godefroy%2C%201782%E2%80%931850%29%20MET%20DP135222.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60.3 × 49.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19912340",
+    "titre": "La Défense de Champigny",
+    "artiste": "Édouard Detaille",
+    "annee": "1879",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Defense%20of%20Champigny%20MET%20DT259753.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "121.9 × 215.3 cm",
     "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -24378,6 +28773,67 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19923987",
+    "titre": "Cour de la maison du peintre au Caire",
+    "artiste": "John Frederick Lewis",
+    "annee": "1851",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20002.jpg",
+    "technique": "aquarelle",
+    "dimensions": "97.5 × 126 cm",
+    "lieuConservation": "Birmingham Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19923990",
+    "titre": "Lilium Auratum",
+    "artiste": "John Frederick Lewis",
+    "annee": "1871",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20003.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "137.2 × 87.7 cm",
+    "lieuConservation": "Birmingham Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19923996",
+    "titre": "La Porteuse de café",
+    "artiste": "John Frederick Lewis",
+    "annee": "1857",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20004.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30.4 × 19 cm",
+    "lieuConservation": "Manchester City Art Galleries",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19924009",
+    "titre": "Une Jalousie au sérail",
+    "artiste": "Fernand Cormon",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Murder%20in%20the%20Seraglio%20by%20Fernand%20Cormon%20%281874%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "160 × 220 cm",
+    "lieuConservation": "musée des Beaux-Arts et d'Archéologie de Besançon",
+    "ville": "Besançon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19924428",
     "titre": "Spring Morning in the Heart of the City",
     "artiste": "Childe Hassam",
@@ -24393,6 +28849,66 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19924646",
+    "titre": "Au bord de la mer",
+    "artiste": "William Merritt Chase",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/At%20the%20Seaside%20MET%20DT95.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "50.8 × 86.4 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19924651",
+    "titre": "Lady in Black",
+    "artiste": "William Merritt Chase",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20in%20Black%20MET%20DT262020.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "188.6 × 92.2 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19924685",
+    "titre": "Carmencita",
+    "artiste": "William Merritt Chase",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmencita%20MET%20DT226889.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "177.5 × 103.8 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19924921",
+    "titre": "Alexander Hamilton",
+    "artiste": "John Trumbull",
+    "annee": "1792",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Google%20Arts%20Project%20-%20Alexander%20Hamilton%20%281792%20portrait%29%20by%20John%20Trumbull.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "219.1 × 146.1 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19925241",
     "titre": "Alpine Pool",
     "artiste": "Artiste inconnu",
@@ -24400,6 +28916,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alpine%20Pool%20MET%20DT5585.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "69.9 × 96.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19925424",
+    "titre": "George Washington",
+    "artiste": "John Trumbull",
+    "annee": "1780",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Washington%20by%20John%20Trumbull%20%281780%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91.4 × 71.1 cm",
     "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -24429,6 +28960,36 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1843",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito%20Caffi%2C%20Acquedotti%20nella%20campagna%20romana%2C%201843.jpg",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/8a0b12b524740a560a262a660e30a320",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19931272",
+    "titre": "Melpomène, Érato et Polymnie",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1652",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20-%20The%20Muses%20Melpomene%2C%20Erato%20and%20Polyhymnia%20%281652-55%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 138 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19931273",
+    "titre": "Clio, Euterpe et Thalie",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1653",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20-%20The%20Muses%20Clio%2C%20Euterpe%20and%20Thalia.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 130 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -24472,6 +29033,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "gouache",
     "dimensions": "44.7 × 58.2 cm",
     "lieuConservation": "Stiftung Weimar Klassik",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19943879",
+    "titre": "Le Christ mort",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1652",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F8099%20Louvre%20Ph%20de%20Champaigne%20christ%20mort%20INV1128%20rwk.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68 × 197 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -24602,6 +29178,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19963628",
+    "titre": "Intérieur d'atelier",
+    "artiste": "William Merritt Chase",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chase%20William%20Merritt%20In%20the%20Studio%201882.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71.2 × 101.9 cm",
+    "lieuConservation": "Brooklyn Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1996494",
     "titre": "Newton",
     "artiste": "William Blake",
@@ -24611,6 +29202,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19966602",
+    "titre": "Saint Sebastian",
+    "artiste": "Guido Reni",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20Saint%20Sebastian%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "167 × 127.6 cm",
+    "lieuConservation": "musée d'art d'Auckland",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -24779,6 +29385,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19985096",
+    "titre": "Portrait de la famille de Ferdinand IV",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1782",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Painting%20of%20the%20family%20of%20Ferdinando%20IV%20%28Angelica%20Kauffmann%2C%201782%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "310 × 426 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1999166",
     "titre": "La Musique",
     "artiste": "Henri Matisse",
@@ -24787,6 +29408,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "260 × 389 cm",
     "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20012760",
+    "titre": "Les remparts d'Aigues-Mortes",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1843",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20remparts%20d%27Aigues-Mortes%2C%20Alexandre-Gabriel%20Decamps%2C%20vers%201843-1844%20%2818048175472%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "43 × 64.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20018653",
+    "titre": "Venise, vue du porche de la Madonna della Salute",
+    "artiste": "William Turner",
+    "annee": "1835",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner%2C%20J.%20M.%20W.%20-%20The%20Grand%20Canal%20-%20Venice.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91.4 × 122.2 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -24807,6 +29458,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20025023",
+    "titre": "Le Jardin enchanté",
+    "artiste": "John William Waterhouse",
+    "annee": "1916",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Enchanted%20garden%20waterhouse.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "115.5 × 160 cm",
+    "lieuConservation": "Lady Lever Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -24856,6 +29522,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20054113",
+    "titre": "Triple portrait du cardinal de Richelieu",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1642",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Triple%20Portrait%20of%20Cardinal%20de%20Richelieu%20probably%201642%2C%20Philippe%20de%20Champaigne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "58.7 × 72.8 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20077288",
+    "titre": "La Destruction du temple de Jérusalem",
+    "artiste": "Nicolas Poussin",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20The%20Conquest%20of%20Jerusalem%20by%20Emperor%20Titus%20-%20Google%20Art%20Project.jpg",
+    "technique": "toile",
+    "dimensions": "1480 × 1990 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20087471",
     "titre": "La Résurrection",
     "artiste": "Cecco del Caravaggio",
@@ -24886,6 +29582,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20087570",
+    "titre": "Portrait de Juliette Récamier",
+    "artiste": "François Gérard",
+    "annee": "1801",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20G%C3%A9rard%20Portrait%20de%20Mme%20R%C3%A9camier%201805.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "225 × 147 cm",
+    "lieuConservation": "musée Carnavalet",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20088061",
     "titre": "Le Crystal Palace, Londres",
     "artiste": "Camille Pissarro",
@@ -24896,6 +29607,51 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20091496",
+    "titre": "Chasse au cerf de l'électeur Frédéric le Sage",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1529",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%20%C3%84.%2C%20Kunsthistorisches%20Museum%20Wien%2C%20Gem%C3%A4ldegalerie%20-%20Hirschjagd%20des%20Kurf%C3%BCrsten%20Friedrich%20d.%20Weisen%20-%20GG%203560%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "80 × 114 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20091565",
+    "titre": "portrait de Jane Seymour",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1536",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%20-%20Jane%20Seymour%2C%20Queen%20of%20England%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "654 × 407 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20093134",
+    "titre": "Death of Consul L. J. Brutus in a duel with Aruns",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1727",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20027.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "383 × 182 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -24924,6 +29680,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "tempera",
     "dimensions": "325 × 204 cm",
     "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20166930",
+    "titre": "L'Enlèvement de Tamar",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1640",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rape%20of%20Tamar%20-%20Le%20Seur.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "189.2 × 161.3 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -24991,6 +29762,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20170971",
+    "titre": "For the Little One",
+    "artiste": "William Merritt Chase",
+    "annee": "1896",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/For%20the%20Little%20One%20MET%20DP161212.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "101.6 × 89.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20170982",
+    "titre": "James Abbott McNeill Whistler",
+    "artiste": "William Merritt Chase",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chase%20William%20Merritt%20James%20Abbott%20McNeill%20Whistler%201885.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "188.3 × 92.1 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20171231",
     "titre": "Mountain Stream",
     "artiste": "Artiste inconnu",
@@ -24998,6 +29799,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain%20Stream%20MET%20DT1544.jpg",
     "dimensions": "34.8 × 53.3 cm",
     "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20171507",
+    "titre": "The Great Red Dragon and the Beast from the Sea",
+    "artiste": "William Blake",
+    "annee": "1805",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%2C%20The%20Great%20Red%20Dragon%20and%20the%20Beast%20from%20the%20Sea%2C%20c.%201805%2C%20NGA%2011499.jpg",
+    "technique": "stylo",
+    "dimensions": "40.1 × 35.6 cm",
+    "lieuConservation": "collection Rosenwald",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -25035,6 +29851,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20175897",
+    "titre": "The Holy Family",
+    "artiste": "Bronzino",
+    "annee": "1525",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnolo%20Bronzino%20-%20The%20Holy%20Family%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "101.3 × 78.7 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20177902",
     "titre": "La Cuisinière",
     "artiste": "Jean Siméon Chardin",
@@ -25043,6 +29874,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "46.2 × 37.5 cm",
     "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20178078",
+    "titre": "Apollo Pursuing Daphne",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1757",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20-%20Apollo%20Pursuing%20Daphne%2C%201755-1760.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68.5 × 87 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20178648",
+    "titre": "Rembrandt riant",
+    "artiste": "Rembrandt",
+    "annee": "1628",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20laughing.jpg",
+    "technique": "cuivre",
+    "dimensions": "22.2 × 17.1 cm",
+    "lieuConservation": "musée J. Paul Getty",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -25078,6 +29939,36 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20179908",
+    "titre": "Alexander Hamilton",
+    "artiste": "John Trumbull",
+    "annee": "1792",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Hamilton%20A17950.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76.2 × 60.5 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20180383",
+    "titre": "The Last Supper",
+    "artiste": "William Blake",
+    "annee": "1799",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20-%20The%20Last%20Supper%20ca%201799.jpg",
+    "technique": "tempera",
+    "dimensions": "30.5 × 48.2 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -25134,6 +30025,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "150 × 231 cm",
     "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20184253",
+    "titre": "Alexandre et Campaspe chez le peintre Apelle",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1740",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20%28Italian%20-%20Alexander%20the%20Great%20and%20Campaspe%20in%20the%20Studio%20of%20Apelles%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "42.5 × 54 cm",
+    "lieuConservation": "musée J. Paul Getty",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -25380,6 +30286,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20190485",
+    "titre": "A Friendly Call",
+    "artiste": "William Merritt Chase",
+    "annee": "1895",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Friendly%20Call.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "76.5 × 122.5 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20190523",
     "titre": "Le Corsage rayé",
     "artiste": "Édouard Vuillard",
@@ -25536,6 +30457,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bierstadt%20-%20California%20Spring%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "138.43 × 214 cm",
+    "lieuConservation": "musées des Beaux-Arts de San Francisco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20199680",
+    "titre": "Portrait of an Elderly Lady",
+    "artiste": "Bronzino",
+    "annee": "1540",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20an%20Elderly%20Lady%20by%20Agnolo%20Bronzino%2C%20California%20Palace%20of%20the%20Legion%20of%20Honor.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "127 × 100 cm",
     "lieuConservation": "musées des Beaux-Arts de San Francisco",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -27928,6 +32864,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20268355",
+    "titre": "Virgin and Child with the Young Saint John the Baptist",
+    "artiste": "Bronzino",
+    "annee": "1528",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnolo%20Bronzino%20-%20Virgin%20and%20Child%20with%20the%20Young%20Saint%20John%20the%20Baptist%20-%201963.206%20-%20Art%20Institute%20of%20Chicago.jpg",
+    "lieuConservation": "Art Institute of Chicago",
+    "ville": "Chicago",
+    "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20268602",
     "titre": "Still Life",
     "artiste": "Pieter Claesz",
@@ -28002,6 +32951,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20274512",
+    "titre": "La Mansuétude",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20-%20Meekness%20-%201974.233%20-%20Art%20Institute%20of%20Chicago.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100.7 × 67 cm",
+    "lieuConservation": "Art Institute of Chicago",
+    "ville": "Chicago",
+    "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20275765",
+    "titre": "La Rêveuse",
+    "artiste": "Antoine Watteau",
+    "annee": "1713",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Antoine%20Watteau%20-%20The%20Dreamer%20%28La%20R%C3%AAveuse%29%20-%201960.305%20-%20Art%20Institute%20of%20Chicago.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "23.2 × 17 cm",
+    "lieuConservation": "Art Institute of Chicago",
+    "ville": "Chicago",
+    "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20275863",
     "titre": "Les Grands Sables au Pouldu",
     "artiste": "Paul Sérusier",
@@ -28012,6 +32991,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20275988",
+    "titre": "Le Testament d'Eudamidas",
+    "artiste": "Nicolas Poussin",
+    "annee": "1644",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eudamidas%27%20testamente.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "111 × 139 cm",
+    "lieuConservation": "Statens Museum for Kunst",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -28044,6 +33038,36 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2030685",
+    "titre": "Le Mariage de la Vierge",
+    "artiste": "Raphaël",
+    "annee": "1504",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20-%20Spozalizio%20-%20Web%20Gallery%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "175 × 118 cm",
+    "lieuConservation": "pinacothèque de Brera",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q203259",
+    "titre": "La chute des damnés",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1621",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Fall%20of%20the%20damned.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "286 × 224 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -28344,6 +33368,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20441420",
+    "titre": "Vive l'Empereur",
+    "artiste": "Édouard Detaille",
+    "annee": "1891",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Detaille%20-%20Vive%20L%27Empereur%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "376 × 445 cm",
+    "lieuConservation": "Galerie d'art de Nouvelle-Galles du Sud",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20441540",
     "titre": "Le Charmeur de serpents",
     "artiste": "Étienne Dinet",
@@ -28352,6 +33391,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "1765 × 1804 cm",
     "lieuConservation": "Galerie d'art de Nouvelle-Galles du Sud",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20441598",
+    "titre": "Crucifixion",
+    "artiste": "William Merritt Chase",
+    "annee": "1875",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase%20-%20Crucifixion%20-%201974.69.21%20-%20Smithsonian%20American%20Art%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81.28 × 63.5 cm",
+    "lieuConservation": "Smithsonian American Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20441603",
+    "titre": "Shinnecock Hills",
+    "artiste": "William Merritt Chase",
+    "annee": "1895",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase%20-%20Shinnecock%20Hills%20-%201909.7.11%20-%20Smithsonian%20American%20Art%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "86.6775 × 100.6475 cm",
+    "lieuConservation": "Smithsonian American Art Museum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -28536,6 +33605,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20528176",
+    "titre": "Café à Biskra, Algérie",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cafe%20at%20Biskra%2C%20Algeria%20SAAM-1993.8%201.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "70.1675 × 111.76 cm",
+    "lieuConservation": "Smithsonian American Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20537891",
     "titre": "Ulysse et Polyphème",
     "artiste": "Arnold Böcklin",
@@ -28604,6 +33688,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "46.3 × 65.4 cm",
     "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20539856",
+    "titre": "Study of a Young Girl, Pont Aven",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1869",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Study%20of%20a%20Young%20Girl%2C%20Pont%20Aven%20SAAM-1977.113%201.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65.0875 × 57.4675 cm",
+    "lieuConservation": "Smithsonian American Art Museum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -28761,6 +33860,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20655979",
+    "titre": "Signature du traité de Paris",
+    "artiste": "Benjamin West",
+    "annee": "1783",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Treaty%20of%20Paris%20by%20Benjamin%20West%201783.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "72.3 × 92.07 cm",
+    "lieuConservation": "Musée et domaine champêtre de Winterthur",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2070487",
     "titre": "La Plage de Pourville",
     "artiste": "Claude Monet",
@@ -28769,6 +33883,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "60 × 73 cm",
     "lieuConservation": "musée national de Poznań",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20729893",
+    "titre": "Éléonore de Tolède",
+    "artiste": "Bronzino",
+    "annee": "1543",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronzino%2C%20Agnolo%20-%20Eleonora%20of%20Toledo%20-%20National%20Gallery%20in%20Prague.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59 × 46 cm",
+    "lieuConservation": "Galerie nationale de Prague",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20729896",
+    "titre": "Adam et Eve",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1538",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20the%20Elder%20-%20Adam%20and%20Eve%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "50 × 34 cm",
+    "lieuConservation": "Galerie nationale de Prague",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -28821,6 +33965,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20777347",
+    "titre": "A Modern Magdalen",
+    "artiste": "William Merritt Chase",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase%20-%20A%20Modern%20Magdalen%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "483 × 394 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20783111",
     "titre": "The First Time",
     "artiste": "Anders Zorn",
@@ -28850,6 +34009,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20789739",
+    "titre": "A Circassian",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1881",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic%20Arthur%20Bridgman%20-%20A%20Circassian%20-%2037.591%20-%20Museum%20of%20Fine%20Arts.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "22.86 × 18.1 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20807929",
     "titre": "Une lecture d'Homère",
     "artiste": "Lawrence Alma-Tadema",
@@ -28857,6 +34031,19 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Lawrence%20Alma-Tadema%2C%20English%20%28born%20Netherlands%29%20-%20A%20Reading%20from%20Homer%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "91.8 × 183.5 cm",
+    "lieuConservation": "Philadelphia Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20808425",
+    "titre": "The Nativity",
+    "artiste": "William Blake",
+    "annee": "1790",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nativity%20by%20Blake.jpg",
     "lieuConservation": "Philadelphia Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -28938,6 +34125,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20828882",
+    "titre": "Fontaine de jouvence",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1546",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20%28der%20%C3%84ltere%29%20%281472-1553%29%20-%20The%20Fountain%20of%20Youth%20-%20593%20-%20Gem%C3%A4ldegalerie.jpg",
+    "technique": "peinture",
+    "dimensions": "122.5 × 186.1 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20856047",
     "titre": "Les ruines de Huis près de Haarlem",
     "artiste": "Jacob van Ruisdael",
@@ -28975,6 +34177,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "318 × 276 cm",
     "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20878943",
+    "titre": "Saint Augustin",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1645",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "78.7 × 62.2 cm",
+    "lieuConservation": "musée d'Art du comté de Los Angeles",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -29042,6 +34259,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2088930",
+    "titre": "La Laitière de Bordeaux",
+    "artiste": "Francisco de Goya",
+    "annee": "1827",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goya%20MilkMaid.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74 × 68 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20890835",
+    "titre": "La Mort de Germanicus",
+    "artiste": "Nicolas Poussin",
+    "annee": "1627",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20La%20Mort%20de%20Germanicus.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "147.96 × 198.12 cm",
+    "lieuConservation": "Minneapolis Institute of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20891064",
     "titre": "Nu sur un canapé",
     "artiste": "Gustave Caillebotte",
@@ -29049,6 +34296,22 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Caillebotte%20-%20Nude%20on%20a%20Couch%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "51 × 77 cm",
+    "lieuConservation": "Minneapolis Institute of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20891091",
+    "titre": "Mademoiselle Lange en Danaé",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1799",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne-Louis%20Girodet%20de%20Roussy-Trioson%20-%20Mademoiselle%20Lange%20comme%20Dana%C3%A9.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60.33 × 48.58 cm",
     "lieuConservation": "Minneapolis Institute of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -29176,6 +34439,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q21121925",
+    "titre": "Napoléon Ier en costume du Sacre",
+    "artiste": "François Gérard",
+    "annee": "1805",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francois%20Gerard%20-%20Napoleon%20Ier%20en%20costume%20du%20Sacre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "226 × 147 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21121936",
+    "titre": "Pietà",
+    "artiste": "Annibale Carracci",
+    "annee": "1599",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annibale%20Carracci%20-%20Piet%C3%A0.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "156 × 149 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21121945",
+    "titre": "Portrait de Joachim Murat",
+    "artiste": "François Gérard",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Murat%20%28Gerard%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "210 × 135 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2113773",
     "titre": "Le Paradis terrestre",
     "artiste": "Artiste inconnu",
@@ -29206,6 +34514,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q21175317",
+    "titre": "Miranda",
+    "artiste": "John William Waterhouse",
+    "annee": "1916",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miranda%20-%20The%20Tempest%20JWW.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100.4 × 137.8 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/38656f600af273c568aa85c2e20e4c3b",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q21190389",
     "titre": "Gone, But Not Forgotten",
     "artiste": "John William Waterhouse",
@@ -29213,6 +34536,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gone%20But%20Not%20Forgotten%20-%20John%20William%20Waterhouse.jpg",
     "technique": "peinture à l'huile",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/68e380bbf31317a085fa5482f96b38fe",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21190980",
+    "titre": "Mariamne quittant le siège du jugement d'Hérode",
+    "artiste": "John William Waterhouse",
+    "annee": "1887",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20William%20Waterhouse%20-%20Mariamne%20Leaving%20the%20Judgement%20Seat%20of%20Herod%2C%201887.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "259 × 180 cm",
+    "lieuConservation": "Forbes Galleries",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -29228,6 +34566,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "88.3 × 59.1 cm",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/39a4d2497f518d29543b2439f42b4327",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21192338",
+    "titre": "Miranda",
+    "artiste": "John William Waterhouse",
+    "annee": "1875",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miranda%20-%20John%20William%20Waterhouse.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 101.5 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/ae79960f7ccb53d8c61269f2d186dec5",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -29281,6 +34634,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q21400366",
+    "titre": "Les Bergers",
+    "artiste": "Antoine Watteau",
+    "annee": "1717",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine%20Watteau%20027.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56 × 81 cm",
+    "lieuConservation": "château de Charlottenbourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q21401849",
     "titre": "Portrait du docteur Arnold Tholinx",
     "artiste": "Rembrandt",
@@ -29321,6 +34689,35 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Jacquemart-André",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q215486",
+    "titre": "Homme de Vitruve",
+    "artiste": "Léonard de Vinci",
+    "annee": "1490",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Da%20Vinci%20Vitruve%20Luc%20Viatour.jpg",
+    "dimensions": "34.6 × 25.5 cm",
+    "lieuConservation": "Galeries de l'Académie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21615083",
+    "titre": "Venus Frigida",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1614",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Venus%20frigida%20-%20709%20-%20Royal%20Museum%20of%20Fine%20Arts%20Antwerp.tiff",
+    "technique": "peinture à l'huile",
+    "dimensions": "145.1 × 185.6 cm",
+    "lieuConservation": "musée royal des Beaux-Arts d'Anvers",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -29446,6 +34843,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q21699365",
+    "titre": "La Soif de l'or",
+    "artiste": "Thomas Couture",
+    "annee": "1844",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustins%20-%20La%20soif%20de%20l%27or%2C%201844%20-%20Thomas%20Couture%202004%201%2098.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "153 × 190 cm",
+    "lieuConservation": "musée des Augustins de Toulouse",
+    "ville": "Toulouse",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q21711372",
     "titre": "Sainte Casilda",
     "artiste": "Francisco de Zurbarán",
@@ -29503,6 +34915,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q21715901",
+    "titre": "Hector appelant Pâris au combat",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1775",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelica%20Kauffmann%20-%20Hector%20reproving%20Paris%20%28Hermitage%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "137 × 178 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q21716453",
     "titre": "Destruction of the Turkish Fleet in the Bay of Chesme",
     "artiste": "Jacob Philipp Hackert",
@@ -29510,6 +34937,97 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hackert%2C%20Die%20Zerst%C3%B6rung%20der%20t%C3%BCrkischen%20Flotte%20in%20der%20Schlacht%20von%20Tschesme%2C%201771.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "162.5 × 220 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21716782",
+    "titre": "Portrait de la comtesse Protassova avec ses nièces",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1788",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelika%20Kauffmann%20009.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "123 × 159 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21721777",
+    "titre": "Dédale et Icare",
+    "artiste": "Charles Le Brun",
+    "annee": "1645",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Le%20Brun%20-%20Daedalus%20and%20Icarus%20-%20WGA12535.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "190 × 124 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21723110",
+    "titre": "Présentation de la Vierge",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1641",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "102.5 × 101.6 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21723151",
+    "titre": "Le Supplice de Marsyas",
+    "artiste": "Bronzino",
+    "annee": "1531",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelo%20Bronzino%20-%20Sfida%20tra%20apollo%20e%20marsia.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48 × 119 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21725092",
+    "titre": "Saint Joseph avec l'Enfant Jésus dans ses bras",
+    "artiste": "Guido Reni",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20St%20Joseph%20with%20the%20Infant%20Jesus%20-%20WGA19304.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "126 × 101 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21727777",
+    "titre": "Autoportrait",
+    "artiste": "Annibale Carracci",
+    "annee": "1604",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annibale%20Carracci%20-%20Self-Portrait%20-%20WGA4448.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "42.5 × 30 cm",
     "lieuConservation": "musée de l'Ermitage",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -29540,6 +35058,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Vallotton%20Woman%20with%20a%20Black%20Hat.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "81.3 × 65 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21741326",
+    "titre": "Virgile lisant l'Énéide à Auguste et Octavie",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1788",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelica%20Kauffmann%20-%20Virgil%20reading%20the%20%E2%80%9AAeneid%E2%80%98%20to%20Augustus%20and%20Octavia%20%28Hermitage%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "123 × 159 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21741384",
+    "titre": "Autoportrait",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1810",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne-Louis%20Girodet%20autoportrait.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59 × 46 cm",
     "lieuConservation": "musée de l'Ermitage",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -29638,6 +35186,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q21820707",
+    "titre": "L'Adoration des bergers",
+    "artiste": "Nicolas Poussin",
+    "annee": "1633",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Adoration%20des%20bergers%2C%201633%2C%20Londres%2C%20National%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "97.2 × 74 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2182509",
+    "titre": "Christ de la Minerve",
+    "artiste": "Michel-Ange Buronarroti",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo-Christ.jpg",
+    "technique": "marbre",
+    "lieuConservation": "basilique de la Minerve",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q219271",
     "titre": "Lumière et Couleur",
     "artiste": "William Turner",
@@ -29648,6 +35225,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q219344",
+    "titre": "Le Négrier",
+    "artiste": "William Turner",
+    "annee": "1840",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Slave-ship.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "90.8 × 122.6 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q21937988",
+    "titre": "Juana of Arco",
+    "artiste": "John Everett Millais",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20Joan%20of%20Arc.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "82 × 62 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/a89d8241e05a70b789fd136194928067",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -29676,6 +35283,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "363 × 437 cm",
     "lieuConservation": "Rijksmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2203011",
+    "titre": "La Mort de l'avare",
+    "artiste": "Jérôme Bosch",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jheronimus%20Bosch%20050.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "93 × 31 cm",
+    "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -29758,6 +35380,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2213811",
+    "titre": "Le Chariot de foin",
+    "artiste": "Jérôme Bosch",
+    "annee": "1510",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Haywain%20Triptych%2C%20%E5%B9%B2%E8%8D%89%E8%BD%A6.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "147.1 × 212 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q22247533",
     "titre": "Portrait of Gustave en Norine Van Hecke",
     "artiste": "Léon Spilliaert",
@@ -29832,6 +35469,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q22329823",
+    "titre": "Golding Constable's Vegetable Garden",
+    "artiste": "John Constable",
+    "annee": "1815",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ipswich%20musee%20constable%20garden.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "33 × 50.8 cm",
+    "lieuConservation": "Musée d'Ipswich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q22329839",
+    "titre": "Le Christ au roseau",
+    "artiste": "Antoine van Dyck",
+    "annee": "1628",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20-%20Mocking%20of%20Christ.jpg",
+    "technique": "toile",
+    "dimensions": "112 × 93 cm",
+    "lieuConservation": "musée d'Art de l'université de Princeton",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q22337835",
     "titre": "Femmes au canapé",
     "artiste": "Henri Matisse",
@@ -29892,6 +35559,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2255224",
+    "titre": "Laocoon",
+    "artiste": "Le Greco",
+    "annee": "1610",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20%28Domenikos%20Theotokopoulos%29%20-%20Laoco%C3%B6n%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "142 × 193 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2264914",
     "titre": "L'Infante Marguerite en bleu",
     "artiste": "Diego Vélasquez",
@@ -29917,6 +35599,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée Fabre",
     "ville": "Montpellier",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q22670982",
+    "titre": "Madame Récamier",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1825",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gros%20Jean%20Antoine%20Portrait%20of%20Mademoiselle%20Recamier.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62.3 × 51.2 cm",
+    "lieuConservation": "Galerie Strossmayer des maîtres anciens",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -29960,6 +35657,52 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "91 × 77 cm",
     "lieuConservation": "Rijksmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2268013",
+    "titre": "La Vierge à l'Enfant et Deux anges",
+    "artiste": "Sandro Botticelli",
+    "annee": "1468",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madonna%20and%20Child%20and%20Two%20Angels%20%28Botticelli%29.jpg",
+    "technique": "tempera",
+    "dimensions": "100 × 71 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2268524",
+    "titre": "Les Trois Grâces",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20De%20drie%20Grati%C3%ABn%20%28Prado%2C%20Madrid%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "220.5 × 182 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2268725",
+    "titre": "Les Épreuves de Moïse",
+    "artiste": "Sandro Botticelli",
+    "annee": "1481",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eventos%20de%20la%20vida%20de%20Mois%C3%A9s%20%28Sandro%20Botticelli%29.jpg",
+    "technique": "fresque",
+    "dimensions": "348.5 × 558 cm",
+    "lieuConservation": "chapelle Sixtine",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -30027,6 +35770,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2270768",
+    "titre": "La Lithotomie",
+    "artiste": "Jérôme Bosch",
+    "annee": "1503",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cutting%20the%20Stone%20%28Bosch%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48.5 × 34.5 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2270938",
     "titre": "Les Grandes Baigneuses",
     "artiste": "Paul Cézanne",
@@ -30040,6 +35798,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2270955",
+    "titre": "David et Goliath",
+    "artiste": "Le Caravage",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20and%20Goliath%20by%20Caravaggio.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "110.4 × 91.3 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -30148,6 +35921,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2280603",
+    "titre": "Tête de Faune",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1489",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Calco%20della%20testa%20di%20satiro%20attr.%20al%20buonarroti%20e%20rubato%20dal%20bargello%20nel%201944.JPG",
+    "technique": "marbre",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2282256",
     "titre": "Iris",
     "artiste": "Vincent van Gogh",
@@ -30223,6 +36010,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2294201",
+    "titre": "Héliodore chassé du temple",
+    "artiste": "Raphaël",
+    "annee": "1511",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20Heliodorus.jpg",
+    "technique": "fresque",
+    "dimensions": "500 × 230 cm",
+    "lieuConservation": "musées du Vatican",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2294441",
     "titre": "Danaé",
     "artiste": "Rembrandt",
@@ -30246,6 +36048,66 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luzifer%20%28Lucifer%29%20painting%20by%20Franz%20von%20Stuck%201890%20National%20Gallery%20in%20Sofia.jpg",
     "technique": "toile",
     "lieuConservation": "Galerie nationale des beaux-arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q22977128",
+    "titre": "Château de Dolbadarn",
+    "artiste": "William Turner",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/J.M.W.%20Turner%20-%20Dolbadarn%20Castle%20-%20Study%20for%20Diploma%20Picture.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "45.5 × 30 cm",
+    "lieuConservation": "bibliothèque nationale du pays de Galles",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23005278",
+    "titre": "Le Denier de César",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1655",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippe%20de%20Champaigne%2C%20le%20Denier%20de%20C%C3%A9sar.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "138.5 × 188 cm",
+    "lieuConservation": "Musée des beaux-arts de Montréal",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23008305",
+    "titre": "Partie d'échecs",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1555",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Chess%20Game%20%28Sofonisba%20Anguissola%29%201555%20%284096x3236px%29.jpg",
+    "technique": "tempera",
+    "dimensions": "72 × 97 cm",
+    "lieuConservation": "musée national de Poznań",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23008414",
+    "titre": "Autoportrait",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1787",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelica%20Kauffmann%20Self%20Portrait%20as%20the%20Muse%20of%20Painting.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "128 × 93.5 cm",
+    "lieuConservation": "galerie des Offices",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -30283,6 +36145,156 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q23009844",
+    "titre": "Autoportrait",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1556",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sofonisba%20Anguissola%2C%20Selvportr%C3%A6t%20ved%20staffeliet%2C%201556%2C%20Museum%20Castle%20in%20%C5%81a%C5%84cut.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "66 × 57 cm",
+    "lieuConservation": "château de Łańcut",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23010333",
+    "titre": "Portrait de jeune fille",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anguissola%2C%20Sofonisba%20-%20Portrait%20of%20a%20Young%20Lady%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106 × 67 cm",
+    "lieuConservation": "musée Lazaro Galdiano",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23011388",
+    "titre": "Portrait d'Alexandre Farnèse",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alessandro%20Farnese%2C%20S.%20Anguisciola.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "107 × 79 cm",
+    "lieuConservation": "Galerie nationale d'Irlande",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23011437",
+    "titre": "La Pêche à la ligne",
+    "artiste": "François Boucher",
+    "annee": "1767",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20p%C3%AAche%20%C3%A0%20la%20ligne-Fran%C3%A7ois%20Boucher.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "150 × 188 cm",
+    "lieuConservation": "château de Versailles",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23012270",
+    "titre": "Autoportrait à l'épinette",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1555",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoritratto%20alla%20spinetta%2C%20Sofonisba%20Anguissola%20001.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "56 × 48 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23013287",
+    "titre": "Portrait de Francesco Maria II della Rovere",
+    "artiste": "Artiste inconnu",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Francesco%20Maria%20II%20della%20Rovere%2C%20Duke%20of%20Urbino%20%281549%E2%80%931631%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "217 × 146 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/1cdea361443614021cc0a4ac2203630a",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23015472",
+    "titre": "Portrait de Jeanne d'Autriche avec une petite fille",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1561",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sofonisba%20Anguissola%20-%20Portrait%20of%20Juana%20of%20Austria%20with%20a%20Young%20Girl%2C%201561.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "194 × 108.3 cm",
+    "lieuConservation": "musée Isabella-Stewart-Gardner",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23017574",
+    "titre": "L'Assomption de la Vierge",
+    "artiste": "Guido Reni",
+    "annee": "1637",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asumption%20of%20the%20Virgin-Guido%20Reni-MBA%20Lyon%20A123-IMG%200329.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "242 × 160 cm",
+    "lieuConservation": "Musée des Beaux-Arts de Lyon",
+    "ville": "Lyon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23037308",
+    "titre": "Autoportrait",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1784",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelika%20Kauffmann%20-%20Self%20Portrait%20-%201784.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "64.8 × 50.7 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2303840",
+    "titre": "Saint Sébastien",
+    "artiste": "Sandro Botticelli",
+    "annee": "1474",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20St%20Sebastian%20-%20WGA2706.jpg",
+    "technique": "panneau de peuplier",
+    "dimensions": "195 × 75 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q23039042",
     "titre": "Autoportrait copiant le Bélisaire et l’enfant à mi-corps de David",
     "artiste": "Marie-Guillemine Benoist",
@@ -30291,6 +36303,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "95.7 × 78.5 cm",
     "lieuConservation": "Staatliche Kunsthalle Karlsruhe",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23047545",
+    "titre": "Ariane abandonnée par Thésée",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1761",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20verlassene%20Ariadne%20-%20Angelika%20Kauffman%20%28SK%20Dresden%20Gal.-Nr.%202183%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "88 × 70.5 cm",
+    "lieuConservation": "Collections d'Art d'État de Dresde",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -30308,6 +36335,51 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Jacquemart-André",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2304870",
+    "titre": "Les Sept Péchés capitaux et les Quatre Dernières Étapes humaines",
+    "artiste": "Jérôme Bosch",
+    "annee": "1507",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hieronymus%20Bosch-%20The%20Seven%20Deadly%20Sins%20and%20the%20Four%20Last%20Things.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "119.5 × 139.5 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23048746",
+    "titre": "Portrait de Moine",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1556",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sofonisba%20-%20portrait%20of%20a%20monk%20c.%201556.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68 × 53.3 cm",
+    "lieuConservation": "Cook collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2311238",
+    "titre": "Portrait de mariage probablement d'Isaac Massa et Beatrix van der Laen",
+    "artiste": "Frans Hals",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20-%20Portret%20van%20een%20stel%20in%20een%20landschap%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "140 × 166.5 cm",
+    "lieuConservation": "Rijksmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -30353,6 +36425,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2318957",
+    "titre": "Salomé avec la tête de saint Jean-Baptiste",
+    "artiste": "Le Caravage",
+    "annee": "1609",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salom%C3%A9%20con%20la%20cabeza%20del%20Bautista%20%28Caravaggio%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "114 × 137 cm",
+    "lieuConservation": "Galería de Colecciones Reales",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -30418,6 +36505,81 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2324840",
+    "titre": "Le Grand Architecte",
+    "artiste": "William Blake",
+    "annee": "1794",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Europe%20a%20Prophecy%20copy%20K%20plate%2001.jpg",
+    "technique": "papier",
+    "dimensions": "23.3 × 16.8 cm",
+    "lieuConservation": "British Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2325834",
+    "titre": "Ecce Homo",
+    "artiste": "Le Caravage",
+    "annee": "1605",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio%20%28Michelangelo%20Merisi%29%20-%20Ecce%20Homo%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "128 × 103 cm",
+    "lieuConservation": "Palazzo Bianco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2327759",
+    "titre": "Le Tourment de saint Antoine",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1487",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20Buonarroti%20-%20The%20Torment%20of%20Saint%20Anthony%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "470 × 337 cm",
+    "lieuConservation": "musée d'Art Kimbell",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2328603",
+    "titre": "Le Portement de Croix",
+    "artiste": "Jérôme Bosch",
+    "annee": "1505",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ChristCarryingCrossBoschMadridVersion.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "142.3 × 104.5 cm",
+    "lieuConservation": "monastère royal de San Lorenzo de El Escorial",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23304693",
+    "titre": "Autoportrait",
+    "artiste": "Guido Reni",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20Self-portrait.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48.5 × 34 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2335560",
     "titre": "Le Pont de l'Europe",
     "artiste": "Gustave Caillebotte",
@@ -30463,6 +36625,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2338404",
+    "titre": "Portrait de musicien",
+    "artiste": "Léonard de Vinci",
+    "annee": "1485",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20Portrait%20of%20a%20Musician%20-%20Pinacoteca%20Ambrosiana.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "43 × 31 cm",
+    "lieuConservation": "pinacothèque Ambrosienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2338417",
     "titre": "Le Martyre de saint Matthieu",
     "artiste": "Le Caravage",
@@ -30487,6 +36664,20 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2342843",
+    "titre": "La Pietà Bandini",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Florentine%20Piet%C3%A0%2C%20Museo%20dell%27Opera%20del%20Duomo%20-%2048199237196.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Museo dell'Opera del Duomo",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -30561,6 +36752,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "510 × 620 cm",
     "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q235242",
+    "titre": "La Pietà",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1499",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Piet%C3%A0%20by%20Michelangelo%20%2848135182552%29.jpg",
+    "technique": "marbre",
+    "dimensions": "174 × 195 cm",
+    "lieuConservation": "basilique Saint-Pierre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -30733,6 +36939,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q23682889",
+    "titre": "Eve Tempted by the Serpent",
+    "artiste": "William Blake",
+    "annee": "1790",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20Eve%20Tempted%20by%20the%20Serpent.jpg",
+    "dimensions": "27.3 × 38.5 cm",
+    "lieuConservation": "Victoria and Albert Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q23701367",
     "titre": "Kensington Garden",
     "artiste": "John Martin",
@@ -30755,6 +36975,65 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20Kensington%20Gardens%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "13.3 × 20 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23739178",
+    "titre": "“And the Prayer of Faith Shall Save the Sick”",
+    "artiste": "John Frederick Lewis",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20-%20%E2%80%9CAnd%20the%20Prayer%20of%20Faith%20Shall%20Save%20the%20Sick%E2%80%9D%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "90.8 × 70.8 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23758099",
+    "titre": "Le Château d'Hadleigh",
+    "artiste": "John Constable",
+    "annee": "1829",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20Hadleigh%20Castle%2C%20The%20Mouth%20of%20the%20Thames--Morning%20after%20a%20Stormy%20Night%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "121.9 × 164.5 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23758122",
+    "titre": "L'Enfant du Regiment",
+    "artiste": "John Everett Millais",
+    "annee": "1854",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20L%27Enfant%20du%20Regiment%20-%20Google%20Art%20Project.jpg",
+    "dimensions": "45.1 × 61 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23760211",
+    "titre": "On the Banks of the Nile, Upper Egypt",
+    "artiste": "John Frederick Lewis",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20-%20On%20the%20Banks%20of%20the%20Nile%2C%20Upper%20Egypt%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62.2 × 74.3 cm",
     "lieuConservation": "centre d'art britannique de Yale",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -30808,6 +37087,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2388965",
+    "titre": "Autoportrait à 26 ans",
+    "artiste": "Artiste inconnu",
+    "annee": "1498",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Selbstportr%C3%A4t%2C%20by%20Albrecht%20D%C3%BCrer%2C%20from%20Prado%20in%20Google%20Earth.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52 × 41 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23889701",
+    "titre": "La Demoiselle d'honneur",
+    "artiste": "John Everett Millais",
+    "annee": "1851",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20%281829-1896%29%20-%20The%20Bridesmaid%20-%20499%2A%20-%20Fitzwilliam%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "27.9 × 20.3 cm",
+    "lieuConservation": "Fitzwilliam Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2390211",
+    "titre": "Crucifixion avec un donateur",
+    "artiste": "Jérôme Bosch",
+    "annee": "2000",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Crucifixion%20with%20a%20Donor%2C%20ca.%201480-85.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74.7 × 61 cm",
+    "lieuConservation": "musées royaux des Beaux-Arts de Belgique",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q23904",
     "titre": "Saint François d'Assise recevant les stigmates",
     "artiste": "Giotto",
@@ -30853,6 +37177,37 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2393412",
+    "titre": "Vénus, Mars et Vulcain",
+    "artiste": "Le Tintoret",
+    "annee": "1555",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JACOPO-TINTORETTO-JACOPO-ROBUSTI%20VULKAN-UEBERRASCHT-VENUS-UND-MARS%20CC-BY-SA%20BSTGS%209257.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "135 × 198 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23934487",
+    "titre": "Paysage de Portici",
+    "artiste": "Marià Fortuny",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Barcelona%29%20Paisatge%20de%20Portici%20-%20Mari%C3%A0%20Fortuny%20-%20Museu%20Nacional%20d%27Art%20de%20Catalunya.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "3000 × 5000 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q23935139",
     "titre": "Blue Courtyard",
     "artiste": "Santiago Rusiñol",
@@ -30860,6 +37215,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Santiago%20Rusi%C3%B1ol%20-%20Blue%20Courtyard.%20Arenys%20de%20Munt%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "78 × 95 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23936259",
+    "titre": "Autoportrait",
+    "artiste": "Marià Fortuny",
+    "annee": "1858",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Barcelona%29%20Mari%C3%A0%20Fortuny%20-%20Autoretrat%20-%20Museu%20Nacional%20d%27Art%20de%20Catalunya.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "625 × 495 cm",
     "lieuConservation": "musée national d'Art de Catalogne",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -30898,6 +37268,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q23944730",
+    "titre": "le Café turc",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandre-Gabriel%20Decamps%20-%20Interior%20of%20a%20Turkish%20Cafe%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "12.75 × 16 cm",
+    "lieuConservation": "Phillips Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q23946192",
     "titre": "Sunday",
     "artiste": "Edward Hopper",
@@ -30918,6 +37302,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile-Auguste%20Carolus-Duran%20-%20Mother%20and%20Children%20%28Madame%20Feydeau%20and%20Her%20Children%29%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "1905 × 1278 cm",
+    "lieuConservation": "musée national de l'Art occidental",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23948997",
+    "titre": "Lucretia",
+    "artiste": "Guido Reni",
+    "annee": "1636",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20Lucretia%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "1015 × 820 cm",
     "lieuConservation": "musée national de l'Art occidental",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -31060,6 +37459,81 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q24055777",
+    "titre": "Venus Verticordia",
+    "artiste": "Dante Gabriel Rossetti",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante%20Gabriel%20Rossetti%20-%20Venus%20Verticordia.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81.3 × 68 cm",
+    "lieuConservation": "Russell-Cotes Art Gallery & Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q24090",
+    "titre": "Le Couronnement d'épines",
+    "artiste": "Titien",
+    "annee": "1542",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Titian%20-%20Crowning%20with%20Thorns%20-%20WGA22806.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "303 × 180 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2413468",
+    "titre": "Le Colosse",
+    "artiste": "Francisco de Goya",
+    "annee": "1818",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20coloso.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "116 × 105 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2415259",
+    "titre": "Saint Michel et le Dragon",
+    "artiste": "Raphaël",
+    "annee": "1504",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Michel%20et%20le%20Dragon%20-%20Rapha%C3%ABl%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%20608%20%3B%20MR%20439.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30.9 × 26.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2416277",
+    "titre": "Pala delle Convertite",
+    "artiste": "Sandro Botticelli",
+    "annee": "1492",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli%2C%20Pala%20della%20Convertite.jpg",
+    "technique": "tempera",
+    "dimensions": "215 × 192 cm",
+    "lieuConservation": "galerie Courtauld",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2418237",
     "titre": "Le Baiser",
     "artiste": "Auguste Rodin",
@@ -31069,6 +37543,51 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Rodin",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2420918",
+    "titre": "La Vierge à la rose",
+    "artiste": "Raphaël",
+    "annee": "1517",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Santi%20-%20Madonna%20della%20Rosa%20%28Prado%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "103 × 84 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q24238843",
+    "titre": "L'Enlèvement d'Europe",
+    "artiste": "François Boucher",
+    "annee": "1747",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Boucher%20-%20The%20Rape%20of%20Europa%2C%201747.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "160.5 × 193.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q24249",
+    "titre": "La Vierge au lapin",
+    "artiste": "Titien",
+    "annee": "1530",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Vierge%20au%20Lapin%20%C3%A0%20la%20Loupe.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71 × 87 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -31103,6 +37622,50 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2426058",
+    "titre": "Pallas et le Centaure",
+    "artiste": "Sandro Botticelli",
+    "annee": "1482",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pallade%20col%20Centauro%2C%20Sandro%20Botticelli%20%281482%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "205 × 147.5 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2428778",
+    "titre": "Portrait de l'artiste tenant un chardon",
+    "artiste": "Artiste inconnu",
+    "annee": "1493",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20de%20l%27artiste%20tenant%20un%20chardon%20-%20Albrecht%20D%C3%BCrer%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%202382.jpg",
+    "technique": "parchemin",
+    "dimensions": "56.5 × 44.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2429976",
+    "titre": "Saint Pétrone",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1494",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autori%20vari%2C%20arca%20di%20san%20domenico%2C%20protettori%20di%20bologna%2C%2002%20petronio%20di%20michelangelo%2C%201494%2C%202.jpg",
+    "technique": "marbre",
+    "lieuConservation": "basilique San Domenico",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2439030",
     "titre": "Baldaquin de Saint-Pierre",
     "artiste": "Le Bernin",
@@ -31110,6 +37673,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baldaquin%20Bernin%20Saint-Pierre%20Vatican.jpg",
     "technique": "bronze",
     "lieuConservation": "basilique Saint-Pierre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2439462",
+    "titre": "Portrait d'une dame",
+    "artiste": "Rogier van der Weyden",
+    "annee": "1460",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rogier%20van%20der%20Weyden%20-%20Portrait%20of%20a%20Lady%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34 × 25.5 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2440879",
+    "titre": "Garçon accroupi",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1530",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo-Buonarroti-Crouching%20Boy-3-Hermitage.jpg",
+    "technique": "marbre",
+    "lieuConservation": "musée de l'Ermitage",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -31128,6 +37721,51 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2448065",
+    "titre": "Jésus parmi les docteurs",
+    "artiste": "Artiste inconnu",
+    "annee": "1506",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%20Jesus%20among%20the%20Doctors%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "64.3 × 80.3 cm",
+    "lieuConservation": "musée Thyssen-Bornemisza",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2448678",
+    "titre": "Le Massacre des Innocents",
+    "artiste": "Guido Reni",
+    "annee": "1611",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20Massacre%20of%20the%20Innocents%20-%20Pinacoteca%20Nazionale%20Bologna.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "268 × 170 cm",
+    "lieuConservation": "Pinacothèque nationale de Bologne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2452374",
+    "titre": "Le Jugement de Salomon",
+    "artiste": "Giorgione",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%2C%20giudizio%20di%20salomone.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "89 × 72 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -31215,6 +37853,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2466780",
+    "titre": "Vénus Anadyomène",
+    "artiste": "Titien",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TITIAN%20-%20Venus%20Anadyomene%20%28National%20Galleries%20of%20Scotland%2C%20c.%201520.%20Oil%20on%20canvas%2C%2075.8%20x%2057.6%20cm%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "75.8 × 57.6 cm",
+    "lieuConservation": "Galeries nationales d'Écosse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -31367,6 +38021,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2489939",
+    "titre": "L'Adoration des Mages",
+    "artiste": "Jérôme Bosch",
+    "annee": "1475",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adoration%20of%20the%20Magi%20Hieronymus%20Bosch%20autograph%20ca.%201470%E2%80%9375%20%28NY%29.jpg",
+    "technique": "tempera",
+    "dimensions": "71.1 × 56.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q24929980",
     "titre": "Vierge à l'Enfant entourée d'anges",
     "artiste": "Quentin Metsys",
@@ -31442,6 +38111,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2502068",
+    "titre": "Le Jugement de Salomon",
+    "artiste": "Nicolas Poussin",
+    "annee": "1649",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Jugement%20de%20Salomon%20-%201649%20-%20Nicolas%20Poussin%20-%20Louvre%20-%20INV%207277%20%3B%20MR%202316%20%282%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "101 × 150 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2503581",
     "titre": "La Madone Aldobrandini",
     "artiste": "Raphaël",
@@ -31452,6 +38136,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2513438",
+    "titre": "La Danse de la vie humaine",
+    "artiste": "Nicolas Poussin",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20dance%20to%20the%20music%20of%20time%20c.%201640.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "82.5 × 104 cm",
+    "lieuConservation": "Wallace Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -31488,6 +38187,52 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q25217589",
+    "titre": "Pala della Peste",
+    "artiste": "Guido Reni",
+    "annee": "1631",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20061.jpg",
+    "technique": "soie",
+    "dimensions": "382 × 242 cm",
+    "lieuConservation": "Pinacothèque nationale de Bologne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q25218172",
+    "titre": "Vénus endormie",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1627",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gentileschi%20-%20Venus%20and%20Cupid%20%28c.%201625-30%20VMFA%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "96.5 × 143.8 cm",
+    "lieuConservation": "musée des Beaux-Arts de Virginie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2528106",
+    "titre": "Portrait de Bindo Altoviti",
+    "artiste": "Raphaël",
+    "annee": "1515",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio%20-%20Ritratto%20di%20Bindo%20Altoviti.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59.7 × 43.8 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2528145",
     "titre": "Allégorie du Temps gouverné par la Prudence",
     "artiste": "Titien",
@@ -31513,6 +38258,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2528477",
+    "titre": "Le Sabbat des sorcières",
+    "artiste": "Francisco de Goya",
+    "annee": "1820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Aquelarre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "140 × 438 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -31556,6 +38316,51 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "323 × 422 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2535563",
+    "titre": "Portrait d'un cardinal",
+    "artiste": "Raphaël",
+    "annee": "1510",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafael%20-%20Retrato%20de%20um%20Cardeal.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79 × 61 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2537138",
+    "titre": "Le Parasol",
+    "artiste": "Francisco de Goya",
+    "annee": "1777",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Quitasol%20%28Goya%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "104 × 152 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2537695",
+    "titre": "Judith",
+    "artiste": "Giorgione",
+    "annee": "1504",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Judith%20Holofernes%20Giorgione.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "144 × 68 cm",
+    "lieuConservation": "musée de l'Ermitage",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -31607,6 +38412,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2542197",
+    "titre": "Lion",
+    "artiste": "Artiste inconnu",
+    "annee": "1494",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20055.jpg",
+    "dimensions": "12.6 × 17.2 cm",
+    "lieuConservation": "Kunsthalle de Hambourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q25442922",
+    "titre": "L'Enlèvement d'Europe",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1725",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Venice%29%20Rape%20of%20Europa%20by%20Giambattista%20Tiepolo%20-%20Gallerie%20Accademia.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "105.5 × 141.5 cm",
+    "lieuConservation": "Galeries de l'Académie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q25442937",
     "titre": "Judith avec la tête de Holopherne",
     "artiste": "Paul Véronèse",
@@ -31615,6 +38449,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "1110 × 1005 cm",
     "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q25445077",
+    "titre": "Quillebeuf, embouchure de la Seine",
+    "artiste": "William Turner",
+    "annee": "1833",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quillebeuf%20Mouth%20of%20the%20Seine%20by%20Joseph%20Mallord%20William%20Turner.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "88 × 120 cm",
+    "lieuConservation": "musée Calouste-Gulbenkian",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -31647,6 +38496,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "palais des Beaux-Arts de Lille",
     "ville": "Lille",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2546309",
+    "titre": "Autoportrait",
+    "artiste": "Artiste inconnu",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BCrer%20Alte%20Pinakothek.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "67.1 × 48.9 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q254923",
+    "titre": "La Madone d'Alba",
+    "artiste": "Raphaël",
+    "annee": "1510",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%2C%20The%20Alba%20Madonna%2C%20c.%201510%2C%20NGA%2026.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 98 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -31691,6 +38570,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2567058",
+    "titre": "Le Portement de Croix",
+    "artiste": "Jérôme Bosch",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hieronymus%20Bosch%20054.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59.7 × 32 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -31786,6 +38680,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2598223",
+    "titre": "Vierge à l'enfant",
+    "artiste": "Artiste inconnu",
+    "annee": "1512",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%2C%20%2C%20Kunsthistorisches%20Museum%20Wien%2C%20Gem%C3%A4ldegalerie%20-%20Maria%20mit%20Kind%20-%20GG%20848%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "490 × 370 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q25991575",
     "titre": "Portrait d’homme",
     "artiste": "Quentin Metsys",
@@ -31794,6 +38703,51 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "68.8 × 53.3 cm",
     "lieuConservation": "musée Städel",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q25999324",
+    "titre": "Air",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1566",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arcimboldo%20Air%20%28copy%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74.4 × 56 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/fa0f7513d56e32b7bd76a9d82e09ce17",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2607050",
+    "titre": "La Petite Madone Cowper",
+    "artiste": "Raphaël",
+    "annee": "1505",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Madonna%20Cowper.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59.5 × 44 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2610729",
+    "titre": "Portrait du pape Léon X",
+    "artiste": "Raphaël",
+    "annee": "1518",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Pope%20Leo%20X%20and%20his%20cousins%2C%20cardinals%20Giulio%20de%27%20Medici%20and%20Luigi%20de%27%20Rossi%20%28by%20Raphael%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "155.5 × 119.5 cm",
+    "lieuConservation": "Galerie Palatine",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -31966,6 +38920,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q26251916",
+    "titre": "L'Été",
+    "artiste": "Nicolas Poussin",
+    "annee": "1660",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20L%27%C3%89t%C3%A9%20ou%20Ruth%20et%20Booz.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "118 × 160 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q26258071",
     "titre": "Portrait de Margarethe Stonborough-Wittgenstein",
     "artiste": "Gustav Klimt",
@@ -31974,6 +38943,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "179.8 × 90.5 cm",
     "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2627028",
+    "titre": "Portrait d'Elisabetta Gonzaga",
+    "artiste": "Raphaël",
+    "annee": "1504",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Elisabetta%20Gonzaga%2C%20Duchess%20of%20Urbino%20%28by%20Raffaello%20Sanzio%29%20%E2%80%93%20Galleria%20degli%20Uffizi%2C%20Florence%20FXD.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52.5 × 37.3 cm",
+    "lieuConservation": "galerie des Offices",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -32004,6 +38988,50 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "125 × 101 cm",
     "lieuConservation": "collection Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2627551",
+    "titre": "Brutus",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1538",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruto%20Miguel%20%C3%81ngel%2002%20%28cropped%29.JPG",
+    "technique": "marbre",
+    "lieuConservation": "Musée national du Bargello",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2628761",
+    "titre": "Adoration des mages",
+    "artiste": "Artiste inconnu",
+    "annee": "1504",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%20Adorazione%20dei%20Magi%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "99 × 113.5 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2629134",
+    "titre": "La Madone Pasadena",
+    "artiste": "Raphaël",
+    "annee": "1503",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio%20-%20Madonna%20col%20Bambino%20con%20il%20libro.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "55.2 × 40 cm",
+    "lieuConservation": "Norton Simon Museum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -32063,6 +39091,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Piero%20della%20Francesca%20-%20Battesimo%20di%20Cristo%20%28National%20Gallery%2C%20London%29.jpg",
     "technique": "bois",
     "dimensions": "168 × 116 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q26510359",
+    "titre": "Pan and Syrinx",
+    "artiste": "François Boucher",
+    "annee": "1759",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pan%20e%20Siringa.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "32.4 × 41.9 cm",
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
@@ -32132,6 +39175,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2667782",
+    "titre": "La Descente de Croix",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1611",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Descent%20from%20the%20Cross%20-%20WGA20212.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "421 × 622 cm",
+    "lieuConservation": "cathédrale Notre-Dame d'Anvers",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q26678230",
+    "titre": "The Healing of the Man Born Blind",
+    "artiste": "Duccio di Buoninsegna",
+    "annee": "1300",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Duccio%20di%20Buoninsegna%20037.jpg",
+    "technique": "tempera",
+    "dimensions": "43 × 45 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q26693141",
     "titre": "Psyché montrant à ses soeurs les présents de l'amour",
     "artiste": "Jean-Honoré Fragonard",
@@ -32169,6 +39242,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stgeorge-dragon.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "141 × 95.13 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q26713676",
+    "titre": "L'Annonciation",
+    "artiste": "Nicolas Poussin",
+    "annee": "1655",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Annonciation%2C%20vers%201655%2C%20Londres%2C%20National%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "104.3 × 103.1 cm",
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
@@ -32229,6 +39317,18 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "105.7 × 130.8 cm",
     "lieuConservation": "musée d'Art Kimbell",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q269342",
+    "titre": "La Vierge aux rochers",
+    "artiste": "Léonard de Vinci",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20Da%20Vinci%20-%20Vergine%20delle%20Rocce%20%28Louvre%29.jpg",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -32342,6 +39442,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q27097122",
+    "titre": "Entrée d'Alexandre dans Babylone",
+    "artiste": "Charles Le Brun",
+    "annee": "1664",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Entr%C3%A9e%20d%27Alexandre%20dans%20Babylone%20-%20Charles%20Lebrun%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%202898%20%3B%20MR%201919.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "450 × 707 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2712679",
     "titre": "Beata Beatrix",
     "artiste": "Dante Gabriel Rossetti",
@@ -32372,6 +39487,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2714617",
+    "titre": "Le Dépouillement du Christ",
+    "artiste": "Le Greco",
+    "annee": "1578",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Expolio%2C%20por%20El%20Greco.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "285 × 173 cm",
+    "lieuConservation": "cathédrale Sainte-Marie de Tolède",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2715353",
     "titre": "Saint Jérôme dans son étude",
     "artiste": "Antonello de Messine",
@@ -32382,6 +39512,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2716974",
+    "titre": "La Rencontre entre Léon Ier le Grand et Attila",
+    "artiste": "Raphaël",
+    "annee": "1510",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/0%20Chambre%20de%20Rapha%C3%ABl%20-%20Rencontre%20de%20L%C3%A9on%20le%20Grand%20et%20d%27Attila.JPG",
+    "technique": "fresque",
+    "dimensions": "500 × 750 cm",
+    "lieuConservation": "musées du Vatican",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2721037",
+    "titre": "David avec la tête de Goliath",
+    "artiste": "Le Caravage",
+    "annee": "1607",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20with%20the%20Head%20of%20Goliath-Caravaggio%20%28c.1606-7%29.jpg",
+    "technique": "panneau de peuplier",
+    "dimensions": "91 × 116 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -32477,6 +39637,66 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2735507",
+    "titre": "La Maja vêtue",
+    "artiste": "Francisco de Goya",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goya%20Maja%20ubrana2.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "95 × 190 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2736334",
+    "titre": "Le Sabbat des sorcières",
+    "artiste": "Francisco de Goya",
+    "annee": "1798",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GOYA%20-%20El%20aquelarre%20%28Museo%20L%C3%A1zaro%20Galdiano%2C%20Madrid%2C%201797-98%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "43 × 30 cm",
+    "lieuConservation": "musée Lazaro Galdiano",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27410621",
+    "titre": "Paix - Funérailles en mer",
+    "artiste": "William Turner",
+    "annee": "1842",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Terner%202.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "87 × 86.7 cm",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27429785",
+    "titre": "Guerre. L'Exilé et l'Arapède",
+    "artiste": "William Turner",
+    "annee": "1842",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/War%2C%20the%20Exile%20and%20the%20Rock%20Limpet%201842%20JMW%20Turner.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79.4 × 79.4 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q275349",
     "titre": "Vénus à son miroir",
     "artiste": "Diego Vélasquez",
@@ -32537,6 +39757,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q27699878",
+    "titre": "Sainte Rosalie",
+    "artiste": "Antoine van Dyck",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20-%20Saint%20Rosalie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106 × 81 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q27700014",
     "titre": "Le Musicien Aveugle.",
     "artiste": "Georges de La Tour",
@@ -32544,6 +39779,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciego%20tocando%20la%20zanfon%C3%ADa%20%28Georges%20de%20La%20Tour%29.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "86 × 62.5 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27700210",
+    "titre": "Girl with a Rose",
+    "artiste": "Guido Reni",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Muchacha%20con%20una%20rosa%20%28Reni%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 62 cm",
     "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -32560,6 +39810,97 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "132 × 151 cm",
     "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27700981",
+    "titre": "Cléopâtre",
+    "artiste": "Guido Reni",
+    "annee": "1640",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cleopatra%20%28Reni%2C%20Prado%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "110 × 94 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27780856",
+    "titre": "Portrait de Prosper de Barante",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1814",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne-Louis%20Girodet%20-%20Portrait%20de%20Prosper%20de%20Barante.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "61 × 51 cm",
+    "lieuConservation": "musée d'Art Roger-Quilliot",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27780860",
+    "titre": "Nude Boy on the Beach at Portici",
+    "artiste": "Marià Fortuny",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fortuny%20Nu%20en%20la%20platja%20de%20Portici.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "13 × 19 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27780862",
+    "titre": "Morocans",
+    "artiste": "Marià Fortuny",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fortuny%20Marroquins.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "13 × 19 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27780865",
+    "titre": "The Garden of the Fortuny Residence",
+    "artiste": "Marià Fortuny",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fortuny%20Jard%C3%AD%20de%20la%20casa%20de%20Fortuny.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "40 × 28 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27830965",
+    "titre": "Sainte Apolline",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1642",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Apollonia%20by%20Artemisia%20Gentileschi%20ca.%201642-1644.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74 × 57 cm",
+    "lieuConservation": "musée Soumaya",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -32638,6 +39979,48 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q27897413",
+    "titre": "The Big Brass Bowl",
+    "artiste": "William Merritt Chase",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase%20-%20The%20Big%20Brass%20Bowl%20-%201992.5%20-%20Indianapolis%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Musée d'Art d'Indianapolis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27897949",
+    "titre": "Portrait of My Mother (Sarah Swaim Chase)",
+    "artiste": "William Merritt Chase",
+    "annee": "1892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase%20-%20Portrait%20of%20My%20Mother%20%28Sarah%20Swaim%20Chase%29%20-%2049.65%20-%20Indianapolis%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Musée d'Art d'Indianapolis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27941459",
+    "titre": "Carmen Bastián",
+    "artiste": "Marià Fortuny",
+    "annee": "1871",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Barcelona%29%20Carmen%20Basti%C3%A1n%20-%20Mari%C3%A0%20Fortuny%20-%20Museu%20Nacional%20d%27Art%20de%20Catalunya.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "45 × 62 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q27948860",
     "titre": "Portrait of Alessandro Manzoni",
     "artiste": "Francesco Hayez",
@@ -32661,6 +40044,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "112 × 148 cm",
     "lieuConservation": "musée national des Beaux-Arts Buenos Aires",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27957609",
+    "titre": "Les Muses",
+    "artiste": "Le Tintoret",
+    "annee": "1578",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20%281519-94%29%20-%20The%20Muses%20-%20RCIN%20405476%20-%20Royal%20Collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "206 × 310.3 cm",
+    "lieuConservation": "Royal Collection",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -32799,6 +40197,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q27974799",
+    "titre": "La petite baigneuse",
+    "artiste": "Thomas Couture",
+    "annee": "1849",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Couture%2C%20Thomas%20-%20Little%20Bather.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117 × 90 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q27974912",
     "titre": "La Famille du peintre",
     "artiste": "Henri Matisse",
@@ -32807,6 +40221,51 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "143 × 194 cm",
     "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27981215",
+    "titre": "Erzherzogin Magdalena (1532-1590)",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1563",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Arcimboldi%20004.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "44 × 33.5 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27981225",
+    "titre": "Archduchess Johanna",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1562",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20Erzherzogin%20Johanna%20%281547-1578%29%2C%20Gro%C3%9Fherzogin%20von%20Toskana%20im%20Alter%20von%20etwa%209%20-%2010%20Jahren%2C%20Brustbild%20-%20GG%204513%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "couleur",
+    "dimensions": "34 × 26 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27981230",
+    "titre": "Archduchess Anna (1549-1580), Daughter of Emperor Maximilian II",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1563",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20Erzherzogin%20Anna%20%281549-1580%29%2C%20K%C3%B6nigin%20von%20Spanien%2C%20Brustbild%20-%20GG%204514%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "42 × 34 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -32904,6 +40363,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28028368",
+    "titre": "Queen Charlotte (1744-1818)",
+    "artiste": "Benjamin West",
+    "annee": "1779",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin%20West%20%281738-1820%29%20-%20Queen%20Charlotte%20%281744-1818%29%20-%20RCIN%20405405%20-%20Royal%20Collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "256.5 × 181.6 cm",
+    "lieuConservation": "Royal Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28028694",
+    "titre": "Portrait d'une dame",
+    "artiste": "Bronzino",
+    "annee": "1530",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnolo%20Bronzino%20%281503-72%29%20-%20Portrait%20of%20a%20Lady%20in%20Green%20-%20RCIN%20405754%20-%20Royal%20Collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76.6 × 66.2 cm",
+    "lieuConservation": "Royal Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28039606",
     "titre": "Femme écrivant dans un intérieur",
     "artiste": "Artiste inconnu",
@@ -32927,6 +40416,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "65.7 × 81 cm",
     "lieuConservation": "musée des Beaux-Arts de Houston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28049657",
+    "titre": "Alfred, Lord Tennyson",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1840",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Lord%20Tennyson%201840.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "67.9 × 57.8 cm",
+    "lieuConservation": "National Portrait Gallery",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -32987,6 +40491,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "111 × 90 cm",
     "lieuConservation": "Musée national d'Art moderne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28070951",
+    "titre": "Alexandre et Porus",
+    "artiste": "Charles Le Brun",
+    "annee": "1660",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Le%20Brun%20-%20Alexander%20and%20Porus%20-%20WGA12530.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "470 × 1264 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28093574",
+    "titre": "Saint Joseph and the Christ Child",
+    "artiste": "Guido Reni",
+    "annee": "1640",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20Saint%20Joseph%20and%20the%20Christ%20Child%20-%2096.1565%20-%20Museum%20of%20Fine%20Arts.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "889 × 723.9 cm",
+    "lieuConservation": "musée des Beaux-Arts de Houston",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33067,6 +40601,66 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28110223",
+    "titre": "Le Retour de Diane chasseresse",
+    "artiste": "François Boucher",
+    "annee": "1745",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Boucher%2C%20Fran%C3%A7ois%20-%20Le%20Repos%20des%20nymphes%20au%20retour%20de%20la%20chasse%2C%20dit%20Le%20Retour%20de%20chasse%20de%20Diane%20-%20J%2010%20-%20Mus%C3%A9e%20Cognacq-Jay.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "84 × 130 cm",
+    "lieuConservation": "musée Cognacq-Jay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28113316",
+    "titre": "Woman wearing a turban",
+    "artiste": "Ginevra Cantofoli",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beatrice%20Cenci.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "64.5 × 49 cm",
+    "lieuConservation": "Galerie nationale d'art ancien",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28113317",
+    "titre": "Polyphemus",
+    "artiste": "Guido Reni",
+    "annee": "1639",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20Polyphemus%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "520 × 635 cm",
+    "lieuConservation": "musées du Capitole",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28113318",
+    "titre": "Portrait de Stefano Colonna",
+    "artiste": "Bronzino",
+    "annee": "1546",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelo%20Bronzino%20-%20Ritratto%20di%20Stefano%20IV%20Colonna%20%281546%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "125 × 95 cm",
+    "lieuConservation": "Galerie nationale d'art ancien",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28113766",
     "titre": "Stag Hunt",
     "artiste": "Jan Wildens",
@@ -33089,6 +40683,51 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hassam%2C%20Rainy%20Day%2C%20New%20York.jpg",
     "technique": "aquarelle",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/54d4868de782b99dfd2deed35c8fd62d",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q282277",
+    "titre": "Circoncision de Jésus",
+    "artiste": "Parmigianino",
+    "annee": "1523",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%20-%20The%20Circumcision%20-%2030.295%20-%20Detroit%20Institute%20of%20Arts.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "42 × 31.4 cm",
+    "lieuConservation": "Detroit Institute of Arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2835885",
+    "titre": "La Naissance de Jean Baptiste",
+    "artiste": "Le Tintoret",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20The%20Birth%20of%20John%20the%20Baptist%20-%20WGA22441.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "181 × 266 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2837807",
+    "titre": "Vérité, le Temps et l'Histoire",
+    "artiste": "Francisco de Goya",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Truth%2C%20Time%20and%20History%20%28Francisco%20Goya%20Y%20Lucientes%29%20-%20Nationalmuseum%20-%2022643.tif",
+    "technique": "peinture à l'huile",
+    "dimensions": "294 × 244 cm",
+    "lieuConservation": "Nationalmuseum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33126,6 +40765,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2842584",
+    "titre": "Saint Pierre et Saint Paul",
+    "artiste": "Le Greco",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Saint%20Peter%20and%20Saint%20Paul%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "116 × 91 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2843869",
+    "titre": "Ancient Rome; Agrippina Landing with the Ashes of Germanicus",
+    "artiste": "William Turner",
+    "annee": "1837",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20-%20Ancient%20Rome%3B%20Agrippina%20Landing%20with%20the%20Ashes%20of%20Germanicus%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91.4 × 121.9 cm",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2843906",
     "titre": "Les Toits rouges, coin de village, effet d'hiver",
     "artiste": "Camille Pissarro",
@@ -33149,6 +40818,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "60 × 55 cm",
     "lieuConservation": "musée d'art moderne Ricci Oddi",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28464698",
+    "titre": "Volumnie et Véturie devant Coriolan",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1638",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sueur%20Volumnie%20et%20V%C3%A9turie%20devant%20Coriolan%20Louvre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "115 × 175 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33187,6 +40871,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28495558",
+    "titre": "La Nymphe Callisto, séduite par Jupiter sous les traits de Diane",
+    "artiste": "François Boucher",
+    "annee": "1759",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Boucher%20-%20La%20Nymphe%20Callisto%2C%20s%C3%A9duite%20par%20Jupiter%20sous%20les%20traits%20de%20Diane%20%281759%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "57.79 × 69.85 cm",
+    "lieuConservation": "musée d'art Nelson-Atkins",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28497105",
     "titre": "Le Baiser",
     "artiste": "Henri de Toulouse-Lautrec",
@@ -33216,6 +40915,66 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28532941",
+    "titre": "Le Phare de Harwich",
+    "artiste": "John Constable",
+    "annee": "1820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harwich%20lighthouse%20by%20John%20Constable%20c1820.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "32.7 × 50.2 cm",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28532965",
+    "titre": "Hampstead Heath with a Rainbow",
+    "artiste": "John Constable",
+    "annee": "1836",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20%281776-1837%29%20-%20Hampstead%20Heath%20with%20a%20Rainbow%20-%20N01275%20-%20National%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "50.8 × 76.2 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28532980",
+    "titre": "The Church Porch, East Bergholt",
+    "artiste": "John Constable",
+    "annee": "1810",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20%281776-1837%29%20-%20The%20Church%20Porch%2C%20East%20Bergholt%20-%20N01245%20-%20Tate.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "44.5 × 35.9 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28533112",
+    "titre": "Maria Bicknell, Mrs John Constable",
+    "artiste": "John Constable",
+    "annee": "1816",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20%281776-1837%29%20-%20Maria%20Bicknell%2C%20Mrs%20John%20Constable%20-%20N02655%20-%20National%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30.5 × 25.1 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28533132",
     "titre": "Coutume favorite",
     "artiste": "Lawrence Alma-Tadema",
@@ -33223,6 +40982,50 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alma-Tadema%20A%20Favourite%20Custom%201909%20Tate%20Britain.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "45.1 × 66 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28533164",
+    "titre": "Yarmouth Jetty",
+    "artiste": "John Constable",
+    "annee": "1824",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20%281776-1837%29%20-%20Yarmouth%20Jetty%20-%20N02650%20-%20National%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "32.4 × 50.5 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28533255",
+    "titre": "The Siesta",
+    "artiste": "John Frederick Lewis",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20The%20Siesta%20-%20N03594%20-%20National%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "111.1 × 88.6 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28533570",
+    "titre": "Study for ‘The Courtyard of the Coptic Patriarch’s House in Cairo’",
+    "artiste": "John Frederick Lewis",
+    "annee": "1864",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20Study%20for%20%27The%20Courtyard%20of%20the%20Coptic%20Patriarch%27s%20House%20in%20Cairo%27%20-%20N01688%20-%20National%20Gallery.jpg",
+    "dimensions": "35.6 × 36.8 cm",
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
@@ -33291,6 +41094,140 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28538485",
+    "titre": "Rome vue du Vatican",
+    "artiste": "William Turner",
+    "annee": "1820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20074.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "177.2 × 335.3 cm",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28538534",
+    "titre": "Le Pèlerinage de Childe Harold - Italie",
+    "artiste": "William Turner",
+    "annee": "1832",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Childe%20harold.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "142.2 × 248.3 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28538656",
+    "titre": "Regulus",
+    "artiste": "William Turner",
+    "annee": "1828",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner%20-%20Regulus%2C%201828%2C%20reworked%201837%2C%20N00519.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "89.5 × 123.8 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q285392",
+    "titre": "Triptyque de Mérode",
+    "artiste": "Artiste inconnu",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Campin%20-%20Triptych%20with%20the%20Annunciation%2C%20known%20as%20the%20%22Merode%20Altarpiece%22%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "64.5 × 64.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28539527",
+    "titre": "Edfu, Upper Egypt",
+    "artiste": "John Frederick Lewis",
+    "annee": "1860",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20Edfu%2C%20Upper%20Egypt%20-%20N01405%20-%20National%20Gallery.jpg",
+    "dimensions": "77.5 × 29.8 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28539779",
+    "titre": "Château de Norham, lever de soleil",
+    "artiste": "William Turner",
+    "annee": "1845",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20-%20Norham%20Castle%2C%20Sunrise%20-%20WGA23182.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "90.8 × 121.9 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28540717",
+    "titre": "Autoportrait",
+    "artiste": "William Turner",
+    "annee": "1799",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20auto-retrato.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74.3 × 58.4 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28540902",
+    "titre": "le Deluge",
+    "artiste": "William Turner",
+    "annee": "1805",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner-deluge.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "142.9 × 235.6 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28540935",
+    "titre": "Apollon, et le python",
+    "artiste": "William Turner",
+    "annee": "1811",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Barcelona%29%20Apollo%20and%20Python%20-%201811%20-%20William%20Turner%20-%20Tate%20Britain.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "145.4 × 237.5 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28541252",
     "titre": "Le Bassin de Londres",
     "artiste": "André Derain",
@@ -33336,6 +41273,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28545283",
+    "titre": "Miss Eveleen Tennant",
+    "artiste": "John Everett Millais",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20%281829-1896%29%20-%20Miss%20Eveleen%20Tennant%20-%20N05260%20-%20National%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "107.9 × 80 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28547164",
     "titre": "La Mélancolie",
     "artiste": "Francesco Hayez",
@@ -33366,6 +41318,49 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28553304",
+    "titre": "The Keynote",
+    "artiste": "William Merritt Chase",
+    "annee": "1915",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Arthur%20Chase%20%281878-1944%29%20-%20The%20Keynote%20-%20T06886%20-%20Tate.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "40.5 × 50.6 cm",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28553437",
+    "titre": "Brightwell Church and Village",
+    "artiste": "John Constable",
+    "annee": "1815",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20%281776-1837%29%20-%20Brightwell%20Church%20and%20Village%20-%20T03121%20-%20Tate.jpg",
+    "dimensions": "15.5 × 22.8 cm",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28554484",
+    "titre": "Sketch for ‘Buck-Shooting in Windsor Great Park’",
+    "artiste": "John Frederick Lewis",
+    "annee": "1825",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20Sketch%20for%20%27Buck-Shooting%20in%20Windsor%20Great%20Park%27%20-%20T00512%20-%20Tate.jpg",
+    "dimensions": "32.4 × 21.6 cm",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28554711",
     "titre": "Le Bol de lait",
     "artiste": "Pierre Bonnard",
@@ -33374,6 +41369,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "121 × 116.2 cm",
     "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q286096",
+    "titre": "Saint Luc dessinant la Vierge",
+    "artiste": "Rogier van der Weyden",
+    "annee": "1437",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Weyden%20madonna%201440.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "137.5 × 110.8 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33410,6 +41420,51 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q287169",
+    "titre": "Un Huguenot",
+    "artiste": "John Everett Millais",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Huguenot%20lovers%20on%20St.%20Bartholomew%27s%20Day.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92.71 × 64.13 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/15c4d9cd3f10780ae3f1a20ff6a72a16",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2872711",
+    "titre": "Autoportrait",
+    "artiste": "Giorgione",
+    "annee": "1509",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self%20portrait%2C%20by%20Giorgio%20da%20Castelfranco.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52 × 43 cm",
+    "lieuConservation": "musée Herzog Anton Ulrich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2872714",
+    "titre": "Autoportrait",
+    "artiste": "Jacques-Louis David",
+    "annee": "1794",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20-%20Jacques-Louis%20David%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%203705%20%3B%20MN%20102.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 64 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -33532,6 +41587,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28792247",
+    "titre": "Portrait de Madame Poullain-Dumesnil",
+    "artiste": "Thomas Couture",
+    "annee": "1842",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Couture%20-%20Portrait%20de%20Madame%20Poullain-Dumesnil%2001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "187 × 127 cm",
+    "lieuConservation": "musée des Beaux-Arts de Rouen",
+    "ville": "Rouen",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28794225",
     "titre": "Late Afternoon, New York, Winter",
     "artiste": "Childe Hassam",
@@ -33547,6 +41617,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28794229",
+    "titre": "An Interesting Game",
+    "artiste": "Frederick Arthur Bridgman",
+    "annee": "1881",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Arthur%20Bridgman%20-%20An%20Interesting%20Game%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "94.4 × 146.6 cm",
+    "lieuConservation": "Brooklyn Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28796139",
+    "titre": "Allegorical Portrait- \"Summer\"",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1572",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Arcimboldo%20-%20Allegorical%20Portrait-%20%22Summer%22%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92 × 71 cm",
+    "lieuConservation": "Musée d'Art de Denver",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28796180",
     "titre": "Petite table dans le crépuscule du soir",
     "artiste": "Henri Le Sidaner",
@@ -33555,6 +41655,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "1000 × 811 cm",
     "lieuConservation": "musée d'Art Ōhara",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28796715",
+    "titre": "Saint Sébastien",
+    "artiste": "Guido Reni",
+    "annee": "1615",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20Saint%20Sebastian%20-%20Google%20Art%20Project%20%28430907%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "128 × 98 cm",
+    "lieuConservation": "musées du Capitole",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28796766",
+    "titre": "The Celebration in East Bergholt of the Peace of 1814 Concluded in Paris between France and the Allied Powers",
+    "artiste": "John Constable",
+    "annee": "1814",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20The%20Celebration%20in%20East%20Bergholt%20of%20the%20Peace%20of%201814%20Concluded%20in%20Paris%20between%20France%20and%20the%20Allied%20Powers%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "23 × 33.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de Budapest",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33592,6 +41722,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28796812",
+    "titre": "Alexander Hamilton",
+    "artiste": "John Trumbull",
+    "annee": "1806",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Trumbull%20-%20Alexander%20Hamilton%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "775 × 622 cm",
+    "lieuConservation": "National Portrait Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28796814",
+    "titre": "John Adams",
+    "artiste": "John Trumbull",
+    "annee": "1793",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Trumbull%20-%20John%20Adams%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "635 × 533 cm",
+    "lieuConservation": "National Portrait Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28797016",
     "titre": "L'Estaque le matin, vu à contre-jour",
     "artiste": "Paul Cézanne",
@@ -33600,6 +41760,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "60 × 92 cm",
     "lieuConservation": "musée d'Israël",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28797264",
+    "titre": "Girl in a Japanese Costume",
+    "artiste": "William Merritt Chase",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase%20-%20Girl%20in%20a%20Japanese%20Costume%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62.5 × 39.8 cm",
+    "lieuConservation": "Brooklyn Museum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33668,6 +41843,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28801559",
+    "titre": "La Lamentation sur le Christ",
+    "artiste": "Nicolas Poussin",
+    "annee": "1628",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NICOLAS-POUSSIN%20BEWEINUNG-CHRISTI%20CC-BY-SA%20BSTGS%20625.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "102.7 × 146.1 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28801564",
+    "titre": "Jésus chez Marthe et Marie",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sueur%2C%20Eustache%20%E2%80%94%20J%C3%A9sus%20chez%20Marthe%20et%20Marie%20%E2%80%94%20c.%201650.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "162.5 × 129.8 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28802885",
     "titre": "Le Mur de Salomon, dit aussi Le mur des lamentations",
     "artiste": "Jean-Léon Gérôme",
@@ -33698,6 +41903,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28810313",
+    "titre": "America",
+    "artiste": "Charles Le Brun",
+    "annee": "1675",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Am%C3%A9rica%2C%20da%20Cole%C3%A7%C3%A3o%20Brasiliana%20Iconogr%C3%A1fica.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "153.2 × 250.7 cm",
+    "lieuConservation": "Pinacothèque de l'État de São Paulo",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28839414",
     "titre": "Les renards",
     "artiste": "Franz Marc",
@@ -33706,6 +41926,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "88.3 × 66.4 cm",
     "lieuConservation": "Museum Kunstpalast",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2885144",
+    "titre": "Le faux-pas",
+    "artiste": "Antoine Watteau",
+    "annee": "1717",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Faux-Pas%20-%20Jean-Antoine%20Watteau%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20MI%201127.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "40 × 31.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33726,6 +41961,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2887909",
+    "titre": "Bataille d'Austerlitz, 2 décembre 1805",
+    "artiste": "François Gérard",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20bataille%20d%27Austerlitz.%202%20decembre%201805%20%28Fran%C3%A7ois%20G%C3%A9rard%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "510 × 958 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -33819,6 +42069,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q29016865",
+    "titre": "Lucrèce",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucretia%20by%20Artemisia%20Gentileschi.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100 × 77 cm",
+    "lieuConservation": "Palazzo Cattaneo Adorno",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q29016880",
     "titre": "Le viol de Lucrèce",
     "artiste": "Artemisia Gentileschi",
@@ -33827,6 +42092,66 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "261 × 218 cm",
     "lieuConservation": "Nouveau Palais",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29017592",
+    "titre": "Bethsabée",
+    "artiste": "Viviano Codazzi",
+    "annee": "1637",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20and%20Bathsheba%20by%20Artemisia%20Gentileschi.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "265.43 × 209.55 cm",
+    "lieuConservation": "Musée d'Art de Columbus",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29018074",
+    "titre": "Annonciation",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia%20Gentileschi%20-%20The%20Annunciation.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "257 × 179 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29018413",
+    "titre": "Cléopâtre",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia%20Gentileschi%20Cleopatra3.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117 × 175.5 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/a8ff9e6de4673eb61133466a77fa3c3e",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29021696",
+    "titre": "Marie Madeleine en extase",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia%20Gentileschi%20-%20Mary%20Magdalene%20in%20Ecstasy%202025.88.1.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 105 cm",
+    "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33864,6 +42189,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2909905",
+    "titre": "Bonaparte, Premier Consul",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1802",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gros%20-%20First%20Consul%20Bonaparte.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "205 × 127 cm",
+    "lieuConservation": "musée de la Légion d'honneur",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2909909",
     "titre": "Bonaparte devant le Sphinx",
     "artiste": "Jean-Léon Gérôme",
@@ -33879,6 +42219,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2909916",
+    "titre": "Bonaparte visitant les pestiférés de Jaffa",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1804",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean%20Gros%20-%20Bonaparte%20Visiting%20the%20Plague%20Victims%20of%20Jaffa.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "523 × 715 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q29108219",
     "titre": "The blue table",
     "artiste": "Henri Le Sidaner",
@@ -33887,6 +42242,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "73.5 × 92.5 cm",
     "lieuConservation": "Singer Laren",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2911543",
+    "titre": "Esther",
+    "artiste": "John Everett Millais",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Esthermillais.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106 × 77.4 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/528109b706d64fdfeed2c4d581361c28",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -33920,6 +42290,64 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée du Louvre",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2920183",
+    "titre": "Annonciation",
+    "artiste": "Titien",
+    "annee": "1564",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Titian%20-%20The%20Annunciation%20-%20WGA22827.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "403 × 235 cm",
+    "lieuConservation": "église San Salvador",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29212009",
+    "titre": "Le Martyre de saint André sur la croix",
+    "artiste": "Charles Le Brun",
+    "annee": "1647",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Lebrun%20-%20Le%20Crucifiement%20de%20saint%20Andr%C3%A9.jpg",
+    "lieuConservation": "cathédrale Notre-Dame de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29214708",
+    "titre": "Saint Louis remettant la régence à sa mère Blanche de Castille",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1773",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph-Marie%20Vien%20%28school%20of%29%20-%20Saint%20Louis%20Handing%20the%20Regency%20to%20his%20Mother%20Blanche%20of%20Castile%20%281773%29.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "289 × 214 cm",
+    "lieuConservation": "École militaire",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29214871",
+    "titre": "Hippocrate refusant les présents d'Artaxerxès",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1792",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippocrate%20refusant%20les%20pr%C3%A9sents%20d%27Artaxerx%C3%A8s%20%28original%29.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "99 × 135 cm",
+    "lieuConservation": "Musée d'Histoire de la médecine (Paris)",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -34006,6 +42434,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2944272",
+    "titre": "La Tirana",
+    "artiste": "Francisco de Goya",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Goya%20-%20La%20Tirana%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "206 × 130 cm",
+    "lieuConservation": "Académie royale des beaux-arts Saint-Ferdinand",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -34099,6 +42542,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q29643133",
+    "titre": "La Prédication de saint Paul à Éphèse",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1649",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20-%20The%20Preaching%20of%20St%20Paul%20at%20Ephesus%20-%20WGA12613.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "394 × 328 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29644584",
+    "titre": "La Vierge de douleur au pied de la Croix",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Vierge%20de%20douleur%20au%20pied%20de%20La%20Croix.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "178 × 125 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q29648811",
     "titre": "Pietà",
     "artiste": "Quentin Metsys",
@@ -34143,6 +42616,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q29784132",
+    "titre": "La Mort de Chioné",
+    "artiste": "Nicolas Poussin",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin-La%20Mort%20de%20Chion%C3%A9.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "109.5 × 159.5 cm",
+    "lieuConservation": "Musée des Beaux-Arts de Lyon",
+    "ville": "Lyon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2980775",
     "titre": "Cléopâtre essayant des poisons sur des condamnés à mort",
     "artiste": "Alexandre Cabanel",
@@ -34151,6 +42639,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "162.6 × 287.6 cm",
     "lieuConservation": "musée royal des Beaux-Arts d'Anvers",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2983399",
+    "titre": "Dos de Mayo",
+    "artiste": "Francisco de Goya",
+    "annee": "1814",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20dos%20de%20mayo%20de%201808%20en%20Madrid.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "268.5 × 347.5 cm",
+    "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -34188,6 +42691,336 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q29845037",
+    "titre": "Réunion d'amis",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1640",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9union%20d%27amis%20d%27Eustache%20Le%20Sueur.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "136 × 195 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846196",
+    "titre": "Saint Bruno donne l'habit à plusieurs personnes",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sueur%2C%20Saint%20Bruno%20donnant%20l%27habit.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "193 × 130 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846208",
+    "titre": "Le Pape Victor III confirme l'institution des Chartreux",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sueur%20Le%20pape%20Victor%20III%20approuve%20l%27ordre%20des%20Chartreux.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "193 × 130 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846251",
+    "titre": "Ganymède enlevé par Jupiter",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20-%20The%20Abduction%20of%20Ganymede%20by%20Jupiter%2C%201644.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "127 × 108 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846389",
+    "titre": "L'Amour ordonne à Mercure d'annoncer son pouvoir à l'univers",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20-%20Cupid%20orders%20Mercury%2C%20messenger%20of%20the%20Gods%2C%20to%20announce%20the%20Power%20of%20Love%20to%20the%20Universe%2C%201646-47.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "100 × 250 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846465",
+    "titre": "La Naissance de l'amour",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20-%20The%20Birth%20of%20Cupid%20-%20WGA12606.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "182 × 125 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846502",
+    "titre": "Le Retour de Tobie",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sueur%20-%20Le%20Retour%20de%20Tobie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "94 × 167 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846589",
+    "titre": "Descente de croix",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20d%C3%A9position%20de%20croix.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "1.66 × 1.66 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846609",
+    "titre": "Uranie",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Muse%20Urania%20by%20Eustache%20Le%20Sueur.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "116 × 74 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846649",
+    "titre": "Messe de saint Martin",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1662",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Messe%20de%20Saint%20Martin%20dit%20Le%20miracle%20du%20globe%20de%20feu.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "114 × 83 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846692",
+    "titre": "Saint Bruno examine un dessin des thermes de dioclétin, emplacement de la future chartreuse de Rome",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1637",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sueur%20Saint%20Bruno%20examine%20un%20dessin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "162 × 114 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846917",
+    "titre": "Raymond Diocres répond après sa mort",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sueur%20Raymond%20Diocr%C3%A8s%20r%C3%A9pond.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "193 × 130 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29846963",
+    "titre": "Dédicace d'une église de Chartreux",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Sueur%20D%C3%A9dicace%20d%27une%20%C3%A9glise%20de%20chartreux.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "191 × 287 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29847003",
+    "titre": "Plan de la chartreuse de Paris porté par deux anges",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20-%20Le%20Louvre%204073.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "191 × 285 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29847912",
+    "titre": "La Mort de Méléagre",
+    "artiste": "Charles Le Brun",
+    "annee": "1657",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Brun%20mort%20de%20M%C3%A9l%C3%A9agre%20Louvre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "305 × 485 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29848030",
+    "titre": "L'Adoration des bergers",
+    "artiste": "Charles Le Brun",
+    "annee": "1689",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Brun%2C%20Charles%20-%20Adoration%20of%20the%20Shepherds%20-%201689.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "151 × 215 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29848171",
+    "titre": "Jésus portant sa croix",
+    "artiste": "Charles Le Brun",
+    "annee": "1688",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Brun%20Portement%20de%20Croix%20Louvre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "153 × 214 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29848221",
+    "titre": "Le Christ mort sur les genoux de la Vierge",
+    "artiste": "Charles Le Brun",
+    "annee": "1644",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Le%20Brun%20-%20Piet%C3%A0%20-%20WGA12544.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "146 × 222 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29848244",
+    "titre": "La Sainte Famille avant le retour d'Égypte",
+    "artiste": "Charles Le Brun",
+    "annee": "1655",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Brun%20Sainte%20famille%20ou%20Le%20B%C3%A9n%C3%A9dicit%C3%A9.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "138 × 89 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29848329",
+    "titre": "Le Passage du Granique",
+    "artiste": "Charles Le Brun",
+    "annee": "1673",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Le%20Brun%2C%20Le%20Passage%20du%20Granique%2C%201665.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "470 × 1209 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29848371",
+    "titre": "La Bataille d'Arbelles",
+    "artiste": "Charles Le Brun",
+    "annee": "1673",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Le%20Brun%20Bataille%20d%27Arbelles.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "470 × 1265 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29848493",
+    "titre": "Sainte Madeleine repentante renonce à toutes les vanités de la vie",
+    "artiste": "Charles Le Brun",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Le%20Brun%20-%20The%20Repentant%20Magdalen%20-%20WGA12540.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "252 × 171 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2984952",
     "titre": "Combat de taureaux",
     "artiste": "Édouard Manet",
@@ -34198,6 +43031,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29855498",
+    "titre": "Charles Quint reçu par François Ier à l'abbaye de Saint-Denis",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1812",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean%20Gros%20-%20Fran%C3%A7ois%20I%20and%20Charles%20V%20Visiting%20the%20Church%20of%20Saint%20Denis.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "269 × 167.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29855502",
+    "titre": "Portrait équestre de Joachim Murat, roi de Naples",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1812",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Equestrian%20portrait%20of%20Joachim%20Murat.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "343 × 280 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -34218,6 +43081,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q29855741",
+    "titre": "L'Impératrice Marie-Louise",
+    "artiste": "François Gérard",
+    "annee": "1810",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Imp%C3%A9ratrice%20Marie-Louise%2C%20par%20Fran%C3%A7ois%20G%C3%A9rard.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 54 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29855752",
+    "titre": "Isabey et sa fille",
+    "artiste": "François Gérard",
+    "annee": "1795",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20G%C3%A9rard%20portrait%20d%27Isabey%201796.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "195 × 130 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q29862359",
     "titre": "Bataille de Poitiers",
     "artiste": "Eugène Delacroix",
@@ -34225,6 +43118,66 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle%20poitiers.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "114 × 146 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29862405",
+    "titre": "Mendiant comptant sa recette",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1833",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mendiant%20comptant%20sa%20recette%20-%20Alexandre-Gabriel%20Decamps%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%201377.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "41 × 32.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29862411",
+    "titre": "Les Sonneurs",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1841",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louvre-peinture-francaise-Les-Sonneurs-p1020292.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "58 × 47.8 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29862413",
+    "titre": "Le Singe peintre",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1837",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monkey%20Funk%20You.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "32 × 40.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29862416",
+    "titre": "Tigre et Éléphant à la source",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1849",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tigre%20et%20%C3%A9l%C3%A9phant%20%C3%A0%20la%20source%20-%20Alexandre-Gabriel%20Decamps%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%201390.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "22.2 × 38.3 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -34258,6 +43211,81 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29863311",
+    "titre": "La Cène, dite La Grande Cène",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippe%20de%20Champaigne%20-%20The%20Last%20Supper%20-%20WGA4710.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "158 × 233 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29863331",
+    "titre": "Portrait d'homme",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippe%20de%20Champaigne%20-%20Portrait%20of%20a%20Man%20-%20WGA4720.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91 × 72 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29871346",
+    "titre": "Suzanne et les Vieillards",
+    "artiste": "Antoine van Dyck",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthonis%20van%20Dyck%20053.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "194 × 144 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29897158",
+    "titre": "Allegory of Spring",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Arcimboldo%20-%20Spring%20-%20WGA00817.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "84 × 57 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29901380",
+    "titre": "Jean-Baptiste Belley, député à la Convention",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1797",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne-Louis%20Girodet%20De%20Roucy-Trioson%20-%20Portrait%20of%20J.%20B.%20Belley%2C%20Deputy%20for%20Saint-Domingue%20-%20WGA09508.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "158 × 111 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -34318,6 +43346,20 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q30005237",
+    "titre": "Salome with the Head of St John the Baptist",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1526",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salome1cranach.jpg",
+    "dimensions": "73.5 × 54 cm",
+    "lieuConservation": "musée des Beaux-Arts de Budapest",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -34391,6 +43433,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "109.8 × 90.5 cm",
     "lieuConservation": "collection des Aberdeen Archives, Gallery and Museums",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q30089312",
+    "titre": "I Think I'm Ready Now",
+    "artiste": "William Merritt Chase",
+    "annee": "1883",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chase%2C%20I%20think%20I%27m%20ready%20now.jpg",
+    "dimensions": "82.6 × 44.5 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/a311ece6c5cef3bf738531d0f2a64560",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -34488,6 +43544,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3035829",
+    "titre": "Don Manuel Osorio de Zuniga",
+    "artiste": "Francisco de Goya",
+    "annee": "1787",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Don%20Manuel%20Osorio%20Manrique%20de%20Z%C3%BA%C3%B1iga.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "127 × 101.6 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3039856",
     "titre": "Marie Madeleine lisant",
     "artiste": "Rogier van der Weyden",
@@ -34539,6 +43610,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20D%C3%A9fense%20dAuguste%20Rodin%20%285270683179%29.jpg",
     "technique": "bronze",
     "lieuConservation": "musée d'art de Portland",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q30606473",
+    "titre": "Autoportrait (Allégorie de la peinture)",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia%20Gentileschi%20-%20Autoritratto%20%28Palazzo%20Barberini%29.jpg",
+    "technique": "toile",
+    "dimensions": "98 × 74.5 cm",
+    "lieuConservation": "Galerie nationale d'art ancien",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -34698,6 +43784,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3132791",
+    "titre": "Paysage avec Polyphème",
+    "artiste": "Nicolas Poussin",
+    "annee": "1649",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20Paysage%20avec%20Polyph%C3%A8me.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "155 × 199 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3136106",
+    "titre": "Triptyque de Werl",
+    "artiste": "Robert Campin",
+    "annee": "1438",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Werl-Triptychons.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "101 × 47 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3137278",
     "titre": "Madame Moitessier",
     "artiste": "Jean-Auguste-Dominique Ingres",
@@ -34738,6 +43854,19 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q31441958",
+    "titre": "The Coast of Holland",
+    "artiste": "William Merritt Chase",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chase%20coast%20holland.jpg",
+    "lieuConservation": "Frye Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -34825,6 +43954,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "130.8 × 193 cm",
     "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3173195",
+    "titre": "La Déclaration d'indépendance",
+    "artiste": "John Trumbull",
+    "annee": "1817",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Declaration%20of%20Independence%20%281819%29%2C%20by%20John%20Trumbull.jpg",
+    "technique": "encre",
+    "dimensions": "366 × 549 cm",
+    "lieuConservation": "Capitole des États-Unis",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -34921,6 +44065,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3190681",
+    "titre": "Jéroboam sacrifiant aux idoles",
+    "artiste": "Jean-Honoré Fragonard",
+    "annee": "1752",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeroboam.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "115 × 145 cm",
+    "lieuConservation": "École nationale supérieure des beaux-arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3201410",
+    "titre": "L'Accord parfait",
+    "artiste": "Antoine Watteau",
+    "annee": "1719",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Perfect%20Accord%20LACMA%20AC1999.18.1.jpg",
+    "technique": "bois",
+    "dimensions": "33.02 × 27.94 cm",
+    "lieuConservation": "musée d'Art du comté de Los Angeles",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3201883",
     "titre": "L'Amour et Psyché",
     "artiste": "Jacques-Louis David",
@@ -34934,6 +44108,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3202070",
+    "titre": "L'Annonciation",
+    "artiste": "Guido Reni",
+    "annee": "1629",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annonciation%20Guido%20Reni%20Louvre.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "319 × 221 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -34996,6 +44185,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3204146",
+    "titre": "L'Indifférent",
+    "artiste": "Antoine Watteau",
+    "annee": "1716",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Indiff%C3%A9rent%20-%20Antoine%20Watteau%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20MI%201122.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "25.5 × 19 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3204212",
     "titre": "L'Inondation à Port-Marly",
     "artiste": "Alfred Sisley",
@@ -35006,6 +44210,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3204226",
+    "titre": "L'Inspiration du poète",
+    "artiste": "Nicolas Poussin",
+    "annee": "1629",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Inspiration%20du%20po%C3%A8te%20-%20circa%201629%20-%20Nicolas%20Poussin%20-%20Louvre%20-%20RF%201774.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "182.5 × 213 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -35087,6 +44306,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3206722",
+    "titre": "La Bohémienne",
+    "artiste": "Frans Hals",
+    "annee": "1626",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Boh%C3%A9mienne%20-%20Frans%20Hals%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20MI%20926.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "58 × 52 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3207251",
     "titre": "La Charmeuse de serpents",
     "artiste": "Henri Rousseau",
@@ -35103,6 +44337,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3207778",
+    "titre": "La Continence de Scipion",
+    "artiste": "Nicolas Poussin",
+    "annee": "1640",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20The%20continence%20of%20Scipio%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "1145 × 1635 cm",
+    "lieuConservation": "musée des Beaux-Arts Pouchkine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3207931",
     "titre": "La Couturière",
     "artiste": "Diego Vélasquez",
@@ -35111,6 +44360,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "74 × 60 cm",
     "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3208041",
+    "titre": "La Cène",
+    "artiste": "Le Greco",
+    "annee": "1568",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20020.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "43 × 52 cm",
+    "lieuConservation": "Pinacothèque nationale de Bologne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -35154,6 +44418,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "610 × 931 cm",
     "lieuConservation": "château de Versailles",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3208356",
+    "titre": "La Douce Mélancolie",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1756",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph-Marie%20Vien%20-%20Sweet%20Melancholy%20-%201996.1%20-%20Cleveland%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68 × 55 cm",
+    "lieuConservation": "Cleveland Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -35266,6 +44545,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3210835",
+    "titre": "La Mort de Léonard de Vinci",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1818",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Auguste-Dominique%20Ingres%20-%20Fran%C3%A7ois%20Ier%20re%C3%A7oit%20les%20derniers%20soupirs%20de%20L%C3%A9onard%20de%20Vinci%20-%20PDUT1165%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "40 × 50.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de la ville de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3210841",
     "titre": "La Mort de Sénèque",
     "artiste": "Jacques-Louis David",
@@ -35278,6 +44572,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3211033",
+    "titre": "La Naissance de Vénus",
+    "artiste": "François Boucher",
+    "annee": "1754",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Boucher%20011.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79.2 × 138.7 cm",
+    "lieuConservation": "Wallace Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -35373,6 +44683,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3212180",
+    "titre": "La Reddition de Lord Cornwallis",
+    "artiste": "John Trumbull",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Surrender%20of%20Lord%20Cornwallis.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "12 × 18 cm",
+    "lieuConservation": "rotonde du Capitole des États-Unis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3212334",
     "titre": "La Rivière",
     "artiste": "Aristide Maillol",
@@ -35433,6 +44758,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3212992",
+    "titre": "La Surprise",
+    "artiste": "Antoine Watteau",
+    "annee": "1718",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Antoine%20Watteau%20-%20La%20Surprise%20%28Getty%20Center%29.jpg",
+    "technique": "bois",
+    "dimensions": "36.4 × 28.2 cm",
+    "lieuConservation": "musée J. Paul Getty",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q321303",
+    "titre": "Le Jardin des délices",
+    "artiste": "Jérôme Bosch",
+    "annee": "1490",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution%202.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "205.5 × 384.9 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3213037",
     "titre": "La Table de cuisine",
     "artiste": "Paul Cézanne",
@@ -35488,6 +44843,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3213768",
+    "titre": "La Vierge et l'Enfant Jésus avec saint Jean-Baptiste",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%20-%20The%20Virgin%20and%20Child%2C%20with%20St%20John%20the%20Baptist%20%281640%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "113.5 × 94.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -35612,6 +44982,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3220986",
+    "titre": "Le Chancelier Séguier",
+    "artiste": "Charles Le Brun",
+    "annee": "1660",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20chancelier%20S%C3%A9guier%20-%20Charles%20Le%20Brun%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%201942%203.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "295 × 357 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3221339",
+    "titre": "Le Christ en croix",
+    "artiste": "Jacques-Louis David",
+    "annee": "1782",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis%20David%20-%20Le%20Christ%20en%20croix%2C%201782.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "276 × 188 cm",
+    "lieuConservation": "église cathédrale Saint-Vincent de Mâcon",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3221342",
     "titre": "Le Christ en croix",
     "artiste": "Francisco de Zurbarán",
@@ -35635,6 +45035,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "182 × 135 cm",
     "lieuConservation": "Centre national des arts plastiques",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3222406",
+    "titre": "Le Donneur de sérénades",
+    "artiste": "Antoine Watteau",
+    "annee": "1715",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Antoine%20Watteau%20-%20Le%20donneur%20de%20s%C3%A9r%C3%A9nades%20%28Mezetin%29%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "240 × 175 cm",
+    "lieuConservation": "musée Condé",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -35672,6 +45087,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3223900",
+    "titre": "Le Lever du Soleil",
+    "artiste": "François Boucher",
+    "annee": "1753",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Boucher%20-%20The%20Rising%20of%20the%20Sun%20-%20WGA02916.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "378 × 261 cm",
+    "lieuConservation": "Wallace Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3224275",
     "titre": "Le Marché aux esclaves",
     "artiste": "Jean-Léon Gérôme",
@@ -35685,6 +45116,36 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3224378",
+    "titre": "Le Massacre des Innocents",
+    "artiste": "Nicolas Poussin",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20Le%20massacre%20des%20Innocents%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "147 × 171 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3225661",
+    "titre": "Le Plaisir pastoral",
+    "artiste": "Antoine Watteau",
+    "annee": "1714",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Plaisir%20pastoral%20-%20Watteau%20-%20Mus%C3%A9e%20Cond%C3%A9.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "31 × 44 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -35748,6 +45209,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3227830",
+    "titre": "Le Triomphe de Vénus",
+    "artiste": "François Boucher",
+    "annee": "1740",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Boucher%20-%20The%20Triumph%20of%20Venus%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 162 cm",
+    "lieuConservation": "Nationalmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3228069",
     "titre": "Le Verrou",
     "artiste": "Jean-Honoré Fragonard",
@@ -35763,6 +45240,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3228387",
+    "titre": "Le chapeau de paille",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1623",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Susanna%20Lunden%20by%20Peter%20Paul%20Rubens.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79 × 54 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3230385",
     "titre": "Les Adieux de Télémaque et d'Eucharis",
     "artiste": "Jacques-Louis David",
@@ -35771,6 +45263,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "883 × 1032 cm",
     "lieuConservation": "musée J. Paul Getty",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q323141",
+    "titre": "retable Heller",
+    "artiste": "Artiste inconnu",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HMF%20Duerer%20Gruenewald%20Harrich%20Heller-Altar%20DSC%206312.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "189 × 138 cm",
+    "lieuConservation": "musée Städel",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -35866,6 +45373,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3235872",
+    "titre": "Les Trois Grâces",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1531",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%C3%84.%20-%20Drei%20Grazien%2C%201531%20%28Mus%C3%A9e%20du%20Louvre%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "36 × 24 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -36006,6 +45529,65 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q326887",
+    "titre": "Le Hussard noir de Brunswick",
+    "artiste": "John Everett Millais",
+    "annee": "1860",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20The%20Black%20Brunswicker.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "104 × 68.5 cm",
+    "lieuConservation": "Lady Lever Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3275305",
+    "titre": "Vision de saint Jérôme",
+    "artiste": "Parmigianino",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%20-%20The%20Madonna%20and%20Child%20with%20Saints%20%28The%20Vision%20of%20St%20Jerome%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "343 × 149 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3275776",
+    "titre": "Madeleine",
+    "artiste": "Donatello",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Donatello%2C%20santa%20maria%20maddalena%20penitente%2C%201450%20ca.%2001.JPG",
+    "technique": "bois",
+    "lieuConservation": "Museo dell'Opera del Duomo",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3276176",
+    "titre": "Madone des Médicis",
+    "artiste": "Rogier van der Weyden",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rogier%20van%20der%20Weyden%20021.jpg",
+    "technique": "bois de chêne",
+    "dimensions": "53.1 × 37.5 cm",
+    "lieuConservation": "musée Städel",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3276180",
     "titre": "Vierge à l'Enfant riant",
     "artiste": "Giotto",
@@ -36095,6 +45677,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3292135",
+    "titre": "Marie-Madeleine en extase",
+    "artiste": "Le Caravage",
+    "annee": "1606",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20magdalene%20caravaggio.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106.5 × 91 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/acd2e696b965e3fe49a1925d4187a31a",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3292681",
     "titre": "Portrait de Madame de Senonnes",
     "artiste": "Jean-Auguste-Dominique Ingres",
@@ -36125,6 +45722,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3296800",
+    "titre": "Vénus et Amour",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1526",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus%20and%20Amor%2C%20by%20Hans%20Holbein%20the%20Younger.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34.5 × 26 cm",
+    "lieuConservation": "Kunstmuseum Bâle",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3312011",
     "titre": "Les Grandes Baigneuses",
     "artiste": "Paul Cézanne",
@@ -36138,6 +45750,36 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3324484",
+    "titre": "Mort de Saint Bruno",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1645",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mort%20de%20saint%20Bruno%20-%20Eustache%20Le%20Sueur%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%208045%20%3B%20MR%202030.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "193 × 130 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3335976",
+    "titre": "Napoléon sur le champ de bataille d'Eylau",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon%20on%20the%20Battlefield%20of%20Eylau%20%28Antoine-Jean%20Gros%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "5.21 × 7.84 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -36204,6 +45846,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3387944",
+    "titre": "Pierrot",
+    "artiste": "Antoine Watteau",
+    "annee": "1718",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierrot%20-%20Antoine%20Watteau%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20MI%201121%20-%20apr%C3%A8s%20restauration%202024.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "184.5 × 149.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3399375",
     "titre": "Portrait d'Ambroise Vollard",
     "artiste": "Paul Cézanne",
@@ -36234,6 +45891,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3399411",
+    "titre": "Portrait d'une femme",
+    "artiste": "Rogier van der Weyden",
+    "annee": "1440",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rogier%20van%20der%20Weyden%20%281399%20-%201464%29%20-%20Portrait%20of%20a%20Young%20Woman%20with%20a%20White%20Headdress%20-%20545D%20-%20Gem%C3%A4ldegalerie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "49.3 × 32.9 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3399413",
     "titre": "Portrait de Baudoin de Lannoy",
     "artiste": "Jan van Eyck",
@@ -36244,6 +45916,50 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Gemäldegalerie",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3399428",
+    "titre": "Portrait de François d'Este",
+    "artiste": "Rogier van der Weyden",
+    "annee": "1460",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Weyden%2C%20Rogier%20van%20der%20-%20Francesco%20d%27Este.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "29.8 × 20.3 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3399430",
+    "titre": "Portrait de Gaston de France",
+    "artiste": "Antoine van Dyck",
+    "annee": "1633",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Full%20length%20portrait%20painting%20of%20Gaston%20of%20France%2C%20Duke%20of%20Orl%C3%A9ans%20in%201634%20by%20Anthony%20van%20Dyck%20%28Mus%C3%A9e%20Cond%C3%A9%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "193 × 119 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3399447",
+    "titre": "Portrait de Napoléon en costume impérial",
+    "artiste": "Jacques-Louis David",
+    "annee": "1805",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis%20David%20014.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "palais des Beaux-Arts de Lille",
+    "ville": "Lille",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -36279,6 +45995,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3399461",
+    "titre": "Emmanuel Joseph Sieyès (1748-1836)",
+    "artiste": "Jacques-Louis David",
+    "annee": "1817",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emmanuel%20Joseph%20Siey%C3%A8s%2C%20by%20Jacques%20Louis%20David.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 74 cm",
+    "lieuConservation": "Fogg Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3399464",
     "titre": "Portrait de Tristan Tzara",
     "artiste": "Robert Delaunay",
@@ -36304,6 +46035,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3399485",
+    "titre": "Portrait de madame de Verninac",
+    "artiste": "Jacques-Louis David",
+    "annee": "1799",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henriette%20de%20Verninac%2C%20n%C3%A9e%20Delacroix%20-%20Jacques-Louis%20David%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%201942%2016.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "145.5 × 112 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -36347,6 +46093,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "86.5 × 71.5 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3412132",
+    "titre": "Pêcheurs en mer",
+    "artiste": "William Turner",
+    "annee": "1796",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20-%20Fishermen%20at%20Sea%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91.4 × 122.2 cm",
+    "lieuConservation": "Tate",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -36460,6 +46221,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3492887",
+    "titre": "Méduse",
+    "artiste": "Léonard de Vinci",
+    "annee": "1597",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Medusa%20uffizi.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3495790",
     "titre": "Salomé",
     "artiste": "Titien",
@@ -36486,6 +46260,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3498655",
+    "titre": "Vénus Anadyomène",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingres%20Venere%20Anadiomene.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "163 × 92 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -36519,6 +46309,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3504778",
+    "titre": "Le Baiser de Judas",
+    "artiste": "Giotto",
+    "annee": "1303",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20di%20Bondone%20-%20No.%2031%20Scenes%20from%20the%20Life%20of%20Christ%20-%2015.%20The%20Arrest%20of%20Christ%20%28Kiss%20of%20Judas%29%20-%20WGA09216.jpg",
+    "technique": "plâtre",
+    "dimensions": "200 × 185 cm",
+    "lieuConservation": "chapelle des Scrovegni",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3505997",
     "titre": "Madame Manet au piano",
     "artiste": "Édouard Manet",
@@ -36529,6 +46334,50 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3527390",
+    "titre": "Thésée retrouve l’épée de son père",
+    "artiste": "Nicolas Poussin",
+    "annee": "1638",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9s%C3%A9e%20retrouve%20l%27%C3%A9p%C3%A9e%20de%20son%20p%C3%A8re%20-%20Poussin%20-%20c1638.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 134 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3543882",
+    "titre": "Les Parques",
+    "artiste": "Francisco de Goya",
+    "annee": "1820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Atropos%20o%20Las%20Parcas.jpg",
+    "dimensions": "123 × 266 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3543898",
+    "titre": "Christ crucifié",
+    "artiste": "Francisco de Goya",
+    "annee": "1780",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristo%20en%20la%20cruz%20%28Goya%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "255 × 154 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -36576,6 +46425,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3556817",
+    "titre": "Diane sortant du bain",
+    "artiste": "François Boucher",
+    "annee": "1742",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diane%20sortant%20du%20bain%20-%20Fran%C3%A7ois%20Boucher%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%202712.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56 × 73 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -36663,6 +46528,82 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "100.5 × 80.5 cm",
     "lieuConservation": "Musée national d'Art moderne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3605056",
+    "titre": "Adam et Ève trouvant le corps d'Abel",
+    "artiste": "William Blake",
+    "annee": "1826",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blake-Abel.jpg",
+    "technique": "or",
+    "dimensions": "32.5 × 43.3 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3605057",
+    "titre": "Adam et Ève",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1628",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Adam%20and%20Eve%2C%20after%20Titian%2C%20between%201628%20and%201629.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "238 × 184.5 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3605519",
+    "titre": "Adoration des mages",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adoration%20of%20the%20Magi%20by%20Artemisia%20Gentileschi.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "311 × 206 cm",
+    "lieuConservation": "cathédrale de Pouzzoles",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3605537",
+    "titre": "L'Adoration des mages",
+    "artiste": "Parmigianino",
+    "annee": "1529",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%2C%20adorazione%20dei%20magi%2C%201529%20ca.%2001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "120 × 94 cm",
+    "lieuConservation": "Saint Dominic monastery (Taggia)",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3605563",
+    "titre": "L’Adoration des bergers",
+    "artiste": "Giorgione",
+    "annee": "1507",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20-%20Adoration%20of%20the%20Shepherds%20-%20National%20Gallery%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "90.8 × 110.5 cm",
+    "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -36820,6 +46761,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3614533",
+    "titre": "Amor Attis",
+    "artiste": "Donatello",
+    "annee": "1430",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amor%2C%20Donatello%2C%20ca.%201440%2C%20Bargello%20Florenz-01.jpg",
+    "technique": "bronze",
+    "lieuConservation": "Musée national du Bargello",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3614563",
+    "titre": "Amour et Psyché",
+    "artiste": "Antoine van Dyck",
+    "annee": "1639",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20%281599-1641%29%20-%20Cupid%20and%20Psyche%20-%20RCIN%20405571%20-%20Royal%20Collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "200.2 × 192.6 cm",
+    "lieuConservation": "Royal Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3622074",
     "titre": "Arearea",
     "artiste": "Paul Gauguin",
@@ -36911,6 +46882,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3630737",
+    "titre": "Autoportrait",
+    "artiste": "Antoine van Dyck",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20-%20Self%20portrait.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "119.7 × 87.9 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3630743",
     "titre": "Autoportrait à l'âge de 63 ans",
     "artiste": "Rembrandt",
@@ -36938,6 +46924,68 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3630746",
+    "titre": "Autoportrait dans un cercle d'amis de Mantoue",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Self-Portrait%20in%20a%20Circle%20of%20Friends%20at%20Mantua.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "77.5 × 101 cm",
+    "lieuConservation": "musée Wallraf-Richartz",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3630761",
+    "titre": "Autoportrait",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1556",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sofonisba%20Anguissola%20-%20Self-Portrait%20-%20c.%201556.jpg",
+    "technique": "parchemin",
+    "dimensions": "8.3 × 6.4 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3632485",
+    "titre": "La Bacchanale des Andriens",
+    "artiste": "Titien",
+    "annee": "1523",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacanal%20de%20los%20andrios.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "175 × 193 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3632504",
+    "titre": "Bacchus, Vénus et Amour",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1531",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%20fiorentino%20%28attr.%29%2C%20bacco%2C%20venere%20e%20marte.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "209.5 × 161.5 cm",
+    "lieuConservation": "Musée national d’archéologie, d’histoire et d’art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -37033,6 +47081,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3636299",
+    "titre": "La Bataille des Amazones",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1618",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20The%20Battle%20of%20the%20Amazons.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "120.3 × 165.3 cm",
+    "lieuConservation": "Jean-Guillaume de Neubourg-Wittelsbach",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3636746",
+    "titre": "Baptême du Christ",
+    "artiste": "Parmigianino",
+    "annee": "1519",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%2C%20battesimo%20di%20cristo%200.jpg",
+    "technique": "peinture",
+    "dimensions": "197 × 137 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3641124",
     "titre": "Bleu de ciel",
     "artiste": "Vassily Kandinsky",
@@ -37108,6 +47186,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3646554",
+    "titre": "Hannibal traversant les Alpes",
+    "artiste": "William Turner",
+    "annee": "1812",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20081.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "146 × 237.5 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3647645",
     "titre": "Buste Salvator Mundi",
     "artiste": "Le Bernin",
@@ -37160,6 +47253,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "92 × 73 cm",
     "lieuConservation": "Musée national d'Art moderne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3656454",
+    "titre": "Chanteur passionné",
+    "artiste": "Giorgione",
+    "annee": "1508",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%2C%20Impassioned%20Singer.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "102 × 78 cm",
+    "lieuConservation": "collection Borghèse",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -37242,6 +47350,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3677598",
+    "titre": "La Circoncision de Jésus",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1605",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Circoncisione%20di%20Ges%C3%B9%20-%20Rubens.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "105 × 74 cm",
+    "lieuConservation": "église de Jésus de Gênes",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3680519",
     "titre": "Cléopâtre",
     "artiste": "Artemisia Gentileschi",
@@ -37302,6 +47425,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3686086",
+    "titre": "Le Concert champêtre",
+    "artiste": "Titien",
+    "annee": "1510",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Concert%20champ%C3%AAtre%2C%20by%20Titian%2C%20from%20C2RMF%20retouched.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "105 × 136.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3689716",
     "titre": "Marie Madeleine",
     "artiste": "Artemisia Gentileschi",
@@ -37310,6 +47449,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "146.5 × 108 cm",
     "lieuConservation": "Galerie Palatine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3689725",
+    "titre": "La Conversion de saint Paul",
+    "artiste": "Parmigianino",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco%20Mazzola%20gen.%20Parmigianino%2C%20%2C%20Kunsthistorisches%20Museum%20Wien%2C%20Gem%C3%A4ldegalerie%20-%20Paulussturz%20-%20GG%202035%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "177.5 × 128.5 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -37408,6 +47562,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3698242",
+    "titre": "Basilica del Santo Crucifix",
+    "artiste": "Donatello",
+    "annee": "1444",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Donatello%2C%20Crucifix%2C%201443-49%2C%20Padua%2C%20Sant%27Antonio%2C%20High%20Altar%2C%20Padua%2C%20Museo%20Antoniano.jpg",
+    "technique": "bronze",
+    "dimensions": "180 × 166 cm",
+    "lieuConservation": "église du Santo",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3699475",
+    "titre": "La Cène",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Last%20Supper%20-%20WGA20255.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "304 × 250 cm",
+    "lieuConservation": "pinacothèque de Brera",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3701418",
     "titre": "Danaé",
     "artiste": "Artemisia Gentileschi",
@@ -37461,6 +47645,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Venice%29%20Dedalo%20e%20Icaro%20by%20Antonio%20Canova%20-%20Museo%20Correr%202.jpg",
     "technique": "marbre",
     "lieuConservation": "Musée Correr",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3705718",
+    "titre": "Déposition de la Croix",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1521",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%20Fiorentino%2C%20Deposizione%20di%20Volterra%2C%20Pinacoteca%20e%20Museo%20Civico%20di%20Volterra%2C%201521.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "375 × 196 cm",
+    "lieuConservation": "Pinacothèque communale de Volterra",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -37561,6 +47760,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3714154",
+    "titre": "Double Portrait",
+    "artiste": "Giorgione",
+    "annee": "1502",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20100.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "80 × 75 cm",
+    "lieuConservation": "musée national du Palais de Venise",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3714311",
     "titre": "Assomption",
     "artiste": "Giotto",
@@ -37583,6 +47797,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20canova%2C%20ebe%20%28berlino%29%2C%201796%2C%2001.jpg",
     "technique": "marbre",
     "lieuConservation": "Alte Nationalgalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3720171",
+    "titre": "Le Martyre de Saint Sébastien",
+    "artiste": "Le Greco",
+    "annee": "1570",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Sebastian%20El%20Greco.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "191 × 152 cm",
+    "lieuConservation": "cathédrale Saint-Antonin",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -37627,6 +47856,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beata%20Ludovica%20Albertoni%20%28Bernini%29.jpg",
     "technique": "marbre",
     "lieuConservation": "église San Francesco a Ripa",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3733425",
+    "titre": "Esther et Assuérus",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1629",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gentileschi%2C%20Artemisia%20-%20Esther%20before%20Ahasuerus%20-%20c.%201628%E2%80%931635.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "208.3 × 273.7 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -37740,6 +47984,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3761428",
+    "titre": "Crucifixion",
+    "artiste": "Antoine van Dyck",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20-%20Christ%20on%20the%20cross%20between%20the%20two%20criminals.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "429.6 × 311 cm",
+    "lieuConservation": "musée royal des Beaux-Arts d'Anvers",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3762348",
     "titre": "Yaël et Siséra",
     "artiste": "Artemisia Gentileschi",
@@ -37785,6 +48044,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3769169",
+    "titre": "Judith décapitant Holopherne",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Judith%20Beheading%20Holofernes.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "199 × 162.5 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3769209",
+    "titre": "Le Jugement dernier",
+    "artiste": "Giotto",
+    "annee": "1300",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LastJudgmentGiotto.jpg",
+    "technique": "fresque",
+    "dimensions": "1000 × 840 cm",
+    "lieuConservation": "chapelle des Scrovegni",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3772156",
     "titre": "Musiciens à l'orchestre",
     "artiste": "Edgar Degas",
@@ -37825,6 +48114,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée national d'Art moderne",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3777363",
+    "titre": "Jeune Homme tenant un crâne",
+    "artiste": "Frans Hals",
+    "annee": "1627",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Young%20Man%20holding%20a%20Skull%20%28Vanitas%29%20by%20Frans%20Hals.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92.2 × 80.8 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -37884,6 +48188,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "89 × 76 cm",
     "lieuConservation": "Galerie Palatine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3784272",
+    "titre": "Portrait de Jean de Médicis enfant",
+    "artiste": "Bronzino",
+    "annee": "1545",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronzino%20-%20Portrait%20of%20Giovanni%20de%E2%80%99%20Medici%20-%201475%20-%20Uffizi%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "58 × 45 cm",
+    "lieuConservation": "galerie des Offices",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -38056,6 +48375,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3794586",
+    "titre": "Le Martyre de saint Barthélemy",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1722",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20-%20The%20Martyrdom%20of%20St.%20Bartholomew%20-%20WGA22251.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "167 × 139 cm",
+    "lieuConservation": "église San Stae",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3794660",
     "titre": "Le Bureau de coton à La Nouvelle-Orléans",
     "artiste": "Edgar Degas",
@@ -38064,6 +48398,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "74 × 92 cm",
     "lieuConservation": "musée des Beaux-Arts de Pau",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3794814",
+    "titre": "La Jetée de Calais",
+    "artiste": "William Turner",
+    "annee": "1803",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20024.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "172 × 240 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3794919",
+    "titre": "moulin de Flatford",
+    "artiste": "John Constable",
+    "annee": "1816",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatford%20Mill%20%28Scene%20on%20a%20Navigable%20River%29%20by%20John%20Constable%2C%20Tate%20Britain.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "102 × 127 cm",
+    "lieuConservation": "Tate",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -38111,6 +48475,37 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3796075",
+    "titre": "Le Coucher du soleil",
+    "artiste": "François Boucher",
+    "annee": "1752",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Boucher%20028.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "318 × 261 cm",
+    "lieuConservation": "Wallace Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3797799",
+    "titre": "L'Incrédulité de saint Thomas",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1613",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Christ%27s%20Apparition%20to%20the%20Disciples%20%28the%20Rockox%20Triptych%29%20%28cropped%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "143 × 123 cm",
+    "lieuConservation": "musée royal des Beaux-Arts d'Anvers",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -38216,6 +48611,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3819135",
+    "titre": "Tribunal de l'Inquisition",
+    "artiste": "Francisco de Goya",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Goya%20-%20Escena%20de%20Inquisici%C3%B3n%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "46 × 73 cm",
+    "lieuConservation": "Académie royale des beaux-arts Saint-Ferdinand",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -38553,6 +48963,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3825327",
+    "titre": "La Poule aveugle",
+    "artiste": "Francisco de Goya",
+    "annee": "1788",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20gallina%20ciega%20%28cart%C3%B3n%20restaurado%29%20por%20Francisco%20de%20Goya.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "269 × 350 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3825362",
+    "titre": "L'Adoration du nom de Dieu",
+    "artiste": "Francisco de Goya",
+    "annee": "1772",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adoration%20of%20the%20Name%20of%20God%20by%20Goya.jpg",
+    "technique": "fresque",
+    "dimensions": "700 × 1500 cm",
+    "lieuConservation": "basilique Notre-Dame-du-Pilier de Saragosse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3825684",
+    "titre": "Saint Georges et le Dragon",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubens%20-%20San%20Jorge%20y%20el%20Drag%C3%B3n%20%28Museo%20del%20Prado%2C%201605%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "309 × 257 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3828409",
     "titre": "Le Pont-Neuf",
     "artiste": "Auguste Renoir",
@@ -38735,6 +49190,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3839035",
+    "titre": "Lucrèce",
+    "artiste": "Parmigianino",
+    "annee": "1540",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%2C%20lucrezia%20romana%2C%201540.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "67 × 51 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3842241",
     "titre": "Madame Jeantaud au miroir",
     "artiste": "Edgar Degas",
@@ -38809,6 +49280,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3842403",
+    "titre": "Vierge à l'Enfant",
+    "artiste": "Artiste inconnu",
+    "annee": "1495",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madonna%20Haller.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52.4 × 42.2 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3842434",
     "titre": "Vierge à l'Enfant avec trois saints",
     "artiste": "Andrea Mantegna",
@@ -38854,6 +49340,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3842715",
+    "titre": "Vierge de Crevole",
+    "artiste": "Duccio di Buoninsegna",
+    "annee": "1283",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Duccio%20%E2%80%94%20Crevole%20Madonna.jpg",
+    "technique": "tempera",
+    "dimensions": "89 × 60 cm",
+    "lieuConservation": "Museo dell'Opera Metropolitana del Duomo",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3842746",
+    "titre": "Vierge aux anges",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%20Fiorentino%20-%20Madonna%20and%20Child%20with%20Putti%20-%20after%20restoration.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "111 × 75.5 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3847052",
     "titre": "Mademoiselle Gachet dans son jardin à Auvers-sur-Oise",
     "artiste": "Vincent van Gogh",
@@ -38884,6 +49400,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3849974",
+    "titre": "Mars et Vénus surpris par Vulcain",
+    "artiste": "François Boucher",
+    "annee": "1754",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BoucherFrancois%20MarsEtVenus.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "164 × 71 cm",
+    "lieuConservation": "Wallace Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3849979",
     "titre": "Mars déshabillant Vénus avec Cupidon et un chien",
     "artiste": "Paul Véronèse",
@@ -38900,6 +49431,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q38520998",
+    "titre": "Portrait du cardinal de Richelieu",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1642",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Philippe%20de%20Champaigne%2C%20Portrait%20du%20cardinal%20de%20Richelieu%2C%20Strasbourg%2C%20mus%C3%A9e%20des%20Beaux-Arts.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "58 × 46 cm",
+    "lieuConservation": "musée des Beaux-Arts de Strasbourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3853687",
     "titre": "Moyenne distance, gauche, deux personnages. Étude pour la Grande-Jatte",
     "artiste": "Georges Seurat",
@@ -38910,6 +49456,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3858373",
+    "titre": "Minerva between Geometry and Arithmetics",
+    "artiste": "Paul Véronèse",
+    "annee": "1551",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MinervaGeometriaAritmeticaVeronese.jpg",
+    "technique": "fresque",
+    "dimensions": "190 × 284 cm",
+    "lieuConservation": "palais Balbi",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -38978,6 +49539,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3863239",
+    "titre": "La Mort de Cléopâtre",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1527",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dying%20Cleopatra%2C%20by%20Giovanni%20Battista%20di%20Jacopo.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "87.9 × 74.6 cm",
+    "lieuConservation": "musée Herzog Anton Ulrich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q386453",
     "titre": "Jeune Femme à l'aiguière",
     "artiste": "Johannes Vermeer",
@@ -39001,6 +49578,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "101 × 77 cm",
     "lieuConservation": "collection Staechelin",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3873239",
+    "titre": "Nativity of Christ with angels",
+    "artiste": "Parmigianino",
+    "annee": "1525",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%2C%20nativit%C3%A0%20con%20angeli.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "59 × 34 cm",
+    "lieuConservation": "Galerie Doria-Pamphilj",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -39063,6 +49655,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3873328",
+    "titre": "Vanité",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1646",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/StillLifeWithASkull.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "28.4 × 37.4 cm",
+    "lieuConservation": "musée de Tessé",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -39298,6 +49905,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3885854",
+    "titre": "L'Origine de la Voie lactée",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1637",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20The%20Birth%20of%20the%20Milky%20Way%2C%201636-1637.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "181 × 244 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3888838",
     "titre": "Paysage à Grandcamp",
     "artiste": "Georges Seurat",
@@ -39338,6 +49960,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3889199",
+    "titre": "Sacred conversation",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1522",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%2C%20pala%20dei.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "350 × 259 cm",
+    "lieuConservation": "Galerie Palatine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3889239",
+    "titre": "Bardi Altarpiece",
+    "artiste": "Parmigianino",
+    "annee": "1521",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiesa%20di%20Santa%20Maria%20Addolorata%20%28Bardi%29%20-%20Pala%20di%20Bardi%203%202022-05-16.jpg",
+    "technique": "tempera",
+    "dimensions": "203 × 130 cm",
+    "lieuConservation": "chiesa di Santa Maria Addolorata",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -39386,6 +50038,37 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3898507",
+    "titre": "Le Jardin d'Éden",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1615",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Brueghel%20de%20Oude%20en%20Peter%20Paul%20Rubens%20-%20Het%20aards%20paradijs%20met%20de%20zondeval%20van%20Adam%20en%20Eva.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74.3 × 114.7 cm",
+    "lieuConservation": "Mauritshuis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3900153",
+    "titre": "Persée couronné",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Perseus%20and%20Andromeda%20-%20WGA20304.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "99.5 × 139 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3900155",
     "titre": "Persée triomphant",
     "artiste": "Antonio Canova",
@@ -39398,6 +50081,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3900760",
+    "titre": "La Peste d'Asdod",
+    "artiste": "Nicolas Poussin",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Peste%20d%27Asdod%20-%20Nicolas%20Poussin%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%207276%20%3B%20MR%202312.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "148 × 198 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -39441,6 +50139,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3910927",
+    "titre": "La Présentation de la Vierge au temple",
+    "artiste": "Giotto",
+    "annee": "1300",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Presentation%20of%20the%20Virgin%20-%20Capella%20dei%20Scrovegni%20-%20Padua%202016.jpg",
+    "technique": "fresque",
+    "dimensions": "200 × 185 cm",
+    "lieuConservation": "chapelle des Scrovegni",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3910929",
+    "titre": "La Présentation de Marie au Temple",
+    "artiste": "Titien",
+    "annee": "1536",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Pr%C3%A9sentation%20de%20la%20Vierge%20au%20Temple%22%20de%20Titien%20%28Accademia%2C%20Venise%29%20%288103563222%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "345 × 775 cm",
+    "lieuConservation": "Galeries de l'Académie",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -39522,6 +50250,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3926028",
+    "titre": "Angelot jouant du luth",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1518",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%20Fiorentino%20-%20Madonna%20dello%20Spedalingo%20-%20Google%20Art%20Project.jpg",
+    "technique": "tempera",
+    "dimensions": "39 × 47 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3929380",
+    "titre": "Jeune Garçon soufflant sur un tison",
+    "artiste": "Le Greco",
+    "annee": "1570",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20%E2%80%93%20Boy%20Blowing%20an%20Ember%20%E2%80%93%20Google%20Art%20Project%20%E2%80%93%20edited.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60.5 × 50.5 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3930498",
+    "titre": "Le Viol de Ganymède",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1637",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ganyrubn.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "181 × 87.3 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3933507",
     "titre": "Restaurant de la Sirène à Asnières",
     "artiste": "Vincent van Gogh",
@@ -39532,6 +50305,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3933573",
+    "titre": "Résurrection",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1616",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubens%2C%20resurrezione%2C%20pitti.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "183 × 155 cm",
+    "lieuConservation": "Galerie Palatine",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -39597,6 +50385,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3937389",
+    "titre": "Portrait d'un jeune homme",
+    "artiste": "Titien",
+    "annee": "1503",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20-%20Portrait%20of%20a%20young%20man%2C%2016th%20century%20-Gem%C3%A4ldegalerie%20Berlin.jpg",
+    "technique": "peinture",
+    "dimensions": "58 × 46 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3937397",
     "titre": "Portrait d’homme",
     "artiste": "Antonello de Messine",
@@ -39607,6 +50410,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937415",
+    "titre": "Homme avec un livre",
+    "artiste": "Parmigianino",
+    "annee": "1530",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20a%20man%20with%20a%20Book%20by%20Parmigianino%20YORAG%20739.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "70 × 52 cm",
+    "lieuConservation": "York Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937442",
+    "titre": "Portrait de l'empereur Maximilien Ier",
+    "artiste": "Artiste inconnu",
+    "annee": "1519",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%20Portrait%20of%20Maximilian%20I%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74 × 61.5 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -39642,6 +50475,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3937472",
+    "titre": "Portrait de Bia de' Medici",
+    "artiste": "Bronzino",
+    "annee": "1543",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bia%20di%20Cosimo%20de%E2%80%98%20Medici%2C%20by%20Agnolo%20Bronzino.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "63.3 × 48 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937473",
+    "titre": "Portrait de Bartolomeo Panciatichi",
+    "artiste": "Bronzino",
+    "annee": "1540",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Painting%20-%20Portrait%20of%20Bartolomeo%20Panciatichi%20by%20Bronzino.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "104 × 85 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3937476",
     "titre": "Portrait de Blaise Cendrars",
     "artiste": "Amedeo Modigliani",
@@ -39650,6 +50513,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "61 × 50 cm",
     "lieuConservation": "Collection Riccardo Gualino",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937480",
+    "titre": "Portrait of Camilla Gonzaga and Her Three Sons",
+    "artiste": "Parmigianino",
+    "annee": "1535",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%2C%20ritratto%20di%20camilla%20gonzaga%20coi%20figli.jpg",
+    "technique": "bois",
+    "dimensions": "128 × 97 cm",
+    "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -39667,6 +50545,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937488",
+    "titre": "Portrait des princes palatins",
+    "artiste": "Antoine van Dyck",
+    "annee": "1637",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Princes%20Palatins%20Van%20Dyck.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "132 × 152 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -39732,6 +50625,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3937503",
+    "titre": "Portrait de Cecilia Gozzadini",
+    "artiste": "Parmigianino",
+    "annee": "1530",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%20013.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "50 × 46.5 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3937508",
     "titre": "Lady Elizabeth Thimbelby and her Sister",
     "artiste": "Antoine van Dyck",
@@ -39757,6 +50665,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937542",
+    "titre": "Portrait de Galeazzo Sanvitale",
+    "artiste": "Parmigianino",
+    "annee": "1524",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%20-%20Portrait%20of%20Galeazzo%20Sanvitale.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "108 × 80 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -39822,6 +50745,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3937561",
+    "titre": "Portrait de Giulio Clovio",
+    "artiste": "Le Greco",
+    "annee": "1570",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20de%20Capodimonte%20-%20Le%20Gr%C3%A9co%2C%20portrait%20de%20Giulio%20Clovio%2C%20en%201571-572%20-01.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62 × 84 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3937564",
     "titre": "Hilaire de Gas",
     "artiste": "Edgar Degas",
@@ -39832,6 +50770,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937568",
+    "titre": "Hieronymus Holzschuher",
+    "artiste": "Artiste inconnu",
+    "annee": "1526",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BCrer%20-%20Hieronymus%20Holzschuher%20%281469-1529%29%20mit%20Deckel%2C%201526%2C%20557E.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "51 × 37 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937578",
+    "titre": "Jakob Muffel",
+    "artiste": "Artiste inconnu",
+    "annee": "1526",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%20Jakob%20Muffel%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48 × 36 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -39882,6 +50850,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3937595",
+    "titre": "Portrait de Lorenzo Cybo",
+    "artiste": "Parmigianino",
+    "annee": "1523",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portr%C3%A6t%20af%20Lorenzo%20Cybo.jpg",
+    "technique": "bois",
+    "dimensions": "126.5 × 104.5 cm",
+    "lieuConservation": "Statens Museum for Kunst",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937596",
+    "titre": "Portrait de Lucas Cranach (I)",
+    "artiste": "Lucas Cranach le Jeune",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%20%C3%84.%20063.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "64 × 49 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3937610",
     "titre": "Portrait de Madame Cézanne",
     "artiste": "Paul Cézanne",
@@ -39921,6 +50919,21 @@ export const ARTWORKS: Artwork[] = [
     "dimensions": "271 × 210 cm",
     "lieuConservation": "musée de l’Histoire de France",
     "ville": "Versailles",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937625",
+    "titre": "Portrait de Marie de Médicis",
+    "artiste": "Antoine van Dyck",
+    "annee": "1631",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria%20de%27%20Medici%20by%20Anthony%20van%20Dyck.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "246.5 × 146 cm",
+    "lieuConservation": "musée des Beaux-Arts de Bordeaux",
+    "ville": "Bordeaux",
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
@@ -40046,6 +51059,63 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3937723",
+    "titre": "Portrait of a Young Man in Black",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%2C%20ritratto%20di%20giovane%20in%20nero.jpg",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937727",
+    "titre": "Portrait d'un jeune homme assis sur un tapis",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1525",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%20fiorentino%2C%20ritratto%20di%20giovane%20seduto%20con%20tappetoi.jpg",
+    "dimensions": "120 × 86 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937730",
+    "titre": "Portrait d'un jeune homme",
+    "artiste": "Bronzino",
+    "annee": "1530",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronzino%20%28Agnolo%20di%20Cosimo%20di%20Mariano%29%20-%20Portrait%20of%20a%20Young%20Man%20-%20The%20Metropolitan%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "95.6 × 74.9 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937737",
+    "titre": "Portrait d'un chevalier de l'ordre des Saints-Maurice-et-Lazare",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia%20Gentileschi%20Condottiero%20Bologna.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "208.4 × 128.4 cm",
+    "lieuConservation": "Collezioni comunali d'Arte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3937763",
     "titre": "Portrait of a Collector",
     "artiste": "Parmigianino",
@@ -40055,6 +51125,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937768",
+    "titre": "Portrait d'un gentilhomme en fourrure",
+    "artiste": "Paul Véronèse",
+    "annee": "1558",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Veronese%20016.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "140 × 107 cm",
+    "lieuConservation": "Galerie Palatine",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -40075,6 +51160,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3937781",
+    "titre": "Portrait de femme",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1530",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cranach%2C%20ritratto%20di%20donna%2C%20uffizi.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "42 × 29 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937792",
+    "titre": "Portrait d'un homme",
+    "artiste": "Parmigianino",
+    "annee": "1530",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%2C%20ritratto%20maschile%20uffizi.jpg",
+    "dimensions": "100 × 70 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3937793",
     "titre": "Portrait d'un gentilhomme",
     "artiste": "Alessandro Bonvicino",
@@ -40085,6 +51199,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3937806",
+    "titre": "La Découverte du corps de saint Marc",
+    "artiste": "Le Tintoret",
+    "annee": "1564",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20Finding%20of%20the%20body%20of%20St%20Mark.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "396 × 400 cm",
+    "lieuConservation": "pinacothèque de Brera",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -40150,6 +51279,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3947208",
+    "titre": "saint Georges",
+    "artiste": "Donatello",
+    "annee": "1410",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/St.%20Georg%2C%20Donatello%2C%201416-17%2C%20Bargello%20Florenz-01.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Musée national du Bargello",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3947218",
     "titre": "San Giorgio Maggiore au crépuscule",
     "artiste": "Claude Monet",
@@ -40160,6 +51303,66 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée national du pays de Galles",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3947309",
+    "titre": "Saint Jérôme dans le désert",
+    "artiste": "Artiste inconnu",
+    "annee": "1496",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20012.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "23.1 × 17.4 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3948737",
+    "titre": "La Vierge, l'Enfant Jésus et Sainte Anne",
+    "artiste": "Artiste inconnu",
+    "annee": "1519",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgin%20and%20Child%20with%20Saint%20Anne%20MET%20DP280846.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60 × 49.8 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3948947",
+    "titre": "Sainte-Cécile",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Cecilia%20by%20Artemisia%20Gentileschi.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "108 × 78.5 cm",
+    "lieuConservation": "galerie Spada",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3950743",
+    "titre": "Satan Smiting Job with Sore Boils",
+    "artiste": "William Blake",
+    "annee": "1826",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20-%20Satan%20Smiting%20Job%20with%20Sore%20Boils%20-%20Google%20Art%20Project.jpg",
+    "technique": "encre",
+    "dimensions": "32.6 × 43.2 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -40284,6 +51487,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3967209",
+    "titre": "Le Mariage de la Vierge",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1523",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%20fiorentino%2C%20sposalizio%20della%20vergine%2C%20s.%20lorenzo.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "325 × 250 cm",
+    "lieuConservation": "basilique San Lorenzo",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3976298",
     "titre": "Le Cirque",
     "artiste": "Georges Seurat",
@@ -40296,6 +51514,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3976746",
+    "titre": "Le Suicide de Lucrèce",
+    "artiste": "Artiste inconnu",
+    "annee": "1518",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20101.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "168 × 74 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -40330,6 +51564,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3978273",
+    "titre": "Suzanne et les Vieillards",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1649",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Susanna%20and%20the%20Elders.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "206 × 167.5 cm",
+    "lieuConservation": "Galerie Morave de Brno",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3978274",
     "titre": "Suzanne et les Vieillards",
     "artiste": "Artemisia Gentileschi",
@@ -40338,6 +51588,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "170 × 121 cm",
     "lieuConservation": "château Weissenstein",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3978276",
+    "titre": "Suzanne et les Vieillards",
+    "artiste": "Paul Véronèse",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Veronese%2C%20susanna%20e%20i%20vecchioni%2C%20genova.JPG",
+    "dimensions": "111 × 145 cm",
+    "lieuConservation": "Palazzo Bianco",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40359,6 +51624,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q398126",
+    "titre": "La Cathédrale de Salisbury vue des prés",
+    "artiste": "John Constable",
+    "annee": "1831",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Constable%20Salisbury%20meadows.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "151.8 × 189.9 cm",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -40423,6 +51703,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q398973",
+    "titre": "La Cathédrale de Salisbury vues des jardins de l'évêque",
+    "artiste": "John Constable",
+    "annee": "1823",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20Salisbury%20Cathedral%20from%20the%20Bishop%27s%20Grounds.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "87.6 × 111.8 cm",
+    "lieuConservation": "Victoria and Albert Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3998112",
+    "titre": "Les Trois Âges de l'homme",
+    "artiste": "Giorgione",
+    "annee": "1504",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%2C%20Three%20Ages.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62 × 77 cm",
+    "lieuConservation": "Galerie Palatine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3998115",
     "titre": "Les Trois Âges de l'Homme",
     "artiste": "Titien",
@@ -40431,6 +51741,65 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "90 × 150.7 cm",
     "lieuConservation": "collection de la maison d'Orléans",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3998957",
+    "titre": "Le Triomphe de Bacchus et Ariane",
+    "artiste": "Annibale Carracci",
+    "annee": "2000",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rome%20Palazzo%20Farnese%20ceiling%20Carracci%20frescos%2004.jpg",
+    "technique": "fresque",
+    "lieuConservation": "palais Farnèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3998985",
+    "titre": "Triple portrait de Charles Ier",
+    "artiste": "Antoine van Dyck",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Anthony%20Van%20Dyck%20-%20Charles%20I%20%281600-49%29%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "84.4 × 99.4 cm",
+    "lieuConservation": "Royal Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4003071",
+    "titre": "Ulysse se moquant de Polyphème",
+    "artiste": "William Turner",
+    "annee": "1829",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20064.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "132 × 203 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4006164",
+    "titre": "Homme tenant un livre",
+    "artiste": "Parmigianino",
+    "annee": "1529",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%2C%20uomo%20che%20sospede%20la%20lettura%2C%20vienna.jpg",
+    "technique": "panneau de peuplier",
+    "dimensions": "67.5 × 53 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40453,6 +51822,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4006183",
+    "titre": "Portrait d'homme en noir",
+    "artiste": "Rosso Fiorentino",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosso%2C%20uomo%20in%20nero%20di%20profilo.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "51 × 40 cm",
+    "lieuConservation": "Galerie Palatine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4008950",
     "titre": "Vase d'iris",
     "artiste": "Vincent van Gogh",
@@ -40461,6 +51845,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "92 × 73.5 cm",
     "lieuConservation": "musée Van-Gogh",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4009159",
+    "titre": "La Vieille",
+    "artiste": "Giorgione",
+    "annee": "1506",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Col%20tempo%20by%20Giorgione.jpg",
+    "technique": "toile",
+    "dimensions": "68 × 59 cm",
+    "lieuConservation": "Galeries de l'Académie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40490,6 +51889,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20canova%2C%20venere%20italica%2C%201804-1812%2C%2003.jpg",
     "technique": "marbre",
     "lieuConservation": "Galerie Palatine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4009608",
+    "titre": "Venise, vue du canal de la Giudecca",
+    "artiste": "William Turner",
+    "annee": "1840",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20094.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "61 × 91.4 cm",
+    "lieuConservation": "Victoria and Albert Museum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40580,6 +51994,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "244.5 × 506.7 cm",
     "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q405814",
+    "titre": "La Nef des fous",
+    "artiste": "Jérôme Bosch",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jheronimus%20Bosch%20011.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "58 × 32.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40720,6 +52149,34 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4147036",
+    "titre": "Bubbles",
+    "artiste": "John Everett Millais",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubbles%20by%20John%20Everett%20Millais.jpg",
+    "lieuConservation": "Lady Lever Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4148585",
+    "titre": "Feuilles d'automne",
+    "artiste": "John Everett Millais",
+    "annee": "1856",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais%20-%20Herbstbl%C3%A4tter.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "104.3 × 74 cm",
+    "lieuConservation": "Manchester City Art Galleries",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4161055",
     "titre": "Diane et Callisto",
     "artiste": "Titien",
@@ -40781,6 +52238,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4188993",
+    "titre": "L'Enchantement de Merlin",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beguiling%20of%20Merlin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "186 × 111 cm",
+    "lieuConservation": "Lady Lever Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4193277",
     "titre": "Automne doré",
     "artiste": "Isaac Levitan",
@@ -40804,6 +52276,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "199.5 × 254 cm",
     "lieuConservation": "Galerie Tretiakov",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4197021",
+    "titre": "Gather Ye Rosebuds While Ye May",
+    "artiste": "John William Waterhouse",
+    "annee": "1909",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Waterhouse-gather%20ye%20rosebuds-1909.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "101 × 82.5 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/2c60470e9d325253e50b73ab3404c9d9",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40886,6 +52373,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4245125",
+    "titre": "Vénus, Adonis et Cupidon",
+    "artiste": "Annibale Carracci",
+    "annee": "1590",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annibale%20Carracci%20-%20Venus%2C%20Adonis%20and%20Cupid%20-%20WGA4428.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "212 × 268 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4274886",
     "titre": "Scène de cuisine",
     "artiste": "Diego Vélasquez",
@@ -40895,6 +52398,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4281369",
+    "titre": "Mariana",
+    "artiste": "John Everett Millais",
+    "annee": "1851",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20Mariana%20-%20Google%20Art%20Project.jpg",
+    "technique": "acajou",
+    "dimensions": "59.7 × 49.5 cm",
+    "lieuConservation": "Tate",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -40938,6 +52456,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "65.4 × 81.9 cm",
     "lieuConservation": "Carnegie Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4289290",
+    "titre": "Melancholia",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1532",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%20%C3%84.%20034.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "51 × 97 cm",
+    "lieuConservation": "Statens Museum for Kunst",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -41005,6 +52538,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q430069",
+    "titre": "Ecce Homo",
+    "artiste": "Jérôme Bosch",
+    "annee": "1490",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ecce%20Homo%20%28SM%201577%29.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "71.1 × 60.5 cm",
+    "lieuConservation": "musée Städel",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4310524",
     "titre": "Taches de poussière dansant dans les rayons de soleil",
     "artiste": "Vilhelm Hammershøi",
@@ -41013,6 +52561,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "70 × 59 cm",
     "lieuConservation": "Ordrupgaard",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4310527",
+    "titre": "Le Christ mort",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Holbein%20%E2%80%94%20Dead%20Christ.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30.5 × 200 cm",
+    "lieuConservation": "Kunstmuseum Bâle",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -41361,6 +52924,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q44055644",
+    "titre": "Flora",
+    "artiste": "Giuseppe Arcimboldo",
+    "annee": "1589",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20arcimboldo%20-%20flora%201589%20oil%20on%20panel%2074%205x57%205cm%20pc.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74.5 × 57.5 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/cf75618cee54e322958ca1c3975823f4",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4411577",
+    "titre": "Saint Matthieu et l'Ange",
+    "artiste": "Guido Reni",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20St%20Matthew%20and%20the%20Angel.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79 × 66 cm",
+    "lieuConservation": "Pinacothèque vaticane",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4411819",
+    "titre": "Ecce Homo",
+    "artiste": "Titien",
+    "annee": "1543",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiziano%20Vecellio%2C%20called%20Titian%20-%20Ecce%20Homo%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "242 × 361 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q44124",
     "titre": "Lola de Valence",
     "artiste": "Édouard Manet",
@@ -41414,6 +53022,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4445535",
+    "titre": "Destinée",
+    "artiste": "John William Waterhouse",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20william%20waterhouse%20destiny.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68.6 × 54.6 cm",
+    "lieuConservation": "Townley Hall",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -41673,6 +53296,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q46473788",
+    "titre": "Nativité",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1510",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%20%C3%84.%20016.jpg",
+    "technique": "panneau en bois de tilleul",
+    "dimensions": "32 × 24.5 cm",
+    "lieuConservation": "Collections d'Art d'État de Dresde",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q464782",
     "titre": "American Gothic",
     "artiste": "Grant Wood",
@@ -41717,6 +53355,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q465894",
+    "titre": "Le retour de la colombe à l’arche",
+    "artiste": "John Everett Millais",
+    "annee": "1851",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais%20-%20Die%20R%C3%BCckkehr%20der%20Taube%20zur%20Arche%20Noah.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "88.2 × 54.9 cm",
+    "lieuConservation": "Ashmolean Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4660495",
     "titre": "A Vision of Fiammetta",
     "artiste": "Dante Gabriel Rossetti",
@@ -41738,6 +53391,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Caillebotte%20-%20Dahlias%2C%20Garden%20at%20Petit%20Gennevilliers%20-%202016.48.1%20-%20National%20Gallery%20of%20Art.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "157 × 114 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q46632407",
+    "titre": "An English Cod",
+    "artiste": "William Merritt Chase",
+    "annee": "1904",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase%2C%20An%20English%20Cod%2C%201904%2C%20NGA%20195635.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91.76 × 101.92 cm",
     "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -41835,6 +53503,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q46938295",
+    "titre": "The Turkish Page (Unexpected Intrusion)",
+    "artiste": "William Merritt Chase",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Turkish%20Page%20%28Unexpected%20Intrusion%29%20by%20William%20Merritt%20Chase%2C%201876%2C%20oil%20on%20canvas%20-%20Cincinnati%20Art%20Museum%20-%20DSC04369.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "123.2 × 94.3 cm",
+    "lieuConservation": "Cincinnati Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q47010031",
     "titre": "Nu à contre-jour",
     "artiste": "Pierre Bonnard",
@@ -41848,6 +53531,36 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q47035610",
+    "titre": "L'amour à la Comédie française",
+    "artiste": "Antoine Watteau",
+    "annee": "1716",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Antoine%20Watteau%20%281684-1721%29%20-%20The%20French%20Comedy%20-%20468%20-%20Gem%C3%A4ldegalerie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "37 × 48 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q47035621",
+    "titre": "L'amour au Théâtre Italien",
+    "artiste": "Antoine Watteau",
+    "annee": "1716",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Antoine%20Watteau%20%281684-1721%29%20-%20The%20Italian%20Comedy%20-%20470%20-%20Gem%C3%A4ldegalerie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "37 × 48 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -41935,6 +53648,37 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "92.4 × 73.6 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q474024",
+    "titre": "L'Amour victorieux",
+    "artiste": "Le Caravage",
+    "annee": "1601",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio%20-%20Cupid%20as%20Victor%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "156.5 × 113.3 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q474198",
+    "titre": "Malle Babbe",
+    "artiste": "Frans Hals",
+    "annee": "1640",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hals%2C%20Frans%20-%20Malle%20Babbe.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "78.5 × 66.2 cm",
+    "lieuConservation": "Gemäldegalerie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -42612,6 +54356,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q477764",
+    "titre": "La Jeune Aveugle",
+    "artiste": "John Everett Millais",
+    "annee": "1856",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20The%20Blind%20Girl%2C%201854-56.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "82.6 × 62.2 cm",
+    "lieuConservation": "Birmingham Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q47782778",
     "titre": "Japonais implorant une divinité",
     "artiste": "Jean-Léon Gérôme",
@@ -42681,6 +54440,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "62 × 92 cm",
     "lieuConservation": "Musée d'art moderne de la préfecture de Saitama",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4810381",
+    "titre": "L'Assomption de la Vierge",
+    "artiste": "Annibale Carracci",
+    "annee": "1587",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annibale%20Carracci%20Assumption%20of%20the%20Virgin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 97 cm",
+    "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -42779,6 +54553,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4892369",
+    "titre": "Les Noces",
+    "artiste": "Marià Fortuny",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fortuny%20-%20La%20Vicar%C3%ADa%20%28Museo%20Nacional%20de%20Arte%20de%20Catalu%C3%B1a%2C%201870.%20%C3%93leo%20sobre%20tabla%2C%2060%20x%2093%2C5%20cm%29.jpg",
+    "technique": "oil on panel",
+    "dimensions": "60 × 93.5 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4896868",
     "titre": "La Belle Angèle",
     "artiste": "Paul Gauguin",
@@ -42794,6 +54583,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q490312",
+    "titre": "La Crucifixion",
+    "artiste": "Le Tintoret",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20021.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "518 × 1224 cm",
+    "lieuConservation": "Scuola Grande de San Rocco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q49178845",
     "titre": "Annunciation",
     "artiste": "Maurice Denis",
@@ -42804,6 +54608,52 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q49281240",
+    "titre": "Autoportrait",
+    "artiste": "John Trumbull",
+    "annee": "1802",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self%20Portrait%20by%20John%20Trumbull%20circa%201802.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "29.75 × 24.5625 cm",
+    "lieuConservation": "Yale University Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q49281539",
+    "titre": "La Mort du général Montgomery à la bataille de Québec, le 31 décembre 1775",
+    "artiste": "John Trumbull",
+    "annee": "1786",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Death%20of%20General%20Montgomery%20in%20the%20Attack%20on%20Quebec%20December%2031%201775.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "24.625 × 37 cm",
+    "lieuConservation": "Yale University Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q493792",
+    "titre": "Portrait d'Andrea Doria en Neptune",
+    "artiste": "Bronzino",
+    "annee": "1545",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Doria%20as%20Neptune.%20Bronzino%20%28Agnolo%20di%20Cosimo%29%20c.%201545-6.%20Paolo%20Giovo%20collection.%20Pinacoteca%20di%20Brera.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "115 × 53 cm",
+    "lieuConservation": "pinacothèque de Brera",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -42961,6 +54811,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/0%20Thomas%20Baker%20-%20Gian%20Lorenzo%20Bernini.JPG",
     "technique": "marbre",
     "lieuConservation": "Victoria and Albert Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q500242",
+    "titre": "La Création d'Adam",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1511",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Creation%20of%20Adam%20perspective%20fix.jpg",
+    "technique": "fresque",
+    "dimensions": "280 × 570 cm",
+    "lieuConservation": "musées du Vatican",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -43194,6 +55059,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q50350126",
+    "titre": "L'Empereur recevant les clefs de Vienne",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon%20en%20de%20sleutels%20van%20wenen.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "380 × 532 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q50387871",
     "titre": "La mort de Malvina",
     "artiste": "Ary Scheffer",
@@ -43253,6 +55133,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q50813122",
+    "titre": "The Circumcision",
+    "artiste": "William Blake",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20%281757-1827%29%20-%20The%20Circumcision%20-%20PD.153-1985%20-%20Fitzwilliam%20Museum.jpg",
+    "technique": "tempera",
+    "dimensions": "25.7 × 36.4 cm",
+    "lieuConservation": "Fitzwilliam Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q50818079",
     "titre": "Near the Mount of Olives, Jerusalem",
     "artiste": "Artiste inconnu",
@@ -43283,6 +55178,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q50820198",
+    "titre": "A Syrian Sheik, Egypt",
+    "artiste": "John Frederick Lewis",
+    "annee": "1856",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20A%20Syrian%20Sheik%2C%20Egypt%20-%20468%20-%20Fitzwilliam%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "43.1 × 30.4 cm",
+    "lieuConservation": "Fitzwilliam Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q50820439",
+    "titre": "The Twins, Kate and Grace Hoare",
+    "artiste": "John Everett Millais",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20%281829-1896%29%20-%20The%20Twins%2C%20Kate%20and%20Grace%20Hoare%20-%20PD.36-2005%20-%20Fitzwilliam%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "153.5 × 113.7 cm",
+    "lieuConservation": "Fitzwilliam Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q50880027",
+    "titre": "La Vierge en gloire entre saint Pierre et saint Augustin vénérée par un donateur",
+    "artiste": "Robert Campin",
+    "annee": "1437",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Vierge%20en%20gloire%20entre%20saint%20Pierre%20et%20saint%20Augustin%20v%C3%A9n%C3%A9r%C3%A9e%20par%20un%20donateur%2C%20par%20Robert%20Campin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48 × 21.6 cm",
+    "lieuConservation": "musée Granet",
+    "ville": "Aix-en-Provence",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q5104805",
     "titre": "Chop Suey",
     "artiste": "Edward Hopper",
@@ -43291,6 +55231,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "81.3 × 96.5 cm",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/23ed1b5010b26a8b4aa025a1e5b97ae9",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5108852",
+    "titre": "L'Expulsion des marchands du temple",
+    "artiste": "Le Greco",
+    "annee": "1568",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ%20Cleansing%20the%20Temple%20by%20El%20Greco%20-%20Q63117265.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65.4 × 83.2 cm",
+    "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -43321,6 +55276,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "262 × 205 cm",
     "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q51578930",
+    "titre": "Portrait de Chateaubriand méditant sur les ruines de Rome",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne-Louis%20Girodet-Trioson%20006.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 96 cm",
+    "lieuConservation": "musée d'Histoire de la Ville et du Pays Malouin",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -43371,6 +55341,36 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5189814",
+    "titre": "Diptyque du Christ en croix",
+    "artiste": "Rogier van der Weyden",
+    "annee": "1460",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rogier%20van%20der%20Weyden%2C%20Netherlandish%20%28active%20Tournai%20and%20Brussels%29%20-%20The%20Crucifixion%2C%20with%20the%20Virgin%20and%20Saint%20John%20the%20Evangelist%20Mourning%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "180.3 × 186.4 cm",
+    "lieuConservation": "Philadelphia Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q519759",
+    "titre": "Le Moulin de Dedham",
+    "artiste": "John Constable",
+    "annee": "1820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20Dedham%20Lock%20and%20Mill.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "53.7 × 76.2 cm",
+    "lieuConservation": "Victoria and Albert Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -43432,6 +55432,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q52156262",
+    "titre": "self-portrait",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1858",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingres-autoportrait-1858%20Florence.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62 × 51 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q5220825",
     "titre": "La Blanchisseuse",
     "artiste": "Honoré Daumier",
@@ -43470,6 +55485,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "93 × 78 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q52252296",
+    "titre": "Sir Robert Shirley (1581-1628)",
+    "artiste": "Antoine van Dyck",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Robert%20Shirley%20by%20Anthony%20Van%20Dyck%201622%20Rome.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "214 × 129 cm",
+    "lieuConservation": "National Trust",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -43517,6 +55547,51 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5296650",
+    "titre": "Portrait de Thomas More",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1527",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%2C%20the%20Younger%20-%20Sir%20Thomas%20More%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74.9 × 60.3 cm",
+    "lieuConservation": "The Frick Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5298283",
+    "titre": "Dorothy",
+    "artiste": "William Merritt Chase",
+    "annee": "1902",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chase%20William%20Merritt%20Dorothy%2C%201902.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "72 × 36 cm",
+    "lieuConservation": "Musée d'Art d'Indianapolis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q531329",
+    "titre": "Le Pèlerinage à l'île de Cythère",
+    "artiste": "Antoine Watteau",
+    "annee": "1717",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Embarquement%20pour%20Cyth%C3%A8re%2C%20by%20Antoine%20Watteau%2C%20from%20C2RMF%20retouched.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "1.29 × 1.94 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -43598,6 +55673,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5393136",
+    "titre": "Miracle of Saint Peter",
+    "artiste": "Cimabue",
+    "annee": "1277",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cimabue%2C%20miracoli%20di%20san%20pietro.jpg",
+    "lieuConservation": "basilique Saint-François",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q5403305",
     "titre": "Saint Andrew",
     "artiste": "Francisco de Zurbarán",
@@ -43643,6 +55731,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5419125",
+    "titre": "La Mère Catherine-Agnès Arnault et la sœur Catherine de Sainte Suzanne de Champaigne",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1662",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20M%C3%A8re%20Catherine-Agn%C3%A8s%20Arnault%20et%20la%20s%C5%93ur%20Catherine%20de%20Sainte%20Suzanne%20de%20Champaigne%20-%20Philippe%20de%20Champaigne%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%201138.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "165 × 229 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q5435849",
     "titre": "Ferme en Provence",
     "artiste": "Vincent van Gogh",
@@ -43668,6 +55771,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q544488",
+    "titre": "La Chasse au tigre",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1617",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20110.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "256 × 324 cm",
+    "lieuConservation": "musée des Beaux-Arts de Rennes",
+    "ville": "Rennes",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -43735,6 +55853,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "tempera",
     "dimensions": "203 × 314 cm",
     "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q549953",
+    "titre": "La Dispute du Saint-Sacrement",
+    "artiste": "Raphaël",
+    "annee": "1509",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Disputa%20del%20Sacramento%20%28Rafael%29.jpg",
+    "technique": "fresque",
+    "dimensions": "500 × 770 cm",
+    "lieuConservation": "musées du Vatican",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44070,6 +56203,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q56256003",
+    "titre": "La Victoire de Josué sur les Amorites",
+    "artiste": "Nicolas Poussin",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20The%20Victory%20of%20Joshua%20over%20Amorites%20-%20Pushkin%20museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "97.5 × 134 cm",
+    "lieuConservation": "musée des Beaux-Arts Pouchkine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q56259594",
+    "titre": "The number of the beast is 666",
+    "artiste": "William Blake",
+    "annee": "1805",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20number%20of%20the%20beast%20is%20666%20Philadelphia%2C%20Rosenbach%20Museum%20and%20Library.jpg",
+    "technique": "aquarelle",
+    "lieuConservation": "Brooklyn Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q56284782",
     "titre": "Nuit d'hiver dans les montagnes",
     "artiste": "Harald Sohlberg",
@@ -44078,6 +56240,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "160.4 × 180 cm",
     "lieuConservation": "Musée national de Norvège",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q56305179",
+    "titre": "Le Sommeil d'Élie",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1652",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Mans%20%28Sarthe%29%20-%20Mus%C3%A9e%20de%20Tess%C3%A9%20-%20%22Le%20sommeil%20d%27Elie%22%20%28Philippe%20de%20Champaigne%2C%201602-1674%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "182 × 280 cm",
+    "lieuConservation": "musée de Tessé",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44129,6 +56306,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5640625",
+    "titre": "Askari",
+    "artiste": "Marià Fortuny",
+    "annee": "1860",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fortuny%20Askari.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34 × 25.6 cm",
+    "lieuConservation": "bibliothèque-musée Víctor-Balaguer",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q5642417",
     "titre": "Triste héritage",
     "artiste": "Joaquín Sorolla",
@@ -44141,6 +56333,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5650332",
+    "titre": "Dame montrant sa poitrine",
+    "artiste": "Domenico Tintoretto",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Domenico%20Tintoretto%20028.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62 × 55.6 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -44159,6 +56367,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5659648",
+    "titre": "Hagar and Ishmael in the Desert",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1730",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Tiepolo%20068.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "140 × 120 cm",
+    "lieuConservation": "Scuola Grande de San Rocco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q56648748",
+    "titre": "La Mélancolie",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1532",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cranach%2C%20Lucas%20d.%20%C3%84.%20-%20Die%20Melancholie%20-%201532.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76.5 × 56 cm",
+    "lieuConservation": "musée Unterlinden",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q5665712",
     "titre": "Consummatum est",
     "artiste": "Jean-Léon Gérôme",
@@ -44169,6 +56407,50 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q567833",
+    "titre": "Madone de Bruges",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1503",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madonna%20Michelangelo%20Bruges%20-%20JPG2%20%28cropped%29.jpg",
+    "technique": "marbre",
+    "lieuConservation": "église Notre-Dame de Bruges",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q567861",
+    "titre": "Le Jugement dernier",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Last%20Judgement%20%28Michelangelo%29.jpg",
+    "technique": "fresque",
+    "dimensions": "1370 × 1220 cm",
+    "lieuConservation": "chapelle Sixtine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q568847",
+    "titre": "La Descente de Croix",
+    "artiste": "Rogier van der Weyden",
+    "annee": "1435",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Descendimiento%2C%20by%20Rogier%20van%20der%20Weyden%2C%20from%20Prado%20in%20Google%20Earth.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "204.5 × 261.5 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -44197,6 +56479,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "54.7 × 73.5 cm",
     "lieuConservation": "musée de Grenoble",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5712837",
+    "titre": "Autoportrait",
+    "artiste": "Le Greco",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20a%20Man%20-%20WGA10554.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52.7 × 46.7 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q571416",
+    "titre": "Sous la tonnelle de chèvrefeuille",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1609",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Rubens%20and%20Isabella%20Brant%20in%20the%20honeysuckle%20bower.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "178 × 136.5 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44384,6 +56696,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5779800",
+    "titre": "La Compagnie du capitaine Reinier Reael, dite ‘La Maigre Compagnie’",
+    "artiste": "Frans Hals",
+    "annee": "1633",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%2C%20De%20magere%20compagnie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "209 × 429 cm",
+    "lieuConservation": "Rijksmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5781032",
+    "titre": "Le Concert des anges",
+    "artiste": "Le Greco",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20The%20Concert%20of%20the%20Angels%2C%20ca%201608-1614%2C%20%CE%A0.152.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "115 × 217 cm",
+    "lieuConservation": "Pinacothèque nationale d'Athènes",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q579455",
     "titre": "Carré blanc sur fond blanc",
     "artiste": "Kasimir Malevitch",
@@ -44409,6 +56751,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q57983818",
+    "titre": "L'Ascension de la Vierge",
+    "artiste": "Annibale Carracci",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Assumption%20of%20Mary%20-%20Cerasi%20Chapel%20-%20Santa%20Maria%20del%20Popolo%20-%20Rome%202015.jpg",
+    "technique": "bois",
+    "dimensions": "245 × 155 cm",
+    "lieuConservation": "église Santa Maria del Popolo",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -44444,6 +56801,37 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5817081",
+    "titre": "Écho et Narcisse",
+    "artiste": "Nicolas Poussin",
+    "annee": "1629",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Echo%20et%20Narcisse%20-%20Nicolas%20Poussin%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%207297%20%3B%20MR%202344.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74 × 100 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5818528",
+    "titre": "Œdipe explique l'énigme du sphinx",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C5%92dipe%20explique%20l%27%C3%A9nigme%20du%20sphinx%20-%20Jean-Auguste%20Dominique%20Ingres%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%20218.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "189 × 144 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q58233717",
     "titre": "Portrait of Vera Nikolayevna Tretyakova",
     "artiste": "Ivan Kramskoï",
@@ -44452,6 +56840,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "231.6 × 150.5 cm",
     "lieuConservation": "Galerie Tretiakov",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5824027",
+    "titre": "Le Baptême du Christ",
+    "artiste": "Le Greco",
+    "annee": "1598",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20bautismo%20de%20Cristo%20%28El%20Greco%2C%201597%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "350 × 144 cm",
+    "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44488,6 +56891,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5829623",
+    "titre": "Élisée multipliant les pains",
+    "artiste": "Le Tintoret",
+    "annee": "1577",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%2C%20Jacopo%20-%20Elisha%20Multiplies%20the%20Bread%20-%201577-78.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "370 × 265 cm",
+    "lieuConservation": "Scuola Grande de San Rocco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q5831987",
     "titre": "Deux femmes dansant au Moulin-Rouge",
     "artiste": "Henri de Toulouse-Lautrec",
@@ -44496,6 +56914,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "93 × 80 cm",
     "lieuConservation": "Galerie nationale de Prague",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5841454",
+    "titre": "Saint André et Saint François",
+    "artiste": "Le Greco",
+    "annee": "1595",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Andr%C3%A9s%20y%20san%20Francisco.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "167 × 113 cm",
+    "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44563,6 +56996,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5861788",
+    "titre": "Les Fêtes vénitiennes",
+    "artiste": "Antoine Watteau",
+    "annee": "1710",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Antoine%20Watteau%20-%20F%C3%AAtes%20V%C3%A9nitiennes%20-%20NG%20439%20-%20National%20Galleries%20of%20Scotland.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56 × 46 cm",
+    "lieuConservation": "Galeries nationales d'Écosse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q58821240",
     "titre": "Portrait of S.N. Kramskaya, the Artist's Wife and S.I. Kramskaya, Daughter of the Artist",
     "artiste": "Ivan Kramskoï",
@@ -44603,6 +57051,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5899057",
+    "titre": "L'Espérance",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1896",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Edward%20Coley%20Burne-Jones%20-%20Hope%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "179 × 63.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -44653,6 +57116,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5916308",
+    "titre": "L'Immaculée Conception",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1767",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Immaculate%20Conception%2C%20by%20Giovanni%20Battista%20Tiepolo%2C%20from%20Prado%20in%20Google%20Earth.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "279 × 152 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q59198546",
     "titre": "Patio de San Juan de Porta Coeli, Valence",
     "artiste": "Joaquín Sorolla",
@@ -44661,6 +57139,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "57 × 43.5 cm",
     "lieuConservation": "musée Sorolla",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q59248125",
+    "titre": "Capitulation de Madrid, 4 décembre 1808",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1810",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean%20Gros%20-%20Capitulation%20de%20Madrid%2C%20le%204%20d%C3%A9cembre%201808.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "361 × 500 cm",
+    "lieuConservation": "château de Versailles",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44712,6 +57205,112 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5946505",
+    "titre": "Joseph et la femme de Putiphar",
+    "artiste": "Le Tintoret",
+    "annee": "1555",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20018.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54 × 117 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q59491711",
+    "titre": "Le Sculpteur au travail",
+    "artiste": "Fernand Cormon",
+    "annee": "1891",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cormon%20-%20Le%20Sculpteur%20au%20travail.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "130 × 100 cm",
+    "lieuConservation": "musée Jean-Léon-Gérôme",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5949742",
+    "titre": "Le Martyre de Saint Maurice",
+    "artiste": "Le Greco",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martirio%20de%20San%20Mauricio%20El%20Greco.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "445 × 294 cm",
+    "lieuConservation": "monastère royal de San Lorenzo de El Escorial",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q595707",
+    "titre": "Laura",
+    "artiste": "Giorgione",
+    "annee": "1506",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio%20da%20Castelfranco%2C%20gen.%20Giorgione%2C%20%2C%20Kunsthistorisches%20Museum%20Wien%2C%20Gem%C3%A4ldegalerie%20-%20Bildnis%20einer%20jungen%20Frau%20%28%22Laura%22%29%20-%20GG%2031%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "410 × 336 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5961888",
+    "titre": "Adoration des mages",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1609",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20adoraci%C3%B3n%20de%20los%20Reyes%20Magos%20%28Rubens%2C%20Prado%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "355.5 × 493 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5963059",
+    "titre": "La Création des animaux",
+    "artiste": "Le Tintoret",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20%E2%80%94%20Creation%20of%20the%20Animals.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "151 × 258 cm",
+    "lieuConservation": "Galeries de l'Académie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5966323",
+    "titre": "Le couronnement de la Vierge",
+    "artiste": "Le Greco",
+    "annee": "1604",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GRECO%20Coronacion.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "163 × 220 cm",
+    "lieuConservation": "Hospital de la Caridad de Illescas",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q5966403",
     "titre": "Le Berceau",
     "artiste": "Berthe Morisot",
@@ -44722,6 +57321,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5966425",
+    "titre": "La Dame à l'hermine",
+    "artiste": "Alonso Sánchez Coello",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%2C%20Dam%20i%20p%C3%A4ls.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62 × 50 cm",
+    "lieuConservation": "Kelvingrove Art Gallery and Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -44742,6 +57356,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5966793",
+    "titre": "La Fable",
+    "artiste": "Le Greco",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A1bula%20%28El%20Greco%2C%20c.%201600%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "50.5 × 63.6 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q5967091",
     "titre": "Les Vierges",
     "artiste": "Gustav Klimt",
@@ -44750,6 +57379,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "190 × 200 cm",
     "lieuConservation": "Galerie nationale de Prague",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5967115",
+    "titre": "La Leçon de musique",
+    "artiste": "Jean-Honoré Fragonard",
+    "annee": "1770",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Honor%C3%A9%20Fragonard%20-%20Die%20Musikstunde%20-%20ca1770.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "109 × 121 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44778,6 +57422,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "180 × 135 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5971284",
+    "titre": "Portrait de groupe des régentes de l'hospice des vieillards",
+    "artiste": "Frans Hals",
+    "annee": "1664",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Regentesses%20of%20the%20Old%20Men%E2%80%99s%20Alms%20House%2C%20by%20Frans%20Hals.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "170.5 × 249.5 cm",
+    "lieuConservation": "musée Frans-Hals",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q59825354",
+    "titre": "Charles X en habits de sacre",
+    "artiste": "François Gérard",
+    "annee": "1825",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20X%20of%20France%20by%20Fran%C3%A7ois%20Pascal%20Simon%20G%C3%A9rard.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "259 × 183 cm",
+    "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44873,6 +57547,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6020780",
+    "titre": "Moïse sauvé des eaux",
+    "artiste": "Paul Véronèse",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mois%C3%A9s%20salvado%20de%20las%20aguas%20%28El%20Veron%C3%A9s%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "57 × 43 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6022118",
     "titre": "Monsieur Fourcade",
     "artiste": "Henri de Toulouse-Lautrec",
@@ -44928,6 +57617,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée des Beaux-Arts de Nancy",
     "ville": "Nancy",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q60348138",
+    "titre": "Portrait du maréchal Duroc",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1805",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gros%20-%20G%C3%A9n%C3%A9ral%20G%C3%A9raud%20Duroc%2C%20Grand%20Mar%C3%A9chal%20du%20Palais%2C%20duc%20de%20Frioul%20%281772-1813%29-2.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "204 × 137 cm",
+    "lieuConservation": "musée des Beaux-Arts de Nancy",
+    "ville": "Nancy",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6034865",
+    "titre": "Saint Louis, roi de France",
+    "artiste": "Le Greco",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Louis%2C%20roi%20de%20France%2C%20et%20un%20page.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "120 × 96.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -45083,6 +57802,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q60479703",
+    "titre": "Soldiers",
+    "artiste": "Édouard Detaille",
+    "annee": "1892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard%20Detaille%20-%20Soldiers%20-%202003.357%20-%20Cleveland%20Museum%20of%20Art.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "20.7 × 17.2 cm",
+    "lieuConservation": "Cleveland Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q60502429",
     "titre": "l'été",
     "artiste": "Pierre Puvis de Chavannes",
@@ -45098,6 +57832,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q60503334",
+    "titre": "Portrait de Dora Wheeler",
+    "artiste": "William Merritt Chase",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clevelandart%201921.1239.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "159.8 × 166.4 cm",
+    "lieuConservation": "Cleveland Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q60515151",
     "titre": "Le Lion aux aguets",
     "artiste": "Jean-Léon Gérôme",
@@ -45105,6 +57854,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on%20G%C3%A9r%C3%B4me%20-%20Lion%20on%20the%20Watch%20-%201945.25%20-%20Cleveland%20Museum%20of%20Art.tiff",
     "dimensions": "72.3 × 100.49999999999999 cm",
     "lieuConservation": "Cleveland Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6057337",
+    "titre": "Paysage idéal",
+    "artiste": "Nicolas Poussin",
+    "annee": "1648",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Poussin%20-%20Landscape%2C%20Prado%20P02310.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "120 × 187 cm",
+    "lieuConservation": "musée du Prado",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -45304,6 +58068,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6071513",
+    "titre": "La Pentecôte",
+    "artiste": "Le Greco",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pentecost%C3%A9s%20%28El%20Greco%2C%20c.%201600%29%20Prado.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "275 × 127 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6075225",
+    "titre": "Piété",
+    "artiste": "Le Greco",
+    "annee": "1570",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20Piet%C3%A0.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "28.9 × 20 cm",
+    "lieuConservation": "Philadelphia Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q60814332",
     "titre": "Autoportrait à la casquette",
     "artiste": "André Derain",
@@ -45349,6 +58143,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q60841086",
+    "titre": "Visitation",
+    "artiste": "Le Tintoret",
+    "annee": "1588",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20Visitation%20-%20WGA22645.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "158 × 237 cm",
+    "lieuConservation": "Scuola Grande de San Rocco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q60874296",
     "titre": "Femme des colonies",
     "artiste": "Charles Cordier",
@@ -45359,6 +58168,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q60964532",
+    "titre": "Flore caressée par Zéphyr",
+    "artiste": "François Gérard",
+    "annee": "1802",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flore%20caress%C3%A9e%20par%20Z%C3%A9phyr%2C%20Grenoble.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "169 × 105 cm",
+    "lieuConservation": "musée de Grenoble",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -45392,6 +58216,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6106746",
+    "titre": "Portrait d'Anne de Clèves",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1539",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne%20de%20Cl%C3%A8ves%20-%20Hans%20Holbein%20le%20Jeune%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%201348%20%3B%20MR%20756%20-%20version%202.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 48 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6106760",
+    "titre": "Portrait de Jorge Manuel Theotocopouli",
+    "artiste": "Le Greco",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Portrait%20of%20the%20Artist%27s%20Son%20Jorge%20Manuel%20Theotokopoulos%20-%20WGA10567.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74 × 51.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de Séville",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6106762",
     "titre": "Lady Cockburn et ses enfants",
     "artiste": "Joshua Reynolds",
@@ -45407,6 +58261,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6106766",
+    "titre": "Portrait de Nicolas Kratzer",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1528",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20d.%20J.%20-%20Portrait%20of%20Nikolaus%20Kratzer%20-%20WGA11530.jpg",
+    "technique": "détrempe",
+    "dimensions": "83 × 67 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6106772",
+    "titre": "Portrait of an Elderly Man",
+    "artiste": "Le Greco",
+    "annee": "1587",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20An%20Elderly%20Gentleman%20-%20WGA10506.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "46 × 43 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6106780",
+    "titre": "Portrait d'homme au chapeau",
+    "artiste": "Frans Hals",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20-%20Portrait%20of%20a%20Young%20Man%20Holding%20a%20Glove%20-%20WGA11160.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "80 × 66.5 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q611583",
     "titre": "Minerve protégeant la paix de Mars",
     "artiste": "Pierre Paul Rubens",
@@ -45417,6 +58316,96 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6116829",
+    "titre": "La Sainte Famille",
+    "artiste": "Le Greco",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20The%20Holy%20Family%20-%20WGA10482.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "182 × 112 cm",
+    "lieuConservation": "musée Santa Cruz de Tolède",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6119106",
+    "titre": "Saint Jean l'évangéliste",
+    "artiste": "Le Greco",
+    "annee": "1605",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20034.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "99.7 × 78 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6119366",
+    "titre": "Saint Martin et le Mendiant",
+    "artiste": "Le Greco",
+    "annee": "1597",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20San%20Mart%C3%ADn%20y%20el%20mendigo.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "193.5 × 103 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6120296",
+    "titre": "Sainte Cécile",
+    "artiste": "Nicolas Poussin",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20Sainte%20C%C3%A9cile.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117.7 × 89 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6121364",
+    "titre": "Mise au tombeau du Christ",
+    "artiste": "Le Greco",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%2003.jpg",
+    "technique": "tempera",
+    "dimensions": "51.5 × 43 cm",
+    "lieuConservation": "Pinacothèque nationale d'Athènes",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q61272133",
+    "titre": "Portrait of Lady Theresa Shirley",
+    "artiste": "Antoine van Dyck",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Shirley%20by%20Anthony%20van%20Dyck%2C%20c.%201622.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "214 × 129 cm",
+    "lieuConservation": "National Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -45517,6 +58506,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q615851",
+    "titre": "La Nativité",
+    "artiste": "Robert Campin",
+    "annee": "1430",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Nativit%C3%A9%2C%20par%20Robert%20Campin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "86 × 72 cm",
+    "lieuConservation": "musée des Beaux-Arts de Dijon",
+    "ville": "Dijon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q61634079",
     "titre": "Baigneuses",
     "artiste": "André Derain",
@@ -45530,6 +58534,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6163843",
+    "titre": "Jason et Médée",
+    "artiste": "John William Waterhouse",
+    "annee": "1907",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason%20and%20Medea%20-%20John%20William%20Waterhouse.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "134 × 107 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/04cd0b91e3b6bd4485d19ae472aa6dfc",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -45609,6 +58628,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q617629",
+    "titre": "La Résurrection du Christ",
+    "artiste": "Le Greco",
+    "annee": "1598",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20The%20Resurrection%20%28La%20Resurrecci%C3%B3n%20de%20Cristo%29%201597-1600.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "275 × 127 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q61816747",
     "titre": "Portrait de Matilde Juva Branca",
     "artiste": "Francesco Hayez",
@@ -45661,6 +58695,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "124 × 139 cm",
     "lieuConservation": "Kunsthaus de Zurich",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q61996527",
+    "titre": "Love Among the Ruins",
+    "artiste": "Edward Burne-Jones",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Burne-jones-love-among-the-ruins.jpg",
+    "dimensions": "96.5 × 152.4 cm",
+    "lieuConservation": "collection privée",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -45760,6 +58807,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6255949",
+    "titre": "John Ruskin",
+    "artiste": "John Everett Millais",
+    "annee": "1853",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais%20Ruskin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71.3 × 60.8 cm",
+    "lieuConservation": "Ashmolean Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q62561085",
     "titre": "Vue de la fenêtre à Zaolchie, près de Vitebsk",
     "artiste": "Marc Chagall",
@@ -45768,6 +58830,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "gouache",
     "dimensions": "100.5 × 80.5 cm",
     "lieuConservation": "Galerie Tretiakov",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q62675506",
+    "titre": "Madeleine se déshabillant – Vigile de la Saint Agnès",
+    "artiste": "John Everett Millais",
+    "annee": "1863",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Madeleine%20undressing%20%E2%80%93%20Eve%20of%20St%20Agnes%2C%20John%20Everett%20Millais.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Royal Collection",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -45805,6 +58881,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q63213209",
+    "titre": "La Lapidation de saint Étienne",
+    "artiste": "Charles Le Brun",
+    "annee": "1651",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Brun%20Saint%20Etienne%20may.jpg",
+    "technique": "toile",
+    "dimensions": "400 × 312 cm",
+    "lieuConservation": "cathédrale Notre-Dame de Paris",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q63248146",
     "titre": "Homme du Soudan en costume algérien",
     "artiste": "Charles Cordier",
@@ -45820,6 +58911,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q632603",
+    "titre": "Le Rêve de Dante",
+    "artiste": "Dante Gabriel Rossetti",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante%20Gabriel%20Rossetti%20-%20Dante%27s%20Dream%20at%20the%20Time%20of%20the%20Death%20of%20Beatrice%20%281871%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "216 × 312.4 cm",
+    "lieuConservation": "Walker Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q634122",
     "titre": "Champ de blé aux corbeaux",
     "artiste": "Vincent van Gogh",
@@ -45830,6 +58936,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Van-Gogh",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q63527354",
+    "titre": "Assomption de Marie",
+    "artiste": "Le Tintoret",
+    "annee": "1555",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20The%20Assumption%20-%20WGA22445.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "440 × 260 cm",
+    "lieuConservation": "église Santa Maria Assunta",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q63536638",
+    "titre": "Aurore et Céphale",
+    "artiste": "François Boucher",
+    "annee": "1733",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Boucher%20-%20L%27Aurore%20et%20C%C3%A9phale%2C%20Nancy%2C%20mus%C3%A9e%20des%20Beaux-Arts.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "250 × 175 cm",
+    "lieuConservation": "musée des Beaux-Arts de Nancy",
+    "ville": "Nancy",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -45873,6 +59009,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "46 × 55 cm",
     "lieuConservation": "Ashmolean Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q63829598",
+    "titre": "Portrait d'Eleonora de Toledo",
+    "artiste": "Alessandro Allori",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alessandro%20Allori%20-%20Eleonora%20di%20Toledo%20-%20Gem%C3%A4ldegalerie%20Berlin%20-%201560.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52 × 42 cm",
+    "lieuConservation": "Gemäldegalerie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -45934,6 +59085,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée des impressionnismes Giverny",
     "ville": "Giverny",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6402081",
+    "titre": "Le Gentilhomme à la main sur la poitrine",
+    "artiste": "Le Greco",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20caballero%20de%20la%20mano%20en%20el%20pecho%2C%20by%20El%20Greco%2C%20from%20Prado%20in%20Google%20Earth.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81.8 × 66.1 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -46043,6 +59209,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q644887",
+    "titre": "Judith et Holopherne",
+    "artiste": "Francisco de Goya",
+    "annee": "1820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Judith%20y%20Holofernes%20%28Goya%29.jpg",
+    "dimensions": "146 × 84 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q64491288",
     "titre": "Le Paradis perdu",
     "artiste": "Alexandre Cabanel",
@@ -46130,6 +59310,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q644936",
+    "titre": "L'Enlèvement des filles de Leucippe",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1618",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20The%20Rape%20of%20the%20Daughters%20of%20Leucippus.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "224 × 210.5 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -46223,6 +59419,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q64515775",
+    "titre": "Eleonora of Toledo and Her Son",
+    "artiste": "Bronzino",
+    "annee": "1545",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Workshop%20of%20Bronzino%20-%20Eleonora%20of%20Toledo%20and%20Her%20Son%2C%20between%201545%20and%201550.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "121.6 × 100 cm",
+    "lieuConservation": "Detroit Institute of Arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q64516656",
     "titre": "Classical Landscape with Figures",
     "artiste": "Maurice Denis",
@@ -46252,6 +59463,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q64535960",
+    "titre": "Bazaar in Cairo",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1833",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandre-Gabriel%20Decamps%20-%20Bazaar%20in%20Cairo%20-%2068.014%20-%20Rhode%20Island%20School%20of%20Design%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "27.9 × 23.5 cm",
+    "lieuConservation": "Rhode Island School of Design Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6455615",
     "titre": "L'Atelier rouge",
     "artiste": "Henri Matisse",
@@ -46267,6 +59493,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6456889",
+    "titre": "Jeanne d'Arc au sacre du roi Charles VII, dans la cathédrale de Reims",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1854",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingres%20coronation%20charles%20vii.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "240 × 178 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q64570765",
     "titre": "Biches et cerf au repos",
     "artiste": "Rosa Bonheur",
@@ -46274,6 +59515,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosa%20Bonheur%20-%20Deer%20in%20Repose%20-%2020.93%20-%20Detroit%20Institute%20of%20Arts.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "101 × 82.2 cm",
+    "lieuConservation": "Detroit Institute of Arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q64576457",
+    "titre": "Self Portrait",
+    "artiste": "William Merritt Chase",
+    "annee": "1914",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase%20-%20Self-portrait%20%28ca.1914%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "61 × 50.8 cm",
     "lieuConservation": "Detroit Institute of Arts",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -46305,6 +59561,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "100 × 79 cm",
     "lieuConservation": "collection du musée des Beaux-Arts de Brest",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6461660",
+    "titre": "La Nativité",
+    "artiste": "Le Greco",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GRECO%20Natividad.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Hospital de la Caridad de Illescas",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -46346,6 +59616,36 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1889",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Le%20Sidaner%201889%20Barque%20de%20p%C3%AAche%20dans%20la%20brume.jpg",
     "lieuConservation": "collection du musée des Beaux-Arts de Brest",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6470337",
+    "titre": "Lady Lilith",
+    "artiste": "Dante Gabriel Rossetti",
+    "annee": "1867",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante%20Gabriel%20Rossetti%20-%20Lady%20Lilith.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "99 × 86 cm",
+    "lieuConservation": "Delaware Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q647202",
+    "titre": "Tête de Méduse",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1618",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubens%20Medusa.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68.5 × 118 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -46441,6 +59741,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q650189",
+    "titre": "L'Adoration des Mages",
+    "artiste": "Giotto",
+    "annee": "1305",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%20di%20Bondone%20-%20No.%2018%20Scenes%20from%20the%20Life%20of%20Christ%20-%202.%20Adoration%20of%20the%20Magi%20-%20WGA09195.jpg",
+    "technique": "fresque",
+    "dimensions": "200 × 185 cm",
+    "lieuConservation": "chapelle des Scrovegni",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q650635",
+    "titre": "Le Joyeux Buveur",
+    "artiste": "Frans Hals",
+    "annee": "1629",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20002.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 66.5 cm",
+    "lieuConservation": "Rijksmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6508106",
     "titre": "Le Ruisseau noir",
     "artiste": "Gustave Courbet",
@@ -46464,6 +59794,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "papier",
     "dimensions": "39 × 31 cm",
     "lieuConservation": "musée russe",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q65097470",
+    "titre": "Louis XIV, roi de France (1638-1715)",
+    "artiste": "Charles Le Brun",
+    "annee": "1662",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20XIV.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68 × 57 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q65132090",
+    "titre": "Presentation of Jesus in the temple",
+    "artiste": "Le Tintoret",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Presentation%20at%20the%20Temple.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "239 × 298 cm",
+    "lieuConservation": "Galeries de l'Académie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -46510,6 +59870,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "79.2 × 62.4 cm",
     "lieuConservation": "collection du musée des Beaux-Arts de Brest",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q655705",
+    "titre": "Les Musiciens",
+    "artiste": "Le Caravage",
+    "annee": "1595",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Musicians%20MET%20DP-687-001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92.1 × 118.4 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -46667,6 +60042,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q66107721",
+    "titre": "Jeune Africaine",
+    "artiste": "Fernand Cormon",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20Cormon%20-%20Jeune%20Africaine.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "33 × 25 cm",
+    "lieuConservation": "musée des Beaux-Arts de Pau",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q661378",
     "titre": "La Leçon d'anatomie du docteur Tulp",
     "artiste": "Rembrandt",
@@ -46705,6 +60094,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "64 × 81 cm",
     "lieuConservation": "Cleveland Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6630951",
+    "titre": "Vanessa",
+    "artiste": "John Everett Millais",
+    "annee": "1868",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais%20-%20Vanessa%2C%201868.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "112.7 × 91.5 cm",
+    "lieuConservation": "Sudley House",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -46832,6 +60236,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q67201350",
+    "titre": "Eleonora di Toledo with her son Francesco",
+    "artiste": "Bronzino",
+    "annee": "1549",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnolo%20Bronzino%20-%20Eleonora%20di%20Toledo%20with%20her%20son%20Francesco.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "114 × 95 cm",
+    "lieuConservation": "musée national du Palais Royal",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q67203878",
     "titre": "Water lilies",
     "artiste": "Isaac Levitan",
@@ -46861,6 +60280,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6728394",
+    "titre": "Vierge à l'Enfant",
+    "artiste": "Duccio di Buoninsegna",
+    "annee": "2000",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Duccio%20Di%20Buoninsegna%20-%20Madonna%20col%20Bambino.jpg",
+    "dimensions": "23.8 × 16.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6728519",
     "titre": "Le Madras rouge",
     "artiste": "Henri Matisse",
@@ -46873,6 +60306,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6745929",
+    "titre": "L'Odalisque",
+    "artiste": "Marià Fortuny",
+    "annee": "1861",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barcelona%20MNAC%20Fortuny%20Odalisque.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56.9 × 81 cm",
+    "lieuConservation": "musée national d'Art de Catalogne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -46918,6 +60367,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q677682",
+    "titre": "La Résurrection du Christ",
+    "artiste": "Raphaël",
+    "annee": "1500",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafael%20-%20ressureicaocristo01.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56.5 × 47 cm",
+    "lieuConservation": "musée d'art de São Paulo",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6777716",
     "titre": "Martyre de Saint Laurent",
     "artiste": "Le Bernin",
@@ -46926,6 +60390,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "marbre",
     "dimensions": "66 × 108 cm",
     "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q68009759",
+    "titre": "Adam et Ève",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%C3%84.%20-%20Adam%20und%20Eva%20%28Gem%C3%A4ldepaar%29%2C%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20Besan%C3%A7on.jpg",
+    "technique": "panneau en bois de tilleul",
+    "dimensions": "117 × 53.9 cm",
+    "lieuConservation": "musée des Beaux-Arts et d'Archéologie de Besançon",
+    "ville": "Besançon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q680128",
+    "titre": "Le Portement de Croix",
+    "artiste": "Jérôme Bosch",
+    "annee": "1515",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosch%20-%20Christ%20Carrying%20the%20Cross%2C%20ca.%201510%20-%20ca.%201516%2C%20Inv.%201902-H.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76.7 × 83.5 cm",
+    "lieuConservation": "musée des beaux-arts de Gand",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -47007,6 +60501,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q68496636",
+    "titre": "La Dérision du Christ",
+    "artiste": "Cimabue",
+    "annee": "1280",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20D%C3%A9rision%20du%20Christ%20-%20Cimabue%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RFML.PE.2023.33.1%20-%20apr%C3%A8s%20restauration.jpg",
+    "technique": "or",
+    "dimensions": "25.8 × 20.3 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q686107",
     "titre": "Le Portement de Croix",
     "artiste": "Pieter Brueghel l'Ancien",
@@ -47015,6 +60524,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "124 × 170 cm",
     "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q686848",
+    "titre": "Portrait du pape Jules II",
+    "artiste": "Raphaël",
+    "annee": "1511",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pope%20Julius%20II.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -47059,6 +60582,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "49.75 × 24 cm",
     "lieuConservation": "Delaware Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6888851",
+    "titre": "Rome Moderne – Campo Vaccino",
+    "artiste": "William Turner",
+    "annee": "1839",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20%28British%20-%20Modern%20Rome-Campo%20Vaccino%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91.8 × 122.6 cm",
+    "lieuConservation": "musée J. Paul Getty",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -47182,6 +60720,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q69426118",
+    "titre": "Joséphine en grand costume",
+    "artiste": "François Gérard",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baron%20Fran%C3%A7ois%20G%C3%A9rard%20-%20Jos%C3%A9phine%20in%20coronation%20costume%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "214 × 160.5 cm",
+    "lieuConservation": "musée national du Château de Fontainebleau",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q697332",
     "titre": "Les Jeux d’enfants",
     "artiste": "Pieter Brueghel l'Ancien",
@@ -47272,6 +60825,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q699319",
+    "titre": "Autoportrait dans un miroir convexe",
+    "artiste": "Parmigianino",
+    "annee": "1523",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%20Selfportrait.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "24.4 × 24.4 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q700251",
     "titre": "La Liseuse à la fenêtre",
     "artiste": "Johannes Vermeer",
@@ -47317,6 +60885,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q70781027",
+    "titre": "Pompadour à sa toilette",
+    "artiste": "François Boucher",
+    "annee": "1750",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeanne-Antoinette%20Poisson%2C%20Marquise%20de%20Pompadour%2C%20by%20Francois%20Boucher%2C%201750%20with%20additions%20by%20c.1750%20and%20by%201781%20-%20Fogg%20Art%20Museum%20-%20DSC02299.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 65 cm",
+    "lieuConservation": "Fogg Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q70781177",
+    "titre": "L'âge d'or",
+    "artiste": "Jean-Auguste-Dominique Ingres",
+    "annee": "1862",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27%C3%A2ge%20d%27or%20%28Ingres%2C%201862%2C%20Harvard%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "46.5 × 62 cm",
+    "lieuConservation": "Fogg Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q71030974",
     "titre": "View of the Small Marina of Sorrento",
     "artiste": "Jacob Philipp Hackert",
@@ -47325,6 +60923,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "143 × 222 cm",
     "lieuConservation": "palais de Caserte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q71254844",
+    "titre": "Lucrèce",
+    "artiste": "Artemisia Gentileschi",
+    "annee": "1630",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia%20Gentileschi%20-%20Lucretia%20-%20J.%20Paul%20Getty%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "musée J. Paul Getty",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -47342,6 +60954,18 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q71650320",
+    "titre": "Resurrection of Christ",
+    "artiste": "Bronzino",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnolo%20Bronzino%2C%20resurrezione%2C%201552%2C%2001.jpg",
+    "lieuConservation": "basilique de la Santissima Annunziata",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -47372,6 +60996,35 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée de l’Histoire de France",
     "ville": "Versailles",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q71828538",
+    "titre": "Marie-Louise en grand costume",
+    "artiste": "François Gérard",
+    "annee": "1812",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie%20Louise%20Empress.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q71828559",
+    "titre": "Hermann Hillebrandt de Wedigh",
+    "artiste": "Hans Holbein le Jeune",
+    "annee": "1533",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20%28der%20J%C3%BCngere%29%20%281497-98%20-%201543%29%20-%20Hermann%20Hillebrandt%20de%20Wedigh%20-%20586B%20-%20Gem%C3%A4ldegalerie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "42.1 × 32.6 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -47512,6 +61165,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q72296975",
+    "titre": "La Nativité",
+    "artiste": "Philippe de Champaigne",
+    "annee": "1643",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lille%20PdBA%20champaigne%20nativite.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "207 × 116 cm",
+    "lieuConservation": "palais des Beaux-Arts de Lille",
+    "ville": "Lille",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7232256",
+    "titre": "Portrait d'Antoine de Bourgogne",
+    "artiste": "Rogier van der Weyden",
+    "annee": "1460",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine%20de%20Bourgogne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "38.4 × 28 cm",
+    "lieuConservation": "musées royaux des Beaux-Arts de Belgique",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7232274",
     "titre": "Portrait de Gustave Geffroy",
     "artiste": "Paul Cézanne",
@@ -47522,6 +61205,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7232301",
+    "titre": "Portrait de Christine de Danemark",
+    "artiste": "Le Tintoret",
+    "annee": "1556",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Christina%20of%20Denmark%20with%20a%20globe%20and%20a%20compass.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "110 × 83 cm",
+    "lieuConservation": "Munich Central Collecting Point",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -47751,6 +61449,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q735085",
+    "titre": "David",
+    "artiste": "Donatello",
+    "annee": "1440",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Donatello%20-%20David%20-%20Floren%C3%A7a.jpg",
+    "technique": "bronze",
+    "lieuConservation": "Musée national du Bargello",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q736446",
     "titre": "Portrait de femme en noir",
     "artiste": "Auguste Renoir",
@@ -47782,6 +61495,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q738242",
+    "titre": "Jakob Fugger",
+    "artiste": "Artiste inconnu",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20080.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "69.4 × 53 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7397516",
     "titre": "Sadak à la recherche des eaux de l'oubli",
     "artiste": "John Martin",
@@ -47790,6 +61518,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "183.2 × 131.1 cm",
     "lieuConservation": "musée d'Art de Saint-Louis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7401211",
+    "titre": "Sainte Eulalie",
+    "artiste": "John William Waterhouse",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20William%20Waterhouse%20-%20Saint%20Eulalia%20-%201885.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "188.6 × 117.5 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7401482",
+    "titre": "Saint Jean-Baptiste au désert",
+    "artiste": "Titien",
+    "annee": "1540",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Accademia%20-%20St%20John%20the%20Baptist%20by%20Titian%20Cat314.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "201 × 134 cm",
+    "lieuConservation": "Galeries de l'Académie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -47974,6 +61732,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q74810157",
+    "titre": "Christ en croix",
+    "artiste": "Bronzino",
+    "annee": "1540",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronzino-Christ-Nice.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "145 × 115 cm",
+    "lieuConservation": "musée des Beaux-Arts Jules Chéret",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7536969",
     "titre": "Crâne avec cigarette allumée",
     "artiste": "Vincent van Gogh",
@@ -47999,6 +61772,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Lenbachhaus",
     "ville": "Munich",
     "pays": "Allemagne",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7539742",
+    "titre": "Le Sommeil et son demi-frère la Mort",
+    "artiste": "John William Waterhouse",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Waterhouse-sleep%20and%20his%20half-brother%20death-1874.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "69.85 × 90.81 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/52a0fcabc29cfe5bcea8b58ff653e831",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -48064,6 +61852,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7601237",
+    "titre": "L'Étoile de Bethléem",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Burne-Jones%20-%20The%20Star%20of%20Bethlehem%20-%20Google%20Art%20Project.jpg",
+    "technique": "papier",
+    "dimensions": "299 × 423 cm",
+    "lieuConservation": "Birmingham Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7604478",
     "titre": "Buste de Clément X",
     "artiste": "Le Bernin",
@@ -48105,6 +61908,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7646706",
+    "titre": "Reddition du Général Burgoyne",
+    "artiste": "John Trumbull",
+    "annee": "1821",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Surrender%20of%20General%20Burgoyne.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "365.76 × 548.64 cm",
+    "lieuConservation": "rotonde du Capitole des États-Unis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q76563337",
     "titre": "Paris, les boulevards, la nuit",
     "artiste": "Maximilien Luce",
@@ -48112,6 +61930,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Paris%2C%20Boulevard%20at%20Night%27%20%28ca.%201893%29%20by%20Maximilien%20Luce%20-%20Museo%20Soumaya%20-%20Mexico%202024.jpg",
     "technique": "peinture à l'huile",
     "lieuConservation": "musée Soumaya",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q766011",
+    "titre": "L'Enseigne de Gersaint",
+    "artiste": "Antoine Watteau",
+    "annee": "1720",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gersaint.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "163 × 306 cm",
+    "lieuConservation": "château de Charlottenbourg",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -48169,6 +62002,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gaston%20Latouche%20Notre-Dame%20des%20Naufrag%C3%A9s.jpg",
     "dimensions": "75 × 80 cm",
     "lieuConservation": "collection du musée des Beaux-Arts de Brest",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q768333",
+    "titre": "Titus en moine",
+    "artiste": "Rembrandt",
+    "annee": "1660",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20Harmensz.%20van%20Rijn%20103.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79.5 × 67.7 cm",
+    "lieuConservation": "musée des Beaux-Arts Pouchkine",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -48251,6 +62099,50 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7728193",
+    "titre": "Le Passage de la mer Rouge",
+    "artiste": "Nicolas Poussin",
+    "annee": "1632",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20Le%20Passage%20de%20la%20mer%20Rouge.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "155.6 × 215.3 cm",
+    "lieuConservation": "musée national du Victoria",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7728256",
+    "titre": "Crucifixion",
+    "artiste": "Lucas Cranach l'Ancien",
+    "annee": "1532",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.%C3%84.%20-%20Kreuzigung%20%281532%2C%20Indianapolis%20Museum%20of%20Art%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76.2 × 54.6 cm",
+    "lieuConservation": "Musée d'Art d'Indianapolis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7728326",
+    "titre": "La Boule de cristal",
+    "artiste": "John William Waterhouse",
+    "annee": "1902",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20William%20Waterhouse%20-%20The%20Crystal%20Ball.JPG",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/a230e5ded16e1243cb8037febe5fcd26",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7732151",
     "titre": "Le grand jour de la colère de Dieu",
     "artiste": "John Martin",
@@ -48261,6 +62153,126 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7733345",
+    "titre": "La Famille de Darius devant Alexandre",
+    "artiste": "Paul Véronèse",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Family%20of%20Darius%20before%20Alexander%20by%20Paolo%20Veronese%201570.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "236.2 × 474.9 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7733565",
+    "titre": "Les Favoris de l'empereur Honorius",
+    "artiste": "John William Waterhouse",
+    "annee": "1883",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20William%20Waterhouse%20-%20The%20Favorites%20of%20the%20Emperor%20Honorius%20-%201883.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "119.3 × 205 cm",
+    "lieuConservation": "galerie d'art d'Australie-Méridionale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7733769",
+    "titre": "La Cinquième Plaie d'Égypte",
+    "artiste": "William Turner",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20-%20The%20Fifth%20Plague%20of%20Egypt%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48 × 72 cm",
+    "lieuConservation": "Musée d'Art d'Indianapolis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7735465",
+    "titre": "Paysage avec les funérailles de Phocion",
+    "artiste": "Nicolas Poussin",
+    "annee": "1648",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Burial%20of%20Phocion.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117.5 × 178 cm",
+    "lieuConservation": "comte de Plymouth",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7736333",
+    "titre": "The Ghost of a Flea",
+    "artiste": "William Blake",
+    "annee": "1819",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20-%20The%20Ghost%20of%20a%20Flea%20-%20Google%20Art%20Project.jpg",
+    "technique": "or",
+    "dimensions": "21.4 × 16.2 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7737113",
+    "titre": "L'Escalier d'or",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Burne-Jones%20The%20Golden%20Stairs.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "269.2 × 116.8 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7746028",
+    "titre": "Le Sommeil d'Arthur à Avalon",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1881",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Burne-Jones%20Last%20Sleep%20of%20Arthur%20in%20Avalon%20v2.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "279.4 × 650.2 cm",
+    "lieuConservation": "musée d'Art de Ponce",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7747960",
+    "titre": "L'Écluse",
+    "artiste": "John Constable",
+    "annee": "1824",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20The%20Lock.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "142.2 × 120.7 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/3b34473b85c21d0ff3c949bef0ddca69",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -48292,6 +62304,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7751053",
+    "titre": "Le Chevalier miséricordieux",
+    "artiste": "Edward Burne-Jones",
+    "annee": "1863",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Burne-Jones%20-%20The%20Merciful%20Knight%20-%20Google%20Art%20Project.jpg",
+    "technique": "papier",
+    "dimensions": "100.3 × 69.2 cm",
+    "lieuConservation": "Birmingham Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -48340,6 +62367,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7759428",
+    "titre": "L'Enlèvement d'Europe",
+    "artiste": "Guido Reni",
+    "annee": "1637",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Rape%20of%20Europa%20by%20Guido%20Reni.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "177 × 129.5 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7761325",
     "titre": "The Rocky Mountains",
     "artiste": "Albert Bierstadt",
@@ -48376,6 +62418,21 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1893",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Seamstress%20by%20Edouard%20Vuillard.jpg",
     "lieuConservation": "Musée d'Art d'Indianapolis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7764509",
+    "titre": "La Sirène",
+    "artiste": "John William Waterhouse",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Siren%20by%20John%20William%20Waterhouse%20%281900%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "81 × 53 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/b67332ec9eb13e3dfda03ae726a98534",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -48428,6 +62485,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q777080",
+    "titre": "Ferdinand Lured by Ariel",
+    "artiste": "John Everett Millais",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Millais%20ferdy.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "65 × 51 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/4869f5d6e76396f8e2d3316715eeea7e",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q777124",
+    "titre": "L'Aurore",
+    "artiste": "Guido Reni",
+    "annee": "1612",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20L%27Aurora%20di%20Guido%20Reni%20nelle%20arti%20decorative.jpg",
+    "technique": "fresque",
+    "dimensions": "280 × 700 cm",
+    "lieuConservation": "palais Pallavicini Rospigliosi",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7771756",
+    "titre": "Le Companion importun",
+    "artiste": "John William Waterhouse",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20William%20Waterhouse-%20The%20Unwelcome%20Companion%20-%20a%20Street%20Scene%20in%20Cairo.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "59.1 × 49.5 cm",
+    "lieuConservation": "Townley Hall",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7772874",
     "titre": "Constantin",
     "artiste": "Le Bernin",
@@ -48456,6 +62558,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q77896447",
+    "titre": "A Cavalry Officer",
+    "artiste": "Édouard Detaille",
+    "annee": "1887",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Cavalry%20Officer%20%C3%89douard%20Detaille.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "46 × 38 cm",
+    "lieuConservation": "Galerie nationale d'Irlande",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q77896821",
     "titre": "Lulu dans la salle à manger, rue de Naples",
     "artiste": "Édouard Vuillard",
@@ -48464,6 +62581,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "92.7 × 80 cm",
     "lieuConservation": "Seattle Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q77954860",
+    "titre": "Napoleon and Troops",
+    "artiste": "Édouard Detaille",
+    "annee": "1902",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon%20and%20Troops%20P3492.jpg",
+    "dimensions": "69 × 96 cm",
+    "lieuConservation": "Galerie nationale d'Irlande",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -48531,6 +62662,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7848304",
+    "titre": "Truth Unveiled by Time",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1745",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Time%20Unveiling%20Truth%20-%20Tiepolo%20-%20MFA%20Boston.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "231.1 × 167 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7848306",
     "titre": "La Vérité",
     "artiste": "Le Bernin",
@@ -48568,6 +62714,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "24.25 × 30.25 cm",
     "lieuConservation": "musée d'Art de Saint-Louis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q78689093",
+    "titre": "Arundel Mill and Castle",
+    "artiste": "John Constable",
+    "annee": "1837",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arundel%20Mill%20and%20Castle%20%29.jpg",
+    "lieuConservation": "Musée d'Art de Toledo",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -48660,6 +62819,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q79358025",
+    "titre": "Sappho inspirée par l'Amour",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1775",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sappho%20Inspired%20by%20Love%20by%20Angelica%20Kauffmann.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "132.1 × 145.1 cm",
+    "lieuConservation": "musée d'Art John-et-Mable-Ringling",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q794077",
     "titre": "Amour sacré et Amour profane",
     "artiste": "Titien",
@@ -48668,6 +62842,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "118 × 279 cm",
     "lieuConservation": "collection Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q79416828",
+    "titre": "Jérôme Bonaparte, roi de Westphalie",
+    "artiste": "François Gérard",
+    "annee": "1811",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Jerome%20Bonaparte.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "218.5 × 143.5 cm",
+    "lieuConservation": "musée national du Château de Fontainebleau",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -48779,6 +62968,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q81759335",
+    "titre": "Vénus, blessée par Diomède, est sauvée par Iris",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1775",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Venus%2C%20Wounded%20by%20Diomedes%2C%20is%20Saved%20by%20Iris%27%20by%20Joseph-Marie%20Vien%2C%201775.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "161.9 × 207.6 cm",
+    "lieuConservation": "Musée d'Art de Columbus",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q8187529",
     "titre": "Un atelier aux Batignolles",
     "artiste": "Henri Fantin-Latour",
@@ -48804,6 +63008,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q822535",
+    "titre": "Isabella",
+    "artiste": "John Everett Millais",
+    "annee": "1849",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20Isabella.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "103 × 142.8 cm",
+    "lieuConservation": "Walker Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -48839,6 +63058,67 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q8242264",
+    "titre": "Banquet des officiers du corps des archers de Saint-George, Haarlem 1616",
+    "artiste": "Frans Hals",
+    "annee": "1616",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20-%20Banket%20van%20de%20officieren%20van%20de%20Sint-Joris-Doelen.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "175 × 324 cm",
+    "lieuConservation": "musée Frans-Hals",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q829270",
+    "titre": "Les Quatre Apôtres",
+    "artiste": "Artiste inconnu",
+    "annee": "1526",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%20The%20Four%20Apostles%2C%20Saints%20John%2C%20Peter%2C%20Mark%20and%20Paul.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "212.8 × 76.2 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q83385172",
+    "titre": "Académie d'homme",
+    "artiste": "Jacques-Louis David",
+    "annee": "1780",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis%20David%20-%20Patroclus%20-%20WGA06044.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "122 × 170 cm",
+    "lieuConservation": "musée Thomas-Henry",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q8341785",
+    "titre": "La Maison de fous",
+    "artiste": "Francisco de Goya",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Goya%20-%20La%20casa%20de%20locos%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "45 × 72 cm",
+    "lieuConservation": "Académie royale des beaux-arts Saint-Ferdinand",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q8348832",
     "titre": "Composition IV",
     "artiste": "Vassily Kandinsky",
@@ -48847,6 +63127,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "159.5 × 250.5 cm",
     "lieuConservation": "Kunstsammlung Nordrhein-Westfalen",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q83489965",
+    "titre": "Portrait de Mustapha",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1819",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Girodet%20mustapha.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "55 × 46 cm",
+    "lieuConservation": "musée Girodet",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -48960,6 +63255,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q835699",
+    "titre": "Le Grand Jugement dernier",
+    "artiste": "Pierre Paul Rubens",
+    "annee": "1617",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PETER-PAUL-RUBENS%20DAS-GROSSE-JUENGSTE-GERICHT%20BSTGS%20890.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "608.5 × 463.5 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q83578494",
     "titre": "Noon near Moscow. Study",
     "artiste": "Ivan Chichkine",
@@ -48972,6 +63282,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q83862",
+    "titre": "L'Esclave mourant",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dying%20slave%20Louvre%20MR%201590%2C%20Louvre.jpg",
+    "technique": "marbre",
+    "dimensions": "229 × 0.724 cm",
+    "lieuConservation": "département des sculptures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -49035,6 +63361,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q844675",
+    "titre": "plafond de la chapelle Sixtine",
+    "artiste": "Michel-Ange Buronarroti",
+    "annee": "1508",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CAPPELLA%20SISTINA%20Ceiling.jpg",
+    "technique": "fresque",
+    "dimensions": "4093 × 1341 cm",
+    "lieuConservation": "musées du Vatican",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q84492948",
+    "titre": "Paysage avec Hercule et Cacus",
+    "artiste": "Nicolas Poussin",
+    "annee": "1660",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paysage%20avec%20Hercule%20et%20Cacus%20-%20Poussin%20-%20Mus%C3%A9e%20Pouchkine%20Moscou.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "156 × 202 cm",
+    "lieuConservation": "musée des Beaux-Arts Pouchkine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q846213",
     "titre": "June flamboyante",
     "artiste": "Frederic Leighton",
@@ -49058,6 +63414,51 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "80 × 145 cm",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/ab00b092dc9005240ae2730cf39efee0",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q8464346",
+    "titre": "Le Christ portant la croix",
+    "artiste": "Le Greco",
+    "annee": "1580",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ%20Carrying%20the%20Cross%20MET%20DT714.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "105 × 79 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q84962582",
+    "titre": "Watchdogs",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1829",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandre-Gabriel%20Decamps%20%281803%20-%201860%29%20-%20Waakhonden%20-%20hwm0110%20-%20The%20Mesdag%20Collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "98 × 130.5 cm",
+    "lieuConservation": "Collection Mesdag",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q84962586",
+    "titre": "La tragedienne",
+    "artiste": "Thomas Couture",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Couture%20%281815%20-%201879%29%20-%20De%20trag%C3%A9dienne%20%28Rachel%29%20-%20hwm0080%20-%20The%20Mesdag%20Collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "26 × 17 cm",
+    "lieuConservation": "Collection Mesdag",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -49110,6 +63511,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q85860172",
+    "titre": "Caïn tuant Abel (Le Tintoret)",
+    "artiste": "Le Tintoret",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20The%20Murder%20of%20Abel%20-%20WGA22654.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "149 × 196 cm",
+    "lieuConservation": "Galeries de l'Académie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q860919",
+    "titre": "Portrait de David Garrick",
+    "artiste": "Angelica Kauffmann",
+    "annee": "1764",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kauffman-Garrick.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "84 × 69 cm",
+    "lieuConservation": "Burghley House",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q86248351",
     "titre": "Villa by the Sea",
     "artiste": "Arnold Böcklin",
@@ -49118,6 +63549,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "110 × 160 cm",
     "lieuConservation": "bâtiment du musée des Beaux-Arts de Winterthur",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q866489",
+    "titre": "Autoportrait au béret rouge",
+    "artiste": "Parmigianino",
+    "annee": "1540",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%20Selfportrait%201540.jpg",
+    "technique": "papier",
+    "dimensions": "21 × 15.5 cm",
+    "lieuConservation": "Galerie nationale de Parme",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q866500",
+    "titre": "Esclave turque",
+    "artiste": "Parmigianino",
+    "annee": "1533",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%20-%20La%20schiava%20turca.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "67 × 53 cm",
+    "lieuConservation": "Galerie nationale de Parme",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -49140,6 +63601,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q867403",
+    "titre": "La Vierge au long cou",
+    "artiste": "Parmigianino",
+    "annee": "1537",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%20-%20Madonna%20and%20Child%20with%20Angels%2C%20known%20as%20the%20Madonna%20with%20the%20Long%20Neck.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "219 × 132 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q867510",
     "titre": "Les Cyprès",
     "artiste": "Vincent van Gogh",
@@ -49148,6 +63624,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "93.4 × 74 cm",
     "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q867678",
+    "titre": "Antea",
+    "artiste": "Parmigianino",
+    "annee": "1535",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antea%20-%20Parmigianino%20-%20Museo%20di%20Capodimonte%20Q%20108.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "136 × 86 cm",
+    "lieuConservation": "musée de Capodimonte",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -49275,6 +63766,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q8777422",
+    "titre": "Psyché et l'Amour",
+    "artiste": "François Gérard",
+    "annee": "1798",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Psych%C3%A9%20et%20l%27Amour%20-%20Fran%C3%A7ois%20G%C3%A9rard%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%204739%20%3B%20L%203778.jpg",
+    "technique": "toile",
+    "dimensions": "186 × 132 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q88022323",
     "titre": "Plage en Normandie, France",
     "artiste": "Eugène Boudin",
@@ -49303,6 +63809,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q883994",
+    "titre": "Vue de Tolède",
+    "artiste": "Le Greco",
+    "annee": "1596",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20View%20of%20Toledo.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "121.3 × 108.6 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -49352,6 +63873,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q88587899",
+    "titre": "The Anchorage of Smyrna",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1847",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Wallace%20Collection%20%2840052987752%29.jpg",
+    "technique": "toile",
+    "dimensions": "46.8 × 68 cm",
+    "lieuConservation": "Wallace Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q88587916",
+    "titre": "The Watering Place",
+    "artiste": "Alexandre-Gabriel Decamps",
+    "annee": "1832",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandre-Gabriel%20Decamps%20%281803-1860%29%20-%20The%20Watering%20Place%20-%20P305%20-%20The%20Wallace%20Collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "79 × 116 cm",
+    "lieuConservation": "Wallace Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q88588236",
     "titre": "Le Concours musical",
     "artiste": "Jean-Honoré Fragonard",
@@ -49394,6 +63945,22 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q892604",
+    "titre": "Cupidon fabriquant son arc",
+    "artiste": "Parmigianino",
+    "annee": "1536",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco%20Mazzola%20gen.%20Parmigianino%2C%20Kunsthistorisches%20Museum%20Wien%2C%20Gem%C3%A4ldegalerie%20-%20Bogenschnitzender%20Amor%20-%20GG%20275%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "135.5 × 65 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -49441,6 +64008,81 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q9011253",
+    "titre": "Autoportrait au chapeau à plume",
+    "artiste": "Rembrandt",
+    "annee": "1635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self%20portrait%20wearing%20a%20white%20feathered%20bonnet%2C%20by%20Rembrandt%20van%20Rijn.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "90.5 × 71.8 cm",
+    "lieuConservation": "National Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9026835",
+    "titre": "Madeleine pénitente",
+    "artiste": "Le Greco",
+    "annee": "1570",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20The%20Penitent%20Magdalene%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "156.5 × 121 cm",
+    "lieuConservation": "musée des Beaux-Arts de Budapest",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q90330563",
+    "titre": "Louis XVIII, roi de France et de Navarre (1755-1824)",
+    "artiste": "Antoine-Jean Gros",
+    "annee": "1816",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gros%20-%20Louis%20XVIII%20of%20France%20in%20Coronation%20Robes.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "292 × 205 cm",
+    "lieuConservation": "musée de l’Histoire de France",
+    "ville": "Versailles",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9068317",
+    "titre": "The Raising of Lazarus",
+    "artiste": "Duccio di Buoninsegna",
+    "annee": "1310",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27The%20Raising%20of%20Lazarus%27%2C%20tempera%20and%20gold%20on%20panel%20by%20Duccio%20di%20Buoninsegna%2C%201310%E2%80%9311%2C%20Kimbell%20Art%20Museum.jpg",
+    "technique": "tempera",
+    "dimensions": "46 × 43 cm",
+    "lieuConservation": "musée d'Art Kimbell",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9068409",
+    "titre": "Portrait du procureur Jacopo Soranzo",
+    "artiste": "Le Tintoret",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20096.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "106 × 90 cm",
+    "lieuConservation": "Galeries de l'Académie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q90728775",
     "titre": "The Pyrenees",
     "artiste": "Rosa Bonheur",
@@ -49453,6 +64095,37 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9073676",
+    "titre": "San Pedro",
+    "artiste": "Le Greco",
+    "annee": "1608",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20Saint%20Peter%20-%20WGA10621.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "207 × 105 cm",
+    "lieuConservation": "monastère royal de San Lorenzo de El Escorial",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9093618",
+    "titre": "Vieillard nu au soleil",
+    "artiste": "Marià Fortuny",
+    "annee": "1871",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vieillard%20nu%20au%20soleil%2C%20par%20Mari%C3%A0%20Fortuny.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76 × 60 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -49605,6 +64278,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q9192552",
+    "titre": "Ecce Homo",
+    "artiste": "Le Tintoret",
+    "annee": "1566",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cierniem%20koronowanie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "285 × 400 cm",
+    "lieuConservation": "Scuola Grande de San Rocco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q920030",
+    "titre": "La Famille de Charles IV",
+    "artiste": "Francisco de Goya",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20familia%20de%20Carlos%20IV%2C%20por%20Francisco%20de%20Goya.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "280 × 336 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q9213165",
     "titre": "Deux Tournesols",
     "artiste": "Vincent van Gogh",
@@ -49635,6 +64338,50 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q924655",
+    "titre": "Le corps de saint Marc ramené à Venise",
+    "artiste": "Le Tintoret",
+    "annee": "1564",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20St%20Mark%27s%20Body%20Brought%20to%20Venice.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "398 × 315 cm",
+    "lieuConservation": "Galeries de l'Académie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9248672",
+    "titre": "L’Enfance de la Vierge Marie",
+    "artiste": "Dante Gabriel Rossetti",
+    "annee": "1848",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante%20Gabriel%20Rossetti%20-%20The%20Girlhood%20of%20Mary%20Virgin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "83.2 × 65.4 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9249611",
+    "titre": "Montée au Calvaire",
+    "artiste": "Le Tintoret",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Droga%20krzy%C5%BCowa.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Scuola Grande de San Rocco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q9281692",
     "titre": "La Tentation d'Adam et Ève",
     "artiste": "Le Tintoret",
@@ -49651,6 +64398,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q9295442",
+    "titre": "Hylas et les nymphes",
+    "artiste": "John William Waterhouse",
+    "annee": "1896",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20William%20Waterhouse%20-%20Hylas%20and%20the%20Nymphs%20%281896%2C%20Manchester%20Art%20Gallery%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "132.1 × 197.5 cm",
+    "lieuConservation": "Manchester City Art Galleries",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q92998709",
+    "titre": "La Justice",
+    "artiste": "Eustache Le Sueur",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20Le%20Sueur%2C%20La%20Justice.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "101 × 46 cm",
+    "lieuConservation": "musée des Beaux-Arts de Strasbourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q92998747",
     "titre": "Portrait du peintre François Nicolas Augustin Feyen-Perrin",
     "artiste": "Jean-Jacques Henner",
@@ -49659,6 +64436,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "55 × 38 cm",
     "lieuConservation": "musée des Beaux-Arts de Strasbourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q92998752",
+    "titre": "La Vertueuse Athénienne",
+    "artiste": "Joseph-Marie Vien",
+    "annee": "1762",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Marie%20Vien%2C%20La%20Vertueuse%20Ath%C3%A9nienne%2C%201762%2C%20Strasbourg%2C%20mus%C3%A9e%20des%20Beaux-Arts.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "89.5 × 67 cm",
+    "lieuConservation": "musée des Beaux-Arts de Strasbourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q930137",
+    "titre": "La Tempête",
+    "artiste": "Giorgione",
+    "annee": "1506",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20-%20Das%20Gewitter.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "82 × 73 cm",
+    "lieuConservation": "Galeries de l'Académie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -49681,6 +64488,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q931837",
+    "titre": "Le Christ à la colonne",
+    "artiste": "Le Caravage",
+    "annee": "1606",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ%20at%20the%20Column-Caravaggio%20%28c.%201607%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "134.5 × 175.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de Rouen",
+    "ville": "Rouen",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q9332868",
     "titre": "La Salle de danse à Arles",
     "artiste": "Vincent van Gogh",
@@ -49691,6 +64513,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9333311",
+    "titre": "Samson and Delilah",
+    "artiste": "Antoine van Dyck",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Dyck%2C%20Sir%20Anthony%20-%20Samson%20and%20Delilah%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "152.3 × 232 cm",
+    "lieuConservation": "Dulwich Picture Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -49726,6 +64563,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q93456839",
+    "titre": "Danaé",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1798",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Girodet-Trioson%20-%20Mademoiselle%20Lange%20as%20Venus%2C%201798.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "170 × 88 cm",
+    "lieuConservation": "musée des Beaux-Arts de Leipzig",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q9355684",
     "titre": "Tarquin et Lucrèce",
     "artiste": "Le Tintoret",
@@ -49739,6 +64592,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q935815",
+    "titre": "La Résurrection du Christ",
+    "artiste": "Annibale Carracci",
+    "annee": "1593",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20R%C3%A9surrection%20du%20Christ%2C%20par%20Annibale%20Carracci.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "216 × 160 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -49757,6 +64625,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q9372115",
+    "titre": "Bacchus et Ariane",
+    "artiste": "Le Tintoret",
+    "annee": "1577",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20003.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "146 × 167 cm",
+    "lieuConservation": "palais des Doges",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q93731220",
     "titre": "Baigneuses à Port-Blanc",
     "artiste": "Maurice Denis",
@@ -49765,6 +64648,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "85 × 56 cm",
     "lieuConservation": "musée de Pont-Aven",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9380048",
+    "titre": "Moïse exposé sur les eaux",
+    "artiste": "Nicolas Poussin",
+    "annee": "1654",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Moise%20expos%C3%A9%20sur%20les%20eaux%20-%20AshmoleanMuseum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "149.5 × 204.5 cm",
+    "lieuConservation": "Ashmolean Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9387720",
+    "titre": "Les Israélites recueillant la manne dans le désert",
+    "artiste": "Nicolas Poussin",
+    "annee": "1638",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Manne%20-%20Nicolas%20Poussin%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%207275.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "149 × 200 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -49810,6 +64723,66 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "73.5 × 92.5 cm",
     "lieuConservation": "Galerie nationale de Prague",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9395626",
+    "titre": "La Mort d'Hyacinthe",
+    "artiste": "Giambattista Tiepolo",
+    "annee": "1752",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giambattista%20Tiepolo%20-%20La%20morte%20di%20Giacinto%20%281752-53%29%20-%20Museo%20Nacional%20Thyssen-Bornemisza%20Madrid.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "287 × 232 cm",
+    "lieuConservation": "musée Thyssen-Bornemisza",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9395635",
+    "titre": "Céphale et Procris",
+    "artiste": "Paul Véronèse",
+    "annee": "1584",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cephalus%20and%20Procris.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "162 × 185 cm",
+    "lieuConservation": "musée des Beaux-Arts de Strasbourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9396559",
+    "titre": "Les Apôtres Pierre et Paul",
+    "artiste": "Le Greco",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Greco%2C%20El%20-%20Sts%20Peter%20and%20Paul.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "121.5 × 105 cm",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q9401827",
+    "titre": "Atala au tombeau",
+    "artiste": "Anne-Louis Girodet",
+    "annee": "1808",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Atala%20au%20tombeau%20-%20Anne-Louis%20Girodet%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%204958%2C%20louvre%201.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "207 × 267 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -49906,6 +64879,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q94802",
+    "titre": "L'Enterrement du comte d'Orgaz",
+    "artiste": "Le Greco",
+    "annee": "1586",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20The%20Burial%20of%20the%20Count%20of%20Orgaz.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "480 × 360 cm",
+    "lieuConservation": "église Saint-Thomas de Tolède",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q948034",
     "titre": "La donna velata",
     "artiste": "Raphaël",
@@ -49914,6 +64902,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "82 × 61 cm",
     "lieuConservation": "Galerie Palatine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q948745",
+    "titre": "Madone Rucellai",
+    "artiste": "Duccio di Buoninsegna",
+    "annee": "1285",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Duccio%20-%20Maest%C3%A0%20-%20Google%20Art%20Project.jpg",
+    "technique": "tempera",
+    "dimensions": "450 × 290 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q949323",
+    "titre": "Fray Hortensio Félix Paravicino",
+    "artiste": "Le Greco",
+    "annee": "1609",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20%28Domenikos%20Theotokopoulos%29%20-%20Fray%20Hortensio%20F%C3%A9lix%20Paravicino%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "112.1 × 86.1 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -50129,6 +65147,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q961661",
+    "titre": "Allégorie du Vice et de la Vertu",
+    "artiste": "Paul Véronèse",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Veronese%20036.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "219 × 170 cm",
+    "lieuConservation": "The Frick Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q965124",
+    "titre": "Le Cavalier riant",
+    "artiste": "Frans Hals",
+    "annee": "1624",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20%E2%80%93%20The%20Laughing%20Cavalier.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "83 × 67.3 cm",
+    "lieuConservation": "Wallace Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q96631841",
     "titre": "La Danse pyrrhique",
     "artiste": "Lawrence Alma-Tadema",
@@ -50137,6 +65185,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "toile",
     "dimensions": "15.98 × 81 cm",
     "lieuConservation": "Guildhall Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q966681",
+    "titre": "La Vierge à la chaise",
+    "artiste": "Raphaël",
+    "annee": "1513",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20Madonna%20della%20seggiola.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71 × 71 cm",
+    "lieuConservation": "Galerie Palatine",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -50202,6 +65265,36 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q970808",
+    "titre": "La Fuite en Égypte",
+    "artiste": "Nicolas Poussin",
+    "annee": "1658",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Poussin-Fuite%20en%20Egypte-MBA-Lyon.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "97 × 133 cm",
+    "lieuConservation": "Musée des Beaux-Arts de Lyon",
+    "ville": "Lyon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q97105264",
+    "titre": "L'Assomption de la Vierge",
+    "artiste": "Charles Le Brun",
+    "annee": "1650",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Assomption%20de%20la%20Vierge%2C%20par%20Charles%20Le%20Brun.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "136.5 × 193 cm",
+    "lieuConservation": "musée Thomas-Henry",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -50371,6 +65464,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q97667173",
+    "titre": "La pêche miraculeuse",
+    "artiste": "Jacob Jordaens",
+    "annee": "1619",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Jordaens%20-%20Miraculous%20Draught%20of%20Fishes%20%28cropped%29.jpg",
+    "technique": "bois",
+    "dimensions": "75 × 104 cm",
+    "lieuConservation": "musée des Beaux-Arts de Strasbourg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q977777",
     "titre": "Perséphone",
     "artiste": "Dante Gabriel Rossetti",
@@ -50402,6 +65510,79 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q97959451",
+    "titre": "The Young Orphan",
+    "artiste": "William Merritt Chase",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase%20-%20The%20Young%20Orphan%20%281884%29.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Académie américaine des beaux-arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q98146076",
+    "titre": "The Pipe Bearer",
+    "artiste": "John Frederick Lewis",
+    "annee": "1856",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20The%20Pipe%20Bearer%20-%201954P11%20-%20Birmingham%20Museums%20Trust.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "43 × 31 cm",
+    "lieuConservation": "Birmingham Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q98148009",
+    "titre": "The Doubtful Coin",
+    "artiste": "John Frederick Lewis",
+    "annee": "1869",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20%281804-1876%29%20-%20The%20Doubtful%20Coin%20-%201891P28%20-%20Birmingham%20Museums%20Trust.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "74.9 × 87.3 cm",
+    "lieuConservation": "Birmingham Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q98152474",
+    "titre": "Portrait of Antoine Etex (1808-88)",
+    "artiste": "Thomas Couture",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Couture%20%281815-1879%29%20-%20Antoine%20Etex%20%281808%E2%80%931888%29%20-%201958P3%20-%20Birmingham%20Museums%20Trust.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Birmingham Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q98232301",
+    "titre": "Portrait de femme",
+    "artiste": "Sofonisba Anguissola",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20de%20femme%2C%20par%20Sofonisba%20Anguissola.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "31.1 × 28.5 cm",
+    "lieuConservation": "musée Condé",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q984058",
     "titre": "Les Fileuses",
     "artiste": "Diego Vélasquez",
@@ -50425,6 +65606,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "toile",
     "dimensions": "184 × 322 cm",
     "lieuConservation": "musée russe",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q98507865",
+    "titre": "Vénus pleurant Adonis",
+    "artiste": "Nicolas Poussin",
+    "annee": "1626",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Poussin%20-%20V%C3%A9nus%20pleurant%20Adonis%2C%20ou%20La%20Mort%20d%27Adonis%2C%20000PE024945.jpg",
+    "technique": "toile",
+    "dimensions": "57 × 128 cm",
+    "lieuConservation": "musée des Beaux-Arts de Caen",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -50519,6 +65715,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q993743",
+    "titre": "autoportrait",
+    "artiste": "Léonard de Vinci",
+    "annee": "1512",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20presumed%20self-portrait%20-%20WGA12798.jpg",
+    "technique": "papier",
+    "dimensions": "333 × 213 cm",
+    "lieuConservation": "bibliothèque royale de Turin",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -50621,7 +65832,7 @@ export const FACETTES = {
   "artistes": [
     {
       "valeur": "Artiste inconnu",
-      "nombre": 180
+      "nombre": 201
     },
     {
       "valeur": "Claude Monet",
@@ -50652,6 +65863,10 @@ export const FACETTES = {
       "nombre": 49
     },
     {
+      "valeur": "Titien",
+      "nombre": 48
+    },
+    {
       "valeur": "Anders Zorn",
       "nombre": 47
     },
@@ -50664,11 +65879,19 @@ export const FACETTES = {
       "nombre": 39
     },
     {
+      "valeur": "Le Greco",
+      "nombre": 39
+    },
+    {
       "valeur": "Henri Matisse",
       "nombre": 39
     },
     {
       "valeur": "Odilon Redon",
+      "nombre": 38
+    },
+    {
+      "valeur": "Rembrandt",
       "nombre": 38
     },
     {
@@ -50680,8 +65903,16 @@ export const FACETTES = {
       "nombre": 36
     },
     {
-      "valeur": "Titien",
+      "valeur": "Guido Reni",
       "nombre": 36
+    },
+    {
+      "valeur": "Nicolas Poussin",
+      "nombre": 36
+    },
+    {
+      "valeur": "Pierre Paul Rubens",
+      "nombre": 35
     },
     {
       "valeur": "Gustave Courbet",
@@ -50692,8 +65923,28 @@ export const FACETTES = {
       "nombre": 34
     },
     {
+      "valeur": "William Turner",
+      "nombre": 34
+    },
+    {
       "valeur": "Pierre Bonnard",
       "nombre": 33
+    },
+    {
+      "valeur": "Jean-Auguste-Dominique Ingres",
+      "nombre": 33
+    },
+    {
+      "valeur": "Raphaël",
+      "nombre": 33
+    },
+    {
+      "valeur": "John William Waterhouse",
+      "nombre": 32
+    },
+    {
+      "valeur": "John Everett Millais",
+      "nombre": 31
     },
     {
       "valeur": "Paul Gauguin",
@@ -50701,10 +65952,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Édouard Vuillard",
-      "nombre": 30
-    },
-    {
-      "valeur": "Rembrandt",
       "nombre": 30
     },
     {
@@ -50716,11 +65963,19 @@ export const FACETTES = {
       "nombre": 29
     },
     {
+      "valeur": "Paul Véronèse",
+      "nombre": 29
+    },
+    {
       "valeur": "Isaac Levitan",
       "nombre": 29
     },
     {
       "valeur": "Caspar David Friedrich",
+      "nombre": 29
+    },
+    {
+      "valeur": "Le Tintoret",
       "nombre": 29
     },
     {
@@ -50732,8 +65987,32 @@ export const FACETTES = {
       "nombre": 28
     },
     {
+      "valeur": "Le Caravage",
+      "nombre": 28
+    },
+    {
       "valeur": "Paul Signac",
       "nombre": 28
+    },
+    {
+      "valeur": "Bronzino",
+      "nombre": 27
+    },
+    {
+      "valeur": "Eustache Le Sueur",
+      "nombre": 27
+    },
+    {
+      "valeur": "Sandro Botticelli",
+      "nombre": 27
+    },
+    {
+      "valeur": "François Gérard",
+      "nombre": 27
+    },
+    {
+      "valeur": "Artemisia Gentileschi",
+      "nombre": 27
     },
     {
       "valeur": "Ippolito Caffi",
@@ -50744,11 +66023,27 @@ export const FACETTES = {
       "nombre": 26
     },
     {
+      "valeur": "Jacques-Louis David",
+      "nombre": 26
+    },
+    {
       "valeur": "Ivan Chichkine",
       "nombre": 26
     },
     {
+      "valeur": "William Merritt Chase",
+      "nombre": 25
+    },
+    {
       "valeur": "Eugène Boudin",
+      "nombre": 25
+    },
+    {
+      "valeur": "Jean-Honoré Fragonard",
+      "nombre": 25
+    },
+    {
+      "valeur": "Francisco de Goya",
       "nombre": 25
     },
     {
@@ -50756,7 +66051,15 @@ export const FACETTES = {
       "nombre": 25
     },
     {
+      "valeur": "Charles Le Brun",
+      "nombre": 25
+    },
+    {
       "valeur": "Johannes Vermeer",
+      "nombre": 25
+    },
+    {
+      "valeur": "Frans Hals",
       "nombre": 25
     },
     {
@@ -50765,6 +66068,18 @@ export const FACETTES = {
     },
     {
       "valeur": "Georges Seurat",
+      "nombre": 24
+    },
+    {
+      "valeur": "John Constable",
+      "nombre": 24
+    },
+    {
+      "valeur": "François Boucher",
+      "nombre": 24
+    },
+    {
+      "valeur": "Philippe de Champaigne",
       "nombre": 24
     },
     {
@@ -50800,11 +66115,15 @@ export const FACETTES = {
       "nombre": 23
     },
     {
-      "valeur": "John Martin",
-      "nombre": 22
+      "valeur": "Antoine van Dyck",
+      "nombre": 23
     },
     {
-      "valeur": "Jean-Honoré Fragonard",
+      "valeur": "Parmigianino",
+      "nombre": 23
+    },
+    {
+      "valeur": "John Martin",
       "nombre": 22
     },
     {
@@ -50812,7 +66131,19 @@ export const FACETTES = {
       "nombre": 22
     },
     {
+      "valeur": "Edward Burne-Jones",
+      "nombre": 22
+    },
+    {
+      "valeur": "Frederick Arthur Bridgman",
+      "nombre": 21
+    },
+    {
       "valeur": "Edward Hopper",
+      "nombre": 21
+    },
+    {
+      "valeur": "Giotto",
       "nombre": 21
     },
     {
@@ -50820,7 +66151,7 @@ export const FACETTES = {
       "nombre": 21
     },
     {
-      "valeur": "Jacques-Louis David",
+      "valeur": "Michel-Ange Buronarroti",
       "nombre": 20
     },
     {
@@ -50836,19 +66167,23 @@ export const FACETTES = {
       "nombre": 19
     },
     {
-      "valeur": "Sandro Botticelli",
+      "valeur": "Antoine Watteau",
       "nombre": 19
     },
     {
-      "valeur": "Le Caravage",
-      "nombre": 19
+      "valeur": "Giambattista Tiepolo",
+      "nombre": 18
     },
     {
-      "valeur": "Jean-Auguste-Dominique Ingres",
+      "valeur": "John Frederick Lewis",
       "nombre": 18
     },
     {
       "valeur": "Ivan Kramskoï",
+      "nombre": 18
+    },
+    {
+      "valeur": "Anne-Louis Girodet",
       "nombre": 18
     },
     {
@@ -50868,19 +66203,23 @@ export const FACETTES = {
       "nombre": 17
     },
     {
-      "valeur": "Paul Véronèse",
-      "nombre": 17
-    },
-    {
       "valeur": "Jean Siméon Chardin",
       "nombre": 17
     },
     {
-      "valeur": "Giotto",
-      "nombre": 16
+      "valeur": "Dante Gabriel Rossetti",
+      "nombre": 17
     },
     {
-      "valeur": "Raphaël",
+      "valeur": "Léonard de Vinci",
+      "nombre": 17
+    },
+    {
+      "valeur": "Lucas Cranach l'Ancien",
+      "nombre": 17
+    },
+    {
+      "valeur": "Annibale Carracci",
       "nombre": 16
     },
     {
@@ -50904,7 +66243,19 @@ export const FACETTES = {
       "nombre": 15
     },
     {
+      "valeur": "Antoine-Jean Gros",
+      "nombre": 15
+    },
+    {
+      "valeur": "William Blake",
+      "nombre": 15
+    },
+    {
       "valeur": "Émile Bernard",
+      "nombre": 15
+    },
+    {
+      "valeur": "Jérôme Bosch",
       "nombre": 15
     },
     {
@@ -50912,15 +66263,19 @@ export const FACETTES = {
       "nombre": 15
     },
     {
-      "valeur": "John William Waterhouse",
-      "nombre": 15
-    },
-    {
       "valeur": "Albrecht Dürer",
       "nombre": 15
     },
     {
+      "valeur": "Fernand Cormon",
+      "nombre": 14
+    },
+    {
       "valeur": "Élisabeth Vigée Le Brun",
+      "nombre": 14
+    },
+    {
+      "valeur": "Giuseppe Arcimboldo",
       "nombre": 14
     },
     {
@@ -50932,6 +66287,10 @@ export const FACETTES = {
       "nombre": 14
     },
     {
+      "valeur": "Rosso Fiorentino",
+      "nombre": 14
+    },
+    {
       "valeur": "Francisco de Zurbarán",
       "nombre": 14
     },
@@ -50940,7 +66299,15 @@ export const FACETTES = {
       "nombre": 14
     },
     {
+      "valeur": "Thomas Couture",
+      "nombre": 13
+    },
+    {
       "valeur": "Ivan Aïvazovski",
+      "nombre": 13
+    },
+    {
+      "valeur": "Alexandre-Gabriel Decamps",
       "nombre": 13
     },
     {
@@ -50960,6 +66327,10 @@ export const FACETTES = {
       "nombre": 13
     },
     {
+      "valeur": "Hans Holbein le Jeune",
+      "nombre": 13
+    },
+    {
       "valeur": "Lawrence Alma-Tadema",
       "nombre": 13
     },
@@ -50972,11 +66343,11 @@ export const FACETTES = {
       "nombre": 12
     },
     {
-      "valeur": "Dante Gabriel Rossetti",
+      "valeur": "Anders Andersen-Lundby",
       "nombre": 12
     },
     {
-      "valeur": "Anders Andersen-Lundby",
+      "valeur": "Angelica Kauffmann",
       "nombre": 12
     },
     {
@@ -50984,16 +66355,16 @@ export const FACETTES = {
       "nombre": 12
     },
     {
-      "valeur": "Frans Hals",
-      "nombre": 12
-    },
-    {
-      "valeur": "Artemisia Gentileschi",
+      "valeur": "Marià Fortuny",
       "nombre": 12
     },
     {
       "valeur": "Auguste Rodin",
       "nombre": 12
+    },
+    {
+      "valeur": "John Trumbull",
+      "nombre": 11
     },
     {
       "valeur": "Frank Bernard Dicksee",
@@ -51016,11 +66387,15 @@ export const FACETTES = {
       "nombre": 11
     },
     {
-      "valeur": "Le Tintoret",
+      "valeur": "Giorgione",
       "nombre": 11
     },
     {
       "valeur": "Frederic Leighton",
+      "nombre": 10
+    },
+    {
+      "valeur": "Joseph-Marie Vien",
       "nombre": 10
     },
     {
@@ -51032,7 +66407,7 @@ export const FACETTES = {
       "nombre": 10
     },
     {
-      "valeur": "Léonard de Vinci",
+      "valeur": "Sofonisba Anguissola",
       "nombre": 10
     },
     {
@@ -51040,7 +66415,15 @@ export const FACETTES = {
       "nombre": 9
     },
     {
+      "valeur": "Robert Campin",
+      "nombre": 9
+    },
+    {
       "valeur": "Jacob Philipp Hackert",
+      "nombre": 9
+    },
+    {
+      "valeur": "Rogier van der Weyden",
       "nombre": 9
     },
     {
@@ -51072,16 +66455,8 @@ export const FACETTES = {
       "nombre": 8
     },
     {
-      "valeur": "William Turner",
-      "nombre": 8
-    },
-    {
       "valeur": "Alessandro Bonvicino",
       "nombre": 8
-    },
-    {
-      "valeur": "Pierre Paul Rubens",
-      "nombre": 7
     },
     {
       "valeur": "Maurice-Quentin de La Tour",
@@ -51092,7 +66467,15 @@ export const FACETTES = {
       "nombre": 7
     },
     {
+      "valeur": "Édouard Detaille",
+      "nombre": 7
+    },
+    {
       "valeur": "Théodore Géricault",
+      "nombre": 7
+    },
+    {
+      "valeur": "Donatello",
       "nombre": 7
     },
     {
@@ -51104,10 +66487,6 @@ export const FACETTES = {
       "nombre": 7
     },
     {
-      "valeur": "Antoine van Dyck",
-      "nombre": 7
-    },
-    {
       "valeur": "Henri Regnault",
       "nombre": 6
     },
@@ -51116,11 +66495,11 @@ export const FACETTES = {
       "nombre": 6
     },
     {
-      "valeur": "John Everett Millais",
+      "valeur": "Giovanni Bellini",
       "nombre": 6
     },
     {
-      "valeur": "Giovanni Bellini",
+      "valeur": "Duccio di Buoninsegna",
       "nombre": 6
     },
     {
@@ -51133,6 +66512,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Le Pérugin",
+      "nombre": 6
+    },
+    {
+      "valeur": "Cimabue",
       "nombre": 6
     },
     {
@@ -51149,10 +66532,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Henri Rousseau",
-      "nombre": 6
-    },
-    {
-      "valeur": "John Constable",
       "nombre": 6
     },
     {
@@ -51216,10 +66595,6 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "Francisco de Goya",
-      "nombre": 4
-    },
-    {
       "valeur": "Jean-Charles Cazin",
       "nombre": 4
     },
@@ -51228,19 +66603,15 @@ export const FACETTES = {
       "nombre": 4
     },
     {
+      "valeur": "Benjamin West",
+      "nombre": 4
+    },
+    {
       "valeur": "Henri-Paul Motte",
       "nombre": 3
     },
     {
       "valeur": "Pieter Claesz",
-      "nombre": 3
-    },
-    {
-      "valeur": "Le Greco",
-      "nombre": 3
-    },
-    {
-      "valeur": "Hans Holbein le Jeune",
       "nombre": 3
     },
     {
@@ -51253,10 +66624,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Albert Maignan",
-      "nombre": 3
-    },
-    {
-      "valeur": "Edward Burne-Jones",
       "nombre": 3
     },
     {
@@ -51348,15 +66715,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Michel-Ange Buronarroti",
-      "nombre": 2
-    },
-    {
       "valeur": "Jean Émile Laboureur",
-      "nombre": 2
-    },
-    {
-      "valeur": "Annibale Carracci",
       "nombre": 2
     },
     {
@@ -51365,10 +66724,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Hiroshige",
-      "nombre": 2
-    },
-    {
-      "valeur": "Fernand Cormon",
       "nombre": 2
     },
     {
@@ -51500,7 +66855,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Robert Campin",
+      "valeur": "Maître de Flémalle",
       "nombre": 2
     },
     {
@@ -51520,10 +66875,6 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Benjamin West",
-      "nombre": 2
-    },
-    {
       "valeur": "Gaudenzio Ferrari",
       "nombre": 2
     },
@@ -51533,10 +66884,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Hans Baldung",
-      "nombre": 2
-    },
-    {
-      "valeur": "Nicolas Poussin",
       "nombre": 2
     },
     {
@@ -51669,10 +67016,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Claude-Guy Hallé",
-      "nombre": 1
-    },
-    {
-      "valeur": "Guido Reni",
       "nombre": 1
     },
     {
@@ -51812,14 +67155,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Bronzino",
-      "nombre": 1
-    },
-    {
-      "valeur": "Édouard Detaille",
-      "nombre": 1
-    },
-    {
       "valeur": "Alfred Philippe Roll",
       "nombre": 1
     },
@@ -51857,6 +67192,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Frans Post",
+      "nombre": 1
+    },
+    {
+      "valeur": "Monogrammiste de Brunswick",
       "nombre": 1
     },
     {
@@ -52272,10 +67611,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "William Blake",
-      "nombre": 1
-    },
-    {
       "valeur": "Eleanor Fortescue-Brickdale",
       "nombre": 1
     },
@@ -52293,10 +67628,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Johan Barthold Jongkind",
-      "nombre": 1
-    },
-    {
-      "valeur": "François Gérard",
       "nombre": 1
     },
     {
@@ -52480,10 +67811,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "François Boucher",
-      "nombre": 1
-    },
-    {
       "valeur": "Jacob van Ruisdael",
       "nombre": 1
     },
@@ -52508,15 +67835,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Jérôme Bosch",
-      "nombre": 1
-    },
-    {
-      "valeur": "Lucas Cranach l'Ancien",
-      "nombre": 1
-    },
-    {
       "valeur": "František Kupka",
+      "nombre": 1
+    },
+    {
+      "valeur": "Ginevra Cantofoli",
       "nombre": 1
     },
     {
@@ -52524,19 +67847,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Viviano Codazzi",
+      "nombre": 1
+    },
+    {
       "valeur": "Giovanni Francesco Romanelli",
       "nombre": 1
     },
     {
-      "valeur": "Marià Fortuny",
-      "nombre": 1
-    },
-    {
       "valeur": "George Stubbs",
-      "nombre": 1
-    },
-    {
-      "valeur": "Rogier van der Weyden",
       "nombre": 1
     },
     {
@@ -52549,10 +67868,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Charles-François Marchal",
-      "nombre": 1
-    },
-    {
-      "valeur": "Philippe de Champaigne",
       "nombre": 1
     },
     {
@@ -52576,11 +67891,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Rosso Fiorentino",
-      "nombre": 1
-    },
-    {
-      "valeur": "Parmigianino",
+      "valeur": "Lucas Cranach le Jeune",
       "nombre": 1
     },
     {
@@ -52616,11 +67927,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Giorgione",
+      "valeur": "Emmanuel Frémiet",
       "nombre": 1
     },
     {
-      "valeur": "Emmanuel Frémiet",
+      "valeur": "Domenico Tintoretto",
       "nombre": 1
     },
     {
@@ -52628,11 +67939,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Giambattista Tiepolo",
+      "valeur": "Alonso Sánchez Coello",
       "nombre": 1
     },
     {
-      "valeur": "Thomas Couture",
+      "valeur": "Alessandro Allori",
       "nombre": 1
     },
     {
@@ -52641,10 +67952,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Osman Hamdi Bey",
-      "nombre": 1
-    },
-    {
-      "valeur": "Donatello",
       "nombre": 1
     },
     {
@@ -52678,56 +67985,80 @@ export const FACETTES = {
     {
       "valeur": "Louis Welden Hawkins",
       "nombre": 1
+    },
+    {
+      "valeur": "Jacob Jordaens",
+      "nombre": 1
     }
   ],
   "musees": [
     {
       "valeur": "Musée d'Orsay",
-      "nombre": 748
+      "nombre": 754
     },
     {
       "valeur": "National Gallery",
-      "nombre": 280
+      "nombre": 322
     },
     {
       "valeur": "Art Institute of Chicago",
-      "nombre": 261
+      "nombre": 264
+    },
+    {
+      "valeur": "département des peintures du musée du Louvre",
+      "nombre": 190
+    },
+    {
+      "valeur": "Metropolitan Museum of Art",
+      "nombre": 134
+    },
+    {
+      "valeur": "À compléter",
+      "nombre": 106
+    },
+    {
+      "valeur": "musée du Prado",
+      "nombre": 98
     },
     {
       "valeur": "Musée d'Arts de Nantes",
       "nombre": 91
     },
     {
-      "valeur": "Metropolitan Museum of Art",
-      "nombre": 89
-    },
-    {
-      "valeur": "À compléter",
-      "nombre": 84
-    },
-    {
-      "valeur": "département des peintures du musée du Louvre",
+      "valeur": "National Gallery of Art",
       "nombre": 73
     },
     {
-      "valeur": "National Gallery of Art",
-      "nombre": 53
+      "valeur": "musée de l'Ermitage",
+      "nombre": 65
     },
     {
       "valeur": "Galerie Tretiakov",
       "nombre": 49
     },
     {
+      "valeur": "galerie des Offices",
+      "nombre": 45
+    },
+    {
       "valeur": "musée Jacquemart-André",
       "nombre": 44
     },
     {
-      "valeur": "musée de l'Ermitage",
-      "nombre": 38
+      "valeur": "musée d'Histoire de l'art de Vienne",
+      "nombre": 41
     },
     {
-      "valeur": "musée du Prado",
-      "nombre": 34
+      "valeur": "musée des Beaux-Arts de Boston",
+      "nombre": 35
+    },
+    {
+      "valeur": "Gemäldegalerie",
+      "nombre": 32
+    },
+    {
+      "valeur": "Collection de peintures de l'État de Bavière",
+      "nombre": 32
     },
     {
       "valeur": "Musée national d'Art moderne",
@@ -52738,15 +68069,27 @@ export const FACETTES = {
       "nombre": 29
     },
     {
-      "valeur": "musée des Beaux-Arts de Boston",
-      "nombre": 27
+      "valeur": "musée des Beaux-Arts Pouchkine",
+      "nombre": 26
+    },
+    {
+      "valeur": "musée des Beaux-Arts de la ville de Paris",
+      "nombre": 23
     },
     {
       "valeur": "Alte Nationalgalerie",
       "nombre": 23
     },
     {
-      "valeur": "musée d'Histoire de l'art de Vienne",
+      "valeur": "musée J. Paul Getty",
+      "nombre": 23
+    },
+    {
+      "valeur": "Philadelphia Museum of Art",
+      "nombre": 22
+    },
+    {
+      "valeur": "Nationalmuseum",
       "nombre": 21
     },
     {
@@ -52754,43 +68097,47 @@ export const FACETTES = {
       "nombre": 20
     },
     {
-      "valeur": "musée des Beaux-Arts Pouchkine",
-      "nombre": 20
-    },
-    {
-      "valeur": "galerie des Offices",
+      "valeur": "musée de Capodimonte",
       "nombre": 19
-    },
-    {
-      "valeur": "musée des Beaux-Arts de la ville de Paris",
-      "nombre": 18
     },
     {
       "valeur": "Musée national de Norvège",
       "nombre": 18
     },
     {
-      "valeur": "Nationalmuseum",
-      "nombre": 17
-    },
-    {
-      "valeur": "musée J. Paul Getty",
-      "nombre": 17
-    },
-    {
-      "valeur": "Collection de peintures de l'État de Bavière",
-      "nombre": 16
-    },
-    {
-      "valeur": "Philadelphia Museum of Art",
-      "nombre": 16
-    },
-    {
-      "valeur": "Gemäldegalerie",
-      "nombre": 15
+      "valeur": "Galeries de l'Académie",
+      "nombre": 18
     },
     {
       "valeur": "Musée des Beaux-Arts de Lyon",
+      "nombre": 18
+    },
+    {
+      "valeur": "Tate",
+      "nombre": 17
+    },
+    {
+      "valeur": "Rijksmuseum",
+      "nombre": 15
+    },
+    {
+      "valeur": "musée Thyssen-Bornemisza",
+      "nombre": 15
+    },
+    {
+      "valeur": "The Frick Collection",
+      "nombre": 14
+    },
+    {
+      "valeur": "musées royaux des Beaux-Arts de Belgique",
+      "nombre": 14
+    },
+    {
+      "valeur": "Musée d'Art d'Indianapolis",
+      "nombre": 14
+    },
+    {
+      "valeur": "Galeries nationales d'Écosse",
       "nombre": 14
     },
     {
@@ -52798,15 +68145,63 @@ export const FACETTES = {
       "nombre": 13
     },
     {
-      "valeur": "musées royaux des Beaux-Arts de Belgique",
-      "nombre": 12
+      "valeur": "musée de l’Histoire de France",
+      "nombre": 13
     },
     {
-      "valeur": "musée Thyssen-Bornemisza",
+      "valeur": "Collections d'Art d'État de Dresde",
+      "nombre": 13
+    },
+    {
+      "valeur": "Kunstmuseum Bâle",
+      "nombre": 13
+    },
+    {
+      "valeur": "musée Städel",
+      "nombre": 13
+    },
+    {
+      "valeur": "Wallace Collection",
+      "nombre": 13
+    },
+    {
+      "valeur": "Statens Museum for Kunst",
+      "nombre": 13
+    },
+    {
+      "valeur": "Galerie Palatine",
+      "nombre": 13
+    },
+    {
+      "valeur": "Cleveland Museum of Art",
+      "nombre": 13
+    },
+    {
+      "valeur": "musée Condé",
       "nombre": 12
     },
     {
       "valeur": "musée Wallraf-Richartz",
+      "nombre": 12
+    },
+    {
+      "valeur": "palais des Beaux-Arts de Lille",
+      "nombre": 12
+    },
+    {
+      "valeur": "Brooklyn Museum",
+      "nombre": 11
+    },
+    {
+      "valeur": "musée national d'Art de Catalogne",
+      "nombre": 11
+    },
+    {
+      "valeur": "Royal Collection",
+      "nombre": 11
+    },
+    {
+      "valeur": "Fogg Art Museum",
       "nombre": 11
     },
     {
@@ -52814,31 +68209,27 @@ export const FACETTES = {
       "nombre": 11
     },
     {
-      "valeur": "Kunstmuseum Bâle",
-      "nombre": 11
-    },
-    {
-      "valeur": "Galeries nationales d'Écosse",
-      "nombre": 11
-    },
-    {
       "valeur": "Österreichische Galerie Belvedere",
       "nombre": 11
     },
     {
-      "valeur": "Rijksmuseum",
+      "valeur": "Smithsonian American Art Museum",
+      "nombre": 11
+    },
+    {
+      "valeur": "collection Borghèse",
       "nombre": 10
     },
     {
-      "valeur": "palais des Beaux-Arts de Lille",
+      "valeur": "pinacothèque de Brera",
       "nombre": 10
     },
     {
-      "valeur": "Statens Museum for Kunst",
+      "valeur": "musée des Beaux-Arts de Houston",
       "nombre": 10
     },
     {
-      "valeur": "Cleveland Museum of Art",
+      "valeur": "centre d'art britannique de Yale",
       "nombre": 10
     },
     {
@@ -52846,7 +68237,15 @@ export const FACETTES = {
       "nombre": 9
     },
     {
+      "valeur": "Lady Lever Art Gallery",
+      "nombre": 9
+    },
+    {
       "valeur": "Musée Fabre",
+      "nombre": 9
+    },
+    {
+      "valeur": "musée de Grenoble",
       "nombre": 9
     },
     {
@@ -52854,19 +68253,31 @@ export const FACETTES = {
       "nombre": 9
     },
     {
-      "valeur": "musée des Beaux-Arts de Houston",
+      "valeur": "musée royal des Beaux-Arts d'Anvers",
       "nombre": 9
     },
     {
-      "valeur": "Collections d'Art d'État de Dresde",
+      "valeur": "Victoria and Albert Museum",
       "nombre": 9
     },
     {
-      "valeur": "musée Städel",
+      "valeur": "Birmingham Museums Trust",
       "nombre": 9
+    },
+    {
+      "valeur": "Detroit Institute of Arts",
+      "nombre": 9
+    },
+    {
+      "valeur": "Manchester City Art Galleries",
+      "nombre": 8
     },
     {
       "valeur": "musée Rodin",
+      "nombre": 8
+    },
+    {
+      "valeur": "Galerie nationale de Prague",
       "nombre": 8
     },
     {
@@ -52874,11 +68285,27 @@ export const FACETTES = {
       "nombre": 8
     },
     {
+      "valeur": "Mauritshuis",
+      "nombre": 8
+    },
+    {
+      "valeur": "Galerie nationale d'art ancien",
+      "nombre": 8
+    },
+    {
       "valeur": "collection Jean-Walter-et-Paul-Guillaume",
       "nombre": 8
     },
     {
-      "valeur": "Musée d'Art d'Indianapolis",
+      "valeur": "Fitzwilliam Museum",
+      "nombre": 8
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Budapest",
+      "nombre": 8
+    },
+    {
+      "valeur": "Kunsthalle de Hambourg",
       "nombre": 8
     },
     {
@@ -52890,19 +68317,31 @@ export const FACETTES = {
       "nombre": 7
     },
     {
+      "valeur": "Clark Art Institute",
+      "nombre": 7
+    },
+    {
       "valeur": "Musée du Louvre",
       "nombre": 7
     },
     {
-      "valeur": "The Frick Collection",
+      "valeur": "musée d'art de São Paulo",
       "nombre": 7
     },
     {
-      "valeur": "Galeries de l'Académie",
+      "valeur": "Walker Art Gallery",
       "nombre": 7
     },
     {
-      "valeur": "Kunsthalle de Hambourg",
+      "valeur": "Yale University Art Gallery",
+      "nombre": 7
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Nancy",
+      "nombre": 7
+    },
+    {
+      "valeur": "Galerie nationale d'Irlande",
       "nombre": 7
     },
     {
@@ -52910,24 +68349,24 @@ export const FACETTES = {
       "nombre": 7
     },
     {
+      "valeur": "musées des Beaux-Arts de San Francisco",
+      "nombre": 7
+    },
+    {
       "valeur": "musée Sorolla",
       "nombre": 7
     },
     {
-      "valeur": "Smithsonian American Art Museum",
+      "valeur": "Minneapolis Institute of Art",
       "nombre": 7
     },
     {
-      "valeur": "collection Borghèse",
+      "valeur": "musée des Beaux-Arts de Strasbourg",
       "nombre": 7
     },
     {
       "valeur": "collection du musée des Beaux-Arts de Brest",
       "nombre": 7
-    },
-    {
-      "valeur": "Clark Art Institute",
-      "nombre": 6
     },
     {
       "valeur": "Hilma af Klint Foundation",
@@ -52938,11 +68377,19 @@ export const FACETTES = {
       "nombre": 6
     },
     {
-      "valeur": "Brooklyn Museum",
+      "valeur": "Galerie Borghèse",
       "nombre": 6
     },
     {
-      "valeur": "musée d'art de São Paulo",
+      "valeur": "Galerie Doria-Pamphilj",
+      "nombre": 6
+    },
+    {
+      "valeur": "Phillips Collection",
+      "nombre": 6
+    },
+    {
+      "valeur": "galerie Courtauld",
       "nombre": 6
     },
     {
@@ -52950,27 +68397,31 @@ export const FACETTES = {
       "nombre": 6
     },
     {
-      "valeur": "Fogg Art Museum",
+      "valeur": "musée Soumaya",
       "nombre": 6
     },
     {
-      "valeur": "Mauritshuis",
+      "valeur": "musée des Beaux-Arts de Bordeaux",
       "nombre": 6
     },
     {
-      "valeur": "musées des Beaux-Arts de San Francisco",
+      "valeur": "musée d'Art du comté de Los Angeles",
       "nombre": 6
     },
     {
-      "valeur": "Galerie Palatine",
+      "valeur": "musées du Vatican",
       "nombre": 6
     },
     {
-      "valeur": "centre d'art britannique de Yale",
+      "valeur": "musée d'art Nelson-Atkins",
       "nombre": 6
     },
     {
-      "valeur": "Detroit Institute of Arts",
+      "valeur": "National Portrait Gallery",
+      "nombre": 6
+    },
+    {
+      "valeur": "Scuola Grande de San Rocco",
       "nombre": 6
     },
     {
@@ -52978,15 +68429,7 @@ export const FACETTES = {
       "nombre": 6
     },
     {
-      "valeur": "Galerie nationale de Prague",
-      "nombre": 5
-    },
-    {
-      "valeur": "Galerie Borghèse",
-      "nombre": 5
-    },
-    {
-      "valeur": "musée national d'Art de Catalogne",
+      "valeur": "Pinacothèque nationale de Bologne",
       "nombre": 5
     },
     {
@@ -52998,23 +68441,23 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "Royal Collection",
+      "valeur": "musée Isabella-Stewart-Gardner",
       "nombre": 5
     },
     {
-      "valeur": "Phillips Collection",
+      "valeur": "Musée national du Bargello",
       "nombre": 5
     },
     {
-      "valeur": "musée de Capodimonte",
+      "valeur": "musée national du Victoria",
       "nombre": 5
     },
     {
-      "valeur": "Yale University Art Gallery",
+      "valeur": "École nationale supérieure des beaux-arts",
       "nombre": 5
     },
     {
-      "valeur": "musée des Beaux-Arts de Nancy",
+      "valeur": "National Trust",
       "nombre": 5
     },
     {
@@ -53022,19 +68465,27 @@ export const FACETTES = {
       "nombre": 5
     },
     {
+      "valeur": "musée des Beaux-Arts de Rouen",
+      "nombre": 5
+    },
+    {
+      "valeur": "musée des Augustins de Toulouse",
+      "nombre": 5
+    },
+    {
       "valeur": "collection du musée Gustave-Moreau",
       "nombre": 5
     },
     {
-      "valeur": "musée royal des Beaux-Arts d'Anvers",
+      "valeur": "basilique Saint-Pierre",
       "nombre": 5
     },
     {
-      "valeur": "Tate",
+      "valeur": "Galerie d'art de Nouvelle-Galles du Sud",
       "nombre": 5
     },
     {
-      "valeur": "Minneapolis Institute of Art",
+      "valeur": "musée d'Art Kimbell",
       "nombre": 5
     },
     {
@@ -53046,7 +68497,7 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "musée d'art Nelson-Atkins",
+      "valeur": "chapelle des Scrovegni",
       "nombre": 5
     },
     {
@@ -53055,6 +68506,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée de Vienne",
+      "nombre": 4
+    },
+    {
+      "valeur": "musée national de Poznań",
       "nombre": 4
     },
     {
@@ -53070,7 +68525,7 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "Manchester City Art Galleries",
+      "valeur": "musée d'art et d'histoire de Narbonne",
       "nombre": 4
     },
     {
@@ -53078,7 +68533,31 @@ export const FACETTES = {
       "nombre": 4
     },
     {
+      "valeur": "Pinacothèque vaticane",
+      "nombre": 4
+    },
+    {
+      "valeur": "Musée d'Art de Columbus",
+      "nombre": 4
+    },
+    {
+      "valeur": "département des sculptures du musée du Louvre",
+      "nombre": 4
+    },
+    {
       "valeur": "musée départemental Maurice-Denis",
+      "nombre": 4
+    },
+    {
+      "valeur": "musée d'art moderne André-Malraux",
+      "nombre": 4
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Reims",
+      "nombre": 4
+    },
+    {
+      "valeur": "musée Toulouse-Lautrec",
       "nombre": 4
     },
     {
@@ -53090,19 +68569,7 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "Walker Art Gallery",
-      "nombre": 4
-    },
-    {
-      "valeur": "pinacothèque de Brera",
-      "nombre": 4
-    },
-    {
-      "valeur": "Galerie Doria-Pamphilj",
-      "nombre": 4
-    },
-    {
-      "valeur": "galerie Courtauld",
+      "valeur": "Royal Academy",
       "nombre": 4
     },
     {
@@ -53110,7 +68577,15 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "Fitzwilliam Museum",
+      "valeur": "musée Girodet",
+      "nombre": 4
+    },
+    {
+      "valeur": "château de Versailles",
+      "nombre": 4
+    },
+    {
+      "valeur": "Carnegie Museum of Art",
       "nombre": 4
     },
     {
@@ -53126,27 +68601,19 @@ export const FACETTES = {
       "nombre": 4
     },
     {
+      "valeur": "musée des Beaux-Arts de Rennes",
+      "nombre": 4
+    },
+    {
       "valeur": "musée national centre d'art Reina Sofía",
       "nombre": 4
     },
     {
-      "valeur": "basilique Saint-Pierre",
+      "valeur": "Musée des beaux-arts de Montréal",
       "nombre": 4
     },
     {
-      "valeur": "musée Soumaya",
-      "nombre": 4
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Bordeaux",
-      "nombre": 4
-    },
-    {
-      "valeur": "musée d'Art du comté de Los Angeles",
-      "nombre": 4
-    },
-    {
-      "valeur": "Wallace Collection",
+      "valeur": "musée d'Art de Ponce",
       "nombre": 4
     },
     {
@@ -53158,19 +68625,15 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "musée des Beaux-Arts de Budapest",
-      "nombre": 4
-    },
-    {
-      "valeur": "musée de Grenoble",
-      "nombre": 4
-    },
-    {
-      "valeur": "musée de l’Histoire de France",
+      "valeur": "basilique Saint-François",
       "nombre": 4
     },
     {
       "valeur": "Musée Marmottan Monet",
+      "nombre": 4
+    },
+    {
+      "valeur": "Ashmolean Museum",
       "nombre": 4
     },
     {
@@ -53182,11 +68645,15 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "musée des Beaux-Arts de Caen",
+      "nombre": 3
+    },
+    {
       "valeur": "The Hispanic Society of America",
       "nombre": 3
     },
     {
-      "valeur": "Lady Lever Art Gallery",
+      "valeur": "musée d'Art de l'université de Princeton",
       "nombre": 3
     },
     {
@@ -53198,11 +68665,11 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "département des sculptures du musée du Louvre",
+      "valeur": "Staatsgalerie Stuttgart",
       "nombre": 3
     },
     {
-      "valeur": "musée Isabella-Stewart-Gardner",
+      "valeur": "musée Unterlinden",
       "nombre": 3
     },
     {
@@ -53210,7 +68677,19 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Museo dell'Opera del Duomo",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée Ingres-Bourdelle",
+      "nombre": 3
+    },
+    {
       "valeur": "musée des Beaux-Arts de Quimper",
+      "nombre": 3
+    },
+    {
+      "valeur": "chapelle Sixtine",
       "nombre": 3
     },
     {
@@ -53218,15 +68697,15 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "musée Bonnat-Helleu",
+      "nombre": 3
+    },
+    {
       "valeur": "Richard Green Fine Paintings",
       "nombre": 3
     },
     {
-      "valeur": "musée d'art moderne André-Malraux",
-      "nombre": 3
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Reims",
+      "valeur": "musée Herzog Anton Ulrich",
       "nombre": 3
     },
     {
@@ -53234,11 +68713,15 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "École nationale supérieure des beaux-arts",
+      "valeur": "Harris Museum",
       "nombre": 3
     },
     {
-      "valeur": "Royal Academy",
+      "valeur": "Royal Holloway",
+      "nombre": 3
+    },
+    {
+      "valeur": "Russell-Cotes Art Gallery & Museum",
       "nombre": 3
     },
     {
@@ -53246,11 +68729,27 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "musée des Beaux-Arts de Leipzig",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée Cognacq-Jay",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Dijon",
+      "nombre": 3
+    },
+    {
       "valeur": "musée d'Art moderne de Troyes",
       "nombre": 3
     },
     {
-      "valeur": "Galerie nationale d'art ancien",
+      "valeur": "musée Thomas-Henry",
+      "nombre": 3
+    },
+    {
+      "valeur": "Norton Simon Museum",
       "nombre": 3
     },
     {
@@ -53266,11 +68765,27 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Musée d'Art de Toledo",
+      "nombre": 3
+    },
+    {
+      "valeur": "Galerie nationale de Parme",
+      "nombre": 3
+    },
+    {
       "valeur": "villa Flora",
       "nombre": 3
     },
     {
+      "valeur": "musée Granet",
+      "nombre": 3
+    },
+    {
       "valeur": "Kunstsammlung Nordrhein-Westfalen",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée national du Château de Fontainebleau",
       "nombre": 3
     },
     {
@@ -53286,11 +68801,7 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "Carnegie Museum of Art",
-      "nombre": 3
-    },
-    {
-      "valeur": "Galerie d'art de Nouvelle-Galles du Sud",
+      "valeur": "musée des Beaux-Arts et d'Archéologie de Besançon",
       "nombre": 3
     },
     {
@@ -53302,11 +68813,15 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "monastère royal de San Lorenzo de El Escorial",
+      "nombre": 3
+    },
+    {
       "valeur": "église Saint-Louis-des-Français",
       "nombre": 3
     },
     {
-      "valeur": "Victoria and Albert Museum",
+      "valeur": "musée national de l'Art occidental",
       "nombre": 3
     },
     {
@@ -53314,19 +68829,19 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "National Portrait Gallery",
+      "valeur": "musées du Capitole",
       "nombre": 3
     },
     {
-      "valeur": "basilique Saint-François",
-      "nombre": 3
-    },
-    {
-      "valeur": "musée Toulouse-Lautrec",
+      "valeur": "Académie royale des beaux-arts Saint-Ferdinand",
       "nombre": 3
     },
     {
       "valeur": "Galerie Nationale d'Art Moderne et Contemporain",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Pau",
       "nombre": 3
     },
     {
@@ -53338,6 +68853,10 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Delaware Art Museum",
+      "nombre": 3
+    },
+    {
       "valeur": "Institut Courtauld",
       "nombre": 3
     },
@@ -53346,12 +68865,16 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "Galerie nationale d'Irlande",
+      "valeur": "Rhode Island School of Design Museum",
       "nombre": 3
     },
     {
       "valeur": "maison de Victor Hugo",
       "nombre": 3
+    },
+    {
+      "valeur": "musée Carnavalet",
+      "nombre": 2
     },
     {
       "valeur": "musée Léon-Dierx",
@@ -53370,7 +68893,15 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée d'Art de l'université de Princeton",
+      "valeur": "musée des Beaux-Arts de Carcassonne",
+      "nombre": 2
+    },
+    {
+      "valeur": "York Art Gallery",
+      "nombre": 2
+    },
+    {
+      "valeur": "musées d'art de Harvard",
       "nombre": 2
     },
     {
@@ -53382,19 +68913,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée d'art et d'histoire de Narbonne",
-      "nombre": 2
-    },
-    {
       "valeur": "Galerie nationale d'art d'Aïvazovski",
-      "nombre": 2
-    },
-    {
-      "valeur": "Musée d'Art de Columbus",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée Unterlinden",
       "nombre": 2
     },
     {
@@ -53406,11 +68925,19 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Residenzgalerie",
+      "nombre": 2
+    },
+    {
       "valeur": "musée Poldi-Pezzoli",
       "nombre": 2
     },
     {
       "valeur": "Bristol City Museum and Art Gallery",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée de Picardie",
       "nombre": 2
     },
     {
@@ -53422,15 +68949,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée Bonnat-Helleu",
-      "nombre": 2
-    },
-    {
       "valeur": "musée Paul-Dini de Villefranche-sur-Saône",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée national de Poznań",
       "nombre": 2
     },
     {
@@ -53442,19 +68961,23 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Royal Holloway",
+      "valeur": "château de Compiègne",
       "nombre": 2
     },
     {
-      "valeur": "Russell-Cotes Art Gallery & Museum",
+      "valeur": "Sudley House",
       "nombre": 2
     },
     {
-      "valeur": "National Trust",
+      "valeur": "Southampton City Art Gallery",
       "nombre": 2
     },
     {
-      "valeur": "musée des Beaux-Arts de Leipzig",
+      "valeur": "Sheffield Galleries and Museums Trust",
+      "nombre": 2
+    },
+    {
+      "valeur": "Laing Art Gallery",
       "nombre": 2
     },
     {
@@ -53462,7 +68985,11 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée Cognacq-Jay",
+      "valeur": "Collezioni comunali d'Arte",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée des Beaux-Arts et d'Archéologie de Troyes",
       "nombre": 2
     },
     {
@@ -53494,6 +69021,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "musée Napoléon-Ier",
+      "nombre": 2
+    },
+    {
       "valeur": "Museo civico Luigi Bailo",
       "nombre": 2
     },
@@ -53510,7 +69041,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée des Augustins de Toulouse",
+      "valeur": "musée Amon Carter",
       "nombre": 2
     },
     {
@@ -53518,7 +69049,11 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Musée d'Art de Toledo",
+      "valeur": "Dulwich Picture Gallery",
+      "nombre": 2
+    },
+    {
+      "valeur": "British Museum",
       "nombre": 2
     },
     {
@@ -53530,15 +69065,11 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Musée d'Art de Birmingham",
+      "nombre": 2
+    },
+    {
       "valeur": "collection de la maison d'Orléans",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Rouen",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée d'Art de Ponce",
       "nombre": 2
     },
     {
@@ -53550,7 +69081,19 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Musée d'Art de Denver",
+      "nombre": 2
+    },
+    {
+      "valeur": "collection privée",
+      "nombre": 2
+    },
+    {
       "valeur": "Dayton Art Institute",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée d'art d'Auckland",
       "nombre": 2
     },
     {
@@ -53562,6 +69105,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "château de Charlottenbourg",
+      "nombre": 2
+    },
+    {
       "valeur": "Musée des beaux-arts du Canada",
       "nombre": 2
     },
@@ -53570,19 +69117,23 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée Condé",
+      "valeur": "musée Lazaro Galdiano",
       "nombre": 2
     },
     {
-      "valeur": "musée national de l'Art occidental",
+      "valeur": "Palazzo Bianco",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Séville",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée des beaux-arts de Gand",
       "nombre": 2
     },
     {
       "valeur": "musée national de Varsovie",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée d'Art Kimbell",
       "nombre": 2
     },
     {
@@ -53602,6 +69153,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "cathédrale Notre-Dame de Paris",
+      "nombre": 2
+    },
+    {
       "valeur": "Worcester Art Museum",
       "nombre": 2
     },
@@ -53610,7 +69165,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée des Beaux-Arts de Strasbourg",
+      "valeur": "rotonde du Capitole des États-Unis",
       "nombre": 2
     },
     {
@@ -53618,7 +69173,11 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "musée des Beaux-Arts de Pau",
+      "valeur": "musée de Tessé",
+      "nombre": 2
+    },
+    {
+      "valeur": "Burghley House",
       "nombre": 2
     },
     {
@@ -53627,6 +69186,14 @@ export const FACETTES = {
     },
     {
       "valeur": "Ordrupgaard",
+      "nombre": 2
+    },
+    {
+      "valeur": "Townley Hall",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée Jean-Léon-Gérôme",
       "nombre": 2
     },
     {
@@ -53642,7 +69209,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Delaware Art Museum",
+      "valeur": "galerie d'art d'Australie-Méridionale",
       "nombre": 2
     },
     {
@@ -53654,15 +69221,19 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Pinacothèque nationale d'Athènes",
+      "nombre": 2
+    },
+    {
       "valeur": "Musée d'Art régional de Voronej",
       "nombre": 2
     },
     {
-      "valeur": "musée des Beaux-Arts de Rennes",
+      "valeur": "Hospital de la Caridad de Illescas",
       "nombre": 2
     },
     {
-      "valeur": "Rhode Island School of Design Museum",
+      "valeur": "musée Frans-Hals",
       "nombre": 2
     },
     {
@@ -53671,6 +69242,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Barber Institute of Fine Arts",
+      "nombre": 2
+    },
+    {
+      "valeur": "Collection Mesdag",
       "nombre": 2
     },
     {
@@ -53686,15 +69261,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Vanderbilt University Fine Arts Gallery",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/c99d3e7d47802ca8a60b45625afe1c98",
       "nombre": 1
     },
     {
       "valeur": "musée d'art (bâtiment)",
-      "nombre": 1
-    },
-    {
-      "valeur": "musée Carnavalet",
       "nombre": 1
     },
     {
@@ -53790,14 +69365,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée des Beaux-Arts de Carcassonne",
-      "nombre": 1
-    },
-    {
-      "valeur": "York Art Gallery",
-      "nombre": 1
-    },
-    {
       "valeur": "château de Wolfsgarten",
       "nombre": 1
     },
@@ -53807,6 +69374,14 @@ export const FACETTES = {
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/d125705252417745d8aee74c34518aee",
+      "nombre": 1
+    },
+    {
+      "valeur": "église Santa Maria della Concezione dei Cappuccini",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Massey",
       "nombre": 1
     },
     {
@@ -53822,11 +69397,23 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/0747fe1232cbce9eb073cf0e8e6e533b",
+      "nombre": 1
+    },
+    {
       "valeur": "église inférieure",
       "nombre": 1
     },
     {
       "valeur": "cathédrale d'Orihuela",
+      "nombre": 1
+    },
+    {
+      "valeur": "église Ognissanti",
+      "nombre": 1
+    },
+    {
+      "valeur": "Académie Carrara",
       "nombre": 1
     },
     {
@@ -53930,7 +69517,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée Herzog Anton Ulrich",
+      "valeur": "palais royal de Varsovie",
+      "nombre": 1
+    },
+    {
+      "valeur": "université de Stockholm",
       "nombre": 1
     },
     {
@@ -53938,7 +69529,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "château de Compiègne",
+      "valeur": "église San Lorenzo de Sansepolcro",
+      "nombre": 1
+    },
+    {
+      "valeur": "Whitworth Art Gallery",
       "nombre": 1
     },
     {
@@ -53946,15 +69541,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Sudley House",
-      "nombre": 1
-    },
-    {
       "valeur": "Glasgow Museums Resource Centre",
-      "nombre": 1
-    },
-    {
-      "valeur": "Harris Museum",
       "nombre": 1
     },
     {
@@ -53966,7 +69553,23 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Cartwright Hall Art Gallery",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Masséna",
+      "nombre": 1
+    },
+    {
+      "valeur": "musées civiques de Padoue",
+      "nombre": 1
+    },
+    {
       "valeur": "Williamson Art Gallery and Museum",
+      "nombre": 1
+    },
+    {
+      "valeur": "résidence de Munich",
       "nombre": 1
     },
     {
@@ -53975,6 +69578,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Segantini Museum (Collection)",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée des Beaux-Arts d'Agen",
       "nombre": 1
     },
     {
@@ -53990,15 +69597,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Musée national d'Art ancien",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/8a524cab677c23139022155b6fce562a",
       "nombre": 1
     },
     {
       "valeur": "musée Antoine-Lécuyer",
-      "nombre": 1
-    },
-    {
-      "valeur": "Collezioni comunali d'Arte",
       "nombre": 1
     },
     {
@@ -54022,7 +69629,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "palais Colonna",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/0df578467c58c242460959480e813b9d",
+      "nombre": 1
+    },
+    {
+      "valeur": "palais de la Seigneurie",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/26a47497fb968789b30a4e1fc46d1d5d",
       "nombre": 1
     },
     {
@@ -54031,6 +69650,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée Orientaliste",
+      "nombre": 1
+    },
+    {
+      "valeur": "église Santa Maria delle Grazie de Milan",
       "nombre": 1
     },
     {
@@ -54090,6 +69713,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/aff23b82819f6b2b40e3031e2e9d71f8",
+      "nombre": 1
+    },
+    {
       "valeur": "musée des Beaux-Arts d'Orléans",
       "nombre": 1
     },
@@ -54099,10 +69726,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'Art moderne et contemporain de Saint-Étienne Métropole",
-      "nombre": 1
-    },
-    {
-      "valeur": "musée des Beaux-Arts et d'Archéologie de Troyes",
       "nombre": 1
     },
     {
@@ -54126,6 +69749,14 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "The Knohl Collection",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/bc1f7a4d58f03c9402cea713bd6f5311",
+      "nombre": 1
+    },
+    {
       "valeur": "musèe McLean",
       "nombre": 1
     },
@@ -54135,10 +69766,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée des Beaux-Arts du Liechtenstein",
-      "nombre": 1
-    },
-    {
-      "valeur": "musée Ingres-Bourdelle",
       "nombre": 1
     },
     {
@@ -54155,6 +69782,10 @@ export const FACETTES = {
     },
     {
       "valeur": "bibliothèque-musée de l'Opéra",
+      "nombre": 1
+    },
+    {
+      "valeur": "Académie des beaux-arts de Vienne",
       "nombre": 1
     },
     {
@@ -54182,11 +69813,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/733cd3dd6be422aac6acd2ad5bbec12f",
+      "nombre": 1
+    },
+    {
       "valeur": "musée départemental d'Art ancien et contemporain",
       "nombre": 1
     },
     {
       "valeur": "département des antiquités grecques, étrusques et romaines du musée du Louvre",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée de Cahors Henri-Martin",
       "nombre": 1
     },
     {
@@ -54198,7 +69837,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Musée de Sainte-Verdiana",
+      "nombre": 1
+    },
+    {
+      "valeur": "Picture gallery of the Girolamini",
+      "nombre": 1
+    },
+    {
       "valeur": "Moscou",
+      "nombre": 1
+    },
+    {
+      "valeur": "Gemäldegalerie Alte Meister",
       "nombre": 1
     },
     {
@@ -54214,15 +69865,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/015d4b3db9319d710842f198a1dae391",
+      "nombre": 1
+    },
+    {
       "valeur": "MAK – Musée autrichien d’arts appliqués / art contemporain",
       "nombre": 1
     },
     {
       "valeur": "Herbert Art Gallery and Museum",
-      "nombre": 1
-    },
-    {
-      "valeur": "Dulwich Picture Gallery",
       "nombre": 1
     },
     {
@@ -54246,7 +69897,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Galerie nationale de Parme",
+      "valeur": "Royal Museums Greenwich",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée d'Amsterdam",
       "nombre": 1
     },
     {
@@ -54254,15 +69909,23 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Galleria dell'Accademia de Florence",
+      "nombre": 1
+    },
+    {
       "valeur": "Museum für Kunst und Kulturgeschichte",
       "nombre": 1
     },
     {
-      "valeur": "Pinacothèque vaticane",
+      "valeur": "Albertina",
       "nombre": 1
     },
     {
-      "valeur": "Albertina",
+      "valeur": "palais du Vatican",
+      "nombre": 1
+    },
+    {
+      "valeur": "château des Sforza",
       "nombre": 1
     },
     {
@@ -54275,6 +69938,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Louvre Abou Dabi",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée départemental de l'Oise",
       "nombre": 1
     },
     {
@@ -54302,7 +69969,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Residenzgalerie",
+      "valeur": "National Museums Liverpool",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/dc679f82c92d83b7e06fac54711b2253",
       "nombre": 1
     },
     {
@@ -54310,7 +69981,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Bildergalerie",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/d3f80b9afe0abd983890f19ab9cc5ba0",
+      "nombre": 1
+    },
+    {
+      "valeur": "basilique Saint-Pierre-aux-Liens",
       "nombre": 1
     },
     {
@@ -54334,19 +70013,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée Amon Carter",
-      "nombre": 1
-    },
-    {
-      "valeur": "Musée d'Art de Denver",
-      "nombre": 1
-    },
-    {
       "valeur": "Timken Museum of Art",
-      "nombre": 1
-    },
-    {
-      "valeur": "collection privée",
       "nombre": 1
     },
     {
@@ -54355,10 +70022,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Dixon Gallery and Gardens",
-      "nombre": 1
-    },
-    {
-      "valeur": "Musée des beaux-arts de Montréal",
       "nombre": 1
     },
     {
@@ -54378,7 +70041,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Laing Art Gallery",
+      "valeur": "collection Rosenwald",
       "nombre": 1
     },
     {
@@ -54394,6 +70057,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Musée et domaine champêtre de Winterthur",
+      "nombre": 1
+    },
+    {
       "valeur": "Randers Kunstmuseum. Danemark",
       "nombre": 1
     },
@@ -54406,11 +70073,23 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/38656f600af273c568aa85c2e20e4c3b",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/68e380bbf31317a085fa5482f96b38fe",
       "nombre": 1
     },
     {
+      "valeur": "Forbes Galleries",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/39a4d2497f518d29543b2439f42b4327",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/ae79960f7ccb53d8c61269f2d186dec5",
       "nombre": 1
     },
     {
@@ -54426,7 +70105,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "basilique de la Minerve",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/a89d8241e05a70b789fd136194928067",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/ecf8b848f403ea3485aa97b116dd0b3f",
+      "nombre": 1
+    },
+    {
+      "valeur": "Musée d'Ipswich",
       "nombre": 1
     },
     {
@@ -54434,7 +70125,27 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Galerie Strossmayer des maîtres anciens",
+      "nombre": 1
+    },
+    {
       "valeur": "Galerie nationale des beaux-arts",
+      "nombre": 1
+    },
+    {
+      "valeur": "bibliothèque nationale du pays de Galles",
+      "nombre": 1
+    },
+    {
+      "valeur": "château de Łańcut",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/1cdea361443614021cc0a4ac2203630a",
+      "nombre": 1
+    },
+    {
+      "valeur": "Cook collection",
       "nombre": 1
     },
     {
@@ -54442,11 +70153,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "http://www.wikidata.org/.well-known/genid/6bbbbb0b387ebca1b8be43e88832f5cd",
+      "valeur": "Galería de Colecciones Reales",
       "nombre": 1
     },
     {
-      "valeur": "musée des Beaux-Arts de Séville",
+      "valeur": "pinacothèque Ambrosienne",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/6bbbbb0b387ebca1b8be43e88832f5cd",
       "nombre": 1
     },
     {
@@ -54462,7 +70177,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée des beaux-arts de Gand",
+      "valeur": "basilique San Domenico",
       "nombre": 1
     },
     {
@@ -54482,11 +70197,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée des Beaux-Arts de Virginie",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée Calouste-Gulbenkian",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/e029b962bd81687470b7de52fe6930c4",
       "nombre": 1
     },
     {
-      "valeur": "Norton Simon Museum",
+      "valeur": "http://www.wikidata.org/.well-known/genid/fa0f7513d56e32b7bd76a9d82e09ce17",
       "nombre": 1
     },
     {
@@ -54494,11 +70217,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "cathédrale Notre-Dame d'Anvers",
+      "nombre": 1
+    },
+    {
+      "valeur": "cathédrale Sainte-Marie de Tolède",
+      "nombre": 1
+    },
+    {
       "valeur": "co-cathédrale Saint-Jean",
       "nombre": 1
     },
     {
-      "valeur": "musée d'art d'Auckland",
+      "valeur": "musée d'Art Roger-Quilliot",
       "nombre": 1
     },
     {
@@ -54522,6 +70253,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/15c4d9cd3f10780ae3f1a20ff6a72a16",
+      "nombre": 1
+    },
+    {
       "valeur": "Kenwood House",
       "nombre": 1
     },
@@ -54530,11 +70265,27 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Pinacothèque de l'État de São Paulo",
+      "nombre": 1
+    },
+    {
       "valeur": "Museum Kunstpalast",
       "nombre": 1
     },
     {
+      "valeur": "Palazzo Cattaneo Adorno",
+      "nombre": 1
+    },
+    {
       "valeur": "Nouveau Palais",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/a8ff9e6de4673eb61133466a77fa3c3e",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée de la Légion d'honneur",
       "nombre": 1
     },
     {
@@ -54543,6 +70294,22 @@ export const FACETTES = {
     },
     {
       "valeur": "Singer Laren",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/528109b706d64fdfeed2c4d581361c28",
+      "nombre": 1
+    },
+    {
+      "valeur": "église San Salvador",
+      "nombre": 1
+    },
+    {
+      "valeur": "École militaire",
+      "nombre": 1
+    },
+    {
+      "valeur": "Musée d'Histoire de la médecine (Paris)",
       "nombre": 1
     },
     {
@@ -54558,11 +70325,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/a311ece6c5cef3bf738531d0f2a64560",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/b6b421d8d8a743574ab43deaefc61f78",
       "nombre": 1
     },
     {
-      "valeur": "château de Versailles",
+      "valeur": "Frye Art Museum",
+      "nombre": 1
+    },
+    {
+      "valeur": "Capitole des États-Unis",
       "nombre": 1
     },
     {
@@ -54571,6 +70346,10 @@ export const FACETTES = {
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/a90283a41c3f0d07302a35b098906aaf",
+      "nombre": 1
+    },
+    {
+      "valeur": "église cathédrale Saint-Vincent de Mâcon",
       "nombre": 1
     },
     {
@@ -54586,11 +70365,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée Horne",
+      "valeur": "http://www.wikidata.org/.well-known/genid/acd2e696b965e3fe49a1925d4187a31a",
       "nombre": 1
     },
     {
-      "valeur": "musée de Picardie",
+      "valeur": "musée Horne",
       "nombre": 1
     },
     {
@@ -54606,6 +70385,14 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "cathédrale de Pouzzoles",
+      "nombre": 1
+    },
+    {
+      "valeur": "Saint Dominic monastery (Taggia)",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/846194add0023a69d05b8f9fc3a59eaf",
       "nombre": 1
     },
@@ -54618,6 +70405,14 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Musée national d’archéologie, d’histoire et d’art",
+      "nombre": 1
+    },
+    {
+      "valeur": "Jean-Guillaume de Neubourg-Wittelsbach",
+      "nombre": 1
+    },
+    {
       "valeur": "basilique Saint-Sébastien-hors-les-Murs",
       "nombre": 1
     },
@@ -54626,7 +70421,27 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "église de Jésus de Gênes",
+      "nombre": 1
+    },
+    {
       "valeur": "Fondation Cavallini Sgarbi",
+      "nombre": 1
+    },
+    {
+      "valeur": "église du Santo",
+      "nombre": 1
+    },
+    {
+      "valeur": "Pinacothèque communale de Volterra",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée national du Palais de Venise",
+      "nombre": 1
+    },
+    {
+      "valeur": "cathédrale Saint-Antonin",
       "nombre": 1
     },
     {
@@ -54634,11 +70449,27 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "église San Stae",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/2378d2a35739e01e5d3c38ea668a0b60",
       "nombre": 1
     },
     {
+      "valeur": "basilique Notre-Dame-du-Pilier de Saragosse",
+      "nombre": 1
+    },
+    {
       "valeur": "Palazzo Doria-Tursi",
+      "nombre": 1
+    },
+    {
+      "valeur": "Museo dell'Opera Metropolitana del Duomo",
+      "nombre": 1
+    },
+    {
+      "valeur": "palais Balbi",
       "nombre": 1
     },
     {
@@ -54658,7 +70489,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musées du Vatican",
+      "valeur": "chiesa di Santa Maria Addolorata",
       "nombre": 1
     },
     {
@@ -54670,15 +70501,27 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "galerie Spada",
+      "nombre": 1
+    },
+    {
       "valeur": "Gallery Oldham",
       "nombre": 1
     },
     {
-      "valeur": "Burghley House",
+      "valeur": "basilique San Lorenzo",
+      "nombre": 1
+    },
+    {
+      "valeur": "Galerie Morave de Brno",
       "nombre": 1
     },
     {
       "valeur": "château Weissenstein",
+      "nombre": 1
+    },
+    {
+      "valeur": "palais Farnèse",
       "nombre": 1
     },
     {
@@ -54687,6 +70530,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Ny Carlsberg Glyptotek",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/2c60470e9d325253e50b73ab3404c9d9",
       "nombre": 1
     },
     {
@@ -54702,6 +70549,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/cf75618cee54e322958ca1c3975823f4",
+      "nombre": 1
+    },
+    {
       "valeur": "Conservatoire Tchaïkovski de Moscou",
       "nombre": 1
     },
@@ -54710,15 +70561,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée Jean-Léon-Gérôme",
-      "nombre": 1
-    },
-    {
       "valeur": "http://www.wikidata.org/.well-known/genid/3120c7ca680249206f42f295af9cb97a",
       "nombre": 1
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/5cb94a9cbe24b9b1ddcd5d5b81fe206a",
+      "nombre": 1
+    },
+    {
+      "valeur": "Cincinnati Museum of Art",
       "nombre": 1
     },
     {
@@ -54747,10 +70598,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Kunsthaus Glarus (building)",
-      "nombre": 1
-    },
-    {
-      "valeur": "musée des Beaux-Arts et d'Archéologie de Besançon",
       "nombre": 1
     },
     {
@@ -54794,11 +70641,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "galerie d'art d'Australie-Méridionale",
-      "nombre": 1
-    },
-    {
-      "valeur": "Staatsgalerie Stuttgart",
+      "valeur": "musée d'Histoire de la Ville et du Pays Malouin",
       "nombre": 1
     },
     {
@@ -54818,11 +70661,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "bibliothèque-musée Víctor-Balaguer",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/a94c62b17108f95906af6187df95e9f0",
       "nombre": 1
     },
     {
-      "valeur": "musée national du Victoria",
+      "valeur": "église Notre-Dame de Bruges",
       "nombre": 1
     },
     {
@@ -54831,6 +70678,14 @@ export const FACETTES = {
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/5ce26a90077bd78e07026459bc4659c3",
+      "nombre": 1
+    },
+    {
+      "valeur": "église Santa Maria del Popolo",
+      "nombre": 1
+    },
+    {
+      "valeur": "Kelvingrove Art Gallery and Museum",
       "nombre": 1
     },
     {
@@ -54854,11 +70709,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée Santa Cruz de Tolède",
+      "nombre": 1
+    },
+    {
       "valeur": "Bibliothèque nationale de France",
       "nombre": 1
     },
     {
       "valeur": "Musée Picasso",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/04cd0b91e3b6bd4485d19ae472aa6dfc",
       "nombre": 1
     },
     {
@@ -54886,7 +70749,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Ashmolean Museum",
+      "valeur": "église Santa Maria Assunta",
       "nombre": 1
     },
     {
@@ -54910,19 +70773,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Musée d'Art de Birmingham",
-      "nombre": 1
-    },
-    {
       "valeur": "http://www.wikidata.org/.well-known/genid/7bf897c99a2174fd929dd01c8bf33f00",
       "nombre": 1
     },
     {
-      "valeur": "Joslyn Art Museum",
+      "valeur": "musée national du Palais Royal",
       "nombre": 1
     },
     {
-      "valeur": "Birmingham Museums Trust",
+      "valeur": "Joslyn Art Museum",
       "nombre": 1
     },
     {
@@ -54934,15 +70793,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musées du Capitole",
-      "nombre": 1
-    },
-    {
       "valeur": "http://www.wikidata.org/.well-known/genid/8a56b3d4462f84b752b35f3243b6a536",
       "nombre": 1
     },
     {
       "valeur": "palais de Caserte",
+      "nombre": 1
+    },
+    {
+      "valeur": "basilique de la Santissima Annunziata",
       "nombre": 1
     },
     {
@@ -54954,11 +70813,11 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Vatican",
+      "valeur": "Munich Central Collecting Point",
       "nombre": 1
     },
     {
-      "valeur": "chapelle des Scrovegni",
+      "valeur": "Vatican",
       "nombre": 1
     },
     {
@@ -54978,6 +70837,14 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée des Beaux-Arts Jules Chéret",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/52a0fcabc29cfe5bcea8b58ff653e831",
+      "nombre": 1
+    },
+    {
       "valeur": "palais Barberini",
       "nombre": 1
     },
@@ -54986,11 +70853,35 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musées d'art de Harvard",
+      "valeur": "http://www.wikidata.org/.well-known/genid/a230e5ded16e1243cb8037febe5fcd26",
+      "nombre": 1
+    },
+    {
+      "valeur": "comte de Plymouth",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/3b34473b85c21d0ff3c949bef0ddca69",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/b67332ec9eb13e3dfda03ae726a98534",
       "nombre": 1
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/1e7526ae713b8584283787366e6ce1fc",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/4869f5d6e76396f8e2d3316715eeea7e",
+      "nombre": 1
+    },
+    {
+      "valeur": "palais Pallavicini Rospigliosi",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée d'Art John-et-Mable-Ringling",
       "nombre": 1
     },
     {
@@ -55010,7 +70901,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Sheffield Galleries and Museums Trust",
+      "valeur": "palais des Doges",
       "nombre": 1
     },
     {
@@ -55018,11 +70909,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée Granet",
-      "nombre": 1
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Dijon",
+      "valeur": "église Saint-Thomas de Tolède",
       "nombre": 1
     },
     {
@@ -55042,11 +70929,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Académie américaine des beaux-arts",
+      "nombre": 1
+    },
+    {
       "valeur": "musée national des arts de Lettonie",
       "nombre": 1
     },
     {
       "valeur": "musée d'Art de Tel Aviv",
+      "nombre": 1
+    },
+    {
+      "valeur": "bibliothèque royale de Turin",
       "nombre": 1
     },
     {
@@ -55057,7 +70952,7 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 3387
+      "nombre": 4406
     },
     {
       "valeur": "Impressionnisme",
@@ -55125,39 +71020,39 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 1840
+      "nombre": 2124
     },
     {
       "valeur": "XXe siècle",
-      "nombre": 707
+      "nombre": 724
     },
     {
       "valeur": "XVIIe siècle",
-      "nombre": 265
+      "nombre": 507
     },
     {
       "valeur": "XVIe siècle",
-      "nombre": 238
+      "nombre": 490
     },
     {
       "valeur": "XVIIIe siècle",
-      "nombre": 142
+      "nombre": 271
     },
     {
       "valeur": "XVe siècle",
-      "nombre": 96
+      "nombre": 153
     },
     {
       "valeur": "XIVe siècle",
-      "nombre": 14
+      "nombre": 18
     },
     {
       "valeur": "XIIIe siècle",
-      "nombre": 6
+      "nombre": 18
     },
     {
       "valeur": "IIe siècle",
-      "nombre": 3
+      "nombre": 4
     }
   ]
 } as {

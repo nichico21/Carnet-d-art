@@ -1780,6 +1780,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1093113",
+    "titre": "Vénus Victrix",
+    "artiste": "Antonio Canova",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolina%20Borghese%20%28Canova%29.jpg",
+    "technique": "marbre de Carrare",
+    "dimensions": "92 × 192 cm",
+    "lieuConservation": "Galerie Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q109587407",
     "titre": "Gardens of the Generalife",
     "artiste": "Santiago Rusiñol",
@@ -1876,6 +1892,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "175 × 125 cm",
     "lieuConservation": "musée Unterlinden",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q110400211",
+    "titre": "L'Amour et Psyché debout",
+    "artiste": "Antonio Canova",
+    "annee": "1797",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Standing%20Psyche%20and%20Love%2C%20Louvre.jpg",
+    "technique": "marbre de Carrare",
+    "dimensions": "145 × 0.63 cm",
+    "lieuConservation": "département des sculptures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -4160,6 +4191,20 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée national Fernand-Léger",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q117834829",
+    "titre": "Une Muse",
+    "artiste": "Antonio Canova",
+    "annee": "1811",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Canova%20-%20Une%20Muse%2C%201811%2C%20825.1.246.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Musée Fabre",
+    "ville": "Montpellier",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -6756,6 +6801,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q131397",
+    "titre": "Vénus de Willendorf",
+    "artiste": "Artiste inconnu",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus%20von%20Willendorf%2001.jpg",
+    "technique": "calcaire",
+    "lieuConservation": "muséum d'histoire naturelle de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1314013",
     "titre": "Les Sabines",
     "artiste": "Jacques-Louis David",
@@ -6845,6 +6904,18 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q131613728",
+    "titre": "Madame Letizia Bonaparte",
+    "artiste": "Antonio Canova",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Venise%29%20Madame%20Letizia%20Bonaparte%20par%20Antonio%20Canova.jpg",
+    "lieuConservation": "Galeries de l'Académie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -6987,6 +7058,20 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1896",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilien%20Luce%20Sc%C3%A8ne%20de%20Rue%20%C3%A0%20Paris%201896.jpg",
     "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1333433",
+    "titre": "L'Extase de sainte Thérèse",
+    "artiste": "Le Bernin",
+    "annee": "1647",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ecstasy%20of%20Saint%20Teresa%20September%202015-2a.jpg",
+    "technique": "marbre",
+    "lieuConservation": "église Santa Maria Della Vittoria de Rome",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -8670,6 +8755,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q151952",
+    "titre": "Vénus de Milo",
+    "artiste": "Artiste inconnu",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%A9nus%20de%20Milo%20-%20Mus%C3%A9e%20du%20Louvre%20AGER%20LL%20299%20%3B%20N%20527%20%3B%20Ma%20399.jpg",
+    "technique": "marbre de Paros",
+    "lieuConservation": "département des antiquités grecques, étrusques et romaines du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15206103",
+    "titre": "Buste de Francesco Barberini",
+    "artiste": "Le Bernin",
+    "annee": "1623",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gian%20Lorenzo%20Bernini%2C%20Monsignor%20Francesco%20Barberini%2C%20c.%201623%2C%20NGA%2046201.jpg",
+    "technique": "marbre",
+    "dimensions": "60.96 × 65.88 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1523473",
     "titre": "Amour d'avril",
     "artiste": "Arthur Hughes",
@@ -8860,6 +8974,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "160 × 105.5 cm",
     "lieuConservation": "Musée national du pays de Galles",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1566690",
+    "titre": "Habacuc et l'Ange",
+    "artiste": "Le Bernin",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Maria%20del%20Popolo%20Capella%20Chigi%20Bernini%20Habakuk.jpg",
+    "technique": "marbre",
+    "lieuConservation": "chapelle Chigi",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -9311,6 +9439,34 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "61.5 × 80 cm",
     "lieuConservation": "Collections d'Art d'État de Dresde",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16060269",
+    "titre": "Âme sauvée",
+    "artiste": "Le Bernin",
+    "annee": "1619",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blessed%20Soul%20by%20Bernini.jpg",
+    "technique": "marbre",
+    "lieuConservation": "palais d'Espagne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q16060299",
+    "titre": "buste de Grégoire XV",
+    "artiste": "Le Bernin",
+    "annee": "1621",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20Pope%20Gregory%20XV%20by%20Bernini%201621.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Musée des beaux-arts de l'Ontario",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -17491,6 +17647,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q17629542",
+    "titre": "Endymion endormi",
+    "artiste": "Antonio Canova",
+    "annee": "1819",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Canova%2C%20Endymion%20%281%29.JPG",
+    "technique": "marbre",
+    "lieuConservation": "Chatsworth House",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q17633117",
     "titre": "Les Licornes",
     "artiste": "Gustave Moreau",
@@ -17546,6 +17716,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17651984",
+    "titre": "Marie-Louise d'Autriche en déesse de la Concorde",
+    "artiste": "Antonio Canova",
+    "annee": "1812",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Luigia%20d%27Asburgo%20in%20veste%20di%20Concordia%2C%20Antonio%20Canova.jpg",
+    "technique": "marbre",
+    "dimensions": "1373 × 965 cm",
+    "lieuConservation": "Galerie nationale de Parme",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -17814,6 +17999,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "210 × 176 cm",
     "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1808677",
+    "titre": "tombeau du pape Alexandre VII",
+    "artiste": "Le Bernin",
+    "annee": "1670",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/0%20Monument%20fun%C3%A9raire%20du%20pape%20Alexandre%20VII%20-%20St-Pierre%20-%20Vatican%20%281%29.jpg",
+    "technique": "bronze",
+    "lieuConservation": "basilique Saint-Pierre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -21515,6 +21714,18 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19571152",
+    "titre": "Bustes d'Innocent X",
+    "artiste": "Le Bernin",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20Innocent%20X%20by%20Gianlorenzo%20Bernini.jpg",
+    "lieuConservation": "Galerie Doria-Pamphilj",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19609199",
     "titre": "Composition VIII",
     "artiste": "Vassily Kandinsky",
@@ -23347,6 +23558,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19945289",
+    "titre": "La Valse",
+    "artiste": "Camille Claudel",
+    "annee": "1883",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20vals.tif",
+    "technique": "Plastilina",
+    "dimensions": "40000000 × 106800.01 cm",
+    "lieuConservation": "musée Rodin",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19947676",
     "titre": "Saint François",
     "artiste": "Francisco de Zurbarán",
@@ -23613,6 +23840,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20032140",
+    "titre": "Paris",
+    "artiste": "Antonio Canova",
+    "annee": "1812",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20-%20Antonio%20Canova%20%28Front%29.jpg",
+    "technique": "marbre",
+    "dimensions": "203.7 × 103.7 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -28719,6 +28961,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2352789",
+    "titre": "L'Enlèvement de Proserpine",
+    "artiste": "Le Bernin",
+    "annee": "1624",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Rape%20of%20Proserpina%20%28Rome%29.jpg",
+    "technique": "Marbre blanc",
+    "lieuConservation": "Galerie Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2354033",
     "titre": "Procession religieuse dans la province de Koursk",
     "artiste": "Ilia Répine",
@@ -28820,6 +29077,35 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2364240",
+    "titre": "Aphrodite de Capoue",
+    "artiste": "Artiste inconnu",
+    "annee": "0200",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus%20of%20Capua%20MAN%20Napoli%20Inv6017%20n01.jpg",
+    "technique": "marbre",
+    "lieuConservation": "musée archéologique national de Naples",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23642601",
+    "titre": "Vénus et Adonis",
+    "artiste": "Antonio Canova",
+    "annee": "1795",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Canova-Venus%20and%20Adonis-LG%204929-IMG%209116-gradient.jpg",
+    "technique": "marbre de Carrare",
+    "dimensions": "180 × 80 cm",
+    "lieuConservation": "Musée d’Art et d’Histoire de Genève",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -29137,6 +29423,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2418237",
+    "titre": "Le Baiser",
+    "artiste": "Auguste Rodin",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/13602%20El-beso-2.jpg",
+    "technique": "bronze",
+    "lieuConservation": "musée Rodin",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q24258899",
     "titre": "Dagmar",
     "artiste": "Anders Zorn",
@@ -29166,6 +29466,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q2439030",
+    "titre": "Baldaquin de Saint-Pierre",
+    "artiste": "Le Bernin",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Baldaquin%20Bernin%20Saint-Pierre%20Vatican.jpg",
+    "technique": "bronze",
+    "lieuConservation": "basilique Saint-Pierre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2445726",
     "titre": "The Lady of Shalott",
     "artiste": "John William Waterhouse",
@@ -29176,6 +29491,61 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q24531358",
+    "titre": "L'Ombre",
+    "artiste": "Auguste Rodin",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/16%20La-sombra-1.jpg",
+    "technique": "bronze",
+    "lieuConservation": "musée Soumaya",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q24541972",
+    "titre": "La Jeunesse triomphante",
+    "artiste": "Auguste Rodin",
+    "annee": "1894",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/27%20Juventud%20triunfante.jpg",
+    "technique": "bronze",
+    "lieuConservation": "Cleveland Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q24555700",
+    "titre": "L'Homme au nez cassé",
+    "artiste": "Auguste Rodin",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2%20M%C3%A1scara%20del%20hombre%20de%20la%20nariz%20rota.jpg",
+    "technique": "bronze",
+    "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q24563763",
+    "titre": "Les Métamorphoses d'Ovide",
+    "artiste": "Auguste Rodin",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/43%20La%20metamorfosis%20de%20Ovidio.jpg",
+    "technique": "bronze",
+    "lieuConservation": "musée Soumaya",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -29375,6 +29745,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q24942415",
+    "titre": "Tombeau de Clément XIV",
+    "artiste": "Antonio Canova",
+    "annee": "1780",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20canova%2C%20monumento%20funebre%20a%20papa%20clemente%20XIV%2C%201789%2C%2002%2C2.jpg",
+    "technique": "marbre de Carrare",
+    "lieuConservation": "basilique des Saints-Apôtres",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q24943473",
+    "titre": "Torse d'Adèle",
+    "artiste": "Auguste Rodin",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Torso%20of%20Ad%C3%A8le.jpg",
+    "technique": "argile",
+    "dimensions": "41.4 × 19.5 cm",
+    "lieuConservation": "musée Rodin",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2501284",
     "titre": "Les Grandes Baigneuses",
     "artiste": "Auguste Renoir",
@@ -29537,6 +29936,20 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée des Beaux-Arts de Lyon",
     "ville": "Lyon",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q25415087",
+    "titre": "Le Fils prodigue",
+    "artiste": "Auguste Rodin",
+    "annee": "1889",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste%20Rodin-The%20Prodigal%20Son-Legion%20of%20Honor-San%20Francisco.jpg",
+    "technique": "bronze",
+    "lieuConservation": "Victoria and Albert Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -30127,6 +30540,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q26834197",
+    "titre": "La Cathédrale",
+    "artiste": "Auguste Rodin",
+    "annee": "1908",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/85%20La%20catedral.jpg",
+    "technique": "pierre",
+    "lieuConservation": "musée Rodin",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q26836142",
     "titre": "Sur le pont de l'Europe",
     "artiste": "Gustave Caillebotte",
@@ -30196,6 +30623,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "27 × 21.4 cm",
     "lieuConservation": "musée de Dordrecht",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q27031521",
+    "titre": "Thésée et le Centaure",
+    "artiste": "Antonio Canova",
+    "annee": "1900",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Theseus%20and%20Centaur%20by%20Antonio%20Canova%201.jpg",
+    "technique": "marbre",
+    "dimensions": "340 × 370 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -30381,6 +30823,20 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2755218",
+    "titre": "La Chèvre Amalthée avec Jupiter enfant et un faune",
+    "artiste": "Le Bernin",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gianlorenzo%20bernini%2C%20la%20capra%20amaltea%2C%20ante%201615%20%28galleria%20borghese%29.jpg",
+    "technique": "marbre",
+    "lieuConservation": "collection Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -31772,6 +32228,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q29383614",
+    "titre": "Persée brandissant la tête de Méduse",
+    "artiste": "Antonio Canova",
+    "annee": "1801",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Perseus%20with%20the%20Head%20of%20Medusa%20MET%20DP249451.jpg",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q293990",
     "titre": "Œdipe et le Sphinx",
     "artiste": "Gustave Moreau",
@@ -31875,6 +32344,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q29600886",
+    "titre": "Daniel et le Lion",
+    "artiste": "Le Bernin",
+    "annee": "1655",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Capella%20Chigi%20Bernini%20Daniel%20in%20der%20L%C3%B6wengrube%2001.jpg",
+    "lieuConservation": "chapelle Chigi",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q2962671",
     "titre": "Madame Cézanne en robe rouge",
     "artiste": "Paul Cézanne",
@@ -31885,6 +32367,20 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q29652285",
+    "titre": "La Zingarella",
+    "artiste": "Antonio Canova",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Canova%20La%20Zingarella%2001.jpg",
+    "technique": "marbre",
+    "lieuConservation": "musée national de Varsovie",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -32213,6 +32709,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "fresque",
     "dimensions": "300 × 300 cm",
     "lieuConservation": "basilique Saint-François",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q30599237",
+    "titre": "La Défense",
+    "artiste": "Auguste Rodin",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20D%C3%A9fense%20dAuguste%20Rodin%20%285270683179%29.jpg",
+    "technique": "bronze",
+    "lieuConservation": "musée d'art de Portland",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -32551,6 +33060,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q31842466",
+    "titre": "Vertumne et Pomone",
+    "artiste": "Camille Claudel",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vertumnus%20and%20Pomona%20by%20Camille%20Claudel.jpg",
+    "technique": "marbre",
+    "lieuConservation": "musée Rodin",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3185287",
     "titre": "Portrait de l'artiste au chapeau à large bord",
     "artiste": "Paul Cézanne",
@@ -32694,6 +33217,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "130 × 195.5 cm",
     "lieuConservation": "Musée d'Orsay",
+    "ville": "Paris",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3205458",
+    "titre": "L'Éternel Printemps",
+    "artiste": "Auguste Rodin",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rodin%20Museum%20-%20Eternal%20Springtime%2003%20bewerkt.jpg",
+    "technique": "marbre",
+    "dimensions": "40 × 52 cm",
+    "lieuConservation": "musée Rodin",
     "ville": "Paris",
     "pays": "France",
     "mouvement": "Non déterminé",
@@ -34120,6 +34658,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3497625",
+    "titre": "statue équestre de Louis XIV sous les traits de Marcus Curtius",
+    "artiste": "Le Bernin",
+    "annee": "1677",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20XIV%20sous%20les%20traits%20de%20Marcus%20Curtius%2C%20Le%20Bernin%2C%20modifi%C3%A9e%20par%20Girardon%20-%20DSC%200856.JPG",
+    "technique": "marbre",
+    "lieuConservation": "orangerie du château de Versailles",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3500414",
     "titre": "Déjeuner de paysans",
     "artiste": "Diego Vélasquez",
@@ -34739,6 +35291,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3647645",
+    "titre": "Buste Salvator Mundi",
+    "artiste": "Le Bernin",
+    "annee": "1680",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jesus%20of%20Gian%20Lorenzo%20Bernini%20in%20San%20Sebastiano%20fuori%20le%20mura%20%28Rome%29.jpg",
+    "technique": "marbre",
+    "lieuConservation": "basilique Saint-Sébastien-hors-les-Murs",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3647650",
+    "titre": "Buste du cardinal de Richelieu",
+    "artiste": "Le Bernin",
+    "annee": "1641",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gianlorenzo%20bernini%2C%20busto%20del%20cardinale%20di%20richelieu%2C%201640-41%20%28louvre%29%2001.jpg",
+    "technique": "marbre",
+    "dimensions": "83 × 0.7 cm",
+    "lieuConservation": "département des sculptures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3649324",
     "titre": "Le Chasseur dans la forêt",
     "artiste": "Caspar David Friedrich",
@@ -35041,6 +35622,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3704613",
+    "titre": "Dédale et Icare",
+    "artiste": "Antonio Canova",
+    "annee": "1779",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Venice%29%20Dedalo%20e%20Icaro%20by%20Antonio%20Canova%20-%20Museo%20Correr%202.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Musée Correr",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3705722",
     "titre": "La Mise au tombeau",
     "artiste": "Titien",
@@ -35149,6 +35744,35 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3717843",
+    "titre": "Hébé",
+    "artiste": "Antonio Canova",
+    "annee": "1796",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20canova%2C%20ebe%20%28berlino%29%2C%201796%2C%2001.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Alte Nationalgalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3731231",
+    "titre": "Héraclès et Lycos",
+    "artiste": "Antonio Canova",
+    "annee": "1795",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Canova%20ErcoleLica%201.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Galerie Nationale d'Art Moderne et Contemporain",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q37316674",
     "titre": "Portrait de la comtesse Louise de Mercy-Argenteau",
     "artiste": "Ilia Répine",
@@ -35157,6 +35781,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "toile",
     "dimensions": "86.5 × 108 cm",
     "lieuConservation": "Galerie Tretiakov",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3733361",
+    "titre": "Tombeau de la Bienheureuse Ludovica Albertoni",
+    "artiste": "Le Bernin",
+    "annee": "1670",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beata%20Ludovica%20Albertoni%20%28Bernini%29.jpg",
+    "technique": "marbre",
+    "lieuConservation": "église San Francesco a Ripa",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -36265,6 +36903,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3842294",
+    "titre": "Madeleine pénitente",
+    "artiste": "Antonio Canova",
+    "annee": "1793",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Canova%2C%20maddalena%20penitente%2C%2002.JPG",
+    "technique": "marbre",
+    "lieuConservation": "Palazzo Doria-Tursi",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3842349",
     "titre": "Mademoiselle La La au cirque Fernando",
     "artiste": "Edgar Degas",
@@ -36755,6 +37407,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3885616",
+    "titre": "Orphée et Eurydice",
+    "artiste": "Antonio Canova",
+    "annee": "1775",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Venice%29%20Eurydice%20by%20Antonio%20Canova%20-%20Museo%20Correr.jpg",
+    "technique": "pierre de Vicence",
+    "lieuConservation": "Musée Correr",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3888838",
     "titre": "Paysage à Grandcamp",
     "artiste": "Georges Seurat",
@@ -36815,6 +37481,19 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3895836",
+    "titre": "Pâris",
+    "artiste": "Antonio Canova",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20canova%2C%20paride%2C%20ermitage%2C%2001.JPG",
+    "technique": "marbre",
+    "lieuConservation": "musée de l'Ermitage",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3897512",
     "titre": "Pastorale",
     "artiste": "Paul Cézanne",
@@ -36827,6 +37506,21 @@ export const ARTWORKS: Artwork[] = [
     "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3900155",
+    "titre": "Persée triomphant",
+    "artiste": "Antonio Canova",
+    "annee": "1797",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Persus-with-the-head-of-med.jpg",
+    "technique": "marbre",
+    "lieuConservation": "musées du Vatican",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -37806,6 +38500,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3984954",
+    "titre": "Thésée et le minotaure",
+    "artiste": "Antonio Canova",
+    "annee": "1781",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Canova-Theseus%20and%20the%20Minotaur-Victoria%20and%20Albert%20Museum.jpg",
+    "technique": "marbre",
+    "dimensions": "145.4 × 158.7 cm",
+    "lieuConservation": "Victoria and Albert Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3985182",
     "titre": "Portrait dit de Margot",
     "artiste": "Auguste Renoir",
@@ -37874,6 +38584,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "52 × 78.5 cm",
     "lieuConservation": "Musée national d'Art moderne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q4009586",
+    "titre": "Vénus italique",
+    "artiste": "Antonio Canova",
+    "annee": "1804",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20canova%2C%20venere%20italica%2C%201804-1812%2C%2003.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Galerie Palatine",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -39087,6 +39811,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4656688",
+    "titre": "Faune émoustillé par des Amours",
+    "artiste": "Le Bernin",
+    "annee": "1610",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacchanal-%20A%20Faun%20Teased%20by%20Children%20MET%20DP248148.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4660495",
     "titre": "A Vision of Fiammetta",
     "artiste": "Dante Gabriel Rossetti",
@@ -40176,6 +40914,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4945054",
+    "titre": "Hermaphrodite endormi",
+    "artiste": "Le Bernin",
+    "annee": "0150",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping%20Hermaphroditus%2C%20Louvre%20Museum%2C%20Paris%2014%20July%202013.jpg",
+    "technique": "marbre de Carrare",
+    "dimensions": "46.5 × 1.69 cm",
+    "lieuConservation": "collection Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q4949676",
     "titre": "Boulevard des Capucines",
     "artiste": "Claude Monet",
@@ -40228,6 +40981,79 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ChopinSandDelacroix.jpg",
     "technique": "peinture à l'huile",
     "lieuConservation": "Ordrupgaard",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5002061",
+    "titre": "Buste de Camilla Barbadori",
+    "artiste": "Le Bernin",
+    "annee": "1619",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Buste%20af%20Camilla%20Barbadori.%20Moder%20til%20Pave%20Urban%20VIII%20Barberini.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Statens Museum for Kunst",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5002063",
+    "titre": "Buste du Cardinal Escoubleau de Sourdis",
+    "artiste": "Le Bernin",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20cardinal%20Fran%C3%A7ois%20de%20Sourdis%20par%20Le%20Bernin.jpg",
+    "technique": "marbre",
+    "dimensions": "74 × 60 cm",
+    "lieuConservation": "Musée d'Aquitaine",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5002065",
+    "titre": "Carlo Antonio del Pozzo",
+    "artiste": "Le Bernin",
+    "annee": "1622",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20Carlo%20Antonio%20del%20Pozzo%20by%20Bernini.jpg",
+    "technique": "marbre",
+    "dimensions": "82 × 70 cm",
+    "lieuConservation": "Galerie nationale d'Écosse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5002067",
+    "titre": "Buste de François Ier d'Este",
+    "artiste": "Le Bernin",
+    "annee": "1652",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gian%20Lorenzo%20Bernini%2C%20busto%20di%20Francesco%20I%20d%27Este%2C%201650-51%2C%2002.jpg",
+    "technique": "marbre",
+    "dimensions": "106 × 98 cm",
+    "lieuConservation": "Galleria Estense",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5002075",
+    "titre": "Buste de Thomas Baker",
+    "artiste": "Le Bernin",
+    "annee": "1638",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/0%20Thomas%20Baker%20-%20Gian%20Lorenzo%20Bernini.JPG",
+    "technique": "marbre",
+    "lieuConservation": "Victoria and Albert Museum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -40550,6 +41376,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q517408",
+    "titre": "Psyché ranimée par le baiser de l'Amour",
+    "artiste": "Antonio Canova",
+    "annee": "1800",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/0%20Psych%C3%A9%20ranim%C3%A9e%20par%20le%20baiser%20de%20l%27Amour%20-%20Canova%20-%20Louvre%201.JPG",
+    "technique": "marbre",
+    "dimensions": "155 × 1.68 cm",
+    "lieuConservation": "département des sculptures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q52086838",
     "titre": "Cheval dans le paysage",
     "artiste": "Franz Marc",
@@ -40573,6 +41415,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "66 × 104 cm",
     "lieuConservation": "Staatsgalerie Stuttgart",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q5212750",
+    "titre": "Âme damnée",
+    "artiste": "Le Bernin",
+    "annee": "1619",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernini%20-%20Damned%20Soul.jpg",
+    "lieuConservation": "palais d'Espagne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -41093,6 +41948,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "100 × 75 cm",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/46560fa0537a62d4d8c1362f2bf6344f",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q55639111",
+    "titre": "Adam (Rodin)",
+    "artiste": "Auguste Rodin",
+    "annee": "1881",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam%20MET%20DP242351.jpg",
+    "technique": "bronze",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -42684,6 +43553,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q618530",
+    "titre": "Aphrodite de Syracuse",
+    "artiste": "Antonio Canova",
+    "annee": "0200",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Aphrodite%2C%202nd%20c.%20BC.jpg",
+    "technique": "marbre de Paros",
+    "lieuConservation": "musée national archéologique d'Athènes",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q61893796",
     "titre": "Le Cauchemar",
     "artiste": "Johann Heinrich Füssli",
@@ -42919,6 +43802,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "46 × 55 cm",
     "lieuConservation": "Ashmolean Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q63861624",
+    "titre": "Naiad",
+    "artiste": "Antonio Canova",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Canova%2C%20Naiad%2C%20model%201815-1817%2C%20carved%201820-1823%2C%20NGA%20127591.jpg",
+    "technique": "marbre",
+    "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -43877,6 +44773,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6777716",
+    "titre": "Martyre de Saint Laurent",
+    "artiste": "Le Bernin",
+    "annee": "1617",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martrydom%20of%20Saint%20Lawrence%20by%20Bernini.jpg",
+    "technique": "marbre",
+    "dimensions": "66 × 108 cm",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q68041467",
     "titre": "Au fond de la mer",
     "artiste": "Odilon Redon",
@@ -43885,6 +44796,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "58 × 48 cm",
     "lieuConservation": "Kreeger Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6807341",
+    "titre": "Méduse",
+    "artiste": "Le Bernin",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Medusa%20head%20attributed%20to%20Gianlorenzo%20Bernini%20%28Roma%29.jpg",
+    "technique": "marbre",
+    "lieuConservation": "musées du Capitole",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44019,6 +44944,18 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "67 × 92 cm",
     "lieuConservation": "Institut Courtauld",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6906903",
+    "titre": "Monument to the Royal Stuarts",
+    "artiste": "Antonio Canova",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument%20to%20the%20Stuarts.JPG",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44505,6 +45442,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q733893",
+    "titre": "Chaire de saint Pierre",
+    "artiste": "Le Bernin",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Peter%27s%20Basilica%20Papal%20Altar%202020%20P03.jpg",
+    "technique": "bronze",
+    "lieuConservation": "Vatican",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q734197",
     "titre": "La Visitation",
     "artiste": "Giotto",
@@ -44578,6 +45529,33 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7401650",
+    "titre": "Saint Longin",
+    "artiste": "Le Bernin",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gianlorenzo%20bernini%2C%20san%20longino%2C%201639%2C%2001.jpg",
+    "technique": "marbre",
+    "lieuConservation": "basilique Saint-Pierre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7402408",
+    "titre": "Saint Jérôme et sainte Marie-Madeleine",
+    "artiste": "Le Bernin",
+    "annee": "1661",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappella%20chigi%20%28siena%29%2C%20gian%20lorenzo%20bernini%2C%20San%20girolamo%2001.jpg",
+    "lieuConservation": "cathédrale Notre-Dame-de-l'Assomption de Sienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -44807,6 +45785,32 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7591669",
+    "titre": "Saint Sébastien",
+    "artiste": "Le Bernin",
+    "annee": "1617",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gianlorenzo%20bernini%2C%20san%20sebastiano%2C%201616-17%20%28museo%20thyssen-bornemisza%29%2001.jpg",
+    "technique": "marbre",
+    "lieuConservation": "musée Thyssen-Bornemisza",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7604478",
+    "titre": "Buste de Clément X",
+    "artiste": "Le Bernin",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gianlorenzo%20bernini%2C%20busto%20di%20Clemente%20X%2002.JPG",
+    "lieuConservation": "palais Barberini",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7620298",
     "titre": "Étretat, mer agitée",
     "artiste": "Claude Monet",
@@ -44858,6 +45862,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "51.4 × 76.9 cm",
     "lieuConservation": "Barber Institute of Fine Arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q766487",
+    "titre": "David",
+    "artiste": "Le Bernin",
+    "annee": "1624",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernini%27s%20David%2002.jpg",
+    "technique": "marbre",
+    "lieuConservation": "Galerie Borghèse",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44983,6 +46001,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q774967",
+    "titre": "Vénus de Médicis",
+    "artiste": "Cléomène",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cleomene%20di%20Apollodoro%2C%20venere%20medici%2C%20I%20secolo%20ac%20ca.jpg",
+    "technique": "marbre",
+    "lieuConservation": "galerie des Offices",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7752737",
     "titre": "La Leçon de musique",
     "artiste": "Henri Matisse",
@@ -45064,6 +46096,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "49.2 × 41 cm",
     "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7772874",
+    "titre": "Constantin",
+    "artiste": "Le Bernin",
+    "annee": "1670",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gianlorenzo%20bernini%2C%20costantino%2C%201670%2C%2002.jpg",
+    "lieuConservation": "basilique Saint-Pierre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -45158,6 +46203,21 @@ export const ARTWORKS: Artwork[] = [
     "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7848306",
+    "titre": "La Vérité",
+    "artiste": "Le Bernin",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernini%20Truth%20unveiled%20by%20Time%20Gal%20Borghese.jpg",
+    "technique": "marbre",
+    "lieuConservation": "collection Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
     "statut": "brouillon"
   },
   {
@@ -46418,6 +47478,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q945850",
+    "titre": "Apollon et Daphné",
+    "artiste": "Le Bernin",
+    "annee": "1620",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo%20and%20Daphne%20%28Bernini%29%20%28cropped%29.jpg",
+    "technique": "marbre de Carrare",
+    "lieuConservation": "Galerie Borghèse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q94636886",
     "titre": "Trois femmes et une petite fille jouant dans l'eau",
     "artiste": "Artiste inconnu",
@@ -47132,7 +48206,7 @@ export const FACETTES = {
   "artistes": [
     {
       "valeur": "Artiste inconnu",
-      "nombre": 148
+      "nombre": 151
     },
     {
       "valeur": "Claude Monet",
@@ -47199,6 +48273,10 @@ export const FACETTES = {
       "nombre": 34
     },
     {
+      "valeur": "Le Bernin",
+      "nombre": 34
+    },
+    {
       "valeur": "Pierre Bonnard",
       "nombre": 33
     },
@@ -47252,6 +48330,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Eugène Boudin",
+      "nombre": 25
+    },
+    {
+      "valeur": "Antonio Canova",
       "nombre": 25
     },
     {
@@ -47468,6 +48550,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Artemisia Gentileschi",
+      "nombre": 12
+    },
+    {
+      "valeur": "Auguste Rodin",
       "nombre": 12
     },
     {
@@ -48012,6 +49098,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Marie-Guillemine Benoist",
+      "nombre": 2
+    },
+    {
+      "valeur": "Camille Claudel",
       "nombre": 2
     },
     {
@@ -49027,10 +50117,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Auguste Rodin",
-      "nombre": 1
-    },
-    {
       "valeur": "Masaccio",
       "nombre": 1
     },
@@ -49123,6 +50209,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Cléomène",
+      "nombre": 1
+    },
+    {
       "valeur": "Lorado Taft",
       "nombre": 1
     },
@@ -49142,7 +50232,7 @@ export const FACETTES = {
   "musees": [
     {
       "valeur": "Musée d'Orsay",
-      "nombre": 747
+      "nombre": 748
     },
     {
       "valeur": "National Gallery",
@@ -49158,15 +50248,15 @@ export const FACETTES = {
     },
     {
       "valeur": "Metropolitan Museum of Art",
-      "nombre": 80
+      "nombre": 82
+    },
+    {
+      "valeur": "À compléter",
+      "nombre": 67
     },
     {
       "valeur": "département des peintures du musée du Louvre",
       "nombre": 67
-    },
-    {
-      "valeur": "À compléter",
-      "nombre": 65
     },
     {
       "valeur": "Galerie Tretiakov",
@@ -49174,7 +50264,7 @@ export const FACETTES = {
     },
     {
       "valeur": "National Gallery of Art",
-      "nombre": 45
+      "nombre": 47
     },
     {
       "valeur": "musée Jacquemart-André",
@@ -49182,7 +50272,7 @@ export const FACETTES = {
     },
     {
       "valeur": "musée de l'Ermitage",
-      "nombre": 37
+      "nombre": 38
     },
     {
       "valeur": "Musée national d'Art moderne",
@@ -49209,20 +50299,20 @@ export const FACETTES = {
       "nombre": 20
     },
     {
+      "valeur": "galerie des Offices",
+      "nombre": 19
+    },
+    {
       "valeur": "musée des Beaux-Arts de la ville de Paris",
+      "nombre": 18
+    },
+    {
+      "valeur": "Alte Nationalgalerie",
       "nombre": 18
     },
     {
       "valeur": "Musée national de Norvège",
       "nombre": 18
-    },
-    {
-      "valeur": "Alte Nationalgalerie",
-      "nombre": 17
-    },
-    {
-      "valeur": "galerie des Offices",
-      "nombre": 17
     },
     {
       "valeur": "musée J. Paul Getty",
@@ -49253,6 +50343,14 @@ export const FACETTES = {
       "nombre": 11
     },
     {
+      "valeur": "Collection de peintures de l'État de Bavière",
+      "nombre": 11
+    },
+    {
+      "valeur": "musée Thyssen-Bornemisza",
+      "nombre": 11
+    },
+    {
       "valeur": "musée Van-Gogh",
       "nombre": 11
     },
@@ -49265,19 +50363,23 @@ export const FACETTES = {
       "nombre": 10
     },
     {
-      "valeur": "Collection de peintures de l'État de Bavière",
-      "nombre": 10
-    },
-    {
-      "valeur": "musée Thyssen-Bornemisza",
-      "nombre": 10
-    },
-    {
       "valeur": "Galeries nationales d'Écosse",
       "nombre": 10
     },
     {
+      "valeur": "Cleveland Museum of Art",
+      "nombre": 10
+    },
+    {
       "valeur": "musée d'Art moderne de Paris",
+      "nombre": 9
+    },
+    {
+      "valeur": "Musée Fabre",
+      "nombre": 9
+    },
+    {
+      "valeur": "musée d'Histoire de l'art de Vienne",
       "nombre": 9
     },
     {
@@ -49297,15 +50399,11 @@ export const FACETTES = {
       "nombre": 9
     },
     {
-      "valeur": "Cleveland Museum of Art",
+      "valeur": "Statens Museum for Kunst",
       "nombre": 9
     },
     {
-      "valeur": "Musée Fabre",
-      "nombre": 8
-    },
-    {
-      "valeur": "musée d'Histoire de l'art de Vienne",
+      "valeur": "musée Rodin",
       "nombre": 8
     },
     {
@@ -49329,10 +50427,6 @@ export const FACETTES = {
       "nombre": 8
     },
     {
-      "valeur": "Statens Museum for Kunst",
-      "nombre": 8
-    },
-    {
       "valeur": "Musée d'Art d'Indianapolis",
       "nombre": 8
     },
@@ -49353,6 +50447,10 @@ export const FACETTES = {
       "nombre": 7
     },
     {
+      "valeur": "Galeries de l'Académie",
+      "nombre": 7
+    },
+    {
       "valeur": "Kunsthalle de Hambourg",
       "nombre": 7
     },
@@ -49362,6 +50460,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée Sorolla",
+      "nombre": 7
+    },
+    {
+      "valeur": "collection Borghèse",
       "nombre": 7
     },
     {
@@ -49385,7 +50487,7 @@ export const FACETTES = {
       "nombre": 6
     },
     {
-      "valeur": "Galeries de l'Académie",
+      "valeur": "Galerie Palatine",
       "nombre": 6
     },
     {
@@ -49394,6 +50496,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Galerie nationale de Prague",
+      "nombre": 5
+    },
+    {
+      "valeur": "Galerie Borghèse",
       "nombre": 5
     },
     {
@@ -49430,10 +50536,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Tate",
-      "nombre": 5
-    },
-    {
-      "valeur": "Galerie Palatine",
       "nombre": 5
     },
     {
@@ -49489,6 +50591,10 @@ export const FACETTES = {
       "nombre": 4
     },
     {
+      "valeur": "Galerie Doria-Pamphilj",
+      "nombre": 4
+    },
+    {
       "valeur": "musée Folkwang",
       "nombre": 4
     },
@@ -49517,6 +50623,14 @@ export const FACETTES = {
       "nombre": 4
     },
     {
+      "valeur": "basilique Saint-Pierre",
+      "nombre": 4
+    },
+    {
+      "valeur": "musée Soumaya",
+      "nombre": 4
+    },
+    {
       "valeur": "musée Boijmans Van Beuningen",
       "nombre": 4
     },
@@ -49541,7 +50655,7 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "collection Borghèse",
+      "valeur": "Musée d’Art et d’Histoire de Genève",
       "nombre": 4
     },
     {
@@ -49578,6 +50692,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée Barberini",
+      "nombre": 3
+    },
+    {
+      "valeur": "département des sculptures du musée du Louvre",
       "nombre": 3
     },
     {
@@ -49633,10 +50751,6 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "Galerie Doria-Pamphilj",
-      "nombre": 3
-    },
-    {
       "valeur": "galerie Courtauld",
       "nombre": 3
     },
@@ -49650,6 +50764,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Fondation Roi Baudouin",
+      "nombre": 3
+    },
+    {
+      "valeur": "Musée des beaux-arts de l'Ontario",
       "nombre": 3
     },
     {
@@ -49709,6 +50827,10 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Victoria and Albert Museum",
+      "nombre": 3
+    },
+    {
       "valeur": "musée de Dordrecht",
       "nombre": 3
     },
@@ -49721,15 +50843,15 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Galerie Nationale d'Art Moderne et Contemporain",
+      "nombre": 3
+    },
+    {
       "valeur": "musée national de peinture de Kiev",
       "nombre": 3
     },
     {
       "valeur": "Musée cantonal des Beaux-Arts de Lausanne",
-      "nombre": 3
-    },
-    {
-      "valeur": "Musée d’Art et d’Histoire de Genève",
       "nombre": 3
     },
     {
@@ -49754,10 +50876,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée de Rome",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée Rodin",
       "nombre": 2
     },
     {
@@ -49893,6 +51011,14 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "chapelle Chigi",
+      "nombre": 2
+    },
+    {
+      "valeur": "palais d'Espagne",
+      "nombre": 2
+    },
+    {
       "valeur": "musée des Augustins de Toulouse",
       "nombre": 2
     },
@@ -49906,10 +51032,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Staatliches Museum Schwerin",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée Soumaya",
       "nombre": 2
     },
     {
@@ -49961,6 +51083,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "musée national de Varsovie",
+      "nombre": 2
+    },
+    {
       "valeur": "musée d'Art Kimbell",
       "nombre": 2
     },
@@ -49970,6 +51096,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée national des Beaux-Arts Buenos Aires",
+      "nombre": 2
+    },
+    {
+      "valeur": "Galerie nationale d'Écosse",
       "nombre": 2
     },
     {
@@ -49985,7 +51115,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Galerie Nationale d'Art Moderne et Contemporain",
+      "valeur": "Musée Correr",
       "nombre": 2
     },
     {
@@ -50046,10 +51176,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Rhode Island School of Design Museum",
-      "nombre": 2
-    },
-    {
-      "valeur": "Musée des beaux-arts de l'Ontario",
       "nombre": 2
     },
     {
@@ -50433,6 +51559,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "muséum d'histoire naturelle de Vienne",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/061c067f39c5f2ca4e757d755abab31f",
       "nombre": 1
     },
@@ -50446,6 +51576,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée des Beaux-Arts d'Orléans",
+      "nombre": 1
+    },
+    {
+      "valeur": "église Santa Maria Della Vittoria de Rome",
       "nombre": 1
     },
     {
@@ -50537,6 +51671,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "département des antiquités grecques, étrusques et romaines du musée du Louvre",
+      "nombre": 1
+    },
+    {
       "valeur": "Fondation des châteaux et jardins prussiens de Berlin-Brandebourg",
       "nombre": 1
     },
@@ -50586,6 +51724,14 @@ export const FACETTES = {
     },
     {
       "valeur": "http://www.wikidata.org/.well-known/genid/33815de69b246ef937c7c7afbc578a93",
+      "nombre": 1
+    },
+    {
+      "valeur": "Chatsworth House",
+      "nombre": 1
+    },
+    {
+      "valeur": "Galerie nationale de Parme",
       "nombre": 1
     },
     {
@@ -50745,10 +51891,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Galerie Borghèse",
-      "nombre": 1
-    },
-    {
       "valeur": "Galerie nationale des beaux-arts",
       "nombre": 1
     },
@@ -50765,6 +51907,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée archéologique national de Naples",
+      "nombre": 1
+    },
+    {
       "valeur": "musée d'Art de La Haye",
       "nombre": 1
     },
@@ -50777,10 +51923,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée national de Varsovie",
-      "nombre": 1
-    },
-    {
       "valeur": "basilique San Giorgio Maggiore de Venise",
       "nombre": 1
     },
@@ -50790,6 +51932,10 @@ export const FACETTES = {
     },
     {
       "valeur": "villa Stuck",
+      "nombre": 1
+    },
+    {
+      "valeur": "basilique des Saints-Apôtres",
       "nombre": 1
     },
     {
@@ -50810,10 +51956,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'art d'Auckland",
-      "nombre": 1
-    },
-    {
-      "valeur": "Galerie nationale d'Écosse",
       "nombre": 1
     },
     {
@@ -50877,6 +52019,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée d'art de Portland",
+      "nombre": 1
+    },
+    {
       "valeur": "Worcester Art Museum",
       "nombre": 1
     },
@@ -50913,6 +52059,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "orangerie du château de Versailles",
+      "nombre": 1
+    },
+    {
       "valeur": "Neue Galerie",
       "nombre": 1
     },
@@ -50933,6 +52083,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "basilique Saint-Sébastien-hors-les-Murs",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/efa5d7a307da2519d3df593dadf1a897",
       "nombre": 1
     },
@@ -50941,7 +52095,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "église San Francesco a Ripa",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/2378d2a35739e01e5d3c38ea668a0b60",
+      "nombre": 1
+    },
+    {
+      "valeur": "Palazzo Doria-Tursi",
       "nombre": 1
     },
     {
@@ -50958,6 +52120,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'art contemporain de Téhéran",
+      "nombre": 1
+    },
+    {
+      "valeur": "musées du Vatican",
       "nombre": 1
     },
     {
@@ -51081,6 +52247,14 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Musée d'Aquitaine",
+      "nombre": 1
+    },
+    {
+      "valeur": "Galleria Estense",
+      "nombre": 1
+    },
+    {
       "valeur": "musée Auguste Grasset",
       "nombre": 1
     },
@@ -51165,6 +52339,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée national archéologique d'Athènes",
+      "nombre": 1
+    },
+    {
       "valeur": "maison de Goethe",
       "nombre": 1
     },
@@ -51217,6 +52395,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musées du Capitole",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/8a56b3d4462f84b752b35f3243b6a536",
       "nombre": 1
     },
@@ -51233,6 +52415,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Vatican",
+      "nombre": 1
+    },
+    {
       "valeur": "chapelle des Scrovegni",
       "nombre": 1
     },
@@ -51241,11 +52427,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "cathédrale Notre-Dame-de-l'Assomption de Sienne",
+      "nombre": 1
+    },
+    {
       "valeur": "château de Weimar",
       "nombre": 1
     },
     {
       "valeur": "DIC",
+      "nombre": 1
+    },
+    {
+      "valeur": "palais Barberini",
       "nombre": 1
     },
     {
@@ -51320,7 +52514,7 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 3148
+      "nombre": 3224
     },
     {
       "valeur": "Impressionnisme",
@@ -51388,15 +52582,15 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 1736
+      "nombre": 1753
     },
     {
       "valeur": "XXe siècle",
-      "nombre": 684
+      "nombre": 685
     },
     {
       "valeur": "XVIIe siècle",
-      "nombre": 223
+      "nombre": 254
     },
     {
       "valeur": "XVIe siècle",
@@ -51404,7 +52598,7 @@ export const FACETTES = {
     },
     {
       "valeur": "XVIIIe siècle",
-      "nombre": 129
+      "nombre": 142
     },
     {
       "valeur": "XVe siècle",
@@ -51417,6 +52611,10 @@ export const FACETTES = {
     {
       "valeur": "XIIIe siècle",
       "nombre": 6
+    },
+    {
+      "valeur": "IIe siècle",
+      "nombre": 3
     }
   ]
 } as {

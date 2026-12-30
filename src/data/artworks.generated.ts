@@ -749,6 +749,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q105609342",
+    "titre": "Copy after the so-called Don Antonio, “El Inglés” (Dwarf with a Dog) thought to be by Velázquez",
+    "artiste": "Artiste inconnu",
+    "annee": "1879",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Copy%20after%20the%20so-called%20Don%20Antonio%2C%20Dwarf%20with%20a%20Dog%20-%20A1960%20-%20Hispanic%20Society%20of%20America.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "The Hispanic Society of America",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q105761873",
     "titre": "Le Grand Canal vers Ca' Pesaro",
     "artiste": "Ippolito Caffi",
@@ -1057,6 +1071,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q10612959",
+    "titre": "Oscar II",
+    "artiste": "Anders Zorn",
+    "annee": "1898",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar%20II%20of%20Sweden.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "119 × 93 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/60cde653172d2faa1398eaa17e03fad5",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q106233048",
     "titre": "Corinthe",
     "artiste": "Jean-Léon Gérôme",
@@ -1116,6 +1145,107 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q106356868",
+    "titre": "King Gustav V",
+    "artiste": "Anders Zorn",
+    "annee": "1909",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Zorn%20-%20King%20Gustav%20V%20-%20private%20collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "203 × 123 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/1a33ffdd8c9eccf579d1625085a05068",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106356963",
+    "titre": "\"Thou Shalt Not Steal\"",
+    "artiste": "Artiste inconnu",
+    "annee": "1918",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27thou%20Shalt%20Not%20Steal%27%20Art.IWMART1609.jpg",
+    "technique": "papier",
+    "lieuConservation": "Imperial War Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106356964",
+    "titre": "Camouflaged Tanks, Berles-au-Bois",
+    "artiste": "Artiste inconnu",
+    "annee": "1918",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Camouflaged%20Tanks%2C%20Berles-au-Bois%20-%20Inl%C3%A5n%20JSS%20401-06%20-%20Imperial%20War%20Museum%20London.jpg",
+    "technique": "papier",
+    "lieuConservation": "Imperial War Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106356969",
+    "titre": "The Sunken Road, Ransart",
+    "artiste": "Artiste inconnu",
+    "annee": "1918",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20The%20Sunken%20Road%2C%20Ransart%20-%20Inl%C3%A5n%20JSS%20401-08%20-%20Imperial%20War%20Museum%20London.jpg",
+    "technique": "papier",
+    "lieuConservation": "Imperial War Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106356971",
+    "titre": "A Tarpaulin over a Dug-out, Ransart",
+    "artiste": "Artiste inconnu",
+    "annee": "1918",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20A%20Tarpaulin%20over%20a%20Dug-out%2C%20Ransart%20-%20Inl%C3%A5n%20JSS%20401-09%20-%20Imperial%20War%20Museum%20London.jpg",
+    "technique": "papier",
+    "lieuConservation": "Imperial War Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106356973",
+    "titre": "On His Holidays, Norway",
+    "artiste": "Artiste inconnu",
+    "annee": "1901",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20On%20his%20Holidays%2C%20Norway%20%281901%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "137 × 244 cm",
+    "lieuConservation": "Lady Lever Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106356975",
+    "titre": "Albanian Olive Gatherers",
+    "artiste": "Artiste inconnu",
+    "annee": "1909",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Albanian%20Olive%20Gatherers%20-%201910.20%20-%20Nationalmuseum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "96 × 115.1 cm",
+    "lieuConservation": "Manchester City Art Galleries",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q106356981",
     "titre": "La Table sous la tonnelle",
     "artiste": "Artiste inconnu",
@@ -1146,12 +1276,125 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q106357108",
+    "titre": "Val d'Aosta: A Man Fishing",
+    "artiste": "Artiste inconnu",
+    "annee": "1907",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Val%20d%27Aosta%2C%20A%20Man%20Fishing.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "56.5 × 71.8 cm",
+    "lieuConservation": "Addison Gallery of American Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106357123",
+    "titre": "Unloading Plaster",
+    "artiste": "Artiste inconnu",
+    "annee": "1908",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Unloading%20Plaster%20-%20Inl%C3%A5n%20JSS%20502-03%20-%20Brooklyn%20Museum.jpg",
+    "technique": "papier",
+    "lieuConservation": "Brooklyn Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106357135",
+    "titre": "Tempête sur l'Atlantique",
+    "artiste": "Artiste inconnu",
+    "annee": "1876",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Atlantic%20Storm%20-%20Inl%C3%A5n%20JSS%20506-02%20-%20Nationalmuseum.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Myron Kunin Collection of American Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106357138",
+    "titre": "The Moraine",
+    "artiste": "Artiste inconnu",
+    "annee": "1908",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20The%20Moraine%20-%20Inl%C3%A5n%20JSS%20506-03%20-%20Nationalmuseum.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Myron Kunin Collection of American Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106357158",
+    "titre": "Garden Study of the Vickers Children",
+    "artiste": "Artiste inconnu",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Garden%20Study%20of%20the%20Vickers%20Children%20-%20Inl%C3%A5n%20JSS%20510-01%20-%20Nationalmuseum.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Flint Institute of Arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106357207",
+    "titre": "Corfu: The Terrace",
+    "artiste": "Artiste inconnu",
+    "annee": "1909",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sargent%20-%20Corfu%20The%20Terrace%2C%201909%2C%2012.208.jpg",
+    "technique": "papier",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106357208",
+    "titre": "Venice: I Gesuati",
+    "artiste": "Artiste inconnu",
+    "annee": "1911",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Venice%2C%20I%20Gesuati%20-%20Inl%C3%A5n%20JSS%20514-04%20-%20Nationalmuseum.jpg",
+    "technique": "papier",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q106357225",
     "titre": "La Jeune Mendiante",
     "artiste": "Artiste inconnu",
     "annee": "1880",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20A%20Parisian%20Beggar%20Girl.jpg",
     "technique": "peinture à l'huile",
+    "lieuConservation": "Nationalmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106369352",
+    "titre": "Mefisto Consul Dahlander",
+    "artiste": "Anders Zorn",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mefisto%20%28Konsul%20Dahlander%29%20%28Anders%20Zorn%29%20-%20Nationalmuseum%20-%20174928.tif",
+    "dimensions": "34.2 × 50 cm",
     "lieuConservation": "Nationalmuseum",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -1239,6 +1482,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "65 × 50 cm",
     "lieuConservation": "musée d'Art de l'université de Princeton",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q106805270",
+    "titre": "Christ Stilleth the Tempest",
+    "artiste": "John Martin",
+    "annee": "1852",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Horror%20und%20Delight-Martin-Christ%20Stilleth%20the%20Tempest%20DSC2182.jpg",
+    "technique": "papier",
+    "dimensions": "50.8 × 76.2 cm",
+    "lieuConservation": "York Art Gallery",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -1359,6 +1617,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "73 × 100 cm",
     "lieuConservation": "Hermitage Foundation collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q107435996",
+    "titre": "Le sculpteur Joseph von Kopf",
+    "artiste": "Arnold Böcklin",
+    "annee": "1863",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%B6cklin%20-%20Der%20Bildhauer%20Josef%20von%20Kopf%2C%201863%2C%20A%20I%20784.jpg",
+    "technique": "tempera",
+    "dimensions": "40 × 32 cm",
+    "lieuConservation": "Alte Nationalgalerie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -1933,6 +2206,21 @@ export const ARTWORKS: Artwork[] = [
     "artiste": "Frank Bernard Dicksee",
     "annee": "1883",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self%20Portrait%20-%20Sir%20Frank%20Bernard%20Dicksee%20-%20ABDAG003167.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34.5 × 29.7 cm",
+    "lieuConservation": "collection des Aberdeen Archives, Gallery and Museums",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q110683930",
+    "titre": "Autoportrait",
+    "artiste": "Artiste inconnu",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20-%201886%20-%20John%20Singer%20Sargent.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "34.5 × 29.7 cm",
     "lieuConservation": "collection des Aberdeen Archives, Gallery and Museums",
@@ -2693,6 +2981,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1122842",
+    "titre": "La Pie sur le Gibet",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1568",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Elster%20auf%20dem%20Galgen.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "45.9 × 50.8 cm",
+    "lieuConservation": "musée régional de la Hesse",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1123378",
     "titre": "Charles Quint à cheval à Mühlberg",
     "artiste": "Titien",
@@ -2918,6 +3221,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1134250",
+    "titre": "Le Massacre des Innocents",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1566",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Massacre%20of%20the%20Innocents%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "109.2 × 158.1 cm",
+    "lieuConservation": "Royal Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q113489264",
     "titre": "Portrait de Louis Moysés, fondateur du Bœuf sur le toit",
     "artiste": "Suzanne Valadon",
@@ -3027,6 +3345,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "114 × 190 cm",
     "lieuConservation": "musée des Beaux-Arts de La Rochelle",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q113685854",
+    "titre": "Still life of a (skull), covered beaker and other objects on a table (Vanitas)",
+    "artiste": "Pieter Claesz",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Claesz%20-%20Still%20life%20with%20columbine%20cup.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -4406,6 +4737,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q118520383",
+    "titre": "Winter landscape.",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20Vinterlandskab%20-%2028%20x%2039%20cm.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "28.5 × 39 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q11866313",
     "titre": "Portrait of Elizabeta Zvantseva",
     "artiste": "Ilia Répine",
@@ -4601,6 +4947,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q119134533",
+    "titre": "A winter evening near Munich",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1913",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20Vinteraften.%20Motiv%20ved%20M%C3%BCnchen.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "105 × 173 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q119137965",
     "titre": "The Last of the Crew",
     "artiste": "Artiste inconnu",
@@ -4702,6 +5063,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q119238955",
+    "titre": "A winter landscape at sunset.",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1874",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20Vinterlandskab%20ved%20solnedgangstide%20-%201874.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "32 × 47 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1192570",
+    "titre": "La Parabole des aveugles",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1568",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruegel%2C%20Pieter%20%28I%29%20-%20Blind%20leading%20the%20blind%20Google%20Art%20Project.jpeg",
+    "technique": "tempera",
+    "dimensions": "86 × 154 cm",
+    "lieuConservation": "musée de Capodimonte",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -5004,6 +5395,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1211030",
+    "titre": "L'Adoration des mages dans un paysage d'hiver",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1563",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Winterthur%20The%20Adoration%20of%20the%20Magi%20in%20the%20Snow%20027%204f%20ZS%20Breugel%20EKP%20crop.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "35 × 55 cm",
+    "lieuConservation": "musée Oskar Reinhart « Am Römerholz »",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q121177470",
     "titre": "Le Campeur",
     "artiste": "Fernand Léger",
@@ -5140,6 +5546,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1213437",
+    "titre": "La Fenaison",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Heuernte.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117 × 160 cm",
+    "lieuConservation": "The Lobkowicz Collections",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1213453",
     "titre": "Le Supplice de Jane Grey",
     "artiste": "Paul Delaroche",
@@ -5269,6 +5690,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q12142544",
+    "titre": "Portrait of Nancy Astor",
+    "artiste": "Artiste inconnu",
+    "annee": "1908",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nancy%20Viscountess%20Astor%20by%20John%20Singer%20Sargent.jpeg",
+    "technique": "peinture à l'huile",
+    "dimensions": "150.5 × 99.7 cm",
+    "lieuConservation": "National Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -5554,6 +5990,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Jacquemart-André",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q122629005",
+    "titre": "A horse pulling a cart in a winter landscape.",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1899",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20En%20hestevogn%20p%C3%A5%20en%20tilsneet%20vej.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "64 × 89 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -6036,6 +6487,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q123933696",
+    "titre": "Le bâilleur",
+    "artiste": "Pieter Brueghel le Jeune",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brueghel%2C%20Pieter%20%28II%29%20-%20Yawner.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "12.6 × 9.2 cm",
+    "lieuConservation": "musées royaux des Beaux-Arts de Belgique",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q123935",
     "titre": "Le Triomphe de Bacchus",
     "artiste": "Diego Vélasquez",
@@ -6298,6 +6763,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1247110",
+    "titre": "La Chute d'Icare",
+    "artiste": "Artiste inconnu",
+    "annee": "1603",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Landscape%20with%20the%20Fall%20of%20Icarus%20-%20Brussels%2C%20Royal%20Museums%20of%20Fine%20Arts%20of%20Belgium%20-%20Google%20Arts%20%26%20Culture.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "73.5 × 111 cm",
+    "lieuConservation": "musées royaux des Beaux-Arts de Belgique",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q124827498",
     "titre": "Le Port de Saint Tropez",
     "artiste": "Maximilien Luce",
@@ -6423,6 +6903,19 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "38.1 × 37 cm",
     "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q126908994",
+    "titre": "A mountain sunset.",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20Solnedgang%20i%20bjerglandskab.jpg",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -6637,6 +7130,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "157 × 92 cm",
     "lieuConservation": "musée d'Art de La Nouvelle-Orléans",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q130260356",
+    "titre": "Arcadian Landscape",
+    "artiste": "John Martin",
+    "annee": "1810",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arcadian%20Landscape%20by%20John%20Martin%2C%20Museum%20of%20the%20Shenandoah%20Valley.jpg",
+    "technique": "toile",
+    "lieuConservation": "Museum of the Shenandoah Valley",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -7285,6 +7792,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q135116398",
+    "titre": "Mountain scenery with buildings.",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1891",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20Alpelandskab%20med%20bygninger.png",
+    "dimensions": "23.5 × 31 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q135163536",
     "titre": "Landscape of Martigues",
     "artiste": "André Derain",
@@ -7579,6 +8100,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "33.5 × 22.8 cm",
     "lieuConservation": "Mauritshuis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q137551325",
+    "titre": "A view towards houses under a blue sky.",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1890",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20Parti%20med%20huse%20under%20bl%C3%A5%20himmel.png",
+    "dimensions": "35 × 45.5 cm",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -8116,6 +8651,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q140376110",
+    "titre": "A winter day with pink clouds in the sky.",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1867",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20Vinterdag%20med%20lyser%C3%B8d%20himmel.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "29 × 40 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q140520854",
     "titre": "L'Âme de la forêt",
     "artiste": "Edgard Maxence",
@@ -8141,6 +8691,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q141114908",
+    "titre": "Summer landscape with a view of a small farm with grazing cows.",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1869",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20Sommerlandskab%20med%20udsigt%20til%20en%20mindre%20g%C3%A5rd%20med%20gr%C3%A6ssende%20k%C3%B8er%20-%201869.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "83 × 116 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -8429,6 +8994,32 @@ export const ARTWORKS: Artwork[] = [
     "annee": "1910",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1910%20Derain%20Cadaqu%C3%A9s%20Nationalgalerie%20Prag%20anagoria.jpg",
     "lieuConservation": "Galerie nationale de Prague",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q142236015",
+    "titre": "Ogunquit Doorway",
+    "artiste": "Abbott Fuller Graves",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbott%20Fuller%20Graves%20-%20Ogunquit%20Doorway.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q142261513",
+    "titre": "Grandmother's Doorway",
+    "artiste": "Abbott Fuller Graves",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbott%20Fuller%20Graves%20-%20Grandmother%27s%20Doorway.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "101.6 × 127 cm",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -8814,6 +9405,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q1523789",
+    "titre": "Autoportrait avec la Mort jouant du violon",
+    "artiste": "Arnold Böcklin",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Boecklin-fiedelnder%20Tod.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "75 × 61 cm",
+    "lieuConservation": "Alte Nationalgalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q152509",
     "titre": "Le Déjeuner sur l'herbe",
     "artiste": "Édouard Manet",
@@ -8838,6 +9444,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "97.2 × 130.2 cm",
     "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15293656",
+    "titre": "La Tour de Babel",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1563",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20d.%20%C3%84.%2C%20Kunsthistorisches%20Museum%20Wien%2C%20Gem%C3%A4ldegalerie%20-%20Turmbau%20zu%20Babel%20-%20GG%201026%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "114 × 155 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q15295671",
+    "titre": "La Tour de Babel",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1568",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20%28Rotterdam%29%20-%20Google%20Art%20Project.jpg",
+    "technique": "bois",
+    "dimensions": "59.9 × 74.6 cm",
+    "lieuConservation": "musée Boijmans Van Beuningen",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -10000,6 +10636,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q16934315",
+    "titre": "La Destruction de Pompéi et Herculanum",
+    "artiste": "John Martin",
+    "annee": "1822",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Destruction%20of%20Pompeii%20and%20Herculaneum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "161.6 × 253 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q16937070",
     "titre": "Les Toits de Collioure",
     "artiste": "Henri Matisse",
@@ -10145,6 +10796,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17026086",
+    "titre": "Orage dans les montagnes Rocheuses",
+    "artiste": "Albert Bierstadt",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bierstadt%20-%20A%20Storm%20in%20the%20Rocky%20Mountains%2C%20Mt.%20Rosalie%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "210.8 × 361.3 cm",
+    "lieuConservation": "Brooklyn Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -10296,6 +10962,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q17276208",
+    "titre": "Vanité",
+    "artiste": "Pieter Claesz",
+    "annee": "1632",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Claesz%20002b.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "39.5 × 56 cm",
+    "lieuConservation": "Mauritshuis",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -17901,6 +18582,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18009722",
+    "titre": "L'Île des morts",
+    "artiste": "Arnold Böcklin",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20B%C3%B6cklin%20-%20Die%20Toteninsel%20V%20%28Museum%20der%20bildenden%20K%C3%BCnste%2C%20Leipzig%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "80.7 × 150 cm",
+    "lieuConservation": "musée des Beaux-Arts de Leipzig",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18009980",
     "titre": "Portrait d'homme",
     "artiste": "Frans Hals",
@@ -17984,6 +18680,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "54 × 72 cm",
     "lieuConservation": "Museum für Kunst und Kulturgeschichte",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q1803755",
+    "titre": "La Fuite en Égypte",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1563",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20der%20%C3%84ltere%20-%20Landschaft%20mit%20der%20Flucht%20nach%20%C3%84gypten.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "37.1 × 55.6 cm",
+    "lieuConservation": "galerie Courtauld",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -18772,6 +19483,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18546318",
+    "titre": "Turkish Boatman in the Constantinople Harbour",
+    "artiste": "Anders Zorn",
+    "annee": "1886",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Turkish%20Boatman%20in%20the%20Constantinople%20Harbour%20%28Anders%20Zorn%29%20-%20Nationalmuseum%20-%2024167.tif",
+    "dimensions": "17 × 25 cm",
+    "lieuConservation": "Nationalmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q18547075",
     "titre": "Notre pain quotidien",
     "artiste": "Anders Zorn",
@@ -18854,6 +19579,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior%20with%20a%20Reading%20Lady%20%28Vilhelm%20Hammersh%C3%B8i%29%20-%20Nationalmuseum%20-%2018752.tif",
     "technique": "peinture à l'huile",
     "dimensions": "73 × 61 cm",
+    "lieuConservation": "Nationalmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18574711",
+    "titre": "Port de Hamburg",
+    "artiste": "Anders Zorn",
+    "annee": "1891",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Port%20of%20Hamburg%20%28Anders%20Zorn%29%20-%20Nationalmuseum%20-%2024409.tif",
+    "technique": "papier",
+    "dimensions": "46.5 × 67 cm",
     "lieuConservation": "Nationalmuseum",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -19613,6 +20353,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q18685516",
+    "titre": "Macbeth",
+    "artiste": "John Martin",
+    "annee": "1820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20Macbeth%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "50.1 × 71 cm",
+    "lieuConservation": "Galeries nationales d'Écosse",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -21343,6 +22098,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q18939074",
+    "titre": "Le Pandemonium",
+    "artiste": "John Martin",
+    "annee": "1841",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20Le%20Pandemonium%20Louvre.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "123 × 185 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q1899740",
     "titre": "L'Assomption de la Vierge",
     "artiste": "Titien",
@@ -21528,6 +22298,111 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "130 × 94 cm",
     "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19318198",
+    "titre": "Still life with dainties, rosemary, wine, jewels and a burning candle",
+    "artiste": "Clara Peeters",
+    "annee": "1607",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Peeters%20Stillleben.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "23.7 × 36.7 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/22e555f4562ff905fe2d5253864986c6",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19318232",
+    "titre": "Still life of fish, oysters and crayfish with a cat",
+    "artiste": "Clara Peeters",
+    "annee": "1615",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Peeters%20-%20A%20still%20life%20with%20carp%20in%20a%20ceramic%20colander%20etc.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34 × 48 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/c4bee24d670ac4d99b3c3dd0456e9997",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19318258",
+    "titre": "Nature morte aux poissons",
+    "artiste": "Clara Peeters",
+    "annee": "1600",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Peeters%20-%20Stilleven%20met%20vis%20-%20834%20-%20Royal%20Museum%20of%20Fine%20Arts%20Antwerp.tiff",
+    "technique": "peinture à l'huile",
+    "dimensions": "37.7 × 49.9 cm",
+    "lieuConservation": "musée royal des Beaux-Arts d'Anvers",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19318363",
+    "titre": "Nature morte aux fromages, amandes et bretzels",
+    "artiste": "Clara Peeters",
+    "annee": "1615",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Peeters%20-%20Still%20Life%20with%20Cheeses%2C%20Almonds%20and%20Pretzels.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34.5 × 49.5 cm",
+    "lieuConservation": "Mauritshuis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19318833",
+    "titre": "Table.",
+    "artiste": "Clara Peeters",
+    "annee": "1611",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mesa%20%28Clara%20Peeters%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "55 × 73 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19319026",
+    "titre": "Nature morte aux écrevisses et artichaut",
+    "artiste": "Clara Peeters",
+    "annee": "1615",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Peeters.%20Bodegon%20con%20alcachofa%2C%20cangrejos%20y%20cerezas%2C%20c.1618.%20Oil%20on%20board.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "33 × 46 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/fd22b1d08f73d617a9eece16bc97b4b7",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19319075",
+    "titre": "Autoportrait présumé avec une nature morte « vanitas » et des fleurs dans un vase en verre",
+    "artiste": "Clara Peeters",
+    "annee": "1700",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Peeters%20-%20Presumed%20self-portrait%20with%20a%20vanitas%20still%20life%20and%20flowers%20in%20a%20glass%20vase.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "37.2 × 50.2 cm",
+    "lieuConservation": "Kunsthandel P. de Boer",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -22559,6 +23434,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19887332",
+    "titre": "Près du feu",
+    "artiste": "Anders Zorn",
+    "annee": "1905",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Zorn%20-%20Eldsken.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "107 × 82 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19888129",
     "titre": "Le Repos des modèles",
     "artiste": "Artiste inconnu",
@@ -22806,6 +23697,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "98.1 × 159.4 cm",
     "lieuConservation": "Musée d'Art de Denver",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19900788",
+    "titre": "Cho-looke, the Yosemite Fall",
+    "artiste": "Albert Bierstadt",
+    "annee": "1864",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Diego%2C%202016%20-%20410%20%28cropped%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "34.25 × 27.125 cm",
+    "lieuConservation": "Timken Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q19900805",
+    "titre": "The Falls of St. Anthony",
+    "artiste": "Albert Bierstadt",
+    "annee": "1880",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bierstadt%20Albert%20The%20Falls%20of%20St.%20Anthony.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "96.8 × 153.7 cm",
+    "lieuConservation": "musée Thyssen-Bornemisza",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -23472,6 +24393,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19925241",
+    "titre": "Alpine Pool",
+    "artiste": "Artiste inconnu",
+    "annee": "1907",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alpine%20Pool%20MET%20DT5585.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "69.9 × 96.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19925970",
     "titre": "Nocturne au clair de lune à Cherbourg",
     "artiste": "Henri Le Sidaner",
@@ -23619,6 +24555,22 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19961801",
+    "titre": "Dehors",
+    "artiste": "Anders Zorn",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Outdoors%20%28Anders%20Zorn%29%20-%20Gothenburg%20Museum%20of%20Art%20-%20GKM%200256.tif",
+    "technique": "peinture à l'huile",
+    "dimensions": "133 × 197.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de Göteborg",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19961814",
     "titre": "Dans les Skerries",
     "artiste": "Anders Zorn",
@@ -23754,6 +24706,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q19968950",
+    "titre": "La Vierge à l'Enfant",
+    "artiste": "Quentin Metsys",
+    "annee": "1529",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quinten%20Massijs%20%28I%29%20-%20Virgin%20and%20Child%20%28Louvre%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68 × 51 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q19968967",
     "titre": "La Pâleur du véritable amour",
     "artiste": "Eleanor Fortescue-Brickdale",
@@ -23858,6 +24825,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20035655",
+    "titre": "Tentation de saint Antoine",
+    "artiste": "Quentin Metsys",
+    "annee": "1515",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joachim%20Patinir%20-%20Temptation%20of%20St%20Anthony%20-%20WGA17103.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "155 × 173 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20050620",
     "titre": "Polyptyque : volet extérieur de gauche : face. Eve.",
     "artiste": "Jan van Eyck",
@@ -23949,6 +24931,66 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20169518",
+    "titre": "Mannequin dans la neige",
+    "artiste": "Artiste inconnu",
+    "annee": "1891",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mannikin%20in%20the%20Snow%20MET%20DP161223.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "63.5 × 76.2 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20170044",
+    "titre": "William M. Chase, N. A.",
+    "artiste": "Artiste inconnu",
+    "annee": "1902",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sargent%20-%20William%20Merritt%20Chase.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "158.8 × 105.1 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20170430",
+    "titre": "Les Sœurs Wyndham",
+    "artiste": "Artiste inconnu",
+    "annee": "1899",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Wyndham%20Sisters%20-%20Lady%20Elcho%2C%20Mrs.%20Adeane%2C%20and%20Mrs.%20Tenant.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "292.1 × 213.7 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20170866",
+    "titre": "Sunrise on the Matterhorn",
+    "artiste": "Albert Bierstadt",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bierstadt%20Albert%20Sunrise%20on%20the%20Matterhorn.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "148.6 × 108.3 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20171231",
     "titre": "Mountain Stream",
     "artiste": "Artiste inconnu",
@@ -23971,6 +25013,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "66 × 55.9 cm",
     "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20175616",
+    "titre": "Une voleuse et un vieillard.",
+    "artiste": "Quentin Metsys",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ill-Matched%20Lovers%20E10886.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "43.2 × 63 cm",
+    "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -24069,6 +25126,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20183897",
+    "titre": "Josué ordonnant au Soleil de s'arrêter sur Gibeon",
+    "artiste": "John Martin",
+    "annee": "1816",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joshua%20Commanding%20the%20Sun%20to%20Stand%20Still%20upon%20Gibeon%20%281816%29%20John%20Martin%20-%20NGA%202004.64.1.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "150 × 231 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20184820",
     "titre": "Court of the Dances, Alcázar, Sevilla",
     "artiste": "Joaquín Sorolla",
@@ -24077,6 +25149,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "37.5 × 25 cm",
     "lieuConservation": "musée J. Paul Getty",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20188398",
+    "titre": "Lac de Lucerne",
+    "artiste": "Albert Bierstadt",
+    "annee": "1858",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bierstadt%20-%20Lake%20Lucerne%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "182.9 × 304.8 cm",
+    "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -24144,6 +25231,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20188839",
+    "titre": "En route pour la pêche",
+    "artiste": "Artiste inconnu",
+    "annee": "1878",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Cancale.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "78.7 × 122.9 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20188848",
+    "titre": "Portrait de Mme Édouard Pailleron (Marie Buloz)",
+    "artiste": "Artiste inconnu",
+    "annee": "1879",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie%20Buloz%20Pailleron%20A28390.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "211.2 × 104.4 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20189678",
     "titre": "Snow, Winter in Vitebsk",
     "artiste": "Marc Chagall",
@@ -24180,6 +25297,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Boudin%20%281824%20-%201898%29%2C%20On%20the%20Beach%2C%20Trouville%2C%201887%2C%20oil%20on%20wood.%20National%20Gallery%20of%20Art%2C%20Washington.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "18.4 × 32.7 cm",
+    "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20189937",
+    "titre": "Le Dernier des bisons",
+    "artiste": "Albert Bierstadt",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Last%20of%20the%20Buffalo%20by%20Albert%20Bierstadt%2C%201888%20-%20Corcoran%20Gallery%20of%20Art%20-%20DSC01114.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "180.3 × 301 cm",
     "lieuConservation": "National Gallery of Art",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -24360,6 +25492,51 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "91.92 × 127.16 cm",
     "lieuConservation": "National Gallery of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20197079",
+    "titre": "The Assuaging of the Waters",
+    "artiste": "John Martin",
+    "annee": "1840",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Assuaging%20of%20the%20Waters%20by%20John%20Martin%2C%201840.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "143.5 × 219.1 cm",
+    "lieuConservation": "musées des Beaux-Arts de San Francisco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20198625",
+    "titre": "Port de Nassau",
+    "artiste": "Albert Bierstadt",
+    "annee": "1877",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nassau%20Harbor%20After%201877.jpg",
+    "technique": "papier",
+    "dimensions": "37.5 × 50.8 cm",
+    "lieuConservation": "musées des Beaux-Arts de San Francisco",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20199477",
+    "titre": "California Spring",
+    "artiste": "Albert Bierstadt",
+    "annee": "1875",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bierstadt%20-%20California%20Spring%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "138.43 × 214 cm",
+    "lieuConservation": "musées des Beaux-Arts de San Francisco",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -26751,6 +27928,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20268602",
+    "titre": "Still Life",
+    "artiste": "Pieter Claesz",
+    "annee": "1625",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Claesz%20-%20Still%20Life%20-%201935.300%20-%20Art%20Institute%20of%20Chicago.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48 × 76.9 cm",
+    "lieuConservation": "Art Institute of Chicago",
+    "ville": "Chicago",
+    "pays": "États-Unis",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20270973",
+    "titre": "Thaw in a Beech Forest",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1881",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%2CT%C3%B8vejr%20i%20en%20b%C3%B8geskov%2C%201881%2C%20KMS1211%2C%20Statens%20Museum%20for%20Kunst.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "150 × 250 cm",
+    "lieuConservation": "Statens Museum for Kunst",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20272169",
     "titre": "Arrivée du train de Normandie, gare Saint-Lazare",
     "artiste": "Claude Monet",
@@ -26870,6 +28077,126 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20354444",
+    "titre": "Anges déchus en enfer",
+    "artiste": "John Martin",
+    "annee": "1841",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20002.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "76.5 × 62.2 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20354585",
+    "titre": "Le Barde",
+    "artiste": "John Martin",
+    "annee": "1817",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20The%20Bard%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "127 × 101.6 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20354594",
+    "titre": "Le Déluge",
+    "artiste": "John Martin",
+    "annee": "1834",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Horror%20und%20Delight-Martin-The%20Deluge%20DSC2262.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "168.3 × 258.4 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20354600",
+    "titre": "Le Jugement Dernier (étude)",
+    "artiste": "John Martin",
+    "annee": "1851",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20The%20Last%20Judgement%20%28study%29%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "19.7 × 30.5 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20354730",
+    "titre": "Le Couronnement de la reine Victoria",
+    "artiste": "John Martin",
+    "annee": "1839",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coronation%20of%20Queen%20Victoria%20-%20John%20Martin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "238.1 × 185.4 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20354732",
+    "titre": "La Destruction de Sodome et Gomorrhe",
+    "artiste": "John Martin",
+    "annee": "1852",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20Sodom%20and%20Gomorrah.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "136.3 × 212.3 cm",
+    "lieuConservation": "Laing Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20354735",
+    "titre": "La Veille du Déluge",
+    "artiste": "John Martin",
+    "annee": "1840",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20%281789-1854%29%20-%20The%20Eve%20of%20the%20Deluge%20-%20RCIN%20407176%20-%20Royal%20Collection.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "144.3 × 218.5 cm",
+    "lieuConservation": "Royal Collection",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20354793",
+    "titre": "Le Septième Plaie",
+    "artiste": "John Martin",
+    "annee": "1823",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%2C%20John%20-%20The%20Seventh%20Plague%20-%201823.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "144.1 × 214 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20355492",
     "titre": "Intérieur au violon",
     "artiste": "Henri Matisse",
@@ -26929,6 +28256,94 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20441198",
+    "titre": "Cathedral Rock, Yosemite Valley, California",
+    "artiste": "Albert Bierstadt",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cathedral%20Rock.jpg",
+    "technique": "papier",
+    "dimensions": "35.2 × 48.6 cm",
+    "lieuConservation": "http://www.wikidata.org/.well-known/genid/594967853c33bbf837d1fca22b818301",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20441229",
+    "titre": "Sunrise in the Sierras",
+    "artiste": "Albert Bierstadt",
+    "annee": "1872",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AlbertBierstadt-Sunrise%20in%20the%20Sierras%201872.jpg",
+    "technique": "papier",
+    "dimensions": "34.29 × 47.9425 cm",
+    "lieuConservation": "Smithsonian American Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20441230",
+    "titre": "Gates of the Yosemite",
+    "artiste": "Albert Bierstadt",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HRSOA%20AlbertBierstadt-Gates%20of%20Yosemite.jpg",
+    "technique": "papier",
+    "dimensions": "35.6 × 50.8 cm",
+    "lieuConservation": "Smithsonian American Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20441250",
+    "titre": "Indians Spear Fishing",
+    "artiste": "Albert Bierstadt",
+    "annee": "1862",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bierstadt%20-%20Indians%20Spear%20Fishing%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "48.9 × 74.3 cm",
+    "lieuConservation": "musée des Beaux-Arts de Houston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20441252",
+    "titre": "Irvington Woods",
+    "artiste": "Albert Bierstadt",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Irvington%20Woods%20by%20Albert%20Bierstadt.jpg",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20441319",
+    "titre": "Sierra Nevada Morning",
+    "artiste": "Albert Bierstadt",
+    "annee": "1870",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sierra%20Nevada%20Morning%20oil%201870%20Albert%20Bierstadt.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "140.3 × 217.2 cm",
+    "lieuConservation": "Gilcrease Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20441540",
     "titre": "Le Charmeur de serpents",
     "artiste": "Étienne Dinet",
@@ -26973,6 +28388,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20475352",
+    "titre": "Alaskan Coast Range",
+    "artiste": "Albert Bierstadt",
+    "annee": "1889",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bierstadt-Alaskan%20Coastal%20Range.jpg",
+    "technique": "papier",
+    "dimensions": "35.2425 × 74.6125 cm",
+    "lieuConservation": "Smithsonian American Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20475372",
+    "titre": "Dans la Sierra Nevada, en Californie",
+    "artiste": "Albert Bierstadt",
+    "annee": "1868",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bierstadt%20-%20Among%20the%20Sierra%20Nevada%20Mountains%20-%201868.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "183 × 305 cm",
+    "lieuConservation": "Smithsonian American Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20486771",
     "titre": "Requiescat",
     "artiste": "Artiste inconnu",
@@ -26981,6 +28426,48 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "1915 × 2508 cm",
     "lieuConservation": "Galerie d'art de Nouvelle-Galles du Sud",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20487142",
+    "titre": "Vallée de Yosemite",
+    "artiste": "Albert Bierstadt",
+    "annee": "1864",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bierstadt%20-%20Valley%20of%20the%20Yosemite%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30.16 × 48.89 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20487901",
+    "titre": "Mountain and River Scene",
+    "artiste": "Albert Bierstadt",
+    "annee": "1864",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain%20and%20River%20Scene%20oil%201864%20Albert%20Bierstadt.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Gilcrease Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20488152",
+    "titre": "Tropical Landscape with Fishing Boats in Bay",
+    "artiste": "Albert Bierstadt",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bierstadt%20Albert%20Tropical%20Landscape%20with%20Fishing%20Boats%20in%20Bay.jpg",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -27042,6 +28529,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "125.4125 × 102.87 cm",
     "lieuConservation": "Smithsonian American Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20537891",
+    "titre": "Ulysse et Polyphème",
+    "artiste": "Arnold Böcklin",
+    "annee": "1896",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20B%C3%B6cklin%20-%20Odysseus%20und%20Polyphemus%20%281896%29.jpg",
+    "technique": "tempera",
+    "dimensions": "66 × 150 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20538027",
+    "titre": "In the Sierras",
+    "artiste": "Albert Bierstadt",
+    "annee": "1868",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bierstadt%20001.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "33 × 40.6 cm",
+    "lieuConservation": "Fogg Art Museum",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -27184,6 +28701,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q20585638",
+    "titre": "Mount Hood",
+    "artiste": "Albert Bierstadt",
+    "annee": "1869",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bierstadt%20-%20Mount%20Hood.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "92 × 153 cm",
+    "lieuConservation": "musée d'art de Portland",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20588033",
+    "titre": "Puget Sound on the Pacific Coast",
+    "artiste": "Albert Bierstadt",
+    "annee": "1870",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bierstadt%20-%20Puget%20Sound%20on%20the%20Pacific%20Coast%20%281870%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "52.5 × 82 cm",
+    "lieuConservation": "Seattle Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q20635123",
     "titre": "Nocturne in Blue and Silver: The Lagoon, Venice",
     "artiste": "James Abbott McNeill Whistler",
@@ -27252,6 +28799,36 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "347.98 × 317.5 cm",
     "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20771644",
+    "titre": "Hercules and the Hydra",
+    "artiste": "Artiste inconnu",
+    "annee": "1921",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Singer%20Sargent%2C%20John%20-%20Hercules%20-%201921.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "347.98 × 317.5 cm",
+    "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q20783111",
+    "titre": "The First Time",
+    "artiste": "Anders Zorn",
+    "annee": "1888",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Zorn%20-%20The%20First%20Time%20-%20A%20II%201516%20-%20Finnish%20National%20Gallery.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "91 × 54.5 cm",
+    "lieuConservation": "Galerie nationale de Finlande",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -28166,6 +29743,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q22116956",
+    "titre": "The complaint of the shepherd",
+    "artiste": "Arnold Böcklin",
+    "annee": "1866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%B6cklin%2C%20Arnold%20-%20Die%20Klage%20des%20Hirten%20-%201866.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "137.9 × 100.4 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q22247533",
     "titre": "Portrait of Gustave en Norine Van Hecke",
     "artiste": "Léon Spilliaert",
@@ -28766,6 +30358,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q231953",
+    "titre": "Deux Singes",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1562",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20%28der%20%C3%84ltere%29%20%28ca.%201525%20-%201569%29%20-%20Zwei%20angekettete%20Affen%20-%202077%20-%20Gem%C3%A4ldegalerie.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "20 × 23 cm",
+    "lieuConservation": "Gemäldegalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q23199068",
     "titre": "Les Amants heureux",
     "artiste": "Gustave Courbet",
@@ -29121,6 +30728,36 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23701367",
+    "titre": "Kensington Garden",
+    "artiste": "John Martin",
+    "annee": "1815",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20Kensington%20Gardens%20-%20Google%20Art%20Project%20%282335652%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "30.5 × 45.7 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q23734067",
+    "titre": "Kensington Garden",
+    "artiste": "John Martin",
+    "annee": "1815",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20Kensington%20Gardens%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "13.3 × 20 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -29730,6 +31367,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q24929980",
+    "titre": "Vierge à l'Enfant entourée d'anges",
+    "artiste": "Quentin Metsys",
+    "annee": "1509",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon%201er%20-%20Mus%C3%A9e%20des%20Beaux-Art%20-%20Vierge%20%C3%A0%20l%27Enfant%20entour%C3%A9e%20d%27anges%20%28Quentin%20Metsys%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54.5 × 37.5 cm",
+    "lieuConservation": "Musée des Beaux-Arts de Lyon",
+    "ville": "Lyon",
+    "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q24930946",
     "titre": "Portrait de Paul Chenavard",
     "artiste": "Gustave Courbet",
@@ -30129,6 +31781,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q25991575",
+    "titre": "Portrait d’homme",
+    "artiste": "Quentin Metsys",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quinten%20Massijs%20-%20Portrait%20of%20a%20Scholar.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "68.8 × 53.3 cm",
+    "lieuConservation": "musée Städel",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -31282,6 +32949,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28051062",
+    "titre": "Arthur James Balfour, 1st Earl of Balfour",
+    "artiste": "Artiste inconnu",
+    "annee": "1908",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Balfour%20Singer%20Sargent.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "260 × 150 cm",
+    "lieuConservation": "National Portrait Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28065494",
     "titre": "Manège de cochons",
     "artiste": "Robert Delaunay",
@@ -31571,6 +33253,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Bonnard%2C%201925%20-%20La%20fen%C3%AAtre.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "88.6 × 108.6 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q28537550",
+    "titre": "Study of Mme Gautreau",
+    "artiste": "Artiste inconnu",
+    "annee": "1884",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Study%20of%20Mme%20Gautreau%20by%20John%20Singer%20Sargent%20c1884.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "107.9 × 206.4 cm",
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
@@ -31880,6 +33577,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q28796801",
+    "titre": "Vespers",
+    "artiste": "Artiste inconnu",
+    "annee": "1909",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Vespers%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "710 × 915 cm",
+    "lieuConservation": "Walker Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q28797016",
     "titre": "L'Estaque le matin, vu à contre-jour",
     "artiste": "Paul Cézanne",
@@ -32025,6 +33737,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "73 × 66 cm",
     "lieuConservation": "musée russe",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q2892964",
+    "titre": "Le Prêteur et sa femme",
+    "artiste": "Quentin Metsys",
+    "annee": "1514",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20pr%C3%AAteur%20et%20sa%20femme%20-%20Quentin%20Metsys%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%201444%20%3B%20MR%20821.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "70.5 × 67 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -32372,6 +34099,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q29648811",
+    "titre": "Pietà",
+    "artiste": "Quentin Metsys",
+    "annee": "1514",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quinten%20Massijs%20pieta.JPG",
+    "technique": "peinture à l'huile",
+    "dimensions": "36.7 × 50.7 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q29652285",
     "titre": "La Zingarella",
     "artiste": "Antonio Canova",
@@ -32581,6 +34323,51 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q30068009",
+    "titre": "Villa by the Sea",
+    "artiste": "Arnold Böcklin",
+    "annee": "1863",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20B%C3%B6cklin%20-%20Villa%20by%20the%20Sea%20-%20WGA3035.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "62.1 × 74.3 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q30068812",
+    "titre": "Dans le jeu des Vagues",
+    "artiste": "Arnold Böcklin",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20B%C3%B6cklin%20-%20Im%20Spiel%20der%20Wellen%20%281883%29.jpg",
+    "technique": "toile",
+    "dimensions": "180 × 238 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q30068894",
+    "titre": "A clear winter day",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1891",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20Klarer%20Wintertag%20-%207848%20-%20Bavarian%20State%20Painting%20Collections.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "105 × 175.5 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q30071488",
     "titre": "Le Typographe",
     "artiste": "Fernand Léger",
@@ -32636,6 +34423,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée des Beaux-Arts de Lyon",
     "ville": "Lyon",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q30149695",
+    "titre": "Sainte Madeleine",
+    "artiste": "Quentin Metsys",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/P1160311%20Louvre%20Ste%20madeleine%20Quentin%20Metsys%20RF2006-1%20rwk.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "85 × 73 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -32709,6 +34511,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "fresque",
     "dimensions": "300 × 300 cm",
     "lieuConservation": "basilique Saint-François",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q30557635",
+    "titre": "The Celestial City and the River of Bliss",
+    "artiste": "John Martin",
+    "annee": "1841",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%27The%20Celestial%20City%20and%20the%20River%20of%20Bliss%27%20by%20John%20Martin%2C%201841.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "123.2 × 194.3 cm",
+    "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -35607,6 +37424,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q3702434",
+    "titre": "La Danse de la mariée en plein air",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1566",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Wedding%20Dance%20-%2030.374%20-%20Detroit%20Institute%20of%20Arts.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "119.4 × 157.5 cm",
+    "lieuConservation": "Detroit Institute of Arts",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3703013",
     "titre": "Hôpital Saint-Paul à Saint-Rémy-de-Provence",
     "artiste": "Vincent van Gogh",
@@ -35863,6 +37695,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q375216",
+    "titre": "Le Dénombrement de Bethléem",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1566",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Numbering%20at%20Bethlehem%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "115.5 × 163.5 cm",
+    "lieuConservation": "musées royaux des Beaux-Arts de Belgique",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q3753366",
     "titre": "Fritillaires couronne imperiale dans un vase de cuivre",
     "artiste": "Vincent van Gogh",
@@ -35946,6 +37793,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "63.6 × 49 cm",
     "lieuConservation": "musée Städel",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3772184",
+    "titre": "Les Mendiants",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1568",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Beggars%20%281568%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "18.5 × 21.5 cm",
+    "lieuConservation": "département des peintures du musée du Louvre",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -36780,6 +38642,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q38296302",
+    "titre": "Muddy Alligators",
+    "artiste": "Artiste inconnu",
+    "annee": "1917",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sargent%20-%20Muddy%20Alligators.jpg",
+    "technique": "aquarelle",
+    "dimensions": "34.3 × 52.1 cm",
+    "lieuConservation": "Worcester Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -38417,6 +40294,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q3976754",
+    "titre": "Le Suicide de Saül",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1562",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20d.%20%C3%84.%20Selbstmord%20Sauls.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "33.5 × 55 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -40841,6 +42733,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q4884677",
+    "titre": "Le Festin de Balthazar",
+    "artiste": "John Martin",
+    "annee": "1820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20Belshazzar%27s%20Feast%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "80 × 120.7 cm",
+    "lieuConservation": "centre d'art britannique de Yale",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q488825",
     "titre": "L'Adoration des mages",
     "artiste": "Sandro Botticelli",
@@ -41107,6 +43014,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q500985",
+    "titre": "Chasseurs dans la neige",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Hunters%20in%20the%20Snow%20%28Winter%29%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117 × 162 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q50105805",
     "titre": "The Venus Temple in Baja I",
     "artiste": "Jacob Philipp Hackert",
@@ -41122,6 +43044,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q50107204",
+    "titre": "The Artist and his Wife",
+    "artiste": "Arnold Böcklin",
+    "annee": "1863",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%B6cklin%20-%20Der%20K%C3%BCnstler%20und%20seine%20Frau%2C%201863-1864%2C%20A%20II%20589.jpg",
+    "technique": "toile",
+    "dimensions": "63 × 49 cm",
+    "lieuConservation": "Alte Nationalgalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q50109462",
     "titre": "Casino Borghese in Practica",
     "artiste": "Jacob Philipp Hackert",
@@ -41129,6 +43066,36 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1780%20Hackert%20Casino%20Borghese%20in%20Practica%20anagoria.JPG",
     "technique": "peinture à l'huile",
     "dimensions": "64 × 98 cm",
+    "lieuConservation": "Alte Nationalgalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q50112334",
+    "titre": "Self-portrait with a Wine Glass",
+    "artiste": "Arnold Böcklin",
+    "annee": "1885",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Alte%20Nationalgalerie%2C%20Arnold%20B%C3%B6cklin%2C%20Selbstbildnis%20mit%20Weinglass.JPG",
+    "technique": "bois",
+    "dimensions": "98 × 77 cm",
+    "lieuConservation": "Alte Nationalgalerie",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q50112882",
+    "titre": "Landscape with castle ruins",
+    "artiste": "Arnold Böcklin",
+    "annee": "1847",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20B%C3%B6cklin%20-%20Landschaft%20mit%20Burgruine%20%281847%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "60 × 78 cm",
     "lieuConservation": "Alte Nationalgalerie",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -41278,6 +43245,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Louis%20Boudin%20%281824-1898%29%20-%20The%20Jetty%20and%20Lighthouse%20at%20Honfleur%20-%20PD.6-1967%20-%20Fitzwilliam%20Museum.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "18.7 × 24 cm",
+    "lieuConservation": "Fitzwilliam Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q50818079",
+    "titre": "Near the Mount of Olives, Jerusalem",
+    "artiste": "Artiste inconnu",
+    "annee": "1905",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Near%20the%20Mount%20of%20Olives%2C%20Jerusalem%20-%201506%20-%20Nationalmuseum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "66.5 × 97.7 cm",
     "lieuConservation": "Fitzwilliam Museum",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -41563,6 +43545,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "109 × 189 cm",
     "lieuConservation": "Walker Art Gallery",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q533619",
+    "titre": "Les Proverbes flamands",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1559",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Netherlandish%20Proverbs%20%281559%29%20-%20Gem%C3%A4ldegalerie%20Berlin.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117 × 163 cm",
+    "lieuConservation": "Gemäldegalerie",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -42013,6 +44010,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q556553",
+    "titre": "Le Pays de Cocagne",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1567",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brueghel%20Land%20of%20Cockaigne%20IMG%204843.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "51.5 × 78.3 cm",
+    "lieuConservation": "Collection de peintures de l'État de Bavière",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q55696819",
     "titre": "Road in the Pine Forest",
     "artiste": "Ivan Chichkine",
@@ -42066,6 +44078,20 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "160.4 × 180 cm",
     "lieuConservation": "Musée national de Norvège",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q56346552",
+    "titre": "L'Apparition de l'Ange à sainte Claire, sainte Agnès d'Assise et sainte Colette de Corbie",
+    "artiste": "Quentin Metsys",
+    "annee": "1550",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Apari%C3%A7%C3%A3o%20de%20um%20Anjo%20%C3%A0s%20Santas%20Clara%20e%20In%C3%AAs%20de%20Assis%20e%20Coleta%20de%20Corbie%20Oficina%20de%20Quentin%20Metsys.jpg",
+    "dimensions": "152.7 × 97.3 cm",
+    "lieuConservation": "Setúbal",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -42787,6 +44813,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q5998624",
+    "titre": "Ill-Matched Marriage",
+    "artiste": "Quentin Metsys",
+    "annee": "1520",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quentin%20Metsys%20-%20O%20Casamento%20Desigual.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "54 × 89.5 cm",
+    "lieuConservation": "musée d'art de São Paulo",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q6011091",
     "titre": "Goûter champêtre",
     "artiste": "Francisco de Goya",
@@ -42887,6 +44928,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée des Beaux-Arts de Nancy",
     "ville": "Nancy",
     "pays": "France",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q603751",
+    "titre": "Le Repas de noce",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1568",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Peasant%20Wedding%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "113 × 164 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -43198,6 +45254,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "À compléter",
     "ville": "À compléter",
     "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q60649455",
+    "titre": "Le Dénombrement de Bethléem",
+    "artiste": "Pieter Brueghel le Jeune",
+    "annee": "1610",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20d%C3%A9nombrement%20de%20B%C3%A9thl%C3%A9em%20Brughel%20le%20jeune.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "111.5 × 164 cm",
+    "lieuConservation": "palais des Beaux-Arts de Lille",
+    "ville": "Lille",
+    "pays": "France",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -43957,6 +46028,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q644856",
+    "titre": "Le Triomphe de la Mort",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Triumph%20of%20Death%20by%20Pieter%20Bruegel%20the%20Elder.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117 × 162 cm",
+    "lieuConservation": "musée du Prado",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q64491288",
     "titre": "Le Paradis perdu",
     "artiste": "Alexandre Cabanel",
@@ -44100,6 +46186,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "91.8 × 182.7 cm",
     "lieuConservation": "Whitney Museum of American Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q64506467",
+    "titre": "Ulysse et Calypso",
+    "artiste": "Arnold Böcklin",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20B%C3%B6cklin%20008.jpg",
+    "technique": "acajou",
+    "dimensions": "103.5 × 149.8 cm",
+    "lieuConservation": "Kunstmuseum Bâle",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44641,6 +46742,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q665337",
+    "titre": "La Conversion de saint Paul",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1567",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Conversion%20of%20Paul%20%28Bruegel%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "108 × 156 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q66712130",
     "titre": "Iris bleus, jardin du Petit Gennevilliers",
     "artiste": "Gustave Caillebotte",
@@ -44649,6 +46765,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "55.2 × 46.3 cm",
     "lieuConservation": "Musée des beaux-arts de l'Ontario",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q6675297",
+    "titre": "Looking Down Yosemite Valley, California",
+    "artiste": "Albert Bierstadt",
+    "annee": "1865",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Looking%20Down%20Yosemite-Valley.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "163.8 × 245.1 cm",
+    "lieuConservation": "Musée d'Art de Birmingham",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -44760,6 +46891,20 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q6748553",
+    "titre": "Manfred sur la Jungfrau",
+    "artiste": "John Martin",
+    "annee": "1837",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20Manfred%20on%20the%20Jungfrau%20%281837%29.jpg",
+    "technique": "peinture à l'huile",
+    "lieuConservation": "Birmingham Museums Trust",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q67722071",
     "titre": "Maison de campagne parmi les roses",
     "artiste": "Henri Le Sidaner",
@@ -44862,6 +47007,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q686107",
+    "titre": "Le Portement de Croix",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1564",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20d.%20%C3%84.%20007b.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "124 × 170 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q687182",
     "titre": "Arrangement en gris et noir n°1",
     "artiste": "James Abbott McNeill Whistler",
@@ -44899,6 +47059,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "49.75 × 24 cm",
     "lieuConservation": "Delaware Art Museum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q689236",
+    "titre": "Le Combat de Carnaval et Carême",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1559",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20d.%20%C3%84.%20066.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "118 × 164.5 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -45007,6 +47182,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q697332",
+    "titre": "Les Jeux d’enfants",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1560",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Children%E2%80%99s%20Games%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "118 × 161 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q698015",
     "titre": "La Madone à l'œillet",
     "artiste": "Léonard de Vinci",
@@ -45022,6 +47212,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q698219",
+    "titre": "La Journée sombre",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Gloomy%20Day%20%28Bruegel%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "118 × 163 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q698228",
     "titre": "La Madone du rosaire",
     "artiste": "Le Caravage",
@@ -45029,6 +47234,21 @@ export const ARTWORKS: Artwork[] = [
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20Merisi%2C%20called%20Caravaggio%20-%20Madonna%20of%20the%20Rosary%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
     "dimensions": "364.5 × 249.5 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q698254",
+    "titre": "La Rentrée des troupeaux",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20d.%20%C3%84.%2C%20%2C%20Kunsthistorisches%20Museum%20Wien%2C%20Gem%C3%A4ldegalerie%20-%20Heimkehr%20der%20Herde%20%28Herbst%29%20-%20GG%201018%20-%20Kunsthistorisches%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "117 × 159 cm",
     "lieuConservation": "musée d'Histoire de l'art de Vienne",
     "ville": "À compléter",
     "pays": "À compléter",
@@ -45202,6 +47422,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7200559",
+    "titre": "La Peste",
+    "artiste": "Arnold Böcklin",
+    "annee": "1898",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20B%C3%B6cklin%20-%20Die%20Pest.jpg",
+    "technique": "tempera",
+    "dimensions": "149.5 × 105.1 cm",
+    "lieuConservation": "Kunstmuseum Bâle",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q720602",
     "titre": "Nocturne: Blue and Silver – Chelsea",
     "artiste": "James Abbott McNeill Whistler",
@@ -45367,6 +47602,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q72911627",
+    "titre": "Gondola in Front of the Palazzo Barbaro",
+    "artiste": "Anders Zorn",
+    "annee": "1894",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Zorn%20-%20Gondola%20in%20Front%20of%20the%20Palazzo%20Barbaro.jpg",
+    "technique": "papier",
+    "dimensions": "38 × 23.5 cm",
+    "lieuConservation": "Nationalmuseum",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q729194",
     "titre": "El bufón el Primo",
     "artiste": "Diego Vélasquez",
@@ -45529,6 +47779,21 @@ export const ARTWORKS: Artwork[] = [
     "mouvement": "Non déterminé",
     "themes": [],
     "contenuSensible": true,
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7397516",
+    "titre": "Sadak à la recherche des eaux de l'oubli",
+    "artiste": "John Martin",
+    "annee": "1812",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20Sadak%20in%20Search%20of%20the%20Waters%20of%20Oblivion%20-%201566-1983%20-%20Saint%20Louis%20Art%20Museum.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "183.2 × 131.1 cm",
+    "lieuConservation": "musée d'Art de Saint-Louis",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
     "statut": "brouillon"
   },
   {
@@ -45986,6 +48251,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7732151",
+    "titre": "Le grand jour de la colère de Dieu",
+    "artiste": "John Martin",
+    "annee": "1850",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20-%20The%20Great%20Day%20of%20His%20Wrath%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "196.5 × 303.2 cm",
+    "lieuConservation": "National Gallery",
+    "ville": "Londres",
+    "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7749405",
     "titre": "Le Cercle magique",
     "artiste": "John William Waterhouse",
@@ -46060,6 +48340,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q7761325",
+    "titre": "The Rocky Mountains",
+    "artiste": "Albert Bierstadt",
+    "annee": "1863",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1863%20-%20bierstadt%20landers%20peak.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "186.7 × 306.7 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q776175",
+    "titre": "Les Moissonneurs",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder-%20The%20Harvesters%20-%20Google%20Art%20Project.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "116.5 × 159.5 cm",
+    "lieuConservation": "Metropolitan Museum of Art",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q7762817",
     "titre": "La Couturière",
     "artiste": "Édouard Vuillard",
@@ -46081,6 +48391,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "73.98 × 109.22 cm",
     "lieuConservation": "http://www.wikidata.org/.well-known/genid/1e7526ae713b8584283787366e6ce1fc",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q7766701",
+    "titre": "La Tempête",
+    "artiste": "Joos de Momper",
+    "annee": "1610",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Momper%2C%20Joos%20de%20%28II%29%20Storm%20ar%20sea%20038b.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "71 × 97 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -46785,6 +49110,36 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q86248351",
+    "titre": "Villa by the Sea",
+    "artiste": "Arnold Böcklin",
+    "annee": "1878",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%B6cklin%20Villa%20am%20Meer%20%281878%29.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "110 × 160 cm",
+    "lieuConservation": "bâtiment du musée des Beaux-Arts de Winterthur",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q86667580",
+    "titre": "Les Collecteurs d'impôts",
+    "artiste": "Quentin Metsys",
+    "annee": "1527",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quentin%20Massys%20-%20Die%20Steuereintreiber%2C%20sp%C3%A4te%201520er-Jahre%2C%20GE%202462.jpg",
+    "technique": "bois",
+    "dimensions": "86.4 × 71.2 cm",
+    "lieuConservation": "musée Liechtenstein",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q867510",
     "titre": "Les Cyprès",
     "artiste": "Vincent van Gogh",
@@ -46840,6 +49195,21 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q873639",
+    "titre": "Paysage d'hiver avec patineurs et trappe aux oiseaux",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1565",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruegel%2C%20Pieter%20%28I%29%20-%20Winterlandschap%20met%20schaatsers%20en%20vogelknip%2C%201565.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "37 × 56 cm",
+    "lieuConservation": "musées royaux des Beaux-Arts de Belgique",
+    "ville": "À compléter",
+    "pays": "À compléter",
     "mouvement": "Non déterminé",
     "themes": [],
     "statut": "brouillon"
@@ -47020,6 +49390,21 @@ export const ARTWORKS: Artwork[] = [
     "technique": "peinture à l'huile",
     "dimensions": "139.1 × 374.6 cm",
     "lieuConservation": "musée des Beaux-Arts de Boston",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
+    "id": "Q89411923",
+    "titre": "Hellelil et Hildebrand, la rencontre dans les escaliers de la tourelle",
+    "artiste": "Frederic William Burton",
+    "annee": "1864",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hellelil%20and%20Hildebrand%2C%20the%20meeting%20on%20the%20turret%20stairs%2C%20by%20Frederic%20William%20Burton.jpg",
+    "technique": "papier",
+    "dimensions": "95.5 × 60.8 cm",
+    "lieuConservation": "Galerie nationale d'Irlande",
     "ville": "À compléter",
     "pays": "À compléter",
     "mouvement": "Non déterminé",
@@ -47624,6 +50009,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q95562",
+    "titre": "La Danse des paysans",
+    "artiste": "Pieter Brueghel l'Ancien",
+    "annee": "1568",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20The%20Peasant%20Dance.jpg",
+    "technique": "peinture à l'huile",
+    "dimensions": "114 × 164 cm",
+    "lieuConservation": "musée d'Histoire de l'art de Vienne",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q955670",
     "titre": "La Femme à la cafetière",
     "artiste": "Paul Cézanne",
@@ -48091,6 +50491,21 @@ export const ARTWORKS: Artwork[] = [
     "statut": "brouillon"
   },
   {
+    "id": "Q99322565",
+    "titre": "A Busy Town in Moonlight",
+    "artiste": "Anders Andersen-Lundby",
+    "annee": "1882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby%20-%20En%20travl%20by%20i%20m%C3%A5neskin%20-%201882.png",
+    "technique": "peinture à l'huile",
+    "dimensions": "115 × 175 cm",
+    "lieuConservation": "À compléter",
+    "ville": "À compléter",
+    "pays": "À compléter",
+    "mouvement": "Non déterminé",
+    "themes": [],
+    "statut": "brouillon"
+  },
+  {
     "id": "Q99337597",
     "titre": "Nu au châle bleu",
     "artiste": "Suzanne Valadon",
@@ -48206,7 +50621,7 @@ export const FACETTES = {
   "artistes": [
     {
       "valeur": "Artiste inconnu",
-      "nombre": 151
+      "nombre": 180
     },
     {
       "valeur": "Claude Monet",
@@ -48237,6 +50652,10 @@ export const FACETTES = {
       "nombre": 49
     },
     {
+      "valeur": "Anders Zorn",
+      "nombre": 47
+    },
+    {
       "valeur": "Édouard Manet",
       "nombre": 41
     },
@@ -48247,10 +50666,6 @@ export const FACETTES = {
     {
       "valeur": "Henri Matisse",
       "nombre": 39
-    },
-    {
-      "valeur": "Anders Zorn",
-      "nombre": 38
     },
     {
       "valeur": "Odilon Redon",
@@ -48313,6 +50728,10 @@ export const FACETTES = {
       "nombre": 28
     },
     {
+      "valeur": "Pieter Brueghel l'Ancien",
+      "nombre": 28
+    },
+    {
       "valeur": "Paul Signac",
       "nombre": 28
     },
@@ -48338,6 +50757,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Johannes Vermeer",
+      "nombre": 25
+    },
+    {
+      "valeur": "Albert Bierstadt",
       "nombre": 25
     },
     {
@@ -48375,6 +50798,10 @@ export const FACETTES = {
     {
       "valeur": "Maximilien Luce",
       "nombre": 23
+    },
+    {
+      "valeur": "John Martin",
+      "nombre": 22
     },
     {
       "valeur": "Jean-Honoré Fragonard",
@@ -48517,6 +50944,10 @@ export const FACETTES = {
       "nombre": 13
     },
     {
+      "valeur": "Arnold Böcklin",
+      "nombre": 13
+    },
+    {
       "valeur": "Ferdinand Hodler",
       "nombre": 13
     },
@@ -48533,11 +50964,19 @@ export const FACETTES = {
       "nombre": 13
     },
     {
+      "valeur": "Quentin Metsys",
+      "nombre": 13
+    },
+    {
       "valeur": "William Bouguereau",
       "nombre": 12
     },
     {
       "valeur": "Dante Gabriel Rossetti",
+      "nombre": 12
+    },
+    {
+      "valeur": "Anders Andersen-Lundby",
       "nombre": 12
     },
     {
@@ -48654,6 +51093,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Théodore Géricault",
+      "nombre": 7
+    },
+    {
+      "valeur": "Clara Peeters",
       "nombre": 7
     },
     {
@@ -48789,6 +51232,10 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Pieter Claesz",
+      "nombre": 3
+    },
+    {
       "valeur": "Le Greco",
       "nombre": 3
     },
@@ -48913,6 +51360,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Pieter Brueghel le Jeune",
+      "nombre": 2
+    },
+    {
       "valeur": "Hiroshige",
       "nombre": 2
     },
@@ -48934,6 +51385,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Edgard Maxence",
+      "nombre": 2
+    },
+    {
+      "valeur": "Abbott Fuller Graves",
       "nombre": 2
     },
     {
@@ -49130,10 +51585,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Piero della Francesca",
-      "nombre": 2
-    },
-    {
-      "valeur": "Quentin Metsys",
       "nombre": 2
     },
     {
@@ -49821,10 +52272,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Albert Bierstadt",
-      "nombre": 1
-    },
-    {
       "valeur": "William Blake",
       "nombre": 1
     },
@@ -50161,10 +52608,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Pieter Brueghel l'Ancien",
-      "nombre": 1
-    },
-    {
       "valeur": "Louis Le Nain",
       "nombre": 1
     },
@@ -50213,6 +52656,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Joos de Momper",
+      "nombre": 1
+    },
+    {
       "valeur": "Lorado Taft",
       "nombre": 1
     },
@@ -50222,6 +52669,10 @@ export const FACETTES = {
     },
     {
       "valeur": "Matthias Stom",
+      "nombre": 1
+    },
+    {
+      "valeur": "Frederic William Burton",
       "nombre": 1
     },
     {
@@ -50236,11 +52687,11 @@ export const FACETTES = {
     },
     {
       "valeur": "National Gallery",
-      "nombre": 275
+      "nombre": 280
     },
     {
       "valeur": "Art Institute of Chicago",
-      "nombre": 260
+      "nombre": 261
     },
     {
       "valeur": "Musée d'Arts de Nantes",
@@ -50248,23 +52699,23 @@ export const FACETTES = {
     },
     {
       "valeur": "Metropolitan Museum of Art",
-      "nombre": 82
+      "nombre": 89
     },
     {
       "valeur": "À compléter",
-      "nombre": 67
+      "nombre": 84
     },
     {
       "valeur": "département des peintures du musée du Louvre",
-      "nombre": 67
+      "nombre": 73
+    },
+    {
+      "valeur": "National Gallery of Art",
+      "nombre": 53
     },
     {
       "valeur": "Galerie Tretiakov",
       "nombre": 49
-    },
-    {
-      "valeur": "National Gallery of Art",
-      "nombre": 47
     },
     {
       "valeur": "musée Jacquemart-André",
@@ -50275,11 +52726,11 @@ export const FACETTES = {
       "nombre": 38
     },
     {
-      "valeur": "Musée national d'Art moderne",
-      "nombre": 31
+      "valeur": "musée du Prado",
+      "nombre": 34
     },
     {
-      "valeur": "musée du Prado",
+      "valeur": "Musée national d'Art moderne",
       "nombre": 31
     },
     {
@@ -50288,6 +52739,14 @@ export const FACETTES = {
     },
     {
       "valeur": "musée des Beaux-Arts de Boston",
+      "nombre": 27
+    },
+    {
+      "valeur": "Alte Nationalgalerie",
+      "nombre": 23
+    },
+    {
+      "valeur": "musée d'Histoire de l'art de Vienne",
       "nombre": 21
     },
     {
@@ -50307,51 +52766,59 @@ export const FACETTES = {
       "nombre": 18
     },
     {
-      "valeur": "Alte Nationalgalerie",
+      "valeur": "Musée national de Norvège",
       "nombre": 18
     },
     {
-      "valeur": "Musée national de Norvège",
-      "nombre": 18
+      "valeur": "Nationalmuseum",
+      "nombre": 17
     },
     {
       "valeur": "musée J. Paul Getty",
       "nombre": 17
     },
     {
+      "valeur": "Collection de peintures de l'État de Bavière",
+      "nombre": 16
+    },
+    {
       "valeur": "Philadelphia Museum of Art",
       "nombre": 16
+    },
+    {
+      "valeur": "Gemäldegalerie",
+      "nombre": 15
+    },
+    {
+      "valeur": "Musée des Beaux-Arts de Lyon",
+      "nombre": 14
     },
     {
       "valeur": "musée Kröller-Müller",
       "nombre": 13
     },
     {
-      "valeur": "Nationalmuseum",
-      "nombre": 13
+      "valeur": "musées royaux des Beaux-Arts de Belgique",
+      "nombre": 12
     },
     {
-      "valeur": "Gemäldegalerie",
-      "nombre": 13
-    },
-    {
-      "valeur": "Musée des Beaux-Arts de Lyon",
-      "nombre": 13
+      "valeur": "musée Thyssen-Bornemisza",
+      "nombre": 12
     },
     {
       "valeur": "musée Wallraf-Richartz",
       "nombre": 11
     },
     {
-      "valeur": "Collection de peintures de l'État de Bavière",
-      "nombre": 11
-    },
-    {
-      "valeur": "musée Thyssen-Bornemisza",
-      "nombre": 11
-    },
-    {
       "valeur": "musée Van-Gogh",
+      "nombre": 11
+    },
+    {
+      "valeur": "Kunstmuseum Bâle",
+      "nombre": 11
+    },
+    {
+      "valeur": "Galeries nationales d'Écosse",
       "nombre": 11
     },
     {
@@ -50363,7 +52830,11 @@ export const FACETTES = {
       "nombre": 10
     },
     {
-      "valeur": "Galeries nationales d'Écosse",
+      "valeur": "palais des Beaux-Arts de Lille",
+      "nombre": 10
+    },
+    {
+      "valeur": "Statens Museum for Kunst",
       "nombre": 10
     },
     {
@@ -50379,15 +52850,11 @@ export const FACETTES = {
       "nombre": 9
     },
     {
-      "valeur": "musée d'Histoire de l'art de Vienne",
-      "nombre": 9
-    },
-    {
       "valeur": "Walters Art Museum",
       "nombre": 9
     },
     {
-      "valeur": "palais des Beaux-Arts de Lille",
+      "valeur": "musée des Beaux-Arts de Houston",
       "nombre": 9
     },
     {
@@ -50395,11 +52862,7 @@ export const FACETTES = {
       "nombre": 9
     },
     {
-      "valeur": "Kunstmuseum Bâle",
-      "nombre": 9
-    },
-    {
-      "valeur": "Statens Museum for Kunst",
+      "valeur": "musée Städel",
       "nombre": 9
     },
     {
@@ -50411,19 +52874,7 @@ export const FACETTES = {
       "nombre": 8
     },
     {
-      "valeur": "musées royaux des Beaux-Arts de Belgique",
-      "nombre": 8
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Houston",
-      "nombre": 8
-    },
-    {
       "valeur": "collection Jean-Walter-et-Paul-Guillaume",
-      "nombre": 8
-    },
-    {
-      "valeur": "musée Städel",
       "nombre": 8
     },
     {
@@ -50463,6 +52914,10 @@ export const FACETTES = {
       "nombre": 7
     },
     {
+      "valeur": "Smithsonian American Art Museum",
+      "nombre": 7
+    },
+    {
       "valeur": "collection Borghèse",
       "nombre": 7
     },
@@ -50483,11 +52938,39 @@ export const FACETTES = {
       "nombre": 6
     },
     {
+      "valeur": "Brooklyn Museum",
+      "nombre": 6
+    },
+    {
+      "valeur": "musée d'art de São Paulo",
+      "nombre": 6
+    },
+    {
       "valeur": "musée Solomon R. Guggenheim",
       "nombre": 6
     },
     {
+      "valeur": "Fogg Art Museum",
+      "nombre": 6
+    },
+    {
+      "valeur": "Mauritshuis",
+      "nombre": 6
+    },
+    {
+      "valeur": "musées des Beaux-Arts de San Francisco",
+      "nombre": 6
+    },
+    {
       "valeur": "Galerie Palatine",
+      "nombre": 6
+    },
+    {
+      "valeur": "centre d'art britannique de Yale",
+      "nombre": 6
+    },
+    {
+      "valeur": "Detroit Institute of Arts",
       "nombre": 6
     },
     {
@@ -50507,7 +52990,15 @@ export const FACETTES = {
       "nombre": 5
     },
     {
+      "valeur": "collection des Aberdeen Archives, Gallery and Museums",
+      "nombre": 5
+    },
+    {
       "valeur": "Collection Zorn",
+      "nombre": 5
+    },
+    {
+      "valeur": "Royal Collection",
       "nombre": 5
     },
     {
@@ -50515,7 +53006,7 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "musée d'art de São Paulo",
+      "valeur": "musée de Capodimonte",
       "nombre": 5
     },
     {
@@ -50523,15 +53014,19 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "Fogg Art Museum",
-      "nombre": 5
-    },
-    {
       "valeur": "musée des Beaux-Arts de Nancy",
       "nombre": 5
     },
     {
+      "valeur": "musée Boijmans Van Beuningen",
+      "nombre": 5
+    },
+    {
       "valeur": "collection du musée Gustave-Moreau",
+      "nombre": 5
+    },
+    {
+      "valeur": "musée royal des Beaux-Arts d'Anvers",
       "nombre": 5
     },
     {
@@ -50540,10 +53035,6 @@ export const FACETTES = {
     },
     {
       "valeur": "Minneapolis Institute of Art",
-      "nombre": 5
-    },
-    {
-      "valeur": "Detroit Institute of Arts",
       "nombre": 5
     },
     {
@@ -50559,6 +53050,10 @@ export const FACETTES = {
       "nombre": 5
     },
     {
+      "valeur": "musée d'Art de Saint-Louis",
+      "nombre": 5
+    },
+    {
       "valeur": "musée de Vienne",
       "nombre": 4
     },
@@ -50571,11 +53066,15 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "Petit Palais / Musée d'art moderne",
+      "valeur": "Imperial War Museum",
       "nombre": 4
     },
     {
-      "valeur": "collection des Aberdeen Archives, Gallery and Museums",
+      "valeur": "Manchester City Art Galleries",
+      "nombre": 4
+    },
+    {
+      "valeur": "Petit Palais / Musée d'art moderne",
       "nombre": 4
     },
     {
@@ -50587,6 +53086,14 @@ export const FACETTES = {
       "nombre": 4
     },
     {
+      "valeur": "Galerie nationale de Finlande",
+      "nombre": 4
+    },
+    {
+      "valeur": "Walker Art Gallery",
+      "nombre": 4
+    },
+    {
       "valeur": "pinacothèque de Brera",
       "nombre": 4
     },
@@ -50595,11 +53102,15 @@ export const FACETTES = {
       "nombre": 4
     },
     {
+      "valeur": "galerie Courtauld",
+      "nombre": 4
+    },
+    {
       "valeur": "musée Folkwang",
       "nombre": 4
     },
     {
-      "valeur": "Mauritshuis",
+      "valeur": "Fitzwilliam Museum",
       "nombre": 4
     },
     {
@@ -50619,10 +53130,6 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "musée de Capodimonte",
-      "nombre": 4
-    },
-    {
       "valeur": "basilique Saint-Pierre",
       "nombre": 4
     },
@@ -50631,23 +53138,11 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "musée Boijmans Van Beuningen",
-      "nombre": 4
-    },
-    {
       "valeur": "musée des Beaux-Arts de Bordeaux",
       "nombre": 4
     },
     {
-      "valeur": "Brooklyn Museum",
-      "nombre": 4
-    },
-    {
       "valeur": "musée d'Art du comté de Los Angeles",
-      "nombre": 4
-    },
-    {
-      "valeur": "musée royal des Beaux-Arts d'Anvers",
       "nombre": 4
     },
     {
@@ -50679,15 +53174,23 @@ export const FACETTES = {
       "nombre": 4
     },
     {
-      "valeur": "musée d'Art de Saint-Louis",
-      "nombre": 4
-    },
-    {
       "valeur": "musée de l'Armée",
       "nombre": 3
     },
     {
       "valeur": "Galerie Thiel",
+      "nombre": 3
+    },
+    {
+      "valeur": "The Hispanic Society of America",
+      "nombre": 3
+    },
+    {
+      "valeur": "Lady Lever Art Gallery",
+      "nombre": 3
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Göteborg",
       "nombre": 3
     },
     {
@@ -50735,23 +53238,11 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "Galerie nationale de Finlande",
-      "nombre": 3
-    },
-    {
       "valeur": "Royal Academy",
       "nombre": 3
     },
     {
-      "valeur": "Walker Art Gallery",
-      "nombre": 3
-    },
-    {
-      "valeur": "Manchester City Art Galleries",
-      "nombre": 3
-    },
-    {
-      "valeur": "galerie Courtauld",
+      "valeur": "Seattle Art Museum",
       "nombre": 3
     },
     {
@@ -50771,10 +53262,6 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "Fitzwilliam Museum",
-      "nombre": 3
-    },
-    {
       "valeur": "Galerie nationale d'Arménie",
       "nombre": 3
     },
@@ -50787,15 +53274,15 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "musées des Beaux-Arts de San Francisco",
-      "nombre": 3
-    },
-    {
       "valeur": "Staatliche Kunsthalle Karlsruhe",
       "nombre": 3
     },
     {
       "valeur": "musée national des Beaux-Arts de Biélorussie",
+      "nombre": 3
+    },
+    {
+      "valeur": "bâtiment du musée des Beaux-Arts de Winterthur",
       "nombre": 3
     },
     {
@@ -50807,19 +53294,11 @@ export const FACETTES = {
       "nombre": 3
     },
     {
-      "valeur": "Smithsonian American Art Museum",
-      "nombre": 3
-    },
-    {
       "valeur": "musée Groeninge",
       "nombre": 3
     },
     {
       "valeur": "Musée de l'Orangerie",
-      "nombre": 3
-    },
-    {
-      "valeur": "Royal Collection",
       "nombre": 3
     },
     {
@@ -50832,6 +53311,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée de Dordrecht",
+      "nombre": 3
+    },
+    {
+      "valeur": "National Portrait Gallery",
       "nombre": 3
     },
     {
@@ -50863,6 +53346,10 @@ export const FACETTES = {
       "nombre": 3
     },
     {
+      "valeur": "Galerie nationale d'Irlande",
+      "nombre": 3
+    },
+    {
       "valeur": "maison de Victor Hugo",
       "nombre": 3
     },
@@ -50879,6 +53366,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Myron Kunin Collection of American Art",
+      "nombre": 2
+    },
+    {
       "valeur": "musée d'Art de l'université de Princeton",
       "nombre": 2
     },
@@ -50892,10 +53383,6 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'art et d'histoire de Narbonne",
-      "nombre": 2
-    },
-    {
-      "valeur": "musée des Beaux-Arts de Göteborg",
       "nombre": 2
     },
     {
@@ -50931,7 +53418,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Lady Lever Art Gallery",
+      "valeur": "musée régional de la Hesse",
       "nombre": 2
     },
     {
@@ -50963,7 +53450,11 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "Seattle Art Museum",
+      "valeur": "National Trust",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée des Beaux-Arts de Leipzig",
       "nombre": 2
     },
     {
@@ -51059,11 +53550,15 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "bâtiment du musée des Beaux-Arts de Winterthur",
+      "valeur": "Dayton Art Institute",
       "nombre": 2
     },
     {
-      "valeur": "Dayton Art Institute",
+      "valeur": "Gilcrease Museum",
+      "nombre": 2
+    },
+    {
+      "valeur": "musée d'art de Portland",
       "nombre": 2
     },
     {
@@ -51107,6 +53602,10 @@ export const FACETTES = {
       "nombre": 2
     },
     {
+      "valeur": "Worcester Art Museum",
+      "nombre": 2
+    },
+    {
       "valeur": "Académie royale de peinture et de sculpture",
       "nombre": 2
     },
@@ -51139,10 +53638,6 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "National Portrait Gallery",
-      "nombre": 2
-    },
-    {
       "valeur": "Galerie d'Art Albright-Knox",
       "nombre": 2
     },
@@ -51163,15 +53658,7 @@ export const FACETTES = {
       "nombre": 2
     },
     {
-      "valeur": "The Hispanic Society of America",
-      "nombre": 2
-    },
-    {
       "valeur": "musée des Beaux-Arts de Rennes",
-      "nombre": 2
-    },
-    {
-      "valeur": "Galerie nationale d'Irlande",
       "nombre": 2
     },
     {
@@ -51275,7 +53762,23 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/60cde653172d2faa1398eaa17e03fad5",
+      "nombre": 1
+    },
+    {
       "valeur": "musée des Beaux-Arts de Béziers",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/1a33ffdd8c9eccf579d1625085a05068",
+      "nombre": 1
+    },
+    {
+      "valeur": "Addison Gallery of American Art",
+      "nombre": 1
+    },
+    {
+      "valeur": "Flint Institute of Arts",
       "nombre": 1
     },
     {
@@ -51288,6 +53791,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée des Beaux-Arts de Carcassonne",
+      "nombre": 1
+    },
+    {
+      "valeur": "York Art Gallery",
       "nombre": 1
     },
     {
@@ -51471,11 +53978,15 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée des Beaux-Arts d'Angers",
+      "valeur": "musée Oskar Reinhart « Am Römerholz »",
       "nombre": 1
     },
     {
-      "valeur": "musée des Beaux-Arts de Leipzig",
+      "valeur": "The Lobkowicz Collections",
+      "nombre": 1
+    },
+    {
+      "valeur": "musée des Beaux-Arts d'Angers",
       "nombre": 1
     },
     {
@@ -51532,6 +54043,10 @@ export const FACETTES = {
     },
     {
       "valeur": "musée d'Art de La Nouvelle-Orléans",
+      "nombre": 1
+    },
+    {
+      "valeur": "Museum of the Shenandoah Valley",
       "nombre": 1
     },
     {
@@ -51763,6 +54278,22 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "http://www.wikidata.org/.well-known/genid/22e555f4562ff905fe2d5253864986c6",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/c4bee24d670ac4d99b3c3dd0456e9997",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/fd22b1d08f73d617a9eece16bc97b4b7",
+      "nombre": 1
+    },
+    {
+      "valeur": "Kunsthandel P. de Boer",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/be39eb98ba64652427c932cc7c0cbf47",
       "nombre": 1
     },
@@ -51811,6 +54342,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Timken Museum of Art",
+      "nombre": 1
+    },
+    {
       "valeur": "collection privée",
       "nombre": 1
     },
@@ -51843,11 +54378,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Laing Art Gallery",
+      "nombre": 1
+    },
+    {
       "valeur": "FNSC airfield",
       "nombre": 1
     },
     {
       "valeur": "Ca' Pesaro",
+      "nombre": 1
+    },
+    {
+      "valeur": "http://www.wikidata.org/.well-known/genid/594967853c33bbf837d1fca22b818301",
       "nombre": 1
     },
     {
@@ -52019,14 +54562,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée d'art de Portland",
-      "nombre": 1
-    },
-    {
-      "valeur": "Worcester Art Museum",
-      "nombre": 1
-    },
-    {
       "valeur": "château de Versailles",
       "nombre": 1
     },
@@ -52151,10 +54686,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "musée régional de la Hesse",
-      "nombre": 1
-    },
-    {
       "valeur": "Ny Carlsberg Glyptotek",
       "nombre": 1
     },
@@ -52271,10 +54802,6 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "National Trust",
-      "nombre": 1
-    },
-    {
       "valeur": "http://www.wikidata.org/.well-known/genid/46560fa0537a62d4d8c1362f2bf6344f",
       "nombre": 1
     },
@@ -52284,6 +54811,10 @@ export const FACETTES = {
     },
     {
       "valeur": "collection de peintures des étrangers au musée d'art d'Estonie",
+      "nombre": 1
+    },
+    {
+      "valeur": "Setúbal",
       "nombre": 1
     },
     {
@@ -52379,11 +54910,19 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "Musée d'Art de Birmingham",
+      "nombre": 1
+    },
+    {
       "valeur": "http://www.wikidata.org/.well-known/genid/7bf897c99a2174fd929dd01c8bf33f00",
       "nombre": 1
     },
     {
       "valeur": "Joslyn Art Museum",
+      "nombre": 1
+    },
+    {
+      "valeur": "Birmingham Museums Trust",
       "nombre": 1
     },
     {
@@ -52467,6 +55006,10 @@ export const FACETTES = {
       "nombre": 1
     },
     {
+      "valeur": "musée Liechtenstein",
+      "nombre": 1
+    },
+    {
       "valeur": "Sheffield Galleries and Museums Trust",
       "nombre": 1
     },
@@ -52514,7 +55057,7 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 3224
+      "nombre": 3387
     },
     {
       "valeur": "Impressionnisme",
@@ -52582,19 +55125,19 @@ export const FACETTES = {
   "epoques": [
     {
       "valeur": "XIXe siècle",
-      "nombre": 1753
+      "nombre": 1840
     },
     {
       "valeur": "XXe siècle",
-      "nombre": 685
+      "nombre": 707
     },
     {
       "valeur": "XVIIe siècle",
-      "nombre": 254
+      "nombre": 265
     },
     {
       "valeur": "XVIe siècle",
-      "nombre": 199
+      "nombre": 238
     },
     {
       "valeur": "XVIIIe siècle",

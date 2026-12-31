@@ -18,6 +18,16 @@ export const LIBELLES_ORDRE_COURTS: Record<OrdreOeuvres, string> = {
   recent: "Récentes d'abord",
 };
 
+/** Une copie de la liste dans un ordre au hasard. */
+export function melanger<T>(tableau: readonly T[]): T[] {
+  const copie = [...tableau];
+  for (let i = copie.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copie[i], copie[j]] = [copie[j], copie[i]];
+  }
+  return copie;
+}
+
 /** Première année du texte de date (« 1879 », « vers 1890 », « 1250-1300 », « -450 ») ; null s'il n'y en a pas. */
 export function anneeDeOeuvre(oeuvre: Pick<Artwork, 'annee'>): number | null {
   const m = /-?\d{3,4}/.exec(oeuvre.annee ?? '');

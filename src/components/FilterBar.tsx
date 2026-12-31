@@ -26,6 +26,13 @@ interface Props {
   onChange: (f: FiltresActifs) => void;
 }
 
+/** Un menu déroulant : le filtre qu'il règle, son nom et les valeurs proposées. */
+export interface MenuFiltre<Cle extends string> {
+  cle: Cle;
+  label: string;
+  valeurs: readonly FacetteValeur[];
+}
+
 const CATEGORIES: { cle: keyof FiltresActifs; label: string; facette: keyof Props['facettes'] }[] = [
   // l'ordre des menus déroulants, de gauche à droite
   { cle: 'artiste', label: 'Artiste', facette: 'artistes' },
@@ -35,21 +42,35 @@ const CATEGORIES: { cle: keyof FiltresActifs; label: string; facette: keyof Prop
   { cle: 'genre', label: 'Genre', facette: 'genres' },
 ];
 
+/** Les menus déroulants des œuvres. */
 export function FilterBar({ facettes, filtres, onChange }: Props) {
-  const [categorieOuverte, setCategorieOuverte] = useState<keyof FiltresActifs | null>(null);
+  return <BarreFiltres menus={CATEGORIES.map((c) => ({ cle: c.cle, label: c.label, valeurs: facettes[c.facette] }))} filtres={filtres} onChange={onChange} />;
+}
 
-  const toggle = (cle: keyof FiltresActifs, valeur: string) => {
+/** Une rangée de menus déroulants, commune aux onglets Œuvres et Artistes. */
+export function BarreFiltres<Cle extends string>({
+  menus,
+  filtres,
+  onChange,
+}: {
+  menus: MenuFiltre<Cle>[];
+  filtres: Partial<Record<Cle, string>>;
+  onChange: (f: Partial<Record<Cle, string>>) => void;
+}) {
+  const [categorieOuverte, setCategorieOuverte] = useState<Cle | null>(null);
+
+  const toggle = (cle: Cle, valeur: string) => {
     onChange({ ...filtres, [cle]: filtres[cle] === valeur ? undefined : valeur });
     setCategorieOuverte(null);
   };
 
-  const categorieActive = CATEGORIES.find((c) => c.cle === categorieOuverte);
+  const categorieActive = menus.find((c) => c.cle === categorieOuverte);
   const nbActifs = Object.values(filtres).filter(Boolean).length;
 
   return (
     <>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.row} contentContainerStyle={styles.rowContent}>
-        {CATEGORIES.map((c) => {
+        {menus.map((c) => {
   const actif = Boolean(filtres[c.cle]);
   return (
     <View key={c.cle} style={styles.pillWrapper}>
@@ -90,7 +111,7 @@ export function FilterBar({ facettes, filtres, onChange }: Props) {
             <Text style={styles.sheetTitle}>{categorieActive?.label}</Text>
             <ScrollView style={{ maxHeight: 420 }}>
               {categorieActive &&
-                facettes[categorieActive.facette].map((f) => (
+                categorieActive.valeurs.map((f) => (
                   <Pressable
                     key={f.valeur}
                     style={styles.option}
@@ -110,7 +131,7 @@ export function FilterBar({ facettes, filtres, onChange }: Props) {
 
 const styles = StyleSheet.create({
   row: {
-  height: 50, flexShrink: 0,
+  height: 50, flexGrow: 0, flexShrink: 0,
   marginBottom: 14,
 },
 rowContent: {

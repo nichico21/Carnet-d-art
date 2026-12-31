@@ -9,6 +9,23 @@ import { fonts } from '../theme/typography';
 
 const ORDRES: OrdreOeuvres[] = ['aleatoire', 'ancien', 'recent'];
 
+const MOTS = {
+  oeuvres: {
+    singulier: 'œuvre',
+    pluriel: 'œuvres',
+    trier: 'Trier les œuvres',
+    rechercher: 'Rechercher une œuvre ou un artiste',
+    ordresCourts: LIBELLES_ORDRE_COURTS,
+  },
+  artistes: {
+    singulier: 'artiste',
+    pluriel: 'artistes',
+    trier: 'Trier les artistes',
+    rechercher: 'Rechercher un artiste',
+    ordresCourts: { aleatoire: 'Aléatoire', ancien: "Anciens d'abord", recent: "Récents d'abord" } as Record<OrdreOeuvres, string>,
+  },
+};
+
 type IconeAffichage = React.ComponentProps<typeof MaterialIcons>['name'];
 const ICONES_AFFICHAGE: Record<AffichageOeuvres, IconeAffichage> = {
   grille: 'view-comfy',
@@ -17,8 +34,10 @@ const ICONES_AFFICHAGE: Record<AffichageOeuvres, IconeAffichage> = {
 };
 
 interface Props {
-  /** Nombre d'œuvres affichées, rappelé à gauche de l'icône. */
+  /** Nombre d'œuvres (ou d'artistes) affichés, rappelé à gauche de l'icône. */
   nombre: number;
+  /** Ce que la liste contient : des œuvres, sauf indication contraire. */
+  contenu?: 'oeuvres' | 'artistes';
   ordre: OrdreOeuvres;
   onChange: (ordre: OrdreOeuvres) => void;
   /** Si elle est donnée, une loupe (dans un rond comme celui du tri) s'ajoute à côté : elle ouvre ou ferme la recherche par nom. */
@@ -34,20 +53,21 @@ interface Props {
  * Un tri chronologique actif colore l'icône et affiche son nom à côté. L'icône ouvre une fenêtre
  * qui monte du bas pour choisir l'ordre.
  */
-export function TriOeuvres({ nombre, ordre, onChange, onRecherche, rechercheActive, affichage, onAffichage }: Props) {
+export function TriOeuvres({ nombre, contenu = 'oeuvres', ordre, onChange, onRecherche, rechercheActive, affichage, onAffichage }: Props) {
   const [ouvert, setOuvert] = useState(false);
   const [affichageOuvert, setAffichageOuvert] = useState(false);
+  const mots = MOTS[contenu];
   const actif = ordre !== 'aleatoire';
 
   return (
     <View style={styles.ligne}>
       <Text style={styles.compte}>
-        {formaterNombre(nombre)} {nombre > 1 ? 'œuvres' : 'œuvre'}
+        {formaterNombre(nombre)} {nombre > 1 ? mots.pluriel : mots.singulier}
       </Text>
 
       <View style={styles.droite}>
         {onRecherche ? (
-          <Pressable onPress={onRecherche} hitSlop={8} accessibilityRole="button" accessibilityLabel="Rechercher une œuvre ou un artiste">
+          <Pressable onPress={onRecherche} hitSlop={8} accessibilityRole="button" accessibilityLabel={mots.rechercher}>
             <View style={[styles.icone, rechercheActive ? styles.iconeActive : null]}>
               <Ionicons name="search" size={19} color={rechercheActive ? colors.surface : colors.textPrimary} />
             </View>
@@ -70,9 +90,9 @@ export function TriOeuvres({ nombre, ordre, onChange, onRecherche, rechercheActi
           hitSlop={8}
           style={styles.declencheur}
           accessibilityRole="button"
-          accessibilityLabel="Trier les œuvres"
+          accessibilityLabel={mots.trier}
         >
-          {actif ? <Text style={styles.ordreActif}>{LIBELLES_ORDRE_COURTS[ordre]}</Text> : null}
+          {actif ? <Text style={styles.ordreActif}>{mots.ordresCourts[ordre]}</Text> : null}
           <View style={[styles.icone, actif ? styles.iconeActive : null]}>
             <MaterialIcons name="filter-list" size={22} color={actif ? colors.surface : colors.textPrimary} />
           </View>
@@ -81,7 +101,7 @@ export function TriOeuvres({ nombre, ordre, onChange, onRecherche, rechercheActi
 
       <FeuilleChoix
         visible={ouvert}
-        titre="Trier les œuvres"
+        titre={mots.trier}
         choix={ORDRES.map((o) => ({ valeur: o, libelle: LIBELLES_ORDRE[o] }))}
         actuel={ordre}
         onChoisir={onChange}

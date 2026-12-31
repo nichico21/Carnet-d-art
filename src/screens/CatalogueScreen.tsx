@@ -25,7 +25,7 @@ import { TriOeuvres } from '../components/TriOeuvres';
 import { AffichageOeuvres } from '../oeuvres/affichage';
 import { correspondEpoque, trierEpoques } from '../oeuvres/epoque';
 import { filtrerParRecherche } from '../oeuvres/recherche';
-import { OrdreOeuvres, trierParAnnee } from '../oeuvres/tri';
+import { OrdreOeuvres, melanger, trierParAnnee } from '../oeuvres/tri';
 import { FiltreCatalogue, consommerFiltreEnAttente, ecouterFiltreCatalogue } from '../store/filtreCatalogue';
 import { colors } from '../theme/colors';
 import { useCarnet } from '../store/CarnetContext';
@@ -36,15 +36,6 @@ const VUES = ['Œuvres', 'Mouvements', 'Artistes', 'Musées'] as const;
 
 /** Réglages communs aux trois affichages des œuvres. */
 const REGLAGES_LISTE = { removeClippedSubviews: true, keyboardShouldPersistTaps: 'handled', keyboardDismissMode: 'on-drag' } as const;
-
-function melanger<T>(tableau: T[]): T[] {
-  const copie = [...tableau];
-  for (let i = copie.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [copie[i], copie[j]] = [copie[j], copie[i]];
-  }
-  return copie;
-}
 
 export function CatalogueScreen() {
   const navigation = useNavigation();

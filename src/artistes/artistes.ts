@@ -7,32 +7,13 @@ import { ExpositionDuMusee, statutDe } from '../musees/musees';
 // Logique de l'onglet Artistes : recherche, filtres, tri, regroupements et libellés.
 // Fonctions pures, sans dépendance à React : elles se testent seules.
 
-export type CritereTri = 'nom' | 'naissance' | 'oeuvres';
-
+/** Les filtres de l'onglet Artistes ; un filtre absent ne retient rien de particulier. */
 export interface FiltresArtistes {
-  recherche: string;
-  discipline: string | null;
-  epoque: string | null;
-  mouvement: string | null;
+  mouvement?: string;
+  epoque?: string;
   /** Nationalité (nom de pays). */
-  pays: string | null;
-  tri: CritereTri;
+  nationalite?: string;
 }
-
-export const FILTRES_VIDES: FiltresArtistes = {
-  recherche: '',
-  discipline: null,
-  epoque: null,
-  mouvement: null,
-  pays: null,
-  tri: 'nom',
-};
-
-export const LIBELLES_TRI: Record<CritereTri, string> = {
-  nom: 'Nom',
-  naissance: 'Date de naissance',
-  oeuvres: "Nombre d'œuvres",
-};
 
 // ------------------------------------------------------------------ texte
 
@@ -145,22 +126,6 @@ export function rangEpoque(libelle: string): number {
   return m ? depuisRomain(m[1].toUpperCase()) : 99;
 }
 
-export interface GroupeEpoque {
-  epoque: string;
-  artistes: Artiste[];
-}
-
-/** « Explorer par période » : un groupe par époque représentée, du plus ancien au plus récent. */
-export function groupesParEpoque(artistes: readonly Artiste[]): GroupeEpoque[] {
-  const groupes = new Map<string, Artiste[]>();
-  for (const a of artistes) {
-    for (const e of a.epoques) groupes.set(e, [...(groupes.get(e) ?? []), a]);
-  }
-  return [...groupes]
-    .map(([epoque, liste]) => ({ epoque, artistes: trierArtistes(liste, 'oeuvres') }))
-    .sort((x, y) => rangEpoque(x.epoque) - rangEpoque(y.epoque) || x.epoque.localeCompare(y.epoque, 'fr'));
-}
-
 // ------------------------------------------------------------------ recherche, filtres, tri
 
 function correspondRecherche(artiste: Artiste, requete: string): boolean {
@@ -170,36 +135,31 @@ function correspondRecherche(artiste: Artiste, requete: string): boolean {
   return noms.some((n) => normaliserTexte(n).includes(q));
 }
 
-export function trierArtistes(artistes: readonly Artiste[], tri: CritereTri): Artiste[] {
-  const parNom = (a: Artiste, b: Artiste) => cleDeTriNom(a.nom).localeCompare(cleDeTriNom(b.nom), 'fr');
-  const copie = [...artistes];
-  if (tri === 'naissance') {
-    return copie.sort((a, b) => {
-      if (a.anneeNaissance === undefined && b.anneeNaissance === undefined) return parNom(a, b);
-      if (a.anneeNaissance === undefined) return 1;
-      if (b.anneeNaissance === undefined) return -1;
-      return a.anneeNaissance - b.anneeNaissance || parNom(a, b);
-    });
-  }
-  if (tri === 'oeuvres') return copie.sort((a, b) => b.nombreOeuvres - a.nombreOeuvres || parNom(a, b));
-  return copie.sort(parNom);
+/** Par nom de famille. */
+function parNom(a: Artiste, b: Artiste): number {
+  return cleDeTriNom(a.nom).localeCompare(cleDeTriNom(b.nom), 'fr');
 }
 
-export function filtrerArtistes(artistes: readonly Artiste[], filtres: FiltresArtistes): Artiste[] {
-  const retenus = artistes.filter(
+/** Par année de naissance, dans un sens ou dans l'autre ; les artistes sans date viennent toujours en dernier. */
+export function trierParNaissance(artistes: readonly Artiste[], ordre: 'ancien' | 'recent'): Artiste[] {
+  const sens = ordre === 'ancien' ? 1 : -1;
+  return [...artistes].sort((a, b) => {
+    if (a.anneeNaissance === undefined && b.anneeNaissance === undefined) return parNom(a, b);
+    if (a.anneeNaissance === undefined) return 1;
+    if (b.anneeNaissance === undefined) return -1;
+    return (a.anneeNaissance - b.anneeNaissance) * sens || parNom(a, b);
+  });
+}
+
+/** Les artistes qui correspondent à la recherche et aux filtres, dans l'ordre de la liste donnée. */
+export function filtrerArtistes(artistes: readonly Artiste[], filtres: FiltresArtistes, recherche: string): Artiste[] {
+  return artistes.filter(
     (a) =>
-      correspondRecherche(a, filtres.recherche) &&
-      (filtres.discipline === null || a.disciplines.includes(filtres.discipline)) &&
-      (filtres.epoque === null || a.epoques.includes(filtres.epoque)) &&
-      (filtres.mouvement === null || a.mouvements.includes(filtres.mouvement)) &&
-      (filtres.pays === null || a.nationalites.includes(filtres.pays)),
+      correspondRecherche(a, recherche) &&
+      (!filtres.mouvement || a.mouvements.includes(filtres.mouvement)) &&
+      (!filtres.epoque || a.epoques.includes(filtres.epoque)) &&
+      (!filtres.nationalite || a.nationalites.includes(filtres.nationalite)),
   );
-  return trierArtistes(retenus, filtres.tri);
-}
-
-/** Nombre de filtres de la fenêtre « Filtrer » actuellement actifs (la recherche et le tri n'y comptent pas). */
-export function nombreFiltresActifs(filtres: FiltresArtistes): number {
-  return [filtres.discipline, filtres.epoque, filtres.mouvement, filtres.pays].filter((x) => x !== null).length;
 }
 
 export interface Facette {
@@ -208,7 +168,7 @@ export interface Facette {
 }
 
 /** Valeurs d'un critère avec le nombre d'artistes concernés, les plus fréquentes d'abord. */
-export function facettes(artistes: readonly Artiste[], champ: 'disciplines' | 'epoques' | 'mouvements' | 'nationalites'): Facette[] {
+export function facettes(artistes: readonly Artiste[], champ: 'epoques' | 'mouvements' | 'nationalites'): Facette[] {
   const compte = new Map<string, number>();
   for (const a of artistes) for (const v of a[champ]) compte.set(v, (compte.get(v) ?? 0) + 1);
   const liste = [...compte].map(([valeur, nombre]) => ({ valeur, nombre }));
@@ -216,26 +176,9 @@ export function facettes(artistes: readonly Artiste[], champ: 'disciplines' | 'e
   return liste.sort((x, y) => y.nombre - x.nombre || x.valeur.localeCompare(y.valeur, 'fr'));
 }
 
-// ------------------------------------------------------------------ sélections éditoriales
-
-/** « Artistes incontournables » : ceux que tu as marqués, sinon les mieux représentés dans le catalogue. */
-export function artistesIncontournables(artistes: readonly Artiste[], max = 8): Artiste[] {
-  const marques = artistes.filter((a) => a.incontournable === true);
-  const base = marques.length > 0 ? marques : artistes.filter((a) => a.nombreOeuvres > 0);
-  return trierArtistes(base, 'oeuvres').slice(0, max);
-}
-
-/** Bandeau « À la une » : les artistes qui ont une accroche, les incontournables d'abord. */
-export function artistesALaUne(artistes: readonly Artiste[], max = 5): Artiste[] {
-  const avecAccroche = artistes.filter((a) => typeof a.accroche === 'string' && a.accroche.trim() !== '');
-  const ordonnes = trierArtistes(avecAccroche, 'oeuvres');
-  const marques = ordonnes.filter((a) => a.incontournable === true);
-  return [...marques, ...ordonnes.filter((a) => a.incontournable !== true)].slice(0, max);
-}
-
 /** Artistes que l'utilisateur a mis en favoris. */
 export function artistesFavorisListe(artistes: readonly Artiste[], favoris: Readonly<Record<string, boolean>>): Artiste[] {
-  return trierArtistes(artistes.filter((a) => favoris[a.id] === true), 'nom');
+  return artistes.filter((a) => favoris[a.id] === true).sort(parNom);
 }
 
 // ------------------------------------------------------------------ œuvres, expositions, artistes sans fiche
@@ -311,17 +254,4 @@ export function artistesSansFiche(facettesArtistes: readonly Facette[], artistes
   const connus = new Set<string>();
   for (const a of artistes) for (const n of [a.nom, ...a.nomsCatalogue, ...a.alias]) connus.add(normaliserTexte(n));
   return facettesArtistes.filter((f) => nomDeCatalogueValide(f.valeur) && !connus.has(normaliserTexte(f.valeur)));
-}
-
-export const LIBELLES_DISCIPLINE: Record<string, string> = {
-  Peinture: 'Peintres',
-  Sculpture: 'Sculpteurs',
-  'Arts graphiques': 'Dessinateurs',
-  Photographie: 'Photographes',
-  Architecture: 'Architectes',
-};
-
-/** « Peinture » -> « Peintres » pour les pastilles ; les autres valeurs restent telles quelles. */
-export function libelleDiscipline(discipline: string): string {
-  return LIBELLES_DISCIPLINE[discipline] ?? discipline;
 }

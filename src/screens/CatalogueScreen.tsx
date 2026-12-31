@@ -13,13 +13,16 @@ import { Musee } from '../types/musee';
 import { ArtisteDetail } from '../components/artistes/ArtisteDetail';
 import { ArtistesView } from '../components/artistes/ArtistesView';
 import { ArtworkDetail } from '../components/ArtworkDetail';
-import { ECART_GRILLE, MARGE_LISTE, Rangee, RangeeOeuvres, useRangees } from '../components/RangeeOeuvres';
+import { ECART_GRILLE, MARGE_LISTE, RangeeOeuvres, useRangees } from '../components/RangeeOeuvres';
+import { BlocMosaiqueOeuvres, useMosaique } from '../components/BlocMosaiqueOeuvres';
+import { OeuvreFlux, PleinEcranOeuvre } from '../components/OeuvreFlux';
 import { MouvementsView } from '../components/MouvementsView';
 import { RechercheOeuvres } from '../components/RechercheOeuvres';
 import { FilterBar, FiltresActifs } from '../components/FilterBar';
 import { MuseeDetail } from '../components/musees/MuseeDetail';
 import { MuseesView } from '../components/musees/MuseesView';
 import { TriOeuvres } from '../components/TriOeuvres';
+import { AffichageOeuvres } from '../oeuvres/affichage';
 import { correspondEpoque, trierEpoques } from '../oeuvres/epoque';
 import { filtrerParRecherche } from '../oeuvres/recherche';
 import { OrdreOeuvres, trierParAnnee } from '../oeuvres/tri';
@@ -30,6 +33,9 @@ import { fonts } from '../theme/typography';
 
 const SOUS_ONGLETS = ['Catalogue', 'Mon carnet'] as const;
 const VUES = ['Œuvres', 'Mouvements', 'Artistes', 'Musées'] as const;
+
+/** Réglages communs aux trois affichages des œuvres. */
+const REGLAGES_LISTE = { removeClippedSubviews: true, keyboardShouldPersistTaps: 'handled', keyboardDismissMode: 'on-drag' } as const;
 
 function melanger<T>(tableau: T[]): T[] {
   const copie = [...tableau];
@@ -51,7 +57,9 @@ export function CatalogueScreen() {
   const [ordre, setOrdre] = useState<OrdreOeuvres>('aleatoire');
   const [recherche, setRecherche] = useState('');
   const [rechercheOuverte, setRechercheOuverte] = useState(false);
-  const liste = useRef<FlatList<Rangee>>(null);
+  const [affichage, setAffichage] = useState<AffichageOeuvres>('grille');
+  const [agrandie, setAgrandie] = useState<Artwork | null>(null);
+  const liste = useRef<FlatList>(null);
   // les époques de la liste de filtres sont classées du plus ancien siècle au plus récent
   const facettes = useMemo(() => ({ ...FACETTES, epoques: trierEpoques(FACETTES.epoques) }), []);
   const { notes, favoris, setNote, toggleFavori } = useCarnet();
@@ -82,6 +90,7 @@ export function CatalogueScreen() {
   // La recherche par nom réduit la liste sans la remélanger : l'ordre reste stable pendant la frappe
   const visibles = useMemo(() => filtrerParRecherche(affichees, recherche), [affichees, recherche]);
   const rangees = useRangees(visibles);
+  const mosaique = useMosaique(visibles, affichage === 'mosaique');
 
   // Une fiche d'œuvre peut demander d'ouvrir le catalogue filtré sur un artiste ou un musée
   useEffect(() => {
@@ -138,7 +147,7 @@ export function CatalogueScreen() {
       {vue === 'Œuvres' && <FilterBar facettes={facettes} filtres={filtres} onChange={setFiltres} />}
 
       {vue === 'Œuvres' && data.length > 0 && (
-        <TriOeuvres nombre={visibles.length} ordre={ordre} onChange={changerOrdre} onRecherche={basculerRecherche} rechercheActive={rechercheOuverte} />
+        <TriOeuvres nombre={visibles.length} ordre={ordre} onChange={changerOrdre} onRecherche={basculerRecherche} rechercheActive={rechercheOuverte} affichage={affichage} onAffichage={setAffichage} />
       )}
 
       {vue === 'Œuvres' && rechercheOuverte && <RechercheOeuvres valeur={recherche} onChange={changerRecherche} autoFocus />}
@@ -149,19 +158,47 @@ export function CatalogueScreen() {
             {recherche.trim() ? `Aucune œuvre ou aucun artiste ne correspond à « ${recherche.trim()} ».` : 'Aucune œuvre ne correspond à ces filtres.'}
           </Text>
         ) : (
-          <FlatList
-            ref={liste}
-            data={rangees}
-            keyExtractor={(r) => r.key}
-            renderItem={({ item }) => <RangeeOeuvres rangee={item} ecart={ECART_GRILLE} onPressItem={setSelected} />}
-            contentContainerStyle={styles.list}
-            initialNumToRender={6}
-            maxToRenderPerBatch={4}
-            windowSize={7}
-            removeClippedSubviews
-            keyboardShouldPersistTaps="handled"
-            keyboardDismissMode="on-drag"
-          />
+          <>
+            {affichage === 'grille' && (
+              <FlatList
+                ref={liste}
+                data={rangees}
+                keyExtractor={(r) => r.key}
+                renderItem={({ item }) => <RangeeOeuvres rangee={item} ecart={ECART_GRILLE} onPressItem={setSelected} />}
+                contentContainerStyle={styles.list}
+                initialNumToRender={6}
+                maxToRenderPerBatch={4}
+                windowSize={7}
+                {...REGLAGES_LISTE}
+              />
+            )}
+            {affichage === 'mosaique' && (
+              <FlatList
+                ref={liste}
+                data={mosaique}
+                keyExtractor={(b) => b.key}
+                renderItem={({ item }) => <BlocMosaiqueOeuvres bloc={item} onPressItem={setSelected} />}
+                contentContainerStyle={styles.list}
+                initialNumToRender={3}
+                maxToRenderPerBatch={3}
+                windowSize={7}
+                {...REGLAGES_LISTE}
+              />
+            )}
+            {affichage === 'flux' && (
+              <FlatList
+                ref={liste}
+                data={visibles}
+                keyExtractor={(a) => a.id}
+                renderItem={({ item }) => <OeuvreFlux artwork={item} onVoirFiche={setSelected} onAgrandir={setAgrandie} />}
+                contentContainerStyle={styles.flux}
+                initialNumToRender={2}
+                maxToRenderPerBatch={2}
+                windowSize={5}
+                {...REGLAGES_LISTE}
+              />
+            )}
+          </>
         )
       )}
 
@@ -217,6 +254,8 @@ export function CatalogueScreen() {
         }}
       />
 
+      <PleinEcranOeuvre artwork={agrandie} onClose={() => setAgrandie(null)} />
+
       <ArtworkDetail
         artwork={selected}
         onClose={() => setSelected(null)}
@@ -258,5 +297,6 @@ const styles = StyleSheet.create({
   vueTextActive: { color: colors.accent },
   vueUnderline: { height: 2, backgroundColor: colors.accent, marginTop: 8, borderRadius: 1 },
   vide: { fontFamily: fonts.ui, fontSize: 14, color: colors.textSecondary, textAlign: 'center', marginTop: 40, paddingHorizontal: 32 },
+  flux: { paddingBottom: 24 },
     list: { paddingHorizontal: MARGE_LISTE, paddingBottom: 24 },
 });

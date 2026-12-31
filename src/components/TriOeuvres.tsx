@@ -2,11 +2,19 @@ import React, { useState } from 'react';
 import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Ionicons, MaterialIcons } from '@expo/vector-icons';
 import { formaterNombre } from '../musees/musees';
+import { AFFICHAGES, AffichageOeuvres, LIBELLES_AFFICHAGE } from '../oeuvres/affichage';
 import { LIBELLES_ORDRE, LIBELLES_ORDRE_COURTS, OrdreOeuvres } from '../oeuvres/tri';
 import { colors } from '../theme/colors';
 import { fonts } from '../theme/typography';
 
 const ORDRES: OrdreOeuvres[] = ['aleatoire', 'ancien', 'recent'];
+
+type IconeAffichage = React.ComponentProps<typeof MaterialIcons>['name'];
+const ICONES_AFFICHAGE: Record<AffichageOeuvres, IconeAffichage> = {
+  grille: 'view-comfy',
+  mosaique: 'dashboard',
+  flux: 'view-day',
+};
 
 interface Props {
   /** Nombre d'œuvres affichées, rappelé à gauche de l'icône. */
@@ -16,6 +24,9 @@ interface Props {
   /** Si elle est donnée, une loupe (dans un rond comme celui du tri) s'ajoute à côté : elle ouvre ou ferme la recherche par nom. */
   onRecherche?: () => void;
   rechercheActive?: boolean;
+  /** Si les deux sont donnés, un bouton s'ajoute à côté de la loupe : il montre l'affichage en cours et permet d'en changer. */
+  affichage?: AffichageOeuvres;
+  onAffichage?: (affichage: AffichageOeuvres) => void;
 }
 
 /**
@@ -23,8 +34,9 @@ interface Props {
  * Un tri chronologique actif colore l'icône et affiche son nom à côté. L'icône ouvre une fenêtre
  * qui monte du bas pour choisir l'ordre.
  */
-export function TriOeuvres({ nombre, ordre, onChange, onRecherche, rechercheActive }: Props) {
+export function TriOeuvres({ nombre, ordre, onChange, onRecherche, rechercheActive, affichage, onAffichage }: Props) {
   const [ouvert, setOuvert] = useState(false);
+  const [affichageOuvert, setAffichageOuvert] = useState(false);
   const actif = ordre !== 'aleatoire';
 
   return (
@@ -38,6 +50,18 @@ export function TriOeuvres({ nombre, ordre, onChange, onRecherche, rechercheActi
           <Pressable onPress={onRecherche} hitSlop={8} accessibilityRole="button" accessibilityLabel="Rechercher une œuvre ou un artiste">
             <View style={[styles.icone, rechercheActive ? styles.iconeActive : null]}>
               <Ionicons name="search" size={19} color={rechercheActive ? colors.surface : colors.textPrimary} />
+            </View>
+          </Pressable>
+        ) : null}
+        {affichage && onAffichage ? (
+          <Pressable
+            onPress={() => setAffichageOuvert(true)}
+            hitSlop={8}
+            accessibilityRole="button"
+            accessibilityLabel={`Changer l'affichage (${LIBELLES_AFFICHAGE[affichage]})`}
+          >
+            <View style={styles.icone}>
+              <MaterialIcons name={ICONES_AFFICHAGE[affichage]} size={20} color={colors.textPrimary} />
             </View>
           </Pressable>
         ) : null}
@@ -55,33 +79,72 @@ export function TriOeuvres({ nombre, ordre, onChange, onRecherche, rechercheActi
         </Pressable>
       </View>
 
-      <Modal visible={ouvert} transparent animationType="slide" onRequestClose={() => setOuvert(false)}>
-        <View style={styles.voile}>
-          <Pressable style={styles.voileFond} onPress={() => setOuvert(false)} />
-          <View style={styles.feuille}>
-            <View style={styles.entete}>
-              <Text style={styles.titre}>Trier les œuvres</Text>
-              <Pressable onPress={() => setOuvert(false)} hitSlop={8}>
-                <Ionicons name="close" size={22} color={colors.textPrimary} />
-              </Pressable>
-            </View>
-            {ORDRES.map((o) => (
-              <Pressable
-                key={o}
-                style={styles.choix}
-                onPress={() => {
-                  onChange(o);
-                  setOuvert(false);
-                }}
-              >
-                <Text style={[styles.choixTexte, o === ordre ? styles.choixTexteActif : null]}>{LIBELLES_ORDRE[o]}</Text>
-                {o === ordre ? <Ionicons name="checkmark" size={18} color={colors.accent} /> : null}
-              </Pressable>
-            ))}
-          </View>
-        </View>
-      </Modal>
+      <FeuilleChoix
+        visible={ouvert}
+        titre="Trier les œuvres"
+        choix={ORDRES.map((o) => ({ valeur: o, libelle: LIBELLES_ORDRE[o] }))}
+        actuel={ordre}
+        onChoisir={onChange}
+        onFermer={() => setOuvert(false)}
+      />
+      {affichage && onAffichage ? (
+        <FeuilleChoix
+          visible={affichageOuvert}
+          titre="Affichage"
+          choix={AFFICHAGES.map((a) => ({ valeur: a, libelle: LIBELLES_AFFICHAGE[a], icone: ICONES_AFFICHAGE[a] }))}
+          actuel={affichage}
+          onChoisir={onAffichage}
+          onFermer={() => setAffichageOuvert(false)}
+        />
+      ) : null}
     </View>
+  );
+}
+
+/** La fenêtre qui monte du bas pour choisir une valeur dans une courte liste. */
+function FeuilleChoix<T extends string>({
+  visible,
+  titre,
+  choix,
+  actuel,
+  onChoisir,
+  onFermer,
+}: {
+  visible: boolean;
+  titre: string;
+  choix: { valeur: T; libelle: string; icone?: IconeAffichage }[];
+  actuel: T;
+  onChoisir: (valeur: T) => void;
+  onFermer: () => void;
+}) {
+  return (
+    <Modal visible={visible} transparent animationType="slide" onRequestClose={onFermer}>
+      <View style={styles.voile}>
+        <Pressable style={styles.voileFond} onPress={onFermer} />
+        <View style={styles.feuille}>
+          <View style={styles.entete}>
+            <Text style={styles.titre}>{titre}</Text>
+            <Pressable onPress={onFermer} hitSlop={8} accessibilityRole="button" accessibilityLabel="Fermer">
+              <Ionicons name="close" size={22} color={colors.textPrimary} />
+            </Pressable>
+          </View>
+          {choix.map(({ valeur, libelle, icone }) => (
+            <Pressable
+              key={valeur}
+              style={styles.choix}
+              onPress={() => {
+                onChoisir(valeur);
+                onFermer();
+              }}
+            >
+              {icone ? <MaterialIcons name={icone} size={20} color={valeur === actuel ? colors.accent : colors.textSecondary} /> : null}
+              <Text style={[styles.choixTexte, valeur === actuel ? styles.choixTexteActif : null]}>{libelle}</Text>
+              {valeur === actuel ? <Ionicons name="checkmark" size={18} color={colors.accent} /> : null}
+            </Pressable>
+          ))}
+        </View>
+      </View>
+    </Modal>
   );
 }
 

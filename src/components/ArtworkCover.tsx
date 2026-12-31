@@ -16,10 +16,16 @@ export function ArtworkCover({
   artwork,
   width = 500,
   contentFit = 'cover',
+  onRatio,
+  apercu = false,
 }: {
   artwork: Artwork;
   width?: number;
   contentFit?: 'cover' | 'contain';
+  /** Reçoit le rapport largeur / hauteur réel de l'image, une fois celle-ci chargée. */
+  onRatio?: (ratio: number) => void;
+  /** Pour une grande image : montre la vignette de la grille en attendant qu'elle soit chargée. */
+  apercu?: boolean;
 }) {
   const [tentative, setTentative] = useState(0);
   const [echecDefinitif, setEchecDefinitif] = useState(false);
@@ -30,10 +36,15 @@ export function ArtworkCover({
       <Image
         key={tentative}
         source={{ uri }}
+        placeholder={apercu ? { uri: `${artwork.imageUrl}?width=500` } : undefined}
+        placeholderContentFit={contentFit}
         style={styles.image}
         contentFit={contentFit}
         transition={150}
         cachePolicy="memory-disk"
+        onLoad={(e) => {
+          if (onRatio && e.source.width > 0 && e.source.height > 0) onRatio(e.source.width / e.source.height);
+        }}
         onError={() => {
           if (tentative < 2) {
             setTimeout(() => setTentative((t) => t + 1), 1500 * (tentative + 1));

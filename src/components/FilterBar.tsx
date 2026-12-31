@@ -110,7 +110,7 @@ export function FilterBar({ facettes, filtres, onChange }: Props) {
 
 const styles = StyleSheet.create({
   row: {
-  height: 50,
+  height: 50, flexShrink: 0,
   marginBottom: 14,
 },
 rowContent: {

@@ -17,5 +17,31 @@
   "id": "Q683274",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "131 × 176 cm"
+  "dimensions": "131 × 176 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.344,
+    "luminosite": 32,
+    "contraste": 43,
+    "saturation": 48,
+    "dominante": "bleu",
+    "couleurs": [
+      {
+        "nom": "bleu",
+        "poids": 0.29
+      },
+      {
+        "nom": "noir",
+        "poids": 0.2
+      },
+      {
+        "nom": "marron",
+        "poids": 0.2
+      },
+      {
+        "nom": "vert",
+        "poids": 0.15
+      }
+    ]
+  }
 }

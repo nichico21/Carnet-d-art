@@ -17,5 +17,23 @@
   "id": "Q122459501",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "144 × 110 cm"
+  "dimensions": "144 × 110 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.774,
+    "luminosite": 18,
+    "contraste": 19,
+    "saturation": 38,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.77
+      },
+      {
+        "nom": "noir",
+        "poids": 0.18
+      }
+    ]
+  }
 }

@@ -17,5 +17,23 @@
   "id": "Q116819050",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "19 × 13 cm"
+  "dimensions": "19 × 13 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.725,
+    "luminosite": 60,
+    "contraste": 62,
+    "saturation": 0,
+    "dominante": "gris",
+    "couleurs": [
+      {
+        "nom": "gris",
+        "poids": 0.66
+      },
+      {
+        "nom": "blanc",
+        "poids": 0.32
+      }
+    ]
+  }
 }

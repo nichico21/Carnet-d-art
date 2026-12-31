@@ -17,5 +17,31 @@
   "id": "Q1410866",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "291.5 × 202.6 cm"
+  "dimensions": "291.5 × 202.6 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.694,
+    "luminosite": 32,
+    "contraste": 28,
+    "saturation": 44,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.74
+      },
+      {
+        "nom": "vert",
+        "poids": 0.07
+      },
+      {
+        "nom": "orange",
+        "poids": 0.06
+      },
+      {
+        "nom": "bleu",
+        "poids": 0.05
+      }
+    ]
+  }
 }

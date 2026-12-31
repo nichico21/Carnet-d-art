@@ -17,5 +17,23 @@
   "id": "Q20856047",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "40 × 40 cm"
+  "dimensions": "40 × 40 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.977,
+    "luminosite": 54,
+    "contraste": 40,
+    "saturation": 22,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.76
+      },
+      {
+        "nom": "gris",
+        "poids": 0.2
+      }
+    ]
+  }
 }

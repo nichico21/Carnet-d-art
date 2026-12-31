@@ -17,5 +17,23 @@
   "id": "Q428985",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "160 × 225 cm"
+  "dimensions": "160 × 225 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.401,
+    "luminosite": 30,
+    "contraste": 35,
+    "saturation": 33,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.75
+      },
+      {
+        "nom": "noir",
+        "poids": 0.16
+      }
+    ]
+  }
 }

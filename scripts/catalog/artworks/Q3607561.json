@@ -11,11 +11,36 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Post-impressionnisme",
+  "themes": [
+    "Fêtes, repas et loisirs"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
   "pourquoi_ca_compte": null,
-  "statut": "brouillon"
+  "statut": "brouillon",
+  "mouvements": [
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "palette": [
+      "Gris",
+      "Blanc",
+      "Violet"
+    ],
+    "densite": "Foisonnante",
+    "composition": "Dynamique",
+    "facture": "Touche visible",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Positive",
+      "intensite": "Forte",
+      "types": [
+        "Joie"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

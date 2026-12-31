@@ -11,8 +11,10 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Post-impressionnisme",
+  "themes": [
+    "Nu"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,32 @@
         "poids": 0.1
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse",
+      "Contrastée"
+    ],
+    "palette": [
+      "Orange",
+      "Vert",
+      "Brun / Terre"
+    ],
+    "densite": "Mesurée",
+    "composition": "Centrée",
+    "facture": "Touche visible",
+    "figuration": "Expressif",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme",
+      "types": [
+        "Calme"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

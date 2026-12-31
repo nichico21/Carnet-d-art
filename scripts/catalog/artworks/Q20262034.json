@@ -11,8 +11,11 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Ecole de Barbizon",
+  "themes": [
+    "Forêt",
+    "Rivière"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,29 @@
         "poids": 0.14
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Ecole de Barbizon"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Vert",
+      "Brun / Terre",
+      "Gris"
+    ],
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme",
+      "types": [
+        "Calme",
+        "Tristesse"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

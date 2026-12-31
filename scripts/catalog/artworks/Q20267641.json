@@ -11,8 +11,11 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Romantisme",
+  "themes": [
+    "Paysage",
+    "Forêt"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,19 @@
         "poids": 0.1
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Romantisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

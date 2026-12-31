@@ -11,8 +11,12 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Impressionnisme",
+  "themes": [
+    "Paysage",
+    "Scène champêtre",
+    "Ciel"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +47,33 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Contrastée",
+      "Claire / Plein jour"
+    ],
+    "palette": [
+      "Bleu",
+      "Brun / Terre",
+      "Vert"
+    ],
+    "densite": "Mesurée",
+    "composition": "Géométrique",
+    "facture": "Touche visible",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Positive",
+      "intensite": "Calme",
+      "types": [
+        "Calme",
+        "Sérénité"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Romantisme",
+  "themes": [
+    "Chevaux"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -31,5 +33,26 @@
         "poids": 0.97
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Romantisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Brun / Terre"
+    ],
+    "densite": "Épurée",
+    "composition": "Centrée",
+    "facture": "Lisse",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme"
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

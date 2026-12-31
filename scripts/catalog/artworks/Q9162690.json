@@ -11,8 +11,10 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Post-impressionnisme",
+  "themes": [
+    "Autoportraits d'artistes"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,20 @@
         "poids": 0.12
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Bleu",
+      "Jaune / Or"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

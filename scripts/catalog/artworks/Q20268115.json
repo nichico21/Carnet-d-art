@@ -11,8 +11,10 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Art naïf",
+  "themes": [
+    "Forêt"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,19 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Art naïf"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Vert",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

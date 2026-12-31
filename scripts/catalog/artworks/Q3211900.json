@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Impressionnisme",
+  "themes": [
+    "Fêtes, repas et loisirs"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -17,5 +19,27 @@
   "id": "Q3211900",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "65 × 49.5 cm"
+  "dimensions": "65 × 49.5 cm",
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Bleu",
+      "Gris"
+    ],
+    "densite": "Foisonnante",
+    "composition": "Centrée",
+    "facture": "Touche visible",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme"
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

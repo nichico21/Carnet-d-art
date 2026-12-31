@@ -11,7 +11,7 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
+  "mouvement": "Art naïf",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,19 @@
         "poids": 0.06
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Art naïf"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

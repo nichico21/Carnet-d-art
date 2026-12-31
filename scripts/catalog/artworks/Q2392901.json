@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Primitifs flamands",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +37,19 @@
         "poids": 0.24
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Primitifs flamands"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre"
+    ],
+    "palette": [
+      "Noir",
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

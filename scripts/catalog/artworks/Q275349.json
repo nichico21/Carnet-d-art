@@ -7,8 +7,12 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Baroque",
+  "themes": [
+    "Nu",
+    "Vénus / Aphrodite",
+    "Miroirs / mises en abîme"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +47,19 @@
         "poids": 0.07
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Baroque"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

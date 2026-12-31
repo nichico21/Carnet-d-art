@@ -11,11 +11,40 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Impressionnisme",
+  "themes": [
+    "Nu",
+    "Fêtes, repas et loisirs"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
   "pourquoi_ca_compte": null,
-  "statut": "brouillon"
+  "statut": "brouillon",
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Claire / Plein jour"
+    ],
+    "palette": [
+      "Rose",
+      "Vert",
+      "Bleu"
+    ],
+    "densite": "Mesurée",
+    "composition": "Centrée",
+    "facture": "Touche visible",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Modérée",
+      "types": [
+        "Ennui"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

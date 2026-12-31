@@ -7,8 +7,11 @@
   "lieuConservation": "musée Jacquemart-André",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Haute Renaissance",
+  "themes": [
+    "Biblique",
+    "Vierge à l'Enfant"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,21 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Haute Renaissance"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir",
+      "Jaune / Or"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

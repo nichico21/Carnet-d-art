@@ -11,8 +11,11 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Post-impressionnisme",
+  "themes": [
+    "Paysage",
+    "Paysage urbain"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,27 @@
         "poids": 0.14
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Vert",
+      "Gris"
+    ],
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme",
+      "types": [
+        "Tristesse"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

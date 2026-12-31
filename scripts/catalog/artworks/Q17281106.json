@@ -7,8 +7,10 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Art académique",
+  "themes": [
+    "Scène historique"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +41,30 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Art académique"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Rouge"
+    ],
+    "densite": "Foisonnante",
+    "composition": "Centrée",
+    "facture": "Lisse",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme",
+      "types": [
+        "Calme"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

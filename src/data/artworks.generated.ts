@@ -3547,8 +3547,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Nu",
+      "Scène de vie quotidienne"
+    ],
     "contenuSensible": true,
     "statut": "brouillon"
   },
@@ -5241,8 +5244,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "musée Jacquemart-André",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Haute Renaissance",
+    "themes": [
+      "Biblique",
+      "Vierge à l'Enfant"
+    ],
     "statut": "brouillon"
   },
   {
@@ -6851,7 +6857,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Post-impressionnisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -7358,8 +7364,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Synthétisme",
+    "themes": [
+      "Travail et métiers",
+      "Scène de vie quotidienne"
+    ],
     "statut": "brouillon"
   },
   {
@@ -8573,8 +8582,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Orientalisme",
+    "themes": [
+      "Musique et danse",
+      "Nu"
+    ],
     "statut": "brouillon"
   },
   {
@@ -11880,7 +11892,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Impressionnisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -13619,7 +13631,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
+    "mouvement": "Impressionnisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -13694,8 +13706,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Art académique",
+    "themes": [
+      "Scène historique"
+    ],
     "statut": "brouillon"
   },
   {
@@ -14594,8 +14608,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Symbolisme",
+    "themes": [
+      "Autoportraits d'artistes"
+    ],
     "statut": "brouillon"
   },
   {
@@ -14745,7 +14761,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Synthétisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -14984,7 +15000,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Ecole de Barbizon",
     "themes": [],
     "statut": "brouillon"
   },
@@ -15013,8 +15029,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Symbolisme",
+    "themes": [
+      "Paysage",
+      "Forêt"
+    ],
     "statut": "brouillon"
   },
   {
@@ -15356,8 +15375,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Post-impressionnisme",
+    "themes": [
+      "Paysage",
+      "Paysage urbain"
+    ],
     "statut": "brouillon"
   },
   {
@@ -15386,7 +15408,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Symbolisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -15628,8 +15650,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Réalisme",
+    "themes": [
+      "Neige"
+    ],
     "statut": "brouillon"
   },
   {
@@ -15673,8 +15697,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Scène champêtre",
+      "Forêt"
+    ],
     "statut": "brouillon"
   },
   {
@@ -15718,8 +15745,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Paysage",
+      "Scène champêtre"
+    ],
     "statut": "brouillon"
   },
   {
@@ -16001,7 +16031,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Art académique",
     "themes": [],
     "statut": "brouillon"
   },
@@ -16061,8 +16091,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Art académique",
+    "themes": [
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -16568,8 +16600,12 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Paysage",
+      "Scène champêtre",
+      "Ciel"
+    ],
     "statut": "brouillon"
   },
   {
@@ -16613,8 +16649,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Post-impressionnisme",
+    "themes": [
+      "Nu"
+    ],
     "statut": "brouillon"
   },
   {
@@ -16705,8 +16743,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Orientalisme",
+    "themes": [
+      "Mort et deuil"
+    ],
     "statut": "brouillon"
   },
   {
@@ -16735,8 +16775,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Symbolisme",
+    "themes": [
+      "Abstraction"
+    ],
     "statut": "brouillon"
   },
   {
@@ -16780,8 +16822,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Pointillisme",
+    "themes": [
+      "Scène de vie quotidienne",
+      "Enfance"
+    ],
     "statut": "brouillon"
   },
   {
@@ -16826,8 +16871,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Pointillisme",
+    "themes": [
+      "Scène de vie quotidienne",
+      "Travail et métiers"
+    ],
     "statut": "brouillon"
   },
   {
@@ -17229,7 +17277,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Symbolisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -17365,8 +17413,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Néo-classicisme",
+    "themes": [
+      "Zeus / Jupiter"
+    ],
     "contenuSensible": true,
     "statut": "brouillon"
   },
@@ -17801,8 +17851,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Synthétisme",
+    "themes": [
+      "Scène de vie quotidienne"
+    ],
     "statut": "brouillon"
   },
   {
@@ -18297,8 +18349,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Paysage"
+    ],
     "statut": "brouillon"
   },
   {
@@ -19648,8 +19702,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Post-impressionnisme",
+    "themes": [
+      "Paysage",
+      "Montagne"
+    ],
     "statut": "brouillon"
   },
   {
@@ -20082,8 +20139,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Portraits",
+      "Personnages historiques"
+    ],
     "statut": "brouillon"
   },
   {
@@ -20112,8 +20172,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Art académique",
+    "themes": [
+      "Portraits d'artistes"
+    ],
     "statut": "brouillon"
   },
   {
@@ -20620,8 +20682,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Renaissance",
+    "themes": [
+      "Vierge à l'Enfant"
+    ],
     "statut": "brouillon"
   },
   {
@@ -21055,8 +21119,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Arts de Nantes",
     "ville": "Nantes",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Réalisme",
+    "themes": [
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -21308,8 +21374,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Baroque",
+    "themes": [
+      "Natures mortes et vanités"
+    ],
     "statut": "brouillon"
   },
   {
@@ -24989,8 +25057,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "De Stijl",
+    "themes": [
+      "Abstraction"
+    ],
     "statut": "brouillon"
   },
   {
@@ -27558,8 +27628,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Synthétisme",
+    "themes": [
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -30622,7 +30694,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
+    "mouvement": "Impressionnisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -30842,8 +30914,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Ecole de Barbizon",
+    "themes": [
+      "Forêt",
+      "Rivière"
+    ],
     "statut": "brouillon"
   },
   {
@@ -31050,8 +31125,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Fauvisme",
+    "themes": [
+      "Musique et danse",
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -32562,8 +32640,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Romantisme",
+    "themes": [
+      "Paysage",
+      "Forêt"
+    ],
     "statut": "brouillon"
   },
   {
@@ -32695,8 +32776,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Nu",
+      "Fêtes, repas et loisirs"
+    ],
     "statut": "brouillon"
   },
   {
@@ -32798,8 +32882,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Art naïf",
+    "themes": [
+      "Forêt"
+    ],
     "statut": "brouillon"
   },
   {
@@ -36664,7 +36750,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
+    "mouvement": "Romantisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -37067,8 +37153,12 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Paysage",
+      "Ciel",
+      "Rivière"
+    ],
     "statut": "brouillon"
   },
   {
@@ -37172,8 +37262,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Primitifs flamands",
+    "themes": [
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -37617,7 +37709,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
+    "mouvement": "Pré-raphaélisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -38885,8 +38977,12 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Scène de vie quotidienne",
+      "Famille",
+      "Enfance"
+    ],
     "statut": "brouillon"
   },
   {
@@ -39707,8 +39803,12 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Baroque",
+    "themes": [
+      "Nu",
+      "Vénus / Aphrodite",
+      "Miroirs / mises en abîme"
+    ],
     "contenuSensible": true,
     "statut": "brouillon"
   },
@@ -43031,7 +43131,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Impressionnisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -43464,8 +43564,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Romantisme",
+    "themes": [
+      "Chevaux"
+    ],
     "statut": "brouillon"
   },
   {
@@ -43718,8 +43820,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -43941,7 +44045,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
+    "mouvement": "Impressionnisme",
     "themes": [],
     "statut": "brouillon"
   },
@@ -44663,8 +44767,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Fêtes, repas et loisirs"
+    ],
     "statut": "brouillon"
   },
   {
@@ -46621,8 +46727,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Post-impressionnisme",
+    "themes": [
+      "Fêtes, repas et loisirs"
+    ],
     "statut": "brouillon"
   },
   {
@@ -46651,8 +46759,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Post-impressionnisme",
+    "themes": [
+      "Fêtes, repas et loisirs"
+    ],
     "statut": "brouillon"
   },
   {
@@ -48159,7 +48269,7 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
+    "mouvement": "Art naïf",
     "themes": [],
     "contenuSensible": true,
     "statut": "brouillon"
@@ -48370,8 +48480,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Jardins",
+      "Fleurs"
+    ],
     "statut": "brouillon"
   },
   {
@@ -49335,8 +49448,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Renaissance",
+    "themes": [
+      "Vierge à l'Enfant"
+    ],
     "statut": "brouillon"
   },
   {
@@ -50620,8 +50735,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Baroque",
+    "themes": [
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -51039,8 +51156,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Maniérisme",
+    "themes": [
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -51482,8 +51601,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Art Institute of Chicago",
     "ville": "Chicago",
     "pays": "États-Unis",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Impressionnisme",
+    "themes": [
+      "Paysage",
+      "Marine"
+    ],
     "statut": "brouillon"
   },
   {
@@ -57051,8 +57173,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Esthétisme",
+    "themes": [
+      "Nuit, lune et étoiles"
+    ],
     "statut": "brouillon"
   },
   {
@@ -57469,8 +57593,11 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "National Gallery",
     "ville": "Londres",
     "pays": "Royaume-Uni",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Haute Renaissance",
+    "themes": [
+      "Scène religieuse",
+      "Vie du Christ"
+    ],
     "statut": "brouillon"
   },
   {
@@ -64229,8 +64356,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Post-impressionnisme",
+    "themes": [
+      "Autoportraits d'artistes"
+    ],
     "statut": "brouillon"
   },
   {
@@ -64483,8 +64612,10 @@ export const ARTWORKS: Artwork[] = [
     "lieuConservation": "Musée d'Orsay",
     "ville": "Paris",
     "pays": "France",
-    "mouvement": "Non déterminé",
-    "themes": [],
+    "mouvement": "Post-impressionnisme",
+    "themes": [
+      "Portraits"
+    ],
     "statut": "brouillon"
   },
   {
@@ -70952,22 +71083,74 @@ export const FACETTES = {
   "mouvements": [
     {
       "valeur": "Non déterminé",
-      "nombre": 4406
+      "nombre": 4340
     },
     {
       "valeur": "Impressionnisme",
-      "nombre": 2
+      "nombre": 20
     },
     {
-      "valeur": "Art académique",
-      "nombre": 1
+      "valeur": "Post-impressionnisme",
+      "nombre": 8
     },
     {
       "valeur": "Symbolisme",
-      "nombre": 1
+      "nombre": 6
+    },
+    {
+      "valeur": "Art académique",
+      "nombre": 5
+    },
+    {
+      "valeur": "Synthétisme",
+      "nombre": 4
     },
     {
       "valeur": "Romantisme",
+      "nombre": 4
+    },
+    {
+      "valeur": "Réalisme",
+      "nombre": 3
+    },
+    {
+      "valeur": "Baroque",
+      "nombre": 3
+    },
+    {
+      "valeur": "Haute Renaissance",
+      "nombre": 2
+    },
+    {
+      "valeur": "Orientalisme",
+      "nombre": 2
+    },
+    {
+      "valeur": "Ecole de Barbizon",
+      "nombre": 2
+    },
+    {
+      "valeur": "Pointillisme",
+      "nombre": 2
+    },
+    {
+      "valeur": "Renaissance",
+      "nombre": 2
+    },
+    {
+      "valeur": "Fauvisme",
+      "nombre": 2
+    },
+    {
+      "valeur": "Art naïf",
+      "nombre": 2
+    },
+    {
+      "valeur": "Maniérisme",
+      "nombre": 2
+    },
+    {
+      "valeur": "Néo-classicisme",
       "nombre": 1
     },
     {
@@ -70975,25 +71158,121 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Fauvisme",
+      "valeur": "De Stijl",
       "nombre": 1
     },
     {
-      "valeur": "Maniérisme",
+      "valeur": "Primitifs flamands",
       "nombre": 1
     },
     {
-      "valeur": "Réalisme",
+      "valeur": "Pré-raphaélisme",
+      "nombre": 1
+    },
+    {
+      "valeur": "Esthétisme",
       "nombre": 1
     }
   ],
   "genres": [
     {
       "valeur": "Paysage",
-      "nombre": 3
+      "nombre": 12
     },
     {
       "valeur": "Portraits",
+      "nombre": 11
+    },
+    {
+      "valeur": "Nu",
+      "nombre": 6
+    },
+    {
+      "valeur": "Scène de vie quotidienne",
+      "nombre": 6
+    },
+    {
+      "valeur": "Forêt",
+      "nombre": 5
+    },
+    {
+      "valeur": "Vierge à l'Enfant",
+      "nombre": 4
+    },
+    {
+      "valeur": "Fêtes, repas et loisirs",
+      "nombre": 4
+    },
+    {
+      "valeur": "Scène champêtre",
+      "nombre": 3
+    },
+    {
+      "valeur": "Travail et métiers",
+      "nombre": 2
+    },
+    {
+      "valeur": "Musique et danse",
+      "nombre": 2
+    },
+    {
+      "valeur": "Autoportraits d'artistes",
+      "nombre": 2
+    },
+    {
+      "valeur": "Neige",
+      "nombre": 2
+    },
+    {
+      "valeur": "Ciel",
+      "nombre": 2
+    },
+    {
+      "valeur": "Abstraction",
+      "nombre": 2
+    },
+    {
+      "valeur": "Enfance",
+      "nombre": 2
+    },
+    {
+      "valeur": "Natures mortes et vanités",
+      "nombre": 2
+    },
+    {
+      "valeur": "Rivière",
+      "nombre": 2
+    },
+    {
+      "valeur": "Biblique",
+      "nombre": 1
+    },
+    {
+      "valeur": "Scène historique",
+      "nombre": 1
+    },
+    {
+      "valeur": "Paysage urbain",
+      "nombre": 1
+    },
+    {
+      "valeur": "Mort et deuil",
+      "nombre": 1
+    },
+    {
+      "valeur": "Zeus / Jupiter",
+      "nombre": 1
+    },
+    {
+      "valeur": "Montagne",
+      "nombre": 1
+    },
+    {
+      "valeur": "Personnages historiques",
+      "nombre": 1
+    },
+    {
+      "valeur": "Portraits d'artistes",
       "nombre": 1
     },
     {
@@ -71001,19 +71280,43 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Neige",
+      "valeur": "Famille",
       "nombre": 1
     },
     {
-      "valeur": "Vierge à l'Enfant",
+      "valeur": "Vénus / Aphrodite",
       "nombre": 1
     },
     {
-      "valeur": "Natures mortes et vanités",
+      "valeur": "Miroirs / mises en abîme",
       "nombre": 1
     },
     {
-      "valeur": "Nu",
+      "valeur": "Chevaux",
+      "nombre": 1
+    },
+    {
+      "valeur": "Jardins",
+      "nombre": 1
+    },
+    {
+      "valeur": "Fleurs",
+      "nombre": 1
+    },
+    {
+      "valeur": "Marine",
+      "nombre": 1
+    },
+    {
+      "valeur": "Nuit, lune et étoiles",
+      "nombre": 1
+    },
+    {
+      "valeur": "Scène religieuse",
+      "nombre": 1
+    },
+    {
+      "valeur": "Vie du Christ",
       "nombre": 1
     }
   ],

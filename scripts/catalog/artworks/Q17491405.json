@@ -11,8 +11,10 @@
   "pays": "France",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Symbolisme",
+  "themes": [
+    "Abstraction"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,24 @@
         "poids": 0.12
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Vert",
+      "Blanc"
+    ],
+    "densite": "Foisonnante",
+    "composition": "Dynamique",
+    "facture": "Touche visible",
+    "figuration": "Abstrait"
+  },
+  "qualifieLe": "2026-12-31"
 }

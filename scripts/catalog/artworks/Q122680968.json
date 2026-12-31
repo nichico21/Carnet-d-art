@@ -11,8 +11,11 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Synthétisme",
+  "themes": [
+    "Travail et métiers",
+    "Scène de vie quotidienne"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,32 @@
         "poids": 0.07
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Synthétisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Vert",
+      "Orange",
+      "Jaune / Or"
+    ],
+    "densite": "Mesurée",
+    "composition": "Centrée",
+    "facture": "Touche visible",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Positive",
+      "intensite": "Calme",
+      "types": [
+        "Calme",
+        "Sérénité"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

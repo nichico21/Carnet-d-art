@@ -11,8 +11,10 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "De Stijl",
+  "themes": [
+    "Abstraction"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +41,22 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "De Stijl",
+    "Art contemporain"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Claire / Plein jour",
+      "Contrastée"
+    ],
+    "palette": [
+      "Blanc",
+      "Jaune / Or",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

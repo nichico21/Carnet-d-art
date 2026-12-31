@@ -7,7 +7,7 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Romantisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -39,5 +39,22 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Romantisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre"
+    ],
+    "figuration": "Expressif",
+    "facture": "Touche visible",
+    "composition": "Dynamique",
+    "densite": "Mesurée"
+  },
+  "qualifieLe": "2026-12-31"
 }

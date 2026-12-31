@@ -11,8 +11,12 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Impressionnisme",
+  "themes": [
+    "Paysage",
+    "Ciel",
+    "Rivière"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +39,19 @@
         "poids": 0.4
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Gris"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

@@ -7,8 +7,11 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Impressionnisme",
+  "themes": [
+    "Nu",
+    "Scène de vie quotidienne"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,32 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée",
+      "Claire / Plein jour"
+    ],
+    "palette": [
+      "Orange",
+      "Gris",
+      "Jaune / Or"
+    ],
+    "densite": "Épurée",
+    "composition": "Centrée",
+    "facture": "Touche visible",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme",
+      "types": [
+        "Calme",
+        "Sérénité"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

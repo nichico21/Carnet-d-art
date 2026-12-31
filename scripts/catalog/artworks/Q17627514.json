@@ -11,8 +11,10 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Réalisme",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +37,29 @@
         "poids": 0.24
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Réalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Sombre"
+    ],
+    "palette": [
+      "Noir",
+      "Brun / Terre"
+    ],
+    "densite": "Épurée",
+    "composition": "Centrée",
+    "emotions": {
+      "types": [
+        "Ennui",
+        "Calme"
+      ],
+      "intensite": "Calme",
+      "valence": "Neutre"
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

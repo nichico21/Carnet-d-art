@@ -11,7 +11,7 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Synthétisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,20 @@
         "poids": 0.09
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Synthétisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Jaune / Or",
+      "Brun / Terre",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

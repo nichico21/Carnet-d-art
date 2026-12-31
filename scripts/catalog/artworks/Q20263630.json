@@ -11,8 +11,11 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Fauvisme",
+  "themes": [
+    "Musique et danse",
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,34 @@
         "poids": 0.12
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Fauvisme",
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée",
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Bleu",
+      "Jaune / Or"
+    ],
+    "composition": "Centrée",
+    "densite": "Mesurée",
+    "facture": "Touche visible",
+    "figuration": "Expressif",
+    "emotions": {
+      "valence": "Positive",
+      "intensite": "Calme",
+      "types": [
+        "Joie",
+        "Calme",
+        "Sérénité"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

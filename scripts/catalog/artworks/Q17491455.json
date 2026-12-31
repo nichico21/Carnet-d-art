@@ -11,8 +11,11 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Pointillisme",
+  "themes": [
+    "Scène de vie quotidienne",
+    "Enfance"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,32 @@
         "poids": 0.1
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Pointillisme",
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Claire / Plein jour"
+    ],
+    "palette": [
+      "Jaune / Or",
+      "Orange",
+      "Vert"
+    ],
+    "densite": "Mesurée",
+    "facture": "Touche visible",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Positive",
+      "intensite": "Modérée",
+      "types": [
+        "Calme",
+        "Sérénité"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

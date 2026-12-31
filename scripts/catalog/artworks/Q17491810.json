@@ -11,7 +11,7 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Symbolisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -35,5 +35,32 @@
         "poids": 0.16
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Blanc",
+      "Gris"
+    ],
+    "densite": "Épurée",
+    "composition": "Centrée",
+    "facture": "Lisse",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme",
+      "types": [
+        "Ennui",
+        "Tristesse",
+        "Sérénité"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

@@ -11,8 +11,11 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Impressionnisme",
+  "themes": [
+    "Paysage",
+    "Marine"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +42,20 @@
         "poids": 0.06
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Moyenne / Diffuse",
+      "Claire / Plein jour"
+    ],
+    "palette": [
+      "Gris",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

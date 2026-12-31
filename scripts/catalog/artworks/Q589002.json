@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Esthétisme",
+  "themes": [
+    "Nuit, lune et étoiles"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +37,27 @@
         "poids": 0.19
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Esthétisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Bleu",
+      "Brun / Terre"
+    ],
+    "densite": "Épurée",
+    "composition": "Centrée",
+    "facture": "Touche visible",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme"
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

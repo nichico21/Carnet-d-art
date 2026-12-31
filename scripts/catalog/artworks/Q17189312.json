@@ -7,7 +7,7 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Impressionnisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,31 @@
         "poids": 0.13
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Claire / Plein jour"
+    ],
+    "palette": [
+      "Jaune / Or",
+      "Orange"
+    ],
+    "densite": "Épurée",
+    "composition": "Centrée",
+    "facture": "Touche visible",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Positive",
+      "intensite": "Calme",
+      "types": [
+        "Sérénité",
+        "Enthousiasme"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

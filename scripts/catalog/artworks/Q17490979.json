@@ -11,7 +11,7 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Symbolisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -39,5 +39,25 @@
         "poids": 0.12
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Jaune / Or",
+      "Vert"
+    ],
+    "emotions": {
+      "types": [
+        "Mysticisme"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

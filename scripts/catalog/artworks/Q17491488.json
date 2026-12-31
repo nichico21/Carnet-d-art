@@ -11,8 +11,11 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Pointillisme",
+  "themes": [
+    "Scène de vie quotidienne",
+    "Travail et métiers"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,34 @@
         "poids": 0.18
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Pointillisme",
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Claire / Plein jour"
+    ],
+    "palette": [
+      "Orange",
+      "Jaune / Or",
+      "Bleu"
+    ],
+    "facture": "Touche visible",
+    "figuration": "Expressif",
+    "emotions": {
+      "valence": "Positive",
+      "intensite": "Forte",
+      "types": [
+        "Sérénité",
+        "Calme",
+        "Enthousiasme"
+      ]
+    },
+    "densite": "Mesurée",
+    "composition": "Centrée"
+  },
+  "qualifieLe": "2026-12-31"
 }

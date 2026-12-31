@@ -7,7 +7,7 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Impressionnisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,27 @@
         "poids": 0.1
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Orange"
+    ],
+    "emotions": {
+      "valence": "Négative",
+      "intensite": "Modérée",
+      "types": [
+        "Tristesse"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

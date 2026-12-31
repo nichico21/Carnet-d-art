@@ -11,8 +11,10 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Orientalisme",
+  "themes": [
+    "Mort et deuil"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +41,32 @@
         "poids": 0.26
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Orientalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée",
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Orange",
+      "Gris",
+      "Rose"
+    ],
+    "emotions": {
+      "types": [
+        "Peur"
+      ],
+      "intensite": "Forte",
+      "valence": "Négative"
+    },
+    "figuration": "Réaliste",
+    "facture": "Lisse",
+    "composition": "Centrée",
+    "densite": "Épurée"
+  },
+  "qualifieLe": "2026-12-31"
 }

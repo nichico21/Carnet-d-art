@@ -7,7 +7,7 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Post-impressionnisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,30 @@
         "poids": 0.11
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Contrastée",
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Bleu",
+      "Vert",
+      "Gris"
+    ],
+    "facture": "Touche visible",
+    "figuration": "Réaliste",
+    "composition": "Dynamique",
+    "densite": "Mesurée",
+    "emotions": {
+      "types": [
+        "Sérénité"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

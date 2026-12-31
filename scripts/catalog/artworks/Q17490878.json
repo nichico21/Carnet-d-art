@@ -7,7 +7,7 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Ecole de Barbizon",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,29 @@
         "poids": 0.07
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Ecole de Barbizon",
+    "Réalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Contrastée",
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Noir",
+      "Bleu"
+    ],
+    "densite": "Mesurée",
+    "composition": "Centrée",
+    "facture": "Lisse",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Calme"
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

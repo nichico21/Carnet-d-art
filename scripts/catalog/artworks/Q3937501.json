@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Baroque",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,33 @@
         "poids": 0.07
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Baroque"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Contrastée",
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Noir",
+      "Gris",
+      "Blanc"
+    ],
+    "densite": "Épurée",
+    "composition": "Centrée",
+    "facture": "Lisse",
+    "figuration": "Réaliste",
+    "emotions": {
+      "valence": "Neutre",
+      "intensite": "Modérée",
+      "types": [
+        "Sérénité",
+        "Calme"
+      ]
+    }
+  },
+  "qualifieLe": "2026-12-31"
 }

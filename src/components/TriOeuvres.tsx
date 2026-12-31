@@ -7,22 +7,32 @@ import { LIBELLES_ORDRE, LIBELLES_ORDRE_COURTS, OrdreOeuvres } from '../oeuvres/
 import { colors } from '../theme/colors';
 import { fonts } from '../theme/typography';
 
-const ORDRES: OrdreOeuvres[] = ['aleatoire', 'ancien', 'recent'];
+/** Ce qu'une liste affiche dans sa ligne de décompte, et les ordres qu'elle propose (le premier est l'ordre par défaut). */
+export interface TextesListe<O extends string> {
+  singulier: string;
+  pluriel: string;
+  trier: string;
+  rechercher: string;
+  ordres: { valeur: O; libelle: string; court: string }[];
+}
 
-const MOTS = {
+const ordresOeuvres = (courts: Record<OrdreOeuvres, string>) =>
+  (['aleatoire', 'ancien', 'recent'] as const).map((o) => ({ valeur: o, libelle: LIBELLES_ORDRE[o], court: courts[o] }));
+
+const TEXTES: Record<'oeuvres' | 'artistes', TextesListe<OrdreOeuvres>> = {
   oeuvres: {
     singulier: 'œuvre',
     pluriel: 'œuvres',
     trier: 'Trier les œuvres',
     rechercher: 'Rechercher une œuvre ou un artiste',
-    ordresCourts: LIBELLES_ORDRE_COURTS,
+    ordres: ordresOeuvres(LIBELLES_ORDRE_COURTS),
   },
   artistes: {
     singulier: 'artiste',
     pluriel: 'artistes',
     trier: 'Trier les artistes',
     rechercher: 'Rechercher un artiste',
-    ordresCourts: { aleatoire: 'Aléatoire', ancien: "Anciens d'abord", recent: "Récents d'abord" } as Record<OrdreOeuvres, string>,
+    ordres: ordresOeuvres({ aleatoire: 'Aléatoire', ancien: "Anciens d'abord", recent: "Récents d'abord" }),
   },
 };
 
@@ -33,13 +43,12 @@ const ICONES_AFFICHAGE: Record<AffichageOeuvres, IconeAffichage> = {
   flux: 'view-day',
 };
 
-interface Props {
-  /** Nombre d'œuvres (ou d'artistes) affichés, rappelé à gauche de l'icône. */
+interface Props<O extends string> {
+  /** Nombre d'éléments affichés, rappelé à gauche de l'icône. */
   nombre: number;
-  /** Ce que la liste contient : des œuvres, sauf indication contraire. */
-  contenu?: 'oeuvres' | 'artistes';
-  ordre: OrdreOeuvres;
-  onChange: (ordre: OrdreOeuvres) => void;
+  textes: TextesListe<O>;
+  ordre: O;
+  onChange: (ordre: O) => void;
   /** Si elle est donnée, une loupe (dans un rond comme celui du tri) s'ajoute à côté : elle ouvre ou ferme la recherche par nom. */
   onRecherche?: () => void;
   rechercheActive?: boolean;
@@ -53,21 +62,20 @@ interface Props {
  * Un tri chronologique actif colore l'icône et affiche son nom à côté. L'icône ouvre une fenêtre
  * qui monte du bas pour choisir l'ordre.
  */
-export function TriOeuvres({ nombre, contenu = 'oeuvres', ordre, onChange, onRecherche, rechercheActive, affichage, onAffichage }: Props) {
+export function BarreListe<O extends string>({ nombre, textes, ordre, onChange, onRecherche, rechercheActive, affichage, onAffichage }: Props<O>) {
   const [ouvert, setOuvert] = useState(false);
   const [affichageOuvert, setAffichageOuvert] = useState(false);
-  const mots = MOTS[contenu];
-  const actif = ordre !== 'aleatoire';
+  const actif = ordre !== textes.ordres[0].valeur;
 
   return (
     <View style={styles.ligne}>
       <Text style={styles.compte}>
-        {formaterNombre(nombre)} {nombre > 1 ? mots.pluriel : mots.singulier}
+        {formaterNombre(nombre)} {nombre > 1 ? textes.pluriel : textes.singulier}
       </Text>
 
       <View style={styles.droite}>
         {onRecherche ? (
-          <Pressable onPress={onRecherche} hitSlop={8} accessibilityRole="button" accessibilityLabel={mots.rechercher}>
+          <Pressable onPress={onRecherche} hitSlop={8} accessibilityRole="button" accessibilityLabel={textes.rechercher}>
             <View style={[styles.icone, rechercheActive ? styles.iconeActive : null]}>
               <Ionicons name="search" size={19} color={rechercheActive ? colors.surface : colors.textPrimary} />
             </View>
@@ -90,9 +98,9 @@ export function TriOeuvres({ nombre, contenu = 'oeuvres', ordre, onChange, onRec
           hitSlop={8}
           style={styles.declencheur}
           accessibilityRole="button"
-          accessibilityLabel={mots.trier}
+          accessibilityLabel={textes.trier}
         >
-          {actif ? <Text style={styles.ordreActif}>{mots.ordresCourts[ordre]}</Text> : null}
+          {actif ? <Text style={styles.ordreActif}>{textes.ordres.find((o) => o.valeur === ordre)?.court}</Text> : null}
           <View style={[styles.icone, actif ? styles.iconeActive : null]}>
             <MaterialIcons name="filter-list" size={22} color={actif ? colors.surface : colors.textPrimary} />
           </View>
@@ -101,8 +109,8 @@ export function TriOeuvres({ nombre, contenu = 'oeuvres', ordre, onChange, onRec
 
       <FeuilleChoix
         visible={ouvert}
-        titre={mots.trier}
-        choix={ORDRES.map((o) => ({ valeur: o, libelle: LIBELLES_ORDRE[o] }))}
+        titre={textes.trier}
+        choix={textes.ordres}
         actuel={ordre}
         onChoisir={onChange}
         onFermer={() => setOuvert(false)}
@@ -119,6 +127,11 @@ export function TriOeuvres({ nombre, contenu = 'oeuvres', ordre, onChange, onRec
       ) : null}
     </View>
   );
+}
+
+/** La ligne de décompte des œuvres (ou des artistes), avec leurs trois ordres. */
+export function TriOeuvres({ contenu = 'oeuvres', ...props }: Omit<Props<OrdreOeuvres>, 'textes'> & { contenu?: 'oeuvres' | 'artistes' }) {
+  return <BarreListe textes={TEXTES[contenu]} {...props} />;
 }
 
 /** La fenêtre qui monte du bas pour choisir une valeur dans une courte liste. */

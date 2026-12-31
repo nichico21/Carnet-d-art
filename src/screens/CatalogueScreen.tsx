@@ -17,7 +17,8 @@ import { ECART_GRILLE, MARGE_LISTE, RangeeOeuvres, useRangees } from '../compone
 import { BlocMosaiqueOeuvres, useMosaique } from '../components/BlocMosaiqueOeuvres';
 import { OeuvreFlux, PleinEcranOeuvre } from '../components/OeuvreFlux';
 import { BarreProgression, VISIBILITE_PROGRESSION, useProgression } from '../components/ProgressionOeuvres';
-import { MouvementsView } from '../components/MouvementsView';
+import { MouvementsView } from '../components/mouvements/MouvementsView';
+import { MouvementDetail } from '../components/mouvements/MouvementDetail';
 import { RechercheOeuvres } from '../components/RechercheOeuvres';
 import { FilterBar, FiltresActifs } from '../components/FilterBar';
 import { MuseeDetail } from '../components/musees/MuseeDetail';
@@ -43,6 +44,7 @@ export function CatalogueScreen() {
   const [selected, setSelected] = useState<Artwork | null>(null);
   const [museeOuvert, setMuseeOuvert] = useState<Musee | null>(null);
   const [artisteOuvert, setArtisteOuvert] = useState<Artiste | null>(null);
+  const [mouvementOuvert, setMouvementOuvert] = useState<string | null>(null);
   const [sousOnglet, setSousOnglet] = useState<(typeof SOUS_ONGLETS)[number]>('Catalogue');
   const [vue, setVue] = useState<(typeof VUES)[number]>('Œuvres');
   const [filtres, setFiltres] = useState<FiltresActifs>({});
@@ -205,7 +207,7 @@ export function CatalogueScreen() {
       )}
 
       {vue === 'Mouvements' && (
-        <MouvementsView mouvements={MOUVEMENTS} facettes={FACETTES.mouvements} onSelect={(v) => { setFiltres({ mouvement: v }); setVue('Œuvres'); }} />
+        <MouvementsView mouvements={MOUVEMENTS} artworks={ARTWORKS} facettes={FACETTES.mouvements} onOuvrir={setMouvementOuvert} />
       )}
       {vue === 'Artistes' && (
         <ArtistesView
@@ -253,6 +255,18 @@ export function CatalogueScreen() {
             screen: 'Expositions',
             params: { expositionId },
           });
+        }}
+      />
+
+      <MouvementDetail
+        mouvement={mouvementOuvert}
+        onClose={() => setMouvementOuvert(null)}
+        nombre={FACETTES.mouvements.find((f) => f.valeur === mouvementOuvert)?.nombre ?? 0}
+        onVoirCatalogue={(mouvement) => {
+          setMouvementOuvert(null);
+          setSousOnglet('Catalogue');
+          setFiltres({ mouvement });
+          setVue('Œuvres');
         }}
       />
 

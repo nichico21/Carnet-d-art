@@ -10,21 +10,18 @@ import {
   filtrerArtistes,
   FiltresArtistes,
   indexerOeuvres,
-  libelleDates,
   normaliserTexte,
   oeuvreDeRepli,
   trierParNaissance,
 } from '../../artistes/artistes';
 import { largeurVignette } from '../../musees/musees';
 import { melanger, OrdreOeuvres } from '../../oeuvres/tri';
-import { useCarnet } from '../../store/CarnetContext';
 import { colors } from '../../theme/colors';
 import { fonts } from '../../theme/typography';
 import { BarreFiltres, MenuFiltre } from '../FilterBar';
 import { RechercheOeuvres } from '../RechercheOeuvres';
 import { TriOeuvres } from '../TriOeuvres';
-import { DegradeSombre } from './DegradeSombre';
-import { PortraitArtiste } from './PortraitArtiste';
+import { COLONNES_ARTISTES, ECART_ARTISTES, MARGE_ARTISTES, VignetteArtiste } from './VignetteArtiste';
 
 interface Props {
   /** Fiches artistes publiées (ARTISTES). */
@@ -37,54 +34,11 @@ interface Props {
   onSelectArtisteCatalogue: (nom: string) => void;
 }
 
-const COLONNES = 3;
-/** Marge de chaque côté de la grille et espace entre deux vignettes, en points. */
-const MARGE_GRILLE = 10;
-const ECART = 5;
-/** Hauteur d'une vignette par rapport à sa largeur. */
-const PROPORTION_VIGNETTE = 156 / 118;
-/** Largeur demandée pour les portraits : les fiches les ont en 1200, bien trop pour une vignette. */
-const LARGEUR_PORTRAIT = 500;
 const MAX_AUTRES = 80;
 const MAX_AUTRES_RECHERCHE = 20;
 
-interface VignetteProps {
-  artiste: Artiste;
-  oeuvre?: Artwork;
-  largeur: number;
-  favori: boolean;
-  onPress: () => void;
-  onToggleFavori: () => void;
-}
-
-/** Vignette d'un artiste : son portrait, son nom et ses dates en bas, un cœur en haut à droite. */
-function VignetteArtiste({ artiste, oeuvre, largeur, favori, onPress, onToggleFavori }: VignetteProps) {
-  const dates = libelleDates(artiste);
-  const hauteur = Math.round(largeur * PROPORTION_VIGNETTE);
-  return (
-    <Pressable style={[styles.vignette, { width: largeur, height: hauteur }]} onPress={onPress}>
-      <PortraitArtiste nom={artiste.nom} imageUrl={artiste.imageUrl?.replace(/([?&]width=)\d+/, `$1${LARGEUR_PORTRAIT}`)} oeuvre={oeuvre} width={LARGEUR_PORTRAIT} />
-      <DegradeSombre hauteur={Math.round(hauteur * 0.55)} />
-      <Pressable
-        style={styles.coeur}
-        onPress={onToggleFavori}
-        hitSlop={8}
-        accessibilityRole="button"
-        accessibilityLabel={favori ? `Retirer ${artiste.nom} des favoris` : `Ajouter ${artiste.nom} aux favoris`}
-      >
-        <Ionicons name={favori ? 'heart' : 'heart-outline'} size={14} color={favori ? colors.accent : colors.textPrimary} />
-      </Pressable>
-      <View style={styles.vignetteTexte}>
-        <Text style={styles.nom} numberOfLines={2}>{artiste.nom}</Text>
-        {dates ? <Text style={styles.dates}>{dates}</Text> : null}
-      </View>
-    </Pressable>
-  );
-}
-
 export function ArtistesView({ artistes, artworks, facettesArtistes, onOuvrirArtiste, onSelectArtisteCatalogue }: Props) {
   const { width: largeurEcran } = useWindowDimensions();
-  const { artistesFavoris, toggleArtisteFavori } = useCarnet();
   const [filtres, setFiltres] = useState<FiltresArtistes>({});
   const [ordre, setOrdre] = useState<OrdreOeuvres>('aleatoire');
   const [recherche, setRecherche] = useState('');
@@ -119,7 +73,7 @@ export function ArtistesView({ artistes, artworks, facettesArtistes, onOuvrirArt
   }, [autres, filtre, requete]);
 
   const enHaut = () => liste.current?.scrollToOffset({ offset: 0, animated: false });
-  const largeur = largeurVignette(largeurEcran, COLONNES, MARGE_GRILLE, ECART);
+  const largeur = largeurVignette(largeurEcran, COLONNES_ARTISTES, MARGE_ARTISTES, ECART_ARTISTES);
 
   const lignesAutres = (max: number) =>
     autresVisibles.slice(0, max).map((f) => (
@@ -191,7 +145,7 @@ export function ArtistesView({ artistes, artworks, facettesArtistes, onOuvrirArt
       <FlatList
         ref={liste}
         data={visibles}
-        numColumns={COLONNES}
+        numColumns={COLONNES_ARTISTES}
         keyExtractor={(a) => a.id}
         columnWrapperStyle={styles.ligne}
         renderItem={({ item }) => (
@@ -199,9 +153,7 @@ export function ArtistesView({ artistes, artworks, facettesArtistes, onOuvrirArt
             artiste={item}
             oeuvre={repli.get(item.id)}
             largeur={largeur}
-            favori={artistesFavoris[item.id] === true}
             onPress={() => onOuvrirArtiste(item)}
-            onToggleFavori={() => toggleArtisteFavori(item.id)}
           />
         )}
         ListFooterComponent={pied}
@@ -219,13 +171,7 @@ export function ArtistesView({ artistes, artworks, facettesArtistes, onOuvrirArt
 const styles = StyleSheet.create({
   conteneur: { flex: 1 },
   contenu: { paddingBottom: 32 },
-  ligne: { gap: ECART, paddingHorizontal: MARGE_GRILLE, marginBottom: ECART },
-
-  vignette: { overflow: 'hidden', backgroundColor: colors.stone },
-  vignetteTexte: { position: 'absolute', left: 10, right: 10, bottom: 10 },
-  nom: { fontFamily: fonts.display, fontSize: 15, lineHeight: 17, color: colors.surface },
-  dates: { fontFamily: fonts.ui, fontSize: 11.5, color: colors.surface, marginTop: 2 },
-  coeur: { position: 'absolute', top: 6, right: 6, width: 26, height: 26, borderRadius: 13, backgroundColor: 'rgba(252,251,248,0.92)', alignItems: 'center', justifyContent: 'center' },
+  ligne: { gap: ECART_ARTISTES, paddingHorizontal: MARGE_ARTISTES, marginBottom: ECART_ARTISTES },
 
   autres: { marginTop: 24, paddingHorizontal: 20 },
   autresEntete: { flexDirection: 'row', alignItems: 'center', gap: 12 },

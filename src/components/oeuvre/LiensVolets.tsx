@@ -106,15 +106,18 @@ export function ContenuLieVolet({ artwork, onOuvrir }: { artwork: Artwork; onOuv
 /** Le volet « Boutique » : l'invitation à prolonger l'expérience, qui ouvre la boutique sur cette œuvre. */
 export function BoutiqueVolet({ artwork, onOuvrir }: { artwork: Artwork; onOuvrir: () => void }) {
   const nom = artwork.artiste.split(' ').slice(-1)[0];
+  return <InvitationBoutique description={`Livres, affiches, objets… une sélection inspirée par cette œuvre et l'univers de ${nom}.`} onOuvrir={onOuvrir} />;
+}
+
+/** L'encart qui invite à ouvrir la boutique, commun aux fiches des œuvres et des mouvements. */
+export function InvitationBoutique({ description, onOuvrir }: { description: string; onOuvrir: () => void }) {
   return (
     <View style={styles.volet}>
       <View style={styles.promo}>
         <Ionicons name="bag-outline" size={20} color={colors.accent} />
         <View style={styles.promoTextes}>
           <Text style={styles.promoTitre}>Prolonger l'expérience</Text>
-          <Text style={styles.promoDescription}>
-            Livres, affiches, objets… une sélection inspirée par cette œuvre et l'univers de {nom}.
-          </Text>
+          <Text style={styles.promoDescription}>{description}</Text>
         </View>
       </View>
       <Pressable style={styles.promoBouton} onPress={onOuvrir} accessibilityRole="button">

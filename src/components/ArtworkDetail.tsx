@@ -18,6 +18,7 @@ import { useCarnet } from '../store/CarnetContext';
 import { CustomTabBar } from '../navigation/CustomTabBar';
 import { colors } from '../theme/colors';
 import { fonts } from '../theme/typography';
+import { OngletsFiche } from './OngletsFiche';
 import { ZoomableImage } from './ZoomableImage';
 import { ContenuDetail } from './veille/ContenuDetail';
 import { LigneIdentite } from './oeuvre/Avatar';
@@ -223,7 +224,7 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
             <Hero artwork={artwork} onClose={onClose} favori={favori} onToggleFavori={basculerFavori} nbCollections={idsCollections.length} onRanger={() => setRangement(true)} />
             <Entete artwork={artwork} imageArtiste={champ<string>(fiches.artiste, 'imageUrl')} imageMusee={champ<string>(fiches.musee, 'imageUrl')} onArtiste={ouvrirArtiste} onMusee={ouvrirMusee} />
                         <View onLayout={(e) => setHauteurOnglets(e.nativeEvent.layout.height)}>
-              <Onglets actif={onglet} onChange={setOnglet} onToucher={() => (zoneHorizontale.current = true)} />
+              <OngletsFiche onglets={ONGLETS} actif={onglet} onChange={setOnglet} onToucher={() => (zoneHorizontale.current = true)} />
             </View>
                         <View style={{ minHeight: Math.max(0, hauteurVue - hauteurOnglets) }} onLayout={(e) => (yVolet.current = e.nativeEvent.layout.y)}>
               {volet(artwork)}
@@ -360,20 +361,6 @@ function Entete({
   );
 }
 
-/** Les cinq volets : une rangée de titres, soulignés en rouge pour le volet ouvert ; elle défile si l'écran est trop étroit. */
-function Onglets({ actif, onChange, onToucher }: { actif: Onglet; onChange: (onglet: Onglet) => void; onToucher: () => void }) {
-  return (
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} onTouchStart={onToucher} style={styles.ongletsScroll} contentContainerStyle={styles.ongletsRow}>
-      {ONGLETS.map((o) => (
-        <Pressable key={o} onPress={() => onChange(o)} style={styles.ongletItem} accessibilityRole="tab" accessibilityState={{ selected: o === actif }}>
-          <Text style={[styles.ongletText, o === actif && styles.ongletTextActif]}>{o}</Text>
-          {o === actif ? <View style={styles.ongletTrait} /> : null}
-        </Pressable>
-      ))}
-    </ScrollView>
-  );
-}
-
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.surface },
   hero: { height: HAUTEUR_IMAGE, backgroundColor: colors.border },
@@ -389,10 +376,4 @@ const styles = StyleSheet.create({
   titre: { fontFamily: fonts.display, fontSize: 30, lineHeight: 33, color: colors.textPrimary },
     details: { marginTop: 6, fontFamily: fonts.uiMedium, fontSize: 14, lineHeight: 20, color: colors.textSecondary },
   identites: { marginTop: 10, gap: 5 },
-  ongletsScroll: { flexGrow: 0, marginTop: 13, borderBottomWidth: 1, borderBottomColor: colors.border },
-  ongletsRow: { paddingHorizontal: 20, gap: 22 },
-  ongletItem: { paddingBottom: 10 },
-  ongletText: { fontFamily: fonts.display, fontSize: 18, color: colors.textSecondary },
-  ongletTextActif: { color: colors.accent },
-  ongletTrait: { position: 'absolute', left: 0, right: 0, bottom: 0, height: 2, borderRadius: 1, backgroundColor: colors.accent },
 });

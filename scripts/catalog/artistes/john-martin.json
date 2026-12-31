@@ -1,0 +1,38 @@
+{
+  "id": "john-martin",
+  "nom": "John Martin",
+  "alias": [
+    "John Martin I",
+    "John, I Martin",
+    "J. Martin",
+    "Martin",
+    "Jonathan Martin",
+    "John Martin (painter)"
+  ],
+  "wikidataId": "Q937096",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Martin",
+  "ulanId": "500023063",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20by%20Henry%20Warren.jpg?width=1200",
+  "naissance": "1789-07-19",
+  "deces": "1854-02-17",
+  "villeNaissance": "Haydon Bridge",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Arts décoratifs",
+    "Architecture"
+  ],
+  "mouvements": [
+    "Romantisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "John Martin"
+  ]
+}

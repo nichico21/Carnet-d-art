@@ -1,0 +1,32 @@
+{
+  "id": "leon-spilliaert",
+  "nom": "Léon Spilliaert",
+  "alias": [
+    "Leontius Petrus Ludovicus Spilliaert"
+  ],
+  "wikidataId": "Q1394505",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/L%C3%A9on_Spilliaert",
+  "ulanId": "500018978",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20L%C3%A9on%20Spilliaert.jpg?width=1200",
+  "naissance": "1881-07-28",
+  "deces": "1946-11-23",
+  "villeNaissance": "Ostende",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Expressionnisme",
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Léon Spilliaert"
+  ]
+}

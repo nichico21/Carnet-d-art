@@ -1,0 +1,34 @@
+{
+  "id": "john-frederick-lewis",
+  "nom": "John Frederick Lewis",
+  "alias": [
+    "J. F. Lewis",
+    "John Frederick Lewis (1805-1876)",
+    "Spanish Lewis",
+    "John Lewis"
+  ],
+  "wikidataId": "Q1391078",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Frederick_Lewis",
+  "ulanId": "500007820",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20by%20Sir%20William%20Boxall.jpg?width=1200",
+  "naissance": "1805-07-14",
+  "deces": "1876-08-15",
+  "villeNaissance": "Londres",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "John Frederick Lewis"
+  ]
+}

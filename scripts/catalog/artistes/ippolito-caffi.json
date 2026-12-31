@@ -1,0 +1,28 @@
+{
+  "id": "ippolito-caffi",
+  "nom": "Ippolito Caffi",
+  "alias": [
+    "Cavaliere Ippolito Caffi",
+    "Ippolito Coffi"
+  ],
+  "wikidataId": "Q1059376",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ippolito_Caffi",
+  "ulanId": "500031040",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/(Venice)%20Ippolito%20Caffi%20-%20Autoritratto%20-%20Pinacoteca%20Querini%20Stampalia.jpg?width=1200",
+  "naissance": "1809-10-16",
+  "deces": "1866-07-20",
+  "villeNaissance": "Belluno",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Ippolito Caffi"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "franz-marc",
+  "nom": "Franz Marc",
+  "alias": [
+    "Franz Moriz Wilhelm Marc",
+    "Franz Moritz Wilhelm Marc",
+    "Marc"
+  ],
+  "nomNaissance": "Franz Moritz Wilhelm Marc",
+  "wikidataId": "Q44054",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Franz_Marc",
+  "ulanId": "500010681",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Marc%201913%20cropped.jpg?width=1200",
+  "naissance": "1880-02-08",
+  "deces": "1916-03-04",
+  "villeNaissance": "Kreuzstraße",
+  "paysNaissance": "Allemagne",
+  "nationalites": [
+    "Allemagne"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Expressionnisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Franz Marc"
+  ]
+}

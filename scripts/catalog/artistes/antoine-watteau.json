@@ -1,0 +1,43 @@
+{
+  "id": "antoine-watteau",
+  "nom": "Antoine Watteau",
+  "alias": [
+    "Jean-Antoine Watteau",
+    "Wateau",
+    "Watteau",
+    "Vato",
+    "Antoine Vatteau",
+    "Jean-Antoine Wattaux",
+    "Watteaun",
+    "Watto",
+    "Jean-Antoine Wattau",
+    "Wattow",
+    "Watau",
+    "A. Watteau"
+  ],
+  "nomNaissance": "Jean-Antoine Watteau",
+  "wikidataId": "Q183221",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine_Watteau",
+  "ulanId": "500032644",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/(Treviso)%20The%20painter%20Antoine%20Watteau%20by%20Rosalba%20Carriera%20-%20Museo%20civico%20di%20Santa%20Caterina.jpg?width=1200",
+  "naissance": "1684-10-10",
+  "deces": "1721-07-18",
+  "villeNaissance": "Valenciennes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Rococo"
+  ],
+  "epoques": [
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Antoine Watteau"
+  ]
+}

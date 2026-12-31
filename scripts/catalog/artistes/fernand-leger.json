@@ -1,0 +1,41 @@
+{
+  "id": "fernand-leger",
+  "nom": "Fernand Léger",
+  "alias": [
+    "Joseph Fernand Henri Léger",
+    "Fernan Lezeh",
+    "Ferunan Reje",
+    "F. Leger",
+    "Fernad Léger",
+    "Leger",
+    "Fernan Lez'eh",
+    "Fernan Lezhe"
+  ],
+  "wikidataId": "Q157183",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fernand_L%C3%A9ger",
+  "ulanId": "500027374",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20L%C3%A9ger.jpg?width=1200",
+  "naissance": "1881-02-04",
+  "deces": "1955-08-17",
+  "villeNaissance": "Argentan",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Cubisme",
+    "Modernisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Fernand Léger"
+  ]
+}

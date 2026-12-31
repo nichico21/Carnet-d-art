@@ -1,0 +1,44 @@
+{
+  "id": "le-bernin",
+  "nom": "Le Bernin",
+  "alias": [
+    "Gianlorenzo Bernini",
+    "Bernin",
+    "Cavaliere Bernini",
+    "Gian Lorenzo Bernini",
+    "Bernini",
+    "Cav.O Bernino",
+    "Cavaliere Bernino",
+    "Giov. Lorenzo Bernini",
+    "Gian Bernini",
+    "le Chev. Bernin",
+    "C. Bernin",
+    "cav.re Bernini"
+  ],
+  "wikidataId": "Q160538",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Le_Bernin",
+  "ulanId": "500032022",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gian%20Lorenzo%20Bernini%2C%20self-portrait%2C%20c1623.jpg?width=1200",
+  "naissance": "1598-12-07",
+  "deces": "1680-11-28",
+  "villeNaissance": "Naples",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Peinture",
+    "Architecture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Le Bernin"
+  ]
+}

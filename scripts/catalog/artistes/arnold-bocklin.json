@@ -1,0 +1,43 @@
+{
+  "id": "arnold-bocklin",
+  "nom": "Arnold Böcklin",
+  "alias": [
+    "Bocklin",
+    "Arnold Böcklin-Pascucci",
+    "A. Böcklin",
+    "Arnold Boecklin",
+    "Professor A. Bocklin",
+    "Professor Arnold Bocklin",
+    "A. Boecklin",
+    "Bocklin Arnold",
+    "Prof. A. Bocklin",
+    "Arn. Boecklin",
+    "carl Boecklin",
+    "Carlo Böcklin"
+  ],
+  "wikidataId": "Q123071",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Arnold_B%C3%B6cklin",
+  "ulanId": "500016466",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20B%C3%B6cklin%20(1827%20-%201901)%2C%20Selbstportrait%20(1873).jpg?width=1200",
+  "naissance": "1827-10-16",
+  "deces": "1901-01-16",
+  "villeNaissance": "Bâle",
+  "paysNaissance": "Suisse",
+  "nationalites": [
+    "Suisse"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Arnold Böcklin"
+  ]
+}

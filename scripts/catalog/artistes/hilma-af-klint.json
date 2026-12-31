@@ -1,0 +1,25 @@
+{
+  "id": "hilma-af-klint",
+  "nom": "Hilma af Klint",
+  "wikidataId": "Q436267",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hilma_af_Klint",
+  "ulanId": "500125096",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilma-af-Klint-uncropped.jpg?width=1200",
+  "naissance": "1862-10-26",
+  "deces": "1944-10-21",
+  "villeNaissance": "Solna",
+  "paysNaissance": "Suède",
+  "nationalites": [
+    "Suède"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Hilma af Klint"
+  ]
+}

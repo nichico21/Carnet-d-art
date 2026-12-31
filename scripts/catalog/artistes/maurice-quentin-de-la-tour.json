@@ -1,0 +1,42 @@
+{
+  "id": "maurice-quentin-de-la-tour",
+  "nom": "Maurice-Quentin de La Tour",
+  "alias": [
+    "Maurice Quentin Delatour",
+    "Quentin de La Tour",
+    "Maurice Quentin de Latour",
+    "Quentin de Latour",
+    "Maurice-Quentin de Delatour",
+    "Maurice de la Tour",
+    "Maurice Quentin Latour",
+    "M. E., de La Tour",
+    "Maurice Quentin La Tour",
+    "M. de la Tour",
+    "Latour",
+    "de la Tour"
+  ],
+  "wikidataId": "Q314655",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Maurice-Quentin_de_La_Tour",
+  "ulanId": "500001160",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20de%20La%20Tour.jpg?width=1200",
+  "naissance": "1704-09-05",
+  "deces": "1788-02-17",
+  "villeNaissance": "Saint-Quentin",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Rococo"
+  ],
+  "epoques": [
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Maurice-Quentin de La Tour"
+  ]
+}

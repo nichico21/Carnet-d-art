@@ -1,0 +1,40 @@
+{
+  "id": "pieter-brueghel-le-jeune",
+  "nom": "Pieter Brueghel le Jeune",
+  "alias": [
+    "Pieter Brueghel II",
+    "Pieter II Brueghel",
+    "Brueghel d'Enfer",
+    "Peter Petersz Brueghel the Young",
+    "Brughel d'Enfer",
+    "Pieter, the younger Bruguel",
+    "Hellish Breughel",
+    "Pieter, the younger Brughell",
+    "Pieter Bruegel",
+    "Pieter, the younger Bruegel",
+    "Peter, the younger Breughel",
+    "Pieter II Breugel"
+  ],
+  "wikidataId": "Q255828",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pieter_Brueghel_le_Jeune",
+  "ulanId": "500023420",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Dyck%20Pieter%20Brueghel%20the%20Younger.jpg?width=1200",
+  "naissance": "1564",
+  "deces": "1638",
+  "villeNaissance": "Bruxelles",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XVIe siècle",
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Pieter Brueghel le Jeune"
+  ]
+}

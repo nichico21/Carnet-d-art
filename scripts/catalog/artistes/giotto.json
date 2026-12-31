@@ -1,0 +1,44 @@
+{
+  "id": "giotto",
+  "nom": "Giotto",
+  "alias": [
+    "Giotto di Bondone",
+    "Ambrogio di Bondone Giotto",
+    "Ambrogio Bondone",
+    "Giottè",
+    "Giott`e",
+    "di Bondone Giotto",
+    "Dzhotto di Bondone",
+    "Ambrogio di Bondone",
+    "Giotto de Bondone",
+    "Le Giotto",
+    "Giotto da Vespignano",
+    "Giotti"
+  ],
+  "wikidataId": "Q7814",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giotto_di_Bondone",
+  "ulanId": "500010766",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uffizi%20Giotto.jpg?width=1200",
+  "naissance": "1267",
+  "deces": "1337-01-08",
+  "villeNaissance": "Vicchio",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Architecture",
+    "Sculpture"
+  ],
+  "mouvements": [
+    "Pré-Renaissance",
+    "Gothique"
+  ],
+  "epoques": [
+    "Moyen Âge"
+  ],
+  "nomsCatalogue": [
+    "Giotto"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "andre-derain",
+  "nom": "André Derain",
+  "alias": [
+    "Derain",
+    "A. Derain",
+    "Drain A.",
+    "Derain Andre"
+  ],
+  "wikidataId": "Q156272",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Derain",
+  "ulanId": "500004535",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9%20Derain%201928.jpg?width=1200",
+  "naissance": "1880-06-17",
+  "deces": "1954-09-08",
+  "villeNaissance": "Chatou",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques",
+    "Arts décoratifs",
+    "Photographie"
+  ],
+  "mouvements": [
+    "Fauvisme",
+    "Cubisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "André Derain"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "duccio-di-buoninsegna",
+  "nom": "Duccio di Buoninsegna",
+  "alias": [
+    "Duccio di Buoninsigna",
+    "di Buoninsegna Duccio",
+    "Ducio",
+    "Duccio di Boninsegna",
+    "the Duccio sch.",
+    "Duccio",
+    "Duccio de Buoninsegna"
+  ],
+  "wikidataId": "Q15792",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Duccio_di_Buoninsegna",
+  "ulanId": "500029165",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vite%20de%20pi%C3%B9%20eccellenti%20pittori%20scultori%20ed%20architetti%20(1767)%20(14781159891).jpg?width=1200",
+  "naissance": "1255",
+  "deces": "1319",
+  "datesApproximatives": true,
+  "villeNaissance": "Sienne",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "Moyen Âge"
+  ],
+  "nomsCatalogue": [
+    "Duccio di Buoninsegna"
+  ]
+}

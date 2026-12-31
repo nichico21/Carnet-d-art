@@ -1,0 +1,41 @@
+{
+  "id": "antonio-canova",
+  "nom": "Antonio Canova",
+  "alias": [
+    "Antoine Canova",
+    "Marchese d'Ischia Antonio Canova",
+    "Canova",
+    "Antonio Kanova",
+    "A. Canova",
+    "Anton Canova",
+    "M. Canova",
+    "Canova Antonio"
+  ],
+  "wikidataId": "Q5547",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antonio_Canova",
+  "ulanId": "500115339",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Canova%20Selfportrait%201792.jpg?width=1200",
+  "naissance": "1757-11-01",
+  "deces": "1822-10-13",
+  "villeNaissance": "Possagno",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Architecture",
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Néo-classicisme"
+  ],
+  "epoques": [
+    "XVIIIe siècle",
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Antonio Canova"
+  ]
+}

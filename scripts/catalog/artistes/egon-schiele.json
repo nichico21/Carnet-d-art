@@ -1,0 +1,38 @@
+{
+  "id": "egon-schiele",
+  "nom": "Egon Schiele",
+  "alias": [
+    "Egon Leo Adolf Ludwig Schiele",
+    "Schiele",
+    "Schiele Egon",
+    "E. Schiele"
+  ],
+  "nomNaissance": "Egon Leo Adolf Ludwig Schiele",
+  "wikidataId": "Q44032",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Egon_Schiele",
+  "ulanId": "500002633",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Egon%20Schiele%20photo.jpg?width=1200",
+  "naissance": "1890-06-12",
+  "deces": "1918-10-31",
+  "villeNaissance": "Tulln an der Donau",
+  "paysNaissance": "Autriche",
+  "nationalites": [
+    "Autriche"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Photographie",
+    "Architecture",
+    "Sculpture"
+  ],
+  "mouvements": [
+    "Expressionnisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Egon Schiele"
+  ]
+}

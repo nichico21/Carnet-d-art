@@ -1,0 +1,32 @@
+{
+  "id": "maitre-de-flemalle",
+  "nom": "Maître de Flémalle",
+  "alias": [
+    "Master of the Merode Triptych",
+    "Master of Flemalle",
+    "Meister von Flémalle",
+    "Maître de l'autel de Mérode",
+    "Flémalle",
+    "Master of Mérode",
+    "Der Meister von Flemalle"
+  ],
+  "wikidataId": "Q653719",
+  "naissance": "1400",
+  "deces": "1500",
+  "datesApproximatives": true,
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Primitifs flamands"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Maître de Flémalle"
+  ]
+}

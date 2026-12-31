@@ -1,0 +1,40 @@
+{
+  "id": "hiroshige",
+  "nom": "Hiroshige",
+  "alias": [
+    "Ando Hiroshige",
+    "Utawaga Hiroshige",
+    "Hiroshige Utagawa",
+    "Tokutaro Ando",
+    "Utagawa Hiroshige",
+    "Ichiryusai Hiroshige",
+    "Ichiyusai Hiroshige",
+    "Ando",
+    "Jūemon Andō",
+    "Utugawa Hiroshige",
+    "Tokutarō",
+    "Ichiyūsai"
+  ],
+  "nomNaissance": "安藤 徳太郎",
+  "wikidataId": "Q200798",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hiroshige",
+  "ulanId": "500019641",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20Portrait%20of%20Hiroshige%2C%20by%20Kunisada.jpg?width=1200",
+  "naissance": "1797",
+  "deces": "1858-10-12",
+  "villeNaissance": "Edo",
+  "paysNaissance": "Japon",
+  "nationalites": [
+    "Japon"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Hiroshige"
+  ]
+}

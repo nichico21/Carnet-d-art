@@ -1,0 +1,36 @@
+{
+  "id": "gustav-klimt",
+  "nom": "Gustav Klimt",
+  "alias": [
+    "Klimt",
+    "Gust. Klimt",
+    "Gustave Klimt",
+    "G. Klimt"
+  ],
+  "wikidataId": "Q34661",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gustav_Klimt",
+  "ulanId": "500030531",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Klimt.jpg?width=1200",
+  "naissance": "1862-07-14",
+  "deces": "1918-02-06",
+  "villeNaissance": "Baumgarten",
+  "paysNaissance": "Autriche",
+  "nationalites": [
+    "Autriche"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Symbolisme",
+    "Art nouveau"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Gustav Klimt"
+  ]
+}

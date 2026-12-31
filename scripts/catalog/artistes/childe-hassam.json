@@ -1,0 +1,38 @@
+{
+  "id": "childe-hassam",
+  "nom": "Childe Hassam",
+  "alias": [
+    "Hassam Childe",
+    "F. Childe Hassam",
+    "FCH",
+    "F C H",
+    "Hassam",
+    "Chide Hassam",
+    "Frederick Childs Hassam"
+  ],
+  "wikidataId": "Q737635",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Childe_Hassam",
+  "ulanId": "500018088",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Childe%20Hassam%201903.png?width=1200",
+  "naissance": "1859-10-17",
+  "deces": "1935-08-27",
+  "villeNaissance": "Dorchester",
+  "paysNaissance": "États-Unis",
+  "nationalites": [
+    "États-Unis"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Childe Hassam"
+  ]
+}

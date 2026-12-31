@@ -1,0 +1,28 @@
+{
+  "id": "jean-delville",
+  "nom": "Jean Delville",
+  "wikidataId": "Q1395469",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_Delville",
+  "ulanId": "500027312",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20de%20Jean%20Delville.png?width=1200",
+  "naissance": "1867-01-19",
+  "deces": "1953-01-19",
+  "villeNaissance": "Louvain",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean Delville"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "john-collier",
+  "nom": "John Collier",
+  "alias": [
+    "John Maler Collier",
+    "Hon. Collier",
+    "John, Hon. Collier",
+    "Hon. John Collier",
+    "John Collier (1850-1934)",
+    "The Hon. John Collier",
+    "John II Collier"
+  ],
+  "wikidataId": "Q453972",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Collier",
+  "ulanId": "500032470",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Collier%2C%20Marian%20-%20Portrait%20of%20John%20Collier%20-%20circa%201882-1883.jpg?width=1200",
+  "naissance": "1850-01-27",
+  "deces": "1934-04-11",
+  "villeNaissance": "Londres",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Pré-raphaélisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "John Collier"
+  ]
+}

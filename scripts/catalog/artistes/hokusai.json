@@ -1,0 +1,44 @@
+{
+  "id": "hokusai",
+  "nom": "Hokusai",
+  "alias": [
+    "Katsushika Hokusai",
+    "Sorobeku",
+    "Taito Katsushika",
+    "Manji",
+    "Manji Rōjin",
+    "Tokimasa",
+    "Tatsumasa",
+    "Pei-chai Ko-shih",
+    "Raishin",
+    "Katsushika Taito",
+    "Taito",
+    "Hokusai Tokimasa"
+  ],
+  "wikidataId": "Q5586",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hokusai",
+  "ulanId": "500060426",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokusai%20as%20an%20old%20man.jpg?width=1200",
+  "naissance": "1760-10-31",
+  "deces": "1849-05-10",
+  "villeNaissance": "Honjo",
+  "paysNaissance": "Japon",
+  "nationalites": [
+    "Japon"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Japonisme",
+    "Art japonais de la période Edo"
+  ],
+  "epoques": [
+    "XVIIIe siècle",
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Hokusai"
+  ]
+}

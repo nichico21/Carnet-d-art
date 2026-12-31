@@ -1,0 +1,27 @@
+{
+  "id": "monogrammiste-de-brunswick",
+  "nom": "Monogrammiste de Brunswick",
+  "alias": [
+    "Master of the Brunswick Monogram",
+    "Braunschweig Monogrammist",
+    "Brunswick Monogrammist"
+  ],
+  "wikidataId": "Q541119",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Monogrammiste_de_Brunswick",
+  "ulanId": "500005311",
+  "naissance": "1501",
+  "deces": "1600",
+  "datesApproximatives": true,
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Monogrammiste de Brunswick"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "giorgione",
+  "nom": "Giorgione",
+  "alias": [
+    "Giorgio Barbarelli",
+    "Giorgioni di Castelfranco",
+    "Georgoni",
+    "Giorgoni",
+    "Giorgone",
+    "Zorzo da Castelfranco",
+    "Giorgion di Castelfranco",
+    "Georges Giorgion",
+    "Giorgioni",
+    "Dzhordzhone",
+    "Cavaglier Georgione",
+    "Zorzo"
+  ],
+  "wikidataId": "Q8459",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giorgione",
+  "ulanId": "500028290",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20059.jpg?width=1200",
+  "naissance": "1478",
+  "deces": "1510",
+  "villeNaissance": "Castelfranco Veneto",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Haute Renaissance",
+    "Renaissance",
+    "Ecole vénitienne"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Giorgione"
+  ]
+}

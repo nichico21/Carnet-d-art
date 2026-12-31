@@ -1,0 +1,29 @@
+{
+  "id": "gustave-fayet",
+  "nom": "Gustave Fayet",
+  "alias": [
+    "Pierre Antoine Gustave Fayet"
+  ],
+  "wikidataId": "Q2242900",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gustave_Fayet",
+  "ulanId": "500109703",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Fayet.jpg?width=1200",
+  "naissance": "1865-05-20",
+  "deces": "1925-09-24",
+  "villeNaissance": "Béziers",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts décoratifs"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Gustave Fayet"
+  ]
+}

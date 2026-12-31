@@ -1,0 +1,31 @@
+{
+  "id": "camille-claudel",
+  "nom": "Camille Claudel",
+  "wikidataId": "Q120582",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Camille_Claudel",
+  "ulanId": "500102192",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20nette.jpg?width=1200",
+  "naissance": "1864-12-08",
+  "deces": "1943-10-19",
+  "villeNaissance": "Fère-en-Tardenois",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Expressionnisme",
+    "Réalisme",
+    "Art nouveau"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Camille Claudel"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "william-dyce",
+  "nom": "William Dyce",
+  "alias": [
+    "Dyce",
+    "W. Dyce"
+  ],
+  "wikidataId": "Q2095630",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/William_Dyce",
+  "ulanId": "500026892",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Dyce%207.jpg?width=1200",
+  "naissance": "1806-09-19",
+  "deces": "1864-02-14",
+  "villeNaissance": "Aberdeen",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Pré-raphaélisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "William Dyce"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "giuseppe-arcimboldo",
+  "nom": "Giuseppe Arcimboldo",
+  "alias": [
+    "Giuseppe Arcimboldi",
+    "Arcimboldo",
+    "Josephus Arcimboldus",
+    "Giuseppe Archimboldo",
+    "Guiseppe Archimboldi",
+    "Arcimboldi",
+    "Archimboldo",
+    "Arcimlardo"
+  ],
+  "wikidataId": "Q7751",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giuseppe_Arcimboldo",
+  "ulanId": "500028171",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Arcimboldo%20-%20Self%20Portrait%20-%20Google%20Art%20Project.jpg?width=1200",
+  "naissance": "1527-04-05",
+  "deces": "1593-07-11",
+  "villeNaissance": "Milan",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Maniérisme"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Giuseppe Arcimboldo"
+  ]
+}

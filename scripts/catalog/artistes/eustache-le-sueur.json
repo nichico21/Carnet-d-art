@@ -1,0 +1,42 @@
+{
+  "id": "eustache-le-sueur",
+  "nom": "Eustache Le Sueur",
+  "alias": [
+    "Eustache La Seur",
+    "Eustache Le Suere",
+    "Eustache Le Seur",
+    "Eustache Le Seuere",
+    "Eustache Le Seuer",
+    "Eustache Lesieur",
+    "Eustache Se Sueur",
+    "Eustache Le Soeur",
+    "Eustache La Suewr",
+    "Eustache LeSuer",
+    "Eustache La Soeur",
+    "Eustache La Sueur"
+  ],
+  "wikidataId": "Q1378723",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Eustache_Le_Sueur",
+  "ulanId": "500002273",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20le%20sueur.jpg?width=1200",
+  "naissance": "1616-11-19",
+  "deces": "1655-04-30",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Eustache Le Sueur"
+  ]
+}

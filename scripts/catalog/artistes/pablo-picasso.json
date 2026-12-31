@@ -1,0 +1,46 @@
+{
+  "id": "pablo-picasso",
+  "nom": "Pablo Picasso",
+  "alias": [
+    "Pablo Diego Francisco de Paula Nepomuceno Cipriano de la Santisíma Trinidad Ruiz y Picasso",
+    "Pablo Diego José Francisco de Paula Juan Nepomuceno Crispín Crispiniano de la Santissima Trinidad Ruiz Blasco Picasso",
+    "Pablo Diego José Francisco de Paula Juan Nepomuceno Crispín Crispiniano de la Santísima Trinidad María de los Remedios Alarcón y Herrera Ruiz Picasso",
+    "Pablo Ruys",
+    "P. Picasso",
+    "Pablo Ruys Picasso",
+    "Pablo Diego José Francisco de Paula Juan Nepomuceno Cipriano de la Santísima Trinidad Ruiz Picasso",
+    "Pablo Diego José Francisco de Paula Juan Nepomuceno Crispín Cipriano de la Santísima Trinidad María de los Remedios Alarcón y Herrera Ruiz Picasso",
+    "Pablo Ruiz",
+    "Pablo Ruiz y Picasso"
+  ],
+  "nomNaissance": "Pablo Diego José Francisco de Paula Juan Nepomuceno María de los Remedios Cipriano de la Santísima Trinidad Ruiz y Picasso",
+  "wikidataId": "Q5593",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pablo_Picasso",
+  "ulanId": "500009666",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo%20picasso%201.jpg?width=1200",
+  "naissance": "1881-10-25",
+  "deces": "1973-04-08",
+  "villeNaissance": "Malaga",
+  "paysNaissance": "Espagne",
+  "nationalites": [
+    "Espagne"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques",
+    "Arts décoratifs",
+    "Photographie"
+  ],
+  "mouvements": [
+    "Cubisme",
+    "Surréalisme",
+    "Post-impressionnisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Pablo Picasso"
+  ]
+}

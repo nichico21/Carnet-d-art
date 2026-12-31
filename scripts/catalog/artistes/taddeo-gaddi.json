@@ -1,0 +1,31 @@
+{
+  "id": "taddeo-gaddi",
+  "nom": "Taddeo Gaddi",
+  "alias": [
+    "Taddeus Gaddi de Florentia",
+    "Taddeo di Gaddo Gaddi",
+    "Gaddi",
+    "Schüler von Giotto Taddeo Gaddi"
+  ],
+  "wikidataId": "Q315835",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Taddeo_Gaddi",
+  "ulanId": "500115669",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerchia%20dell'angelico%2C%20ritratto%20dei%20pittori%20taddeo%2C%20gaddo%20e%20agnolo%20gaddi%20(probabilmente%20un'insegna%20di%20bottega)%2C%201440-50%20ca.%2002.jpg?width=1200",
+  "naissance": "1300",
+  "deces": "1366",
+  "villeNaissance": "Florence",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Architecture"
+  ],
+  "epoques": [
+    "Moyen Âge"
+  ],
+  "nomsCatalogue": [
+    "Taddeo Gaddi"
+  ]
+}

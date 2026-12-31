@@ -1,0 +1,39 @@
+{
+  "id": "cimabue",
+  "nom": "Cimabue",
+  "alias": [
+    "Cenni di Pepe",
+    "Cenni Di Pepo",
+    "Giovanni Cimabue",
+    "Ciambu",
+    "Cenni di Peppo",
+    "Benvenuto de Giuseppe",
+    "Cenni de Pepo Cimabue",
+    "Benciviene di Pepo",
+    "Cenni Di Pepi",
+    "Jean Cimabué",
+    "Ciamb`u",
+    "Cenni Benciviene de Pepo"
+  ],
+  "wikidataId": "Q15790",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Cimabue",
+  "ulanId": "500016284",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Cimabue.jpg?width=1200",
+  "naissance": "1240",
+  "deces": "1302",
+  "datesApproximatives": true,
+  "villeNaissance": "Florence",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "Moyen Âge"
+  ],
+  "nomsCatalogue": [
+    "Cimabue"
+  ]
+}

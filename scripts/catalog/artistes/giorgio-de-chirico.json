@@ -1,0 +1,36 @@
+{
+  "id": "giorgio-de-chirico",
+  "nom": "Giorgio De Chirico",
+  "alias": [
+    "De Chirico",
+    "Giorgio di Chirico",
+    "Chirico",
+    "Giuseppe Maria Alberto Giorgio de Chirico"
+  ],
+  "wikidataId": "Q156622",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giorgio_de_Chirico",
+  "ulanId": "500032635",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio%20de%20Chirico%20(portrait).jpg?width=1200",
+  "naissance": "1888-07-10",
+  "deces": "1978-11-20",
+  "villeNaissance": "Vólos",
+  "paysNaissance": "Grèce",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Peinture métaphysique"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Giorgio De Chirico"
+  ]
+}

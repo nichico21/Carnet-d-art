@@ -1,0 +1,45 @@
+{
+  "id": "charles-le-brun",
+  "nom": "Charles Le Brun",
+  "alias": [
+    "Sharlʹ Le Bri︠u︡nʹ",
+    "Chevalier Charles Le Brun",
+    "Sharl Le Briun",
+    "Charles LeBrun",
+    "Char. le Brun",
+    "M. Le Brun",
+    "Ch. Le Brun",
+    "Ch. Lebrun",
+    "M.r Le Brun",
+    "Charles Le, French Brun",
+    "Monsu Libroni",
+    "Charles Lebun"
+  ],
+  "wikidataId": "Q271676",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Charles_Le_Brun",
+  "ulanId": "500016215",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20brun.jpg?width=1200",
+  "naissance": "1619-02-24",
+  "deces": "1690-02-12",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Architecture",
+    "Arts décoratifs",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Classicisme",
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Charles Le Brun"
+  ]
+}

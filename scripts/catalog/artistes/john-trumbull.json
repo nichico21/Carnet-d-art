@@ -1,0 +1,40 @@
+{
+  "id": "john-trumbull",
+  "nom": "John Trumbull",
+  "alias": [
+    "Trumbull",
+    "Trumbul",
+    "John Tumbull",
+    "Esq. John Trumbull",
+    "John Trumbull Esq",
+    "J. Trumbull",
+    "Tumbull",
+    "Trumbule",
+    "Col. Trumbull"
+  ],
+  "wikidataId": "Q369263",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Trumbull",
+  "ulanId": "500016000",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self%20Portrait%20by%20John%20Trumbull%20circa%201802.jpeg?width=1200",
+  "naissance": "1756-06-06",
+  "deces": "1843-11-10",
+  "villeNaissance": "Lebanon",
+  "paysNaissance": "États-Unis",
+  "nationalites": [
+    "États-Unis"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Architecture"
+  ],
+  "mouvements": [
+    "Romantisme"
+  ],
+  "epoques": [
+    "XVIIIe siècle",
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "John Trumbull"
+  ]
+}

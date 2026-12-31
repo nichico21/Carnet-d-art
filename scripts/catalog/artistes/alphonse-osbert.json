@@ -1,0 +1,29 @@
+{
+  "id": "alphonse-osbert",
+  "nom": "Alphonse Osbert",
+  "nomNaissance": "Alphonse Léon Auguste Osbert",
+  "wikidataId": "Q2579811",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Alphonse_Osbert",
+  "ulanId": "500005991",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules%20Valadon%20(1826%20-%201900)%20-%20Alphonse%20Osbert%20-%20RF%201987%2026%20-%20Mus%C3%A9e%20d'Orsay.jpg?width=1200",
+  "naissance": "1857-03-23",
+  "deces": "1939-08-11",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Alphonse Osbert"
+  ]
+}

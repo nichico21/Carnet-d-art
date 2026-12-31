@@ -1,0 +1,42 @@
+{
+  "id": "lucas-cranach-le-jeune",
+  "nom": "Lucas Cranach le Jeune",
+  "alias": [
+    "Lucas Cranach II",
+    "Lucas (II) Cranach",
+    "the younger Lucas Cranach",
+    "Lucas, the younger Cranach",
+    "Lucas Cranach",
+    "Lucas Cranach The Younger",
+    "Cranach der Jüngere",
+    "Lucas, d. J. Cranach",
+    "jun. Lucas Cranach",
+    "Lucas Cranach D. Jung.",
+    "Lucas Cranach d. Jüngere",
+    "Lucas d. Jüngere Cranach"
+  ],
+  "wikidataId": "Q170339",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Lucas_Cranach_le_Jeune",
+  "ulanId": "500017755",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.J.%20-%20Das%20Abendmahl%2C%20Ausschnitt%20mit%20Mundschenk%20(Johanniskirche%20Dessau).jpg?width=1200",
+  "naissance": "1515-10-04",
+  "deces": "1586-01-25",
+  "villeNaissance": "Wittemberg",
+  "paysNaissance": "Allemagne",
+  "nationalites": [
+    "Allemagne"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Renaissance en Europe du Nord"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Lucas Cranach le Jeune"
+  ]
+}

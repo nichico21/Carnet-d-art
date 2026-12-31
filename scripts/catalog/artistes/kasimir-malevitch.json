@@ -1,0 +1,43 @@
+{
+  "id": "kasimir-malevitch",
+  "nom": "Kasimir Malevitch",
+  "alias": [
+    "Kazimir Malevich",
+    "Malévitch",
+    "Malevich",
+    "Casimir Malévitch",
+    "Kazimierz Malewicz",
+    "Kazimir Malevitch",
+    "Kazymyr Malevych",
+    "Kazymyr Severynovych Malevych",
+    "Kazimir Severinovich Malevich"
+  ],
+  "nomNaissance": "Казиміръ Малевичъ",
+  "wikidataId": "Q130777",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Kasimir_Malevitch",
+  "ulanId": "500004959",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Casimir%20Malevich%20photo.jpg?width=1200",
+  "naissance": "1879-02-11",
+  "deces": "1935-05-15",
+  "villeNaissance": "Kiev",
+  "paysNaissance": "Ukraine",
+  "nationalites": [
+    "Ukraine"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Suprématisme",
+    "Constructivisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Kasimir Malevitch"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "antoine-jean-gros",
+  "nom": "Antoine-Jean Gros",
+  "alias": [
+    "Baron Gros",
+    "Antoine Gros",
+    "Baron Gross",
+    "Antoine-Jean Gross",
+    "Baron Antoine-Jean Gros",
+    "Monssieur Antoine-Jean Gros",
+    "Monsieur Antoine-Jean Gros",
+    "Antoine-Jean, Baron Gros",
+    "Moussieur Antoine-Jean Gros",
+    "Jean-Antoine, Baron Gros",
+    "Antoine-Jean Gros Baron",
+    "Monssieur Gros"
+  ],
+  "wikidataId": "Q216999",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine-Jean_Gros",
+  "ulanId": "500009139",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gros%20Portrait%20%C3%A0%20l'%C3%A2ge%20de%20vingt%20ans%20(RO%20109).jpg?width=1200",
+  "naissance": "1771-03-16",
+  "deces": "1835-06-25",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Néo-classicisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Antoine-Jean Gros"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "artemisia-gentileschi",
+  "nom": "Artemisia Gentileschi",
+  "alias": [
+    "Artemissa del Gentileschy",
+    "Artemisia Lomi",
+    "Artemitia",
+    "Gentilesca",
+    "Artemizia Gentilesca",
+    "Artimisi",
+    "Artemisia",
+    "Artemisia Gentilesca",
+    "Artemiggia",
+    "Artemisia Gentileschi Lomi",
+    "Artemiscia Gentoleschi",
+    "Artemisia del Gentileschi"
+  ],
+  "wikidataId": "Q212657",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Artemisia_Gentileschi",
+  "ulanId": "500011658",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia%20Gentileschi%20Selfportrait%20Martyr.jpg?width=1200",
+  "naissance": "1593-07-08",
+  "deces": "1653",
+  "villeNaissance": "Rome",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Caravagisme"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Artemisia Gentileschi"
+  ]
+}

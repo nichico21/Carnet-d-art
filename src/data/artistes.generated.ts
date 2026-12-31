@@ -5,6 +5,49 @@ import { Artiste } from '../types/artiste';
 
 export const ARTISTES: Artiste[] = [
   {
+    "id": "abbott-fuller-graves",
+    "nom": "Abbott Fuller Graves",
+    "alias": [
+      "Abbott Graves",
+      "Abbott F.Graves"
+    ],
+    "wikidataId": "Q4664357",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbott_Fuller_Graves",
+    "ulanId": "500014673",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbott%20Fuller%20Graves%20(1859%E2%80%931936).jpg?width=1200",
+    "naissance": "1859-04-15",
+    "deces": "1936-07-15",
+    "villeNaissance": "Weymouth",
+    "paysNaissance": "États-Unis",
+    "nationalites": [
+      "États-Unis"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Réalisme"
+    ],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Abbott Fuller Graves"
+    ],
+    "region": "Amériques",
+    "anneeNaissance": 1859,
+    "anneeDeces": 1936,
+    "oeuvresIds": [
+      "Q142236015",
+      "Q142261513"
+    ],
+    "nombreOeuvres": 2,
+    "musees": []
+  },
+  {
     "id": "abel-faivre",
     "nom": "Abel Faivre",
     "alias": [
@@ -921,6 +964,56 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "alessandro-allori",
+    "nom": "Alessandro Allori",
+    "alias": [
+      "Alessandro Allori del Bronzino",
+      "il Bronzino",
+      "Alexandre Allori",
+      "Alessandro di Cristofano di Lorenzo del Bronzino Allori",
+      "gen. Bronzino Allessandro Allori",
+      "Allori Alessandro",
+      "Allessandro Allori",
+      "Allessandro, detto Bronzino Allori",
+      "Alessandro Allori gen. Bronzino",
+      "Aless. Allori",
+      "Bronzini fiorent.no",
+      "Allessandro, detto Bronzino, Florent. Allori"
+    ],
+    "wikidataId": "Q333369",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Alessandro_Allori",
+    "ulanId": "500027631",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20by%20Alessandro%20Allori.jpg?width=1200",
+    "naissance": "1535-05-31",
+    "deces": "1607-09-22",
+    "villeNaissance": "Florence",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Maniérisme"
+    ],
+    "epoques": [
+      "XVIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Alessandro Allori"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1535,
+    "anneeDeces": 1607,
+    "oeuvresIds": [
+      "Q63829598"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
     "id": "alessandro-bonvicino",
     "nom": "Alessandro Bonvicino",
     "alias": [
@@ -1295,6 +1388,75 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "alexandre-gabriel-decamps",
+    "nom": "Alexandre-Gabriel Decamps",
+    "alias": [
+      "Gabriel-Alexandre Decamps",
+      "Decamps, Alexandre-Gabriel",
+      "Alexander Decamps",
+      "Alexander G. De Camps",
+      "Alexandre Decamps",
+      "Alexander G. Decamps",
+      "Alexander Gabriel Decamps",
+      "G. A. Decamps",
+      "Decamps Alexandre",
+      "Gabriel Alexander Decamps",
+      "Descamp",
+      "Alex G. Decamps"
+    ],
+    "wikidataId": "Q458288",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Alexandre-Gabriel_Decamps",
+    "ulanId": "500022285",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandre%20Gabriel%20Decamps%20autoportrait.jpg?width=1200",
+    "naissance": "1803-03-03",
+    "deces": "1860-08-22",
+    "villeNaissance": "Paris",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Romantisme",
+      "Orientalisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Alexandre-Gabriel Decamps"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1803,
+    "anneeDeces": 1860,
+    "oeuvresIds": [
+      "Q106839876",
+      "Q114878058",
+      "Q17816771",
+      "Q20012760",
+      "Q23944730",
+      "Q29862405",
+      "Q29862411",
+      "Q29862413",
+      "Q29862416",
+      "Q64535960",
+      "Q84962582",
+      "Q88587899",
+      "Q88587916"
+    ],
+    "nombreOeuvres": 13,
+    "musees": [
+      {
+        "id": "musee-d-art-moderne-andre-malraux",
+        "nombre": 1
+      }
+    ]
+  },
+  {
     "id": "alfred-dehodencq",
     "nom": "Alfred Dehodencq",
     "alias": [
@@ -1528,6 +1690,54 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "alonso-sanchez-coello",
+    "nom": "Alonso Sánchez Coello",
+    "alias": [
+      "Alonso Coello",
+      "Alonzo Sánchez Galván y Coello",
+      "Alonzo Sanchez Coello",
+      "Sanchez Coello",
+      "Alonsso Sanchez",
+      "Alonso Sánches Coëllo",
+      "A.S. Coello",
+      "Al. S. Coello",
+      "Coello A.S.",
+      "A. Sanchez Coello",
+      "Alonso Sánchez",
+      "A. S. Cuello"
+    ],
+    "wikidataId": "Q503386",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Alonso_S%C3%A1nchez_Coello",
+    "ulanId": "500001577",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Posible%20autorretrato%20del%20pintor%20Alonso%20S%C3%A1nchez%20Coello%20(Museo%20del%20Prado).jpg?width=1200",
+    "naissance": "1531",
+    "deces": "1588-08-08",
+    "villeNaissance": "Benifairó de les Valls",
+    "paysNaissance": "Espagne",
+    "nationalites": [
+      "Espagne"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XVIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Alonso Sánchez Coello"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1531,
+    "anneeDeces": 1588,
+    "oeuvresIds": [
+      "Q5966425"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
     "id": "alphonse-eugene-felix-lecadre",
     "nom": "Alphonse Eugène Félix Lecadre",
     "alias": [],
@@ -1609,6 +1819,68 @@ export const ARTISTES: Artiste[] = [
     "musees": [
       {
         "id": "national-gallery",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "alphonse-osbert",
+    "nom": "Alphonse Osbert",
+    "alias": [],
+    "nomNaissance": "Alphonse Léon Auguste Osbert",
+    "wikidataId": "Q2579811",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Alphonse_Osbert",
+    "ulanId": "500005991",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules%20Valadon%20(1826%20-%201900)%20-%20Alphonse%20Osbert%20-%20RF%201987%2026%20-%20Mus%C3%A9e%20d'Orsay.jpg?width=1200",
+    "naissance": "1857-03-23",
+    "deces": "1939-08-11",
+    "villeNaissance": "Paris",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Symbolisme"
+    ],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Alphonse Osbert"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1857,
+    "anneeDeces": 1939,
+    "oeuvresIds": [
+      "Q109078177",
+      "Q109078429",
+      "Q112175076",
+      "Q112175086",
+      "Q17491403",
+      "Q17491559",
+      "Q17491641",
+      "Q17493626",
+      "Q17493875",
+      "Q17494748",
+      "Q17496118",
+      "Q60335979",
+      "Q64491334",
+      "Q65784521",
+      "Q65785258"
+    ],
+    "nombreOeuvres": 15,
+    "musees": [
+      {
+        "id": "musee-d-orsay",
+        "nombre": 8
+      },
+      {
+        "id": "musee-des-beaux-arts-de-nancy",
         "nombre": 1
       }
     ]
@@ -1799,6 +2071,61 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "anders-andersen-lundby",
+    "nom": "Anders Andersen-Lundby",
+    "alias": [
+      "Anders Anderson-Lundby",
+      "Anders Andersen-Lunby",
+      "Professor A. Andersen-Lundby",
+      "Andersen-Lundby",
+      "Anders Andersen-Lundbye",
+      "Anders Lundby-Andersen",
+      "A. Andersen Lundby"
+    ],
+    "wikidataId": "Q490709",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Anders_Andersen-Lundby",
+    "ulanId": "500016866",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anders%20Andersen-Lundby.jpg?width=1200",
+    "naissance": "1841-12-16",
+    "deces": "1923-01-04",
+    "villeNaissance": "Lundby",
+    "paysNaissance": "Danemark",
+    "nationalites": [
+      "Danemark"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Anders Andersen-Lundby"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1841,
+    "anneeDeces": 1923,
+    "oeuvresIds": [
+      "Q118520383",
+      "Q119134533",
+      "Q119238955",
+      "Q122629005",
+      "Q126908994",
+      "Q135116398",
+      "Q137551325",
+      "Q140376110",
+      "Q141114908",
+      "Q20270973",
+      "Q30068894",
+      "Q99322565"
+    ],
+    "nombreOeuvres": 12,
+    "musees": []
+  },
+  {
     "id": "anders-zorn",
     "nom": "Anders Zorn",
     "alias": [
@@ -1901,6 +2228,89 @@ export const ARTISTES: Artiste[] = [
       },
       {
         "id": "musee-d-orsay",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "andre-derain",
+    "nom": "André Derain",
+    "alias": [
+      "Derain",
+      "A. Derain",
+      "Drain A.",
+      "Derain Andre"
+    ],
+    "wikidataId": "Q156272",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Derain",
+    "ulanId": "500004535",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9%20Derain%201928.jpg?width=1200",
+    "naissance": "1880-06-17",
+    "deces": "1954-09-08",
+    "villeNaissance": "Chatou",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Arts graphiques",
+      "Arts décoratifs",
+      "Photographie"
+    ],
+    "mouvements": [
+      "Fauvisme",
+      "Cubisme"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "André Derain"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1880,
+    "anneeDeces": 1954,
+    "oeuvresIds": [
+      "Q125334290",
+      "Q130599080",
+      "Q135163536",
+      "Q137697510",
+      "Q137697512",
+      "Q137697513",
+      "Q137697515",
+      "Q142203029",
+      "Q20438050",
+      "Q21730763",
+      "Q21748895",
+      "Q21748978",
+      "Q28541252",
+      "Q28549286",
+      "Q60814332",
+      "Q60829659",
+      "Q61634079",
+      "Q61653017",
+      "Q6925696",
+      "Q97274468"
+    ],
+    "nombreOeuvres": 20,
+    "musees": [
+      {
+        "id": "musee-d-art-moderne-andre-malraux",
+        "nombre": 1
+      },
+      {
+        "id": "musee-de-l-orangerie",
+        "nombre": 1
+      },
+      {
+        "id": "musee-picasso",
+        "nombre": 1
+      },
+      {
+        "id": "national-gallery",
         "nombre": 1
       }
     ]
@@ -2194,6 +2604,68 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "angelica-kauffmann",
+    "nom": "Angelica Kauffmann",
+    "alias": [
+      "Angelika Kauffmann",
+      "A. Kauffmaun",
+      "A. Kauffmann",
+      "Maria Anna Angelica Catharina Kaufmann",
+      "Anjelica Kauffman",
+      "Angelique Kauffman",
+      "A. Kauffman",
+      "Maria Anna Angelica Catherina Kauffman",
+      "Maria Angelica Kaufmann Zucchi",
+      "Angelica Kaufmann",
+      "Angelica Zucchi",
+      "Anga. Kauffman"
+    ],
+    "wikidataId": "Q123098",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Angelica_Kauffmann",
+    "ulanId": "500115055",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelika%20Kauffmann%20-%20Self%20Portrait%20-%201784.jpg?width=1200",
+    "naissance": "1741-10-30",
+    "deces": "1807-11-05",
+    "villeNaissance": "Coire",
+    "paysNaissance": "Suisse",
+    "nationalites": [
+      "Suisse"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Néo-classicisme"
+    ],
+    "epoques": [
+      "XVIIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Angelica Kauffmann"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1741,
+    "anneeDeces": 1807,
+    "oeuvresIds": [
+      "Q122253129",
+      "Q16038758",
+      "Q19912157",
+      "Q19985096",
+      "Q21715901",
+      "Q21716782",
+      "Q21741326",
+      "Q23008414",
+      "Q23037308",
+      "Q23047545",
+      "Q79358025",
+      "Q860919"
+    ],
+    "nombreOeuvres": 12,
+    "musees": []
+  },
+  {
     "id": "angelo-caroselli",
     "nom": "Angelo Caroselli",
     "alias": [
@@ -2292,6 +2764,81 @@ export const ARTISTES: Artiste[] = [
       {
         "id": "musee-d-orsay",
         "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "anne-louis-girodet",
+    "nom": "Anne-Louis Girodet",
+    "alias": [
+      "Anne-Louis Girodet-Trioson",
+      "Girodet",
+      "Anne Louis Girodet de Roucy",
+      "Girodet-Trioson",
+      "Anne-Louis Girodet de Roussy-Trioson",
+      "Anne-Louis Girodet de Roucy-Triosonrodet-Trioson",
+      "Anne Louis De Roussy Girodet-Trioson",
+      "Anne Louis Girodet de Roussy",
+      "Anne-Louis de Roucy-Trioson Girodet",
+      "Anne-Louis Girodet de Roucy-Trioson",
+      "Anne Louis Girodet de Roussy Girodet-Trioson",
+      "Anne-Louise Girodet de Roucy-Trioson"
+    ],
+    "wikidataId": "Q433434",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Anne-Louis_Girodet",
+    "ulanId": "500115482",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Girodet%20Autoportrait.JPG?width=1200",
+    "naissance": "1767-01-29",
+    "deces": "1824-12-08",
+    "villeNaissance": "Montargis",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Néo-classicisme",
+      "Romantisme"
+    ],
+    "epoques": [
+      "XVIIIe siècle",
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Anne-Louis Girodet"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1767,
+    "anneeDeces": 1824,
+    "oeuvresIds": [
+      "Q134579670",
+      "Q134889108",
+      "Q135995467",
+      "Q17304998",
+      "Q17341457",
+      "Q19521336",
+      "Q19753132",
+      "Q19912314",
+      "Q20891091",
+      "Q21741384",
+      "Q27780856",
+      "Q29214871",
+      "Q29901380",
+      "Q50350126",
+      "Q51578930",
+      "Q83489965",
+      "Q93456839",
+      "Q9401827"
+    ],
+    "nombreOeuvres": 18,
+    "musees": [
+      {
+        "id": "musee-de-l-histoire-de-france",
+        "nombre": 2
       }
     ]
   },
@@ -2650,6 +3197,81 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "antoine-watteau",
+    "nom": "Antoine Watteau",
+    "alias": [
+      "Jean-Antoine Watteau",
+      "Wateau",
+      "Watteau",
+      "Vato",
+      "Antoine Vatteau",
+      "Jean-Antoine Wattaux",
+      "Watteaun",
+      "Watto",
+      "Jean-Antoine Wattau",
+      "Wattow",
+      "Watau",
+      "A. Watteau"
+    ],
+    "nomNaissance": "Jean-Antoine Watteau",
+    "wikidataId": "Q183221",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine_Watteau",
+    "ulanId": "500032644",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/(Treviso)%20The%20painter%20Antoine%20Watteau%20by%20Rosalba%20Carriera%20-%20Museo%20civico%20di%20Santa%20Caterina.jpg?width=1200",
+    "naissance": "1684-10-10",
+    "deces": "1721-07-18",
+    "villeNaissance": "Valenciennes",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Rococo"
+    ],
+    "epoques": [
+      "XVIIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Antoine Watteau"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1684,
+    "anneeDeces": 1721,
+    "oeuvresIds": [
+      "Q15973132",
+      "Q16038711",
+      "Q1713754",
+      "Q17633041",
+      "Q17635065",
+      "Q20275765",
+      "Q21400366",
+      "Q2885144",
+      "Q3201410",
+      "Q3204146",
+      "Q3212992",
+      "Q3222406",
+      "Q3225661",
+      "Q3387944",
+      "Q47035610",
+      "Q47035621",
+      "Q531329",
+      "Q5861788",
+      "Q766011"
+    ],
+    "nombreOeuvres": 19,
+    "musees": [
+      {
+        "id": "art-institute-of-chicago",
+        "nombre": 1
+      }
+    ]
+  },
+  {
     "id": "antoine-wiertz",
     "nom": "Antoine Wiertz",
     "alias": [
@@ -2693,6 +3315,87 @@ export const ARTISTES: Artiste[] = [
     "musees": [
       {
         "id": "art-institute-of-chicago",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "antoine-jean-gros",
+    "nom": "Antoine-Jean Gros",
+    "alias": [
+      "Baron Gros",
+      "Antoine Gros",
+      "Baron Gross",
+      "Antoine-Jean Gross",
+      "Baron Antoine-Jean Gros",
+      "Monssieur Antoine-Jean Gros",
+      "Monsieur Antoine-Jean Gros",
+      "Antoine-Jean, Baron Gros",
+      "Moussieur Antoine-Jean Gros",
+      "Jean-Antoine, Baron Gros",
+      "Antoine-Jean Gros Baron",
+      "Monssieur Gros"
+    ],
+    "wikidataId": "Q216999",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine-Jean_Gros",
+    "ulanId": "500009139",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gros%20Portrait%20%C3%A0%20l'%C3%A2ge%20de%20vingt%20ans%20(RO%20109).jpg?width=1200",
+    "naissance": "1771-03-16",
+    "deces": "1835-06-25",
+    "villeNaissance": "Paris",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Néo-classicisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Antoine-Jean Gros"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1771,
+    "anneeDeces": 1835,
+    "oeuvresIds": [
+      "Q119617317",
+      "Q1282978",
+      "Q17582425",
+      "Q18762443",
+      "Q18818939",
+      "Q19008624",
+      "Q22670982",
+      "Q2909905",
+      "Q2909916",
+      "Q29855498",
+      "Q29855502",
+      "Q3335976",
+      "Q59248125",
+      "Q60348138",
+      "Q90330563"
+    ],
+    "nombreOeuvres": 15,
+    "musees": [
+      {
+        "id": "musee-de-l-histoire-de-france",
+        "nombre": 1
+      },
+      {
+        "id": "musee-des-augustins-de-toulouse",
+        "nombre": 1
+      },
+      {
+        "id": "musee-des-beaux-arts-de-bordeaux",
+        "nombre": 1
+      },
+      {
+        "id": "musee-des-beaux-arts-de-nancy",
         "nombre": 1
       }
     ]
@@ -2806,6 +3509,85 @@ export const ARTISTES: Artiste[] = [
       },
       {
         "id": "musee-d-orsay",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "antonio-canova",
+    "nom": "Antonio Canova",
+    "alias": [
+      "Antoine Canova",
+      "Marchese d'Ischia Antonio Canova",
+      "Canova",
+      "Antonio Kanova",
+      "A. Canova",
+      "Anton Canova",
+      "M. Canova",
+      "Canova Antonio"
+    ],
+    "wikidataId": "Q5547",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antonio_Canova",
+    "ulanId": "500115339",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Canova%20Selfportrait%201792.jpg?width=1200",
+    "naissance": "1757-11-01",
+    "deces": "1822-10-13",
+    "villeNaissance": "Possagno",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Sculpture",
+      "Architecture",
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Néo-classicisme"
+    ],
+    "epoques": [
+      "XVIIIe siècle",
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Antonio Canova"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1757,
+    "anneeDeces": 1822,
+    "oeuvresIds": [
+      "Q1093113",
+      "Q110400211",
+      "Q117834829",
+      "Q131613728",
+      "Q17629542",
+      "Q17651984",
+      "Q20032140",
+      "Q23642601",
+      "Q24942415",
+      "Q27031521",
+      "Q29383614",
+      "Q29652285",
+      "Q3704613",
+      "Q3717843",
+      "Q3731231",
+      "Q3842294",
+      "Q3885616",
+      "Q3895836",
+      "Q3900155",
+      "Q3984954",
+      "Q4009586",
+      "Q517408",
+      "Q618530",
+      "Q63861624",
+      "Q6906903"
+    ],
+    "nombreOeuvres": 25,
+    "musees": [
+      {
+        "id": "musee-fabre",
         "nombre": 1
       }
     ]
@@ -3084,6 +3866,146 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "arnold-bocklin",
+    "nom": "Arnold Böcklin",
+    "alias": [
+      "Bocklin",
+      "Arnold Böcklin-Pascucci",
+      "A. Böcklin",
+      "Arnold Boecklin",
+      "Professor A. Bocklin",
+      "Professor Arnold Bocklin",
+      "A. Boecklin",
+      "Bocklin Arnold",
+      "Prof. A. Bocklin",
+      "Arn. Boecklin",
+      "carl Boecklin",
+      "Carlo Böcklin"
+    ],
+    "wikidataId": "Q123071",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Arnold_B%C3%B6cklin",
+    "ulanId": "500016466",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20B%C3%B6cklin%20(1827%20-%201901)%2C%20Selbstportrait%20(1873).jpg?width=1200",
+    "naissance": "1827-10-16",
+    "deces": "1901-01-16",
+    "villeNaissance": "Bâle",
+    "paysNaissance": "Suisse",
+    "nationalites": [
+      "Suisse"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Symbolisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Arnold Böcklin"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1827,
+    "anneeDeces": 1901,
+    "oeuvresIds": [
+      "Q107435996",
+      "Q1523789",
+      "Q18009722",
+      "Q20537891",
+      "Q22116956",
+      "Q30068009",
+      "Q30068812",
+      "Q50107204",
+      "Q50112334",
+      "Q50112882",
+      "Q64506467",
+      "Q7200559",
+      "Q86248351"
+    ],
+    "nombreOeuvres": 13,
+    "musees": []
+  },
+  {
+    "id": "artemisia-gentileschi",
+    "nom": "Artemisia Gentileschi",
+    "alias": [
+      "Artemissa del Gentileschy",
+      "Artemisia Lomi",
+      "Artemitia",
+      "Gentilesca",
+      "Artemizia Gentilesca",
+      "Artimisi",
+      "Artemisia",
+      "Artemisia Gentilesca",
+      "Artemiggia",
+      "Artemisia Gentileschi Lomi",
+      "Artemiscia Gentoleschi",
+      "Artemisia del Gentileschi"
+    ],
+    "wikidataId": "Q212657",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Artemisia_Gentileschi",
+    "ulanId": "500011658",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia%20Gentileschi%20Selfportrait%20Martyr.jpg?width=1200",
+    "naissance": "1593-07-08",
+    "deces": "1653",
+    "villeNaissance": "Rome",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Caravagisme"
+    ],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Artemisia Gentileschi"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1593,
+    "anneeDeces": 1653,
+    "oeuvresIds": [
+      "Q18711755",
+      "Q19890804",
+      "Q2247406",
+      "Q25218172",
+      "Q27830965",
+      "Q29016365",
+      "Q29016865",
+      "Q29016880",
+      "Q29018074",
+      "Q29018413",
+      "Q29021696",
+      "Q30606473",
+      "Q3605519",
+      "Q3630745",
+      "Q3680519",
+      "Q3689716",
+      "Q3701418",
+      "Q3733425",
+      "Q3762348",
+      "Q3769169",
+      "Q3937737",
+      "Q3948947",
+      "Q3978272",
+      "Q3978273",
+      "Q3978274",
+      "Q532486",
+      "Q71254844"
+    ],
+    "nombreOeuvres": 27,
+    "musees": []
+  },
+  {
     "id": "arthur-hughes",
     "nom": "Arthur Hughes",
     "alias": [
@@ -3133,6 +4055,58 @@ export const ARTISTES: Artiste[] = [
         "nombre": 2
       }
     ]
+  },
+  {
+    "id": "ary-scheffer",
+    "nom": "Ary Scheffer",
+    "alias": [
+      "Scheffer",
+      "A. Scheffer",
+      "Schefefr Ary",
+      "A. Schaeffer",
+      "Scheffer Ary",
+      "Ary Schaeffer"
+    ],
+    "wikidataId": "Q436726",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ary_Scheffer",
+    "ulanId": "500001962",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ary%20Scheffer%20Self-portrait%20Rijksmuseum%20SK%20A%204748.jpg?width=1200",
+    "naissance": "1795-02-10",
+    "deces": "1858-06-15",
+    "villeNaissance": "Dordrecht",
+    "paysNaissance": "Pays-Bas",
+    "nationalites": [
+      "France",
+      "Pays-Bas"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Romantisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Ary Scheffer"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1795,
+    "anneeDeces": 1858,
+    "oeuvresIds": [
+      "Q27020540",
+      "Q29839962",
+      "Q42857679",
+      "Q50387871",
+      "Q88539317",
+      "Q89804717"
+    ],
+    "nombreOeuvres": 6,
+    "musees": []
   },
   {
     "id": "auguste-renoir",
@@ -3932,6 +4906,53 @@ export const ARTISTES: Artiste[] = [
       {
         "id": "national-gallery",
         "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "camille-claudel",
+    "nom": "Camille Claudel",
+    "alias": [],
+    "wikidataId": "Q120582",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Camille_Claudel",
+    "ulanId": "500102192",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20nette.jpg?width=1200",
+    "naissance": "1864-12-08",
+    "deces": "1943-10-19",
+    "villeNaissance": "Fère-en-Tardenois",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Expressionnisme",
+      "Réalisme",
+      "Art nouveau"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Camille Claudel"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1864,
+    "anneeDeces": 1943,
+    "oeuvresIds": [
+      "Q19945289",
+      "Q31842466"
+    ],
+    "nombreOeuvres": 2,
+    "musees": [
+      {
+        "id": "musee-rodin",
+        "nombre": 2
       }
     ]
   },
@@ -4852,6 +5873,49 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "charles-edward-perugini",
+    "nom": "Charles Edward Perugini",
+    "alias": [
+      "Carlo Perugini",
+      "Carlo Edoardo Perugini"
+    ],
+    "wikidataId": "Q2268720",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Charles_Edward_Perugini",
+    "ulanId": "500006495",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/C-E-Perugini.jpg?width=1200",
+    "naissance": "1839-09-01",
+    "deces": "1918-12-22",
+    "villeNaissance": "Naples",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Royaume-Uni"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Charles Edward Perugini"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1839,
+    "anneeDeces": 1918,
+    "oeuvresIds": [
+      "Q119123618",
+      "Q119142570",
+      "Q119797126",
+      "Q119861358",
+      "Q137825360"
+    ],
+    "nombreOeuvres": 5,
+    "musees": []
+  },
+  {
     "id": "charles-filiger",
     "nom": "Charles Filiger",
     "alias": [
@@ -4893,6 +5957,89 @@ export const ARTISTES: Artiste[] = [
     "musees": [
       {
         "id": "musee-d-orsay",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "charles-le-brun",
+    "nom": "Charles Le Brun",
+    "alias": [
+      "Sharlʹ Le Bri︠u︡nʹ",
+      "Chevalier Charles Le Brun",
+      "Sharl Le Briun",
+      "Charles LeBrun",
+      "Char. le Brun",
+      "M. Le Brun",
+      "Ch. Le Brun",
+      "Ch. Lebrun",
+      "M.r Le Brun",
+      "Charles Le, French Brun",
+      "Monsu Libroni",
+      "Charles Lebun"
+    ],
+    "wikidataId": "Q271676",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Charles_Le_Brun",
+    "ulanId": "500016215",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20brun.jpg?width=1200",
+    "naissance": "1619-02-24",
+    "deces": "1690-02-12",
+    "villeNaissance": "Paris",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Architecture",
+      "Arts décoratifs",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Classicisme",
+      "Baroque"
+    ],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Charles Le Brun"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1619,
+    "anneeDeces": 1690,
+    "oeuvresIds": [
+      "Q111132791",
+      "Q114648680",
+      "Q115669905",
+      "Q120204229",
+      "Q131741885",
+      "Q17484810",
+      "Q18522888",
+      "Q19905106",
+      "Q21721777",
+      "Q27097122",
+      "Q28070951",
+      "Q28810313",
+      "Q29212009",
+      "Q29847912",
+      "Q29848030",
+      "Q29848171",
+      "Q29848221",
+      "Q29848244",
+      "Q29848329",
+      "Q29848371",
+      "Q29848493",
+      "Q3220986",
+      "Q63213209",
+      "Q65097470",
+      "Q97105264"
+    ],
+    "nombreOeuvres": 25,
+    "musees": [
+      {
+        "id": "musee-des-beaux-arts-de-rennes",
         "nombre": 1
       }
     ]
@@ -5102,6 +6249,62 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "childe-hassam",
+    "nom": "Childe Hassam",
+    "alias": [
+      "Hassam Childe",
+      "F. Childe Hassam",
+      "FCH",
+      "F C H",
+      "Hassam",
+      "Chide Hassam",
+      "Frederick Childs Hassam"
+    ],
+    "wikidataId": "Q737635",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Childe_Hassam",
+    "ulanId": "500018088",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Childe%20Hassam%201903.png?width=1200",
+    "naissance": "1859-10-17",
+    "deces": "1935-08-27",
+    "villeNaissance": "Dorchester",
+    "paysNaissance": "États-Unis",
+    "nationalites": [
+      "États-Unis"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Childe Hassam"
+    ],
+    "region": "Amériques",
+    "anneeNaissance": 1859,
+    "anneeDeces": 1935,
+    "oeuvresIds": [
+      "Q120690110",
+      "Q19842390",
+      "Q19924428",
+      "Q20174404",
+      "Q20489331",
+      "Q20489347",
+      "Q28093990",
+      "Q28151476",
+      "Q28794225",
+      "Q29418351"
+    ],
+    "nombreOeuvres": 10,
+    "musees": []
+  },
+  {
     "id": "christoffer-wilhelm-eckersberg",
     "nom": "Christoffer Wilhelm Eckersberg",
     "alias": [
@@ -5201,6 +6404,109 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "cimabue",
+    "nom": "Cimabue",
+    "alias": [
+      "Cenni di Pepe",
+      "Cenni Di Pepo",
+      "Giovanni Cimabue",
+      "Ciambu",
+      "Cenni di Peppo",
+      "Benvenuto de Giuseppe",
+      "Cenni de Pepo Cimabue",
+      "Benciviene di Pepo",
+      "Cenni Di Pepi",
+      "Jean Cimabué",
+      "Ciamb`u",
+      "Cenni Benciviene de Pepo"
+    ],
+    "wikidataId": "Q15790",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Cimabue",
+    "ulanId": "500016284",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Cimabue.jpg?width=1200",
+    "naissance": "1240",
+    "deces": "1302",
+    "datesApproximatives": true,
+    "villeNaissance": "Florence",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "Moyen Âge"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Cimabue"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1240,
+    "anneeDeces": 1302,
+    "oeuvresIds": [
+      "Q119086004",
+      "Q1608116",
+      "Q16556250",
+      "Q16574861",
+      "Q5393136",
+      "Q68496636"
+    ],
+    "nombreOeuvres": 6,
+    "musees": []
+  },
+  {
+    "id": "clara-peeters",
+    "nom": "Clara Peeters",
+    "alias": [
+      "Claer Pieters",
+      "Clare",
+      "Peeters",
+      "Clara",
+      "m. Peters"
+    ],
+    "wikidataId": "Q265398",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Clara_Peeters",
+    "ulanId": "500029905",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Peeters%20-%20Presumed%20self-portrait%20with%20a%20vanitas%20still%20life%20and%20flowers%20in%20a%20glass%20vase.jpg?width=1200",
+    "naissance": "1587",
+    "deces": "1657",
+    "villeNaissance": "Anvers",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Baroque"
+    ],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Clara Peeters"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1587,
+    "anneeDeces": 1657,
+    "oeuvresIds": [
+      "Q19318198",
+      "Q19318232",
+      "Q19318258",
+      "Q19318363",
+      "Q19318833",
+      "Q19319026",
+      "Q19319075"
+    ],
+    "nombreOeuvres": 7,
+    "musees": []
   },
   {
     "id": "claude-marie-dubufe",
@@ -5506,6 +6812,34 @@ export const ARTISTES: Artiste[] = [
         "nombre": 2
       }
     ]
+  },
+  {
+    "id": "cleomene",
+    "nom": "Cléomène",
+    "alias": [
+      "Cleomenes"
+    ],
+    "wikidataId": "Q1774130",
+    "naissance": "-0500",
+    "datesApproximatives": true,
+    "nationalites": [],
+    "disciplines": [
+      "Sculpture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "Antiquité"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Cléomène"
+    ],
+    "anneeNaissance": -500,
+    "oeuvresIds": [
+      "Q774967"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
   },
   {
     "id": "constant-troyon",
@@ -6082,6 +7416,55 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "domenico-tintoretto",
+    "nom": "Domenico Tintoretto",
+    "alias": [
+      "Dominique Tintoret",
+      "Domenico Comin",
+      "Tintoretto Giovine",
+      "Figliolo del Tintoretto",
+      "Domenico Tintoretto il Giovane",
+      "Domenico Robusti Tintoretto",
+      "Domenico Robusti Tintoretto (Il)",
+      "Domenico Tentoretto",
+      "Tentoreto Giovane",
+      "Tintoretto",
+      "Tintoretto giovane",
+      "Tentoretto giovane"
+    ],
+    "wikidataId": "Q706519",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Domenico_Tintoretto",
+    "ulanId": "500031899",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Domenico%20Tintoretto%20(Domenico%20Robusti)%20-%20Bildnis%20eines%20Malers%20-%20965%20-%20Bavarian%20State%20Painting%20Collections.jpg?width=1200",
+    "naissance": "1560",
+    "deces": "1635-05-17",
+    "villeNaissance": "Venise",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XVIe siècle",
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Domenico Tintoretto"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1560,
+    "anneeDeces": 1635,
+    "oeuvresIds": [
+      "Q5650332"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
     "id": "donatello",
     "nom": "Donatello",
     "alias": [
@@ -6131,6 +7514,60 @@ export const ARTISTES: Artiste[] = [
     "musees": [
       {
         "id": "jacquemart-andre",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "duccio-di-buoninsegna",
+    "nom": "Duccio di Buoninsegna",
+    "alias": [
+      "Duccio di Buoninsigna",
+      "di Buoninsegna Duccio",
+      "Ducio",
+      "Duccio di Boninsegna",
+      "the Duccio sch.",
+      "Duccio",
+      "Duccio de Buoninsegna"
+    ],
+    "wikidataId": "Q15792",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Duccio_di_Buoninsegna",
+    "ulanId": "500029165",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vite%20de%20pi%C3%B9%20eccellenti%20pittori%20scultori%20ed%20architetti%20(1767)%20(14781159891).jpg?width=1200",
+    "naissance": "1255",
+    "deces": "1319",
+    "datesApproximatives": true,
+    "villeNaissance": "Sienne",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "Moyen Âge"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Duccio di Buoninsegna"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1255,
+    "anneeDeces": 1319,
+    "oeuvresIds": [
+      "Q111821633",
+      "Q26678230",
+      "Q3842715",
+      "Q6728394",
+      "Q9068317",
+      "Q948745"
+    ],
+    "nombreOeuvres": 6,
+    "musees": [
+      {
+        "id": "national-gallery",
         "nombre": 1
       }
     ]
@@ -6978,6 +8415,63 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "egon-schiele",
+    "nom": "Egon Schiele",
+    "alias": [
+      "Egon Leo Adolf Ludwig Schiele",
+      "Schiele",
+      "Schiele Egon",
+      "E. Schiele"
+    ],
+    "nomNaissance": "Egon Leo Adolf Ludwig Schiele",
+    "wikidataId": "Q44032",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Egon_Schiele",
+    "ulanId": "500002633",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Egon%20Schiele%20photo.jpg?width=1200",
+    "naissance": "1890-06-12",
+    "deces": "1918-10-31",
+    "villeNaissance": "Tulln an der Donau",
+    "paysNaissance": "Autriche",
+    "nationalites": [
+      "Autriche"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques",
+      "Photographie",
+      "Architecture",
+      "Sculpture"
+    ],
+    "mouvements": [
+      "Expressionnisme"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Egon Schiele"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1890,
+    "anneeDeces": 1918,
+    "oeuvresIds": [
+      "Q12096465",
+      "Q136021525",
+      "Q1555137",
+      "Q19967004",
+      "Q19973869",
+      "Q28002638",
+      "Q28003343",
+      "Q28668192",
+      "Q28797691",
+      "Q28797692",
+      "Q28797693"
+    ],
+    "nombreOeuvres": 11,
+    "musees": []
   },
   {
     "id": "eleanor-fortescue-brickdale",
@@ -8311,6 +9805,92 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "eustache-le-sueur",
+    "nom": "Eustache Le Sueur",
+    "alias": [
+      "Eustache La Seur",
+      "Eustache Le Suere",
+      "Eustache Le Seur",
+      "Eustache Le Seuere",
+      "Eustache Le Seuer",
+      "Eustache Lesieur",
+      "Eustache Se Sueur",
+      "Eustache Le Soeur",
+      "Eustache La Suewr",
+      "Eustache LeSuer",
+      "Eustache La Soeur",
+      "Eustache La Sueur"
+    ],
+    "wikidataId": "Q1378723",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Eustache_Le_Sueur",
+    "ulanId": "500002273",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustache%20le%20sueur.jpg?width=1200",
+    "naissance": "1616-11-19",
+    "deces": "1655-04-30",
+    "villeNaissance": "Paris",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Baroque"
+    ],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Eustache Le Sueur"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1616,
+    "anneeDeces": 1655,
+    "oeuvresIds": [
+      "Q107170599",
+      "Q112080503",
+      "Q19931272",
+      "Q19931273",
+      "Q20166930",
+      "Q20274512",
+      "Q21723110",
+      "Q28464698",
+      "Q28801564",
+      "Q29643133",
+      "Q29845037",
+      "Q29846196",
+      "Q29846208",
+      "Q29846251",
+      "Q29846389",
+      "Q29846465",
+      "Q29846502",
+      "Q29846589",
+      "Q29846609",
+      "Q29846649",
+      "Q29846692",
+      "Q29846917",
+      "Q29846963",
+      "Q29847003",
+      "Q3213768",
+      "Q3324484",
+      "Q92998709"
+    ],
+    "nombreOeuvres": 27,
+    "musees": [
+      {
+        "id": "art-institute-of-chicago",
+        "nombre": 1
+      },
+      {
+        "id": "musee-ingres-bourdelle",
+        "nombre": 1
+      }
+    ]
+  },
+  {
     "id": "eva-gonzales",
     "nom": "Eva Gonzalès",
     "alias": [
@@ -8490,6 +10070,58 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "felicien-rops",
+    "nom": "Félicien Rops",
+    "alias": [
+      "Ropps",
+      "Félicien Nys Rops",
+      "Félicien Joseph Victor Rops",
+      "Félicien Victor Joseph Rops",
+      "Felician Rops",
+      "William Lesley",
+      "Felic. Rops"
+    ],
+    "wikidataId": "Q378129",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/F%C3%A9licien_Rops",
+    "ulanId": "500020047",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9licien%20Rops%20(photo).jpeg?width=1200",
+    "naissance": "1833-07-07",
+    "deces": "1898-08-22",
+    "villeNaissance": "Namur",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques",
+      "Photographie"
+    ],
+    "mouvements": [
+      "Symbolisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Félicien Rops"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1833,
+    "anneeDeces": 1898,
+    "oeuvresIds": [
+      "Q113531487",
+      "Q113531563",
+      "Q113553059",
+      "Q113553063",
+      "Q131342129",
+      "Q47498708"
+    ],
+    "nombreOeuvres": 6,
+    "musees": []
   },
   {
     "id": "felix-vallotton",
@@ -8793,6 +10425,131 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "fernand-khnopff",
+    "nom": "Fernand Khnopff",
+    "alias": [
+      "Khnoff",
+      "Fernand Khnoff",
+      "Ferdinand Knopff",
+      "Fernand-Edmond Jean Marie Khnopff"
+    ],
+    "wikidataId": "Q559559",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fernand_Khnopff",
+    "ulanId": "500003023",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20Khnopff.jpg?width=1200",
+    "naissance": "1858-09-12",
+    "deces": "1921-11-12",
+    "villeNaissance": "Grembergen",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Photographie",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Symbolisme"
+    ],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Fernand Khnopff"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1858,
+    "anneeDeces": 1921,
+    "oeuvresIds": [
+      "Q15880874",
+      "Q30880783"
+    ],
+    "nombreOeuvres": 2,
+    "musees": []
+  },
+  {
+    "id": "fernand-leger",
+    "nom": "Fernand Léger",
+    "alias": [
+      "Joseph Fernand Henri Léger",
+      "Fernan Lezeh",
+      "Ferunan Reje",
+      "F. Leger",
+      "Fernad Léger",
+      "Leger",
+      "Fernan Lez'eh",
+      "Fernan Lezhe"
+    ],
+    "wikidataId": "Q157183",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fernand_L%C3%A9ger",
+    "ulanId": "500027374",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20L%C3%A9ger.jpg?width=1200",
+    "naissance": "1881-02-04",
+    "deces": "1955-08-17",
+    "villeNaissance": "Argentan",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Arts graphiques",
+      "Arts décoratifs"
+    ],
+    "mouvements": [
+      "Cubisme",
+      "Modernisme"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Fernand Léger"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1881,
+    "anneeDeces": 1955,
+    "oeuvresIds": [
+      "Q114405765",
+      "Q117815479",
+      "Q121081527",
+      "Q121177470",
+      "Q133415545",
+      "Q134307231",
+      "Q15709566",
+      "Q19883794",
+      "Q19883893",
+      "Q19883908",
+      "Q19884739",
+      "Q20816594",
+      "Q20881379",
+      "Q24021018",
+      "Q27974294",
+      "Q30071488",
+      "Q3830831",
+      "Q55430748",
+      "Q60150351",
+      "Q60453528",
+      "Q60455583",
+      "Q60606533",
+      "Q60606666",
+      "Q60606881"
+    ],
+    "nombreOeuvres": 24,
+    "musees": [
+      {
+        "id": "musee-des-beaux-arts-de-lyon",
+        "nombre": 1
+      }
+    ]
+  },
+  {
     "id": "fernand-pelez",
     "nom": "Fernand Pelez",
     "alias": [
@@ -9043,6 +10800,72 @@ export const ARTISTES: Artiste[] = [
     "musees": [
       {
         "id": "art-institute-of-chicago",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "francesco-hayez",
+    "nom": "Francesco Hayez",
+    "alias": [
+      "Francisco Hayez",
+      "Ajez",
+      "Hayez",
+      "Hayes",
+      "Francesco Hayer"
+    ],
+    "wikidataId": "Q223725",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Francesco_Hayez",
+    "ulanId": "500019066",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoritratto%20a%2057%20anni%20by%20Francesco%20Hayez.jpg?width=1200",
+    "naissance": "1791-02-11",
+    "deces": "1882-02-12",
+    "villeNaissance": "Venise",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Photographie",
+      "Arts graphiques",
+      "Arts décoratifs"
+    ],
+    "mouvements": [
+      "Orientalisme",
+      "Romantisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Francesco Hayez"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1791,
+    "anneeDeces": 1882,
+    "oeuvresIds": [
+      "Q105001950",
+      "Q1195035",
+      "Q122852809",
+      "Q131413521",
+      "Q131674361",
+      "Q136029635",
+      "Q19863020",
+      "Q19960417",
+      "Q19968904",
+      "Q26713812",
+      "Q27948860",
+      "Q28547164",
+      "Q3628259",
+      "Q57419692",
+      "Q61816747"
+    ],
+    "nombreOeuvres": 15,
+    "musees": [
+      {
+        "id": "national-gallery",
         "nombre": 1
       }
     ]
@@ -9849,6 +11672,54 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "frantisek-kupka",
+    "nom": "František Kupka",
+    "alias": [
+      "Kupka",
+      "François Kupka",
+      "F. Ḳupḳah",
+      "Franz Kupka",
+      "Frantz Kupka",
+      "F. Kupka",
+      "Frans Kupka",
+      "Frank Kupka",
+      "Franck Kupka"
+    ],
+    "wikidataId": "Q167414",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Franti%C5%A1ek_Kupka",
+    "ulanId": "500006023",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frantisek%20Kupka%201928.jpg?width=1200",
+    "naissance": "1871-09-23",
+    "deces": "1957-06-24",
+    "villeNaissance": "Opočno",
+    "paysNaissance": "Tchéquie",
+    "nationalites": [
+      "Tchéquie"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Orphisme",
+      "Symbolisme"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "František Kupka"
+    ],
+    "anneeNaissance": 1871,
+    "anneeDeces": 1957,
+    "oeuvresIds": [
+      "Q28093861"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
     "id": "franz-ludwig-catel",
     "nom": "Franz Ludwig Catel",
     "alias": [
@@ -9889,6 +11760,61 @@ export const ARTISTES: Artiste[] = [
       {
         "id": "art-institute-of-chicago",
         "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "franz-marc",
+    "nom": "Franz Marc",
+    "alias": [
+      "Franz Moriz Wilhelm Marc",
+      "Franz Moritz Wilhelm Marc",
+      "Marc"
+    ],
+    "nomNaissance": "Franz Moritz Wilhelm Marc",
+    "wikidataId": "Q44054",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Franz_Marc",
+    "ulanId": "500010681",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Marc%201913%20cropped.jpg?width=1200",
+    "naissance": "1880-02-08",
+    "deces": "1916-03-04",
+    "villeNaissance": "Kreuzstraße",
+    "paysNaissance": "Allemagne",
+    "nationalites": [
+      "Allemagne"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Expressionnisme"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Franz Marc"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1880,
+    "anneeDeces": 1916,
+    "oeuvresIds": [
+      "Q1218349",
+      "Q2358487",
+      "Q2592400",
+      "Q28839414",
+      "Q4016290",
+      "Q46937777",
+      "Q52086838",
+      "Q52086999"
+    ],
+    "nombreOeuvres": 8,
+    "musees": [
+      {
+        "id": "lenbachhaus",
+        "nombre": 2
       }
     ]
   },
@@ -10130,6 +12056,125 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "frederic-william-burton",
+    "nom": "Frederic William Burton",
+    "alias": [
+      "Sir Frederick William Burton",
+      "F. W. Burton",
+      "Sir Frederic William Burton",
+      "Frederick Burton Burton",
+      "Sir Burton",
+      "F. Burton",
+      "Frederick William Burton"
+    ],
+    "wikidataId": "Q1217590",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Frederic_William_Burton",
+    "ulanId": "500018121",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Frederic%20William%20Burton%20by%20Henry%20Tanworth%20Wells.jpg?width=1200",
+    "naissance": "1816-04-08",
+    "deces": "1900-03-16",
+    "villeNaissance": "Wicklow",
+    "paysNaissance": "Irlande",
+    "nationalites": [
+      "Irlande"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Pré-raphaélisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Frederic William Burton"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1816,
+    "anneeDeces": 1900,
+    "oeuvresIds": [
+      "Q89411923"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
+    "id": "frederick-arthur-bridgman",
+    "nom": "Frederick Arthur Bridgman",
+    "alias": [
+      "Frederick A. Bridgman",
+      "Frederic Arthur Bridgman",
+      "Frederic A. Bridgman",
+      "F. A. Bridgman",
+      "Bridgman",
+      "Frederik Arth. Bridgmann",
+      "J. A. Bridgman",
+      "Bridgman F.A.",
+      "F.A. Bridgmann",
+      "Frederik Arthur Bridgmann",
+      "Bridgmann",
+      "Frederick Bridgman"
+    ],
+    "wikidataId": "Q1452786",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Frederick_Arthur_Bridgman",
+    "ulanId": "500021576",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20F.-Arthur%20Bridgman.jpg?width=1200",
+    "naissance": "1847-11-10",
+    "deces": "1928-01-13",
+    "villeNaissance": "Tuskegee",
+    "paysNaissance": "États-Unis",
+    "nationalites": [
+      "États-Unis"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Synthétisme",
+      "Orientalisme"
+    ],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Frederick Arthur Bridgman"
+    ],
+    "region": "Amériques",
+    "anneeNaissance": 1847,
+    "anneeDeces": 1928,
+    "oeuvresIds": [
+      "Q105477202",
+      "Q105477270",
+      "Q105497827",
+      "Q114863423",
+      "Q119118206",
+      "Q124340406",
+      "Q125470555",
+      "Q130446251",
+      "Q134881799",
+      "Q134881821",
+      "Q134881827",
+      "Q134881837",
+      "Q134881844",
+      "Q134881887",
+      "Q134881936",
+      "Q134881950",
+      "Q18572637",
+      "Q20528176",
+      "Q20539856",
+      "Q20789739",
+      "Q28794229"
+    ],
+    "nombreOeuvres": 21,
+    "musees": []
+  },
+  {
     "id": "frederick-walker",
     "nom": "Frederick Walker",
     "alias": [
@@ -10268,6 +12313,70 @@ export const ARTISTES: Artiste[] = [
     "musees": [
       {
         "id": "art-institute-of-chicago",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "gaston-de-la-touche",
+    "nom": "Gaston de La Touche",
+    "alias": [
+      "Gaston La Touche",
+      "Gaston de Latouche",
+      "Latouche G.",
+      "Latouche",
+      "G. Latouche",
+      "G. La Touche",
+      "La Touche",
+      "Gaston Latouche",
+      "de La Touche",
+      "Marie Paul Gaston Chochon-Latouche"
+    ],
+    "wikidataId": "Q1824249",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gaston_de_La_Touche",
+    "ulanId": "500015041",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gastonlatouche.jpg?width=1200",
+    "naissance": "1854-10-22",
+    "deces": "1913-07-12",
+    "villeNaissance": "Saint-Cloud",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Arts graphiques",
+      "Photographie"
+    ],
+    "mouvements": [
+      "Naturalisme"
+    ],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Gaston de La Touche"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1854,
+    "anneeDeces": 1913,
+    "oeuvresIds": [
+      "Q105028043",
+      "Q123668233",
+      "Q124377666",
+      "Q137161722",
+      "Q17491759",
+      "Q19938862",
+      "Q19938863",
+      "Q76726695"
+    ],
+    "nombreOeuvres": 8,
+    "musees": [
+      {
+        "id": "musee-d-orsay",
         "nombre": 1
       }
     ]
@@ -11124,6 +13233,231 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "ginevra-cantofoli",
+    "nom": "Ginevra Cantofoli",
+    "alias": [
+      "Ginervra Cantofoli",
+      "Cantofoli",
+      "Gineura Cantofoli"
+    ],
+    "wikidataId": "Q526155",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ginevra_Cantofoli",
+    "ulanId": "500009258",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginerva%20Cantofoli%20-%20Self-Portrait%20Painting%20(Allegory%20of%20painting).jpg?width=1200",
+    "naissance": "1618",
+    "deces": "1672-05-11",
+    "villeNaissance": "Bologne",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Ginevra Cantofoli"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1618,
+    "anneeDeces": 1672,
+    "oeuvresIds": [
+      "Q28113316"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
+    "id": "giorgio-de-chirico",
+    "nom": "Giorgio De Chirico",
+    "alias": [
+      "De Chirico",
+      "Giorgio di Chirico",
+      "Chirico",
+      "Giuseppe Maria Alberto Giorgio de Chirico"
+    ],
+    "wikidataId": "Q156622",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giorgio_de_Chirico",
+    "ulanId": "500032635",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgio%20de%20Chirico%20(portrait).jpg?width=1200",
+    "naissance": "1888-07-10",
+    "deces": "1978-11-20",
+    "villeNaissance": "Vólos",
+    "paysNaissance": "Grèce",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Arts graphiques",
+      "Arts décoratifs"
+    ],
+    "mouvements": [
+      "Peinture métaphysique"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Giorgio De Chirico"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1888,
+    "anneeDeces": 1978,
+    "oeuvresIds": [
+      "Q1154410",
+      "Q16987108"
+    ],
+    "nombreOeuvres": 2,
+    "musees": []
+  },
+  {
+    "id": "giorgione",
+    "nom": "Giorgione",
+    "alias": [
+      "Giorgio Barbarelli",
+      "Giorgioni di Castelfranco",
+      "Georgoni",
+      "Giorgoni",
+      "Giorgone",
+      "Zorzo da Castelfranco",
+      "Giorgion di Castelfranco",
+      "Georges Giorgion",
+      "Giorgioni",
+      "Dzhordzhone",
+      "Cavaglier Georgione",
+      "Zorzo"
+    ],
+    "wikidataId": "Q8459",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giorgione",
+    "ulanId": "500028290",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giorgione%20059.jpg?width=1200",
+    "naissance": "1478",
+    "deces": "1510",
+    "villeNaissance": "Castelfranco Veneto",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Haute Renaissance",
+      "Renaissance",
+      "Ecole vénitienne"
+    ],
+    "epoques": [
+      "XVIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Giorgione"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1478,
+    "anneeDeces": 1510,
+    "oeuvresIds": [
+      "Q2452374",
+      "Q2537695",
+      "Q2872711",
+      "Q3605563",
+      "Q3656454",
+      "Q3714154",
+      "Q3998112",
+      "Q4009159",
+      "Q500812",
+      "Q595707",
+      "Q930137"
+    ],
+    "nombreOeuvres": 11,
+    "musees": []
+  },
+  {
+    "id": "giotto",
+    "nom": "Giotto",
+    "alias": [
+      "Giotto di Bondone",
+      "Ambrogio di Bondone Giotto",
+      "Ambrogio Bondone",
+      "Giottè",
+      "Giott`e",
+      "di Bondone Giotto",
+      "Dzhotto di Bondone",
+      "Ambrogio di Bondone",
+      "Giotto de Bondone",
+      "Le Giotto",
+      "Giotto da Vespignano",
+      "Giotti"
+    ],
+    "wikidataId": "Q7814",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giotto_di_Bondone",
+    "ulanId": "500010766",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uffizi%20Giotto.jpg?width=1200",
+    "naissance": "1267",
+    "deces": "1337-01-08",
+    "villeNaissance": "Vicchio",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Architecture",
+      "Sculpture"
+    ],
+    "mouvements": [
+      "Pré-Renaissance",
+      "Gothique"
+    ],
+    "epoques": [
+      "Moyen Âge"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Giotto"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1267,
+    "anneeDeces": 1337,
+    "oeuvresIds": [
+      "Q111042707",
+      "Q1197593",
+      "Q133504973",
+      "Q18609191",
+      "Q2016193",
+      "Q21804550",
+      "Q23904",
+      "Q27016143",
+      "Q27019831",
+      "Q3044873",
+      "Q3276180",
+      "Q3464027",
+      "Q3472935",
+      "Q3504778",
+      "Q3698217",
+      "Q3698227",
+      "Q3714311",
+      "Q3769209",
+      "Q3910927",
+      "Q650189",
+      "Q734197"
+    ],
+    "nombreOeuvres": 21,
+    "musees": [
+      {
+        "id": "national-gallery",
+        "nombre": 1
+      }
+    ]
+  },
+  {
     "id": "giovanni-battista-moroni",
     "nom": "Giovanni Battista Moroni",
     "alias": [
@@ -11584,6 +13918,53 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "giovanni-segantini",
+    "nom": "Giovanni Segantini",
+    "alias": [
+      "Giovanni Battista Emanuele Maria Segatini",
+      "G. Segantini",
+      "Giov. Segantini",
+      "Segantini Giovanni",
+      "Segatini"
+    ],
+    "wikidataId": "Q379300",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giovanni_Segantini",
+    "ulanId": "500005029",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Segantini%201878.jpg?width=1200",
+    "naissance": "1858-01-15",
+    "deces": "1899-09-28",
+    "villeNaissance": "Arco",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Pointillisme",
+      "Symbolisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Giovanni Segantini"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1858,
+    "anneeDeces": 1899,
+    "oeuvresIds": [
+      "Q121070299",
+      "Q123761865",
+      "Q139714030",
+      "Q50115945"
+    ],
+    "nombreOeuvres": 4,
+    "musees": []
+  },
+  {
     "id": "giulio-carpioni",
     "nom": "Giulio Carpioni",
     "alias": [
@@ -11637,6 +14018,66 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "giuseppe-arcimboldo",
+    "nom": "Giuseppe Arcimboldo",
+    "alias": [
+      "Giuseppe Arcimboldi",
+      "Arcimboldo",
+      "Josephus Arcimboldus",
+      "Giuseppe Archimboldo",
+      "Guiseppe Archimboldi",
+      "Arcimboldi",
+      "Archimboldo",
+      "Arcimlardo"
+    ],
+    "wikidataId": "Q7751",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giuseppe_Arcimboldo",
+    "ulanId": "500028171",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Arcimboldo%20-%20Self%20Portrait%20-%20Google%20Art%20Project.jpg?width=1200",
+    "naissance": "1527-04-05",
+    "deces": "1593-07-11",
+    "villeNaissance": "Milan",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Maniérisme"
+    ],
+    "epoques": [
+      "XVIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Giuseppe Arcimboldo"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1527,
+    "anneeDeces": 1593,
+    "oeuvresIds": [
+      "Q110975429",
+      "Q119457479",
+      "Q119457510",
+      "Q18572283",
+      "Q18572287",
+      "Q18572291",
+      "Q18572318",
+      "Q25999324",
+      "Q27981215",
+      "Q27981225",
+      "Q27981230",
+      "Q28796139",
+      "Q29897158",
+      "Q44055644"
+    ],
+    "nombreOeuvres": 14,
+    "musees": []
   },
   {
     "id": "giuseppe-de-nittis",
@@ -11834,6 +14275,104 @@ export const ARTISTES: Artiste[] = [
       },
       {
         "id": "national-gallery",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "gustav-klimt",
+    "nom": "Gustav Klimt",
+    "alias": [
+      "Klimt",
+      "Gust. Klimt",
+      "Gustave Klimt",
+      "G. Klimt"
+    ],
+    "wikidataId": "Q34661",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gustav_Klimt",
+    "ulanId": "500030531",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Klimt.jpg?width=1200",
+    "naissance": "1862-07-14",
+    "deces": "1918-02-06",
+    "villeNaissance": "Baumgarten",
+    "paysNaissance": "Autriche",
+    "nationalites": [
+      "Autriche"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Symbolisme",
+      "Art nouveau"
+    ],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Gustav Klimt"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1862,
+    "anneeDeces": 1918,
+    "oeuvresIds": [
+      "Q102320121",
+      "Q104061291",
+      "Q104120179",
+      "Q106522623",
+      "Q107534436",
+      "Q107540938",
+      "Q107619978",
+      "Q113637987",
+      "Q114031277",
+      "Q114349270",
+      "Q124356656",
+      "Q131117586",
+      "Q136433749",
+      "Q136714049",
+      "Q1445107",
+      "Q16917809",
+      "Q17001535",
+      "Q17029800",
+      "Q17428114",
+      "Q17495516",
+      "Q17635088",
+      "Q18685954",
+      "Q19883512",
+      "Q19883563",
+      "Q19912225",
+      "Q19912810",
+      "Q19912813",
+      "Q19912816",
+      "Q19912819",
+      "Q19912832",
+      "Q19912834",
+      "Q2041139",
+      "Q2324643",
+      "Q24860753",
+      "Q26258071",
+      "Q28015487",
+      "Q28442857",
+      "Q3256843",
+      "Q354396",
+      "Q3829156",
+      "Q4311873",
+      "Q4681871",
+      "Q5967091",
+      "Q5995008",
+      "Q6058798",
+      "Q60629195",
+      "Q698487",
+      "Q84628758",
+      "Q98955374"
+    ],
+    "nombreOeuvres": 49,
+    "musees": [
+      {
+        "id": "musee-d-orsay",
         "nombre": 1
       }
     ]
@@ -12137,6 +14676,45 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "gustave-fayet",
+    "nom": "Gustave Fayet",
+    "alias": [
+      "Pierre Antoine Gustave Fayet"
+    ],
+    "wikidataId": "Q2242900",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gustave_Fayet",
+    "ulanId": "500109703",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Fayet.jpg?width=1200",
+    "naissance": "1865-05-20",
+    "deces": "1925-09-24",
+    "villeNaissance": "Béziers",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts décoratifs"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Gustave Fayet"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1865,
+    "anneeDeces": 1925,
+    "oeuvresIds": [
+      "Q134564087"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
   },
   {
     "id": "gustave-guillaumet",
@@ -14038,6 +16616,47 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "hilma-af-klint",
+    "nom": "Hilma af Klint",
+    "alias": [],
+    "wikidataId": "Q436267",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hilma_af_Klint",
+    "ulanId": "500125096",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilma-af-Klint-uncropped.jpg?width=1200",
+    "naissance": "1862-10-26",
+    "deces": "1944-10-21",
+    "villeNaissance": "Solna",
+    "paysNaissance": "Suède",
+    "nationalites": [
+      "Suède"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Hilma af Klint"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1862,
+    "anneeDeces": 1944,
+    "oeuvresIds": [
+      "Q104917962",
+      "Q105008927",
+      "Q105009013",
+      "Q105009077",
+      "Q105009168",
+      "Q105009202"
+    ],
+    "nombreOeuvres": 6,
+    "musees": []
+  },
+  {
     "id": "hippolyte-berteaux",
     "nom": "Hippolyte Berteaux",
     "alias": [
@@ -14126,6 +16745,117 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "hiroshige",
+    "nom": "Hiroshige",
+    "alias": [
+      "Ando Hiroshige",
+      "Utawaga Hiroshige",
+      "Hiroshige Utagawa",
+      "Tokutaro Ando",
+      "Utagawa Hiroshige",
+      "Ichiryusai Hiroshige",
+      "Ichiyusai Hiroshige",
+      "Ando",
+      "Jūemon Andō",
+      "Utugawa Hiroshige",
+      "Tokutarō",
+      "Ichiyūsai"
+    ],
+    "nomNaissance": "安藤 徳太郎",
+    "wikidataId": "Q200798",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hiroshige",
+    "ulanId": "500019641",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20Portrait%20of%20Hiroshige%2C%20by%20Kunisada.jpg?width=1200",
+    "naissance": "1797",
+    "deces": "1858-10-12",
+    "villeNaissance": "Edo",
+    "paysNaissance": "Japon",
+    "nationalites": [
+      "Japon"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Hiroshige"
+    ],
+    "region": "Asie",
+    "anneeNaissance": 1797,
+    "anneeDeces": 1858,
+    "oeuvresIds": [
+      "Q125592044",
+      "Q68792163"
+    ],
+    "nombreOeuvres": 2,
+    "musees": []
+  },
+  {
+    "id": "hokusai",
+    "nom": "Hokusai",
+    "alias": [
+      "Katsushika Hokusai",
+      "Sorobeku",
+      "Taito Katsushika",
+      "Manji",
+      "Manji Rōjin",
+      "Tokimasa",
+      "Tatsumasa",
+      "Pei-chai Ko-shih",
+      "Raishin",
+      "Katsushika Taito",
+      "Taito",
+      "Hokusai Tokimasa"
+    ],
+    "wikidataId": "Q5586",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hokusai",
+    "ulanId": "500060426",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokusai%20as%20an%20old%20man.jpg?width=1200",
+    "naissance": "1760-10-31",
+    "deces": "1849-05-10",
+    "villeNaissance": "Honjo",
+    "paysNaissance": "Japon",
+    "nationalites": [
+      "Japon"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Japonisme",
+      "Art japonais de la période Edo"
+    ],
+    "epoques": [
+      "XVIIIe siècle",
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Hokusai"
+    ],
+    "region": "Asie",
+    "anneeNaissance": 1760,
+    "anneeDeces": 1849,
+    "oeuvresIds": [
+      "Q109621099",
+      "Q123941628",
+      "Q61390796",
+      "Q61391743",
+      "Q61394670",
+      "Q61395113",
+      "Q61395998",
+      "Q78837004"
+    ],
+    "nombreOeuvres": 8,
+    "musees": []
   },
   {
     "id": "honore-daumier",
@@ -14243,6 +16973,54 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "hubert-van-eyck",
+    "nom": "Hubert van Eyck",
+    "alias": [
+      "Lubrecht Van Eyck",
+      "Lubrecht Eyck",
+      "Hubrecht Eyck",
+      "Hubrecht Van Eyck",
+      "Hubert van Eyk",
+      "Hubert van Eijck",
+      "Huibert van Eyck",
+      "H.V. Eyck",
+      "Hubert Van-Eek",
+      "Van Eyck Hubert",
+      "Hubert Van Eyke"
+    ],
+    "wikidataId": "Q364350",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hubert_van_Eyck",
+    "ulanId": "500013023",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eyck%2C%20Hubert%20van%20-%20Jan%20Wierix%20(attr.).jpg?width=1200",
+    "naissance": "1366",
+    "deces": "1426-09-18",
+    "villeNaissance": "Maseyk",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "Moyen Âge",
+      "XVe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Hubert van Eyck"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1366,
+    "anneeDeces": 1426,
+    "oeuvresIds": [
+      "Q112181467"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
   },
   {
     "id": "ignacio-zuloaga",
@@ -14379,6 +17157,147 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "ippolito-caffi",
+    "nom": "Ippolito Caffi",
+    "alias": [
+      "Cavaliere Ippolito Caffi",
+      "Ippolito Coffi"
+    ],
+    "wikidataId": "Q1059376",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ippolito_Caffi",
+    "ulanId": "500031040",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/(Venice)%20Ippolito%20Caffi%20-%20Autoritratto%20-%20Pinacoteca%20Querini%20Stampalia.jpg?width=1200",
+    "naissance": "1809-10-16",
+    "deces": "1866-07-20",
+    "villeNaissance": "Belluno",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Ippolito Caffi"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1809,
+    "anneeDeces": 1866,
+    "oeuvresIds": [
+      "Q105761873",
+      "Q105834327",
+      "Q105834395",
+      "Q105834440",
+      "Q105834488",
+      "Q105834565",
+      "Q105840046",
+      "Q105846252",
+      "Q105846394",
+      "Q105882175",
+      "Q105882222",
+      "Q105884351",
+      "Q105884538",
+      "Q105884591",
+      "Q105884654",
+      "Q105886756",
+      "Q105886861",
+      "Q105886948",
+      "Q105887180",
+      "Q105906128",
+      "Q133290089",
+      "Q133290098",
+      "Q141697956",
+      "Q141734800",
+      "Q19930643",
+      "Q20427933"
+    ],
+    "nombreOeuvres": 26,
+    "musees": []
+  },
+  {
+    "id": "isaac-levitan",
+    "nom": "Isaac Levitan",
+    "alias": [
+      "Isaak Levitan",
+      "Isaḳ Leṿiṭan",
+      "Isaac Iljitsch Levitan",
+      "Isaac Ilyich Levitan",
+      "Isaac Ilyitch Levitan",
+      "Isaak Il'ich Levitan",
+      "Isaak Il'ic Levitan",
+      "Isaak Ilyich Levitan",
+      "Isaac Iliitch Lévitan",
+      "I. I. Levitan",
+      "Isaak Iljitsch Lewitan",
+      "Levitan"
+    ],
+    "wikidataId": "Q211356",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Issaak_Levitan",
+    "ulanId": "500012882",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Levitan%20selfportrait1880.jpg?width=1200",
+    "naissance": "1860-08-18",
+    "deces": "1900-07-22",
+    "villeNaissance": "Kybartai",
+    "paysNaissance": "Lituanie",
+    "nationalites": [
+      "Russie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Réalisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Isaac Levitan"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1860,
+    "anneeDeces": 1900,
+    "oeuvresIds": [
+      "Q111822230",
+      "Q130354848",
+      "Q130459544",
+      "Q141526000",
+      "Q141541530",
+      "Q141541534",
+      "Q141547183",
+      "Q141547193",
+      "Q141665902",
+      "Q141666053",
+      "Q141901888",
+      "Q16679343",
+      "Q20784406",
+      "Q32859375",
+      "Q4085401",
+      "Q4109497",
+      "Q4110163",
+      "Q4110204",
+      "Q4193277",
+      "Q4282465",
+      "Q4332076",
+      "Q4337609",
+      "Q4373702",
+      "Q4458429",
+      "Q45057895",
+      "Q55654403",
+      "Q57760788",
+      "Q67203878",
+      "Q99641841"
+    ],
+    "nombreOeuvres": 29,
+    "musees": []
+  },
+  {
     "id": "isidore-pils",
     "nom": "Isidore Pils",
     "alias": [
@@ -14423,6 +17342,318 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "ivan-aivazovski",
+    "nom": "Ivan Aïvazovski",
+    "alias": [
+      "Ivan Aivazovsky",
+      "Ivan Konstantinovitch Aïvazovski",
+      "Ivan Konstantinovich Aivazovskii",
+      "Ivan Konstantinovitch Aivazovsky",
+      "Ivan Konstantinovich Aivazovsky",
+      "Hovhannēs Ayvazyan",
+      "Ivan Konstantinovich Aiwasoffski",
+      "Ivan Konstantinovich Alwasoffski",
+      "Ivan Haivazovsky",
+      "Hovhannēs Ayvazean",
+      "Hovhannēs Kostandinian Ayvaziantsʻ",
+      "Ivan Konstantinovič Ajvazovskij"
+    ],
+    "nomNaissance": "Հովհաննես Այվազյան",
+    "wikidataId": "Q181568",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ivan_A%C3%AFvazovski",
+    "ulanId": "500021161",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aivazovsky%20-%20Self-portrait%201874.jpg?width=1200",
+    "naissance": "1817-07-17",
+    "deces": "1900-04-19",
+    "villeNaissance": "Théodosie",
+    "paysNaissance": "Ukraine",
+    "nationalites": [
+      "Ukraine"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Romantisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Ivan Aïvazovski"
+    ],
+    "anneeNaissance": 1817,
+    "anneeDeces": 1900,
+    "oeuvresIds": [
+      "Q105101725",
+      "Q1070896",
+      "Q10816070",
+      "Q16699900",
+      "Q1982719",
+      "Q3918559",
+      "Q4384735",
+      "Q4387907",
+      "Q4518724",
+      "Q52154374",
+      "Q60674337",
+      "Q62066112",
+      "Q7234368"
+    ],
+    "nombreOeuvres": 13,
+    "musees": []
+  },
+  {
+    "id": "ivan-chichkine",
+    "nom": "Ivan Chichkine",
+    "alias": [
+      "I. I. Shishkin",
+      "Ivan Ivanovitch Chichkin",
+      "Jean Chichkine",
+      "I. Shishkin",
+      "I. I. Szyszkin",
+      "I. I. Chichkine",
+      "Ivan-Ivanovitch Chichkine",
+      "Ivan Ivanovič Šiškin",
+      "Ivan Ivanovich Shishkin",
+      "Ivan Ivanovitch Shiskin",
+      "Ivan Schischkin",
+      "Iwan Schischkin"
+    ],
+    "wikidataId": "Q193064",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ivan_Chichkine",
+    "ulanId": "500004158",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shishkin%20Ivan%20Ivanovich.jpg?width=1200",
+    "naissance": "1831-01-13",
+    "deces": "1898-03-08",
+    "villeNaissance": "Ielabouga",
+    "paysNaissance": "Russie",
+    "nationalites": [
+      "Russie"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Réalisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Ivan Chichkine"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1831,
+    "anneeDeces": 1898,
+    "oeuvresIds": [
+      "Q16346518",
+      "Q42413755",
+      "Q4311015",
+      "Q43246491",
+      "Q43251213",
+      "Q4396378",
+      "Q44505320",
+      "Q47457606",
+      "Q47457703",
+      "Q47537372",
+      "Q54465596",
+      "Q54933393",
+      "Q55115654",
+      "Q55279634",
+      "Q55418926",
+      "Q55696819",
+      "Q55769267",
+      "Q61744001",
+      "Q62871105",
+      "Q64909414",
+      "Q65093793",
+      "Q65962561",
+      "Q65963352",
+      "Q78217287",
+      "Q83578494",
+      "Q9339735"
+    ],
+    "nombreOeuvres": 26,
+    "musees": []
+  },
+  {
+    "id": "ivan-kramskoi",
+    "nom": "Ivan Kramskoï",
+    "alias": [
+      "Ivan Kramskoy",
+      "Ivan Nikolayevich Kramskoy",
+      "Ivan Nikolaevič Kramskoj",
+      "Ivan Nikolaevich Kramskoy",
+      "Iwan Nikolajewitsch Kramskoj",
+      "Ivan Nikolaevich Kramskoĭ",
+      "I. N. Kramskoĭ",
+      "Ivan Nikolaevitch Kramskoi",
+      "Ivan Nikolayevich Kramskoi"
+    ],
+    "wikidataId": "Q207758",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ivan_Kramsko%C3%AF",
+    "ulanId": "500013121",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan%20Nikolayevich%20Kramskoi%20-%20Self-portrait%2C%201867.jpg?width=1200",
+    "naissance": "1837-05-27",
+    "deces": "1887-03-24",
+    "villeNaissance": "Ostrogojsk",
+    "paysNaissance": "Russie",
+    "nationalites": [
+      "Russie"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Réalisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Ivan Kramskoï"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1837,
+    "anneeDeces": 1887,
+    "oeuvresIds": [
+      "Q1217003",
+      "Q124326591",
+      "Q16672456",
+      "Q16685049",
+      "Q2354080",
+      "Q24694468",
+      "Q25569595",
+      "Q4318013",
+      "Q4369769",
+      "Q4426802",
+      "Q57288766",
+      "Q57314197",
+      "Q57517453",
+      "Q57586132",
+      "Q58233717",
+      "Q58556243",
+      "Q58821240",
+      "Q7448284"
+    ],
+    "nombreOeuvres": 18,
+    "musees": []
+  },
+  {
+    "id": "jacob-jordaens",
+    "nom": "Jacob Jordaens",
+    "alias": [
+      "Jacques Jordaens",
+      "Jacob Jordaens I",
+      "Jacob (I) Jordaens",
+      "Jacob Jordaens the Elder",
+      "P. Jordaens",
+      "Jacob Jourdains",
+      "Jacob Jordaan",
+      "Jacob Jordanes",
+      "I︠A︡kob Iordans",
+      "Jacob Jordaen",
+      "Jacob Jourdano",
+      "Giordano d'Olanda"
+    ],
+    "wikidataId": "Q270658",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacob_Jordaens",
+    "ulanId": "500012431",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Jordaens%20-%20Zelfportret%20-%20Autoportrait%20-%20Fonds%20Generet%20-%20Koning%20Boudewijnstichting%20-%20Fondation%20Roi%20Baudouin.jpg?width=1200",
+    "naissance": "1593-05-19",
+    "deces": "1678-10-18",
+    "villeNaissance": "Anvers",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Baroque"
+    ],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Jacob Jordaens"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1593,
+    "anneeDeces": 1678,
+    "oeuvresIds": [
+      "Q97667173"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
+    "id": "jacob-philipp-hackert",
+    "nom": "Jacob Philipp Hackert",
+    "alias": [
+      "Jakob Philipp Hackert",
+      "Filip Hackert",
+      "Hackert",
+      "Jacob Philipp Hackaert of Naples",
+      "Philipp Hackert",
+      "Jacob Philipp Hackaert",
+      "Jacob Philipp Hackhaert",
+      "Hackert d'Italie",
+      "Philip Hackert",
+      "Johann Philipp Hackert",
+      "Philipp Jacob Hackert",
+      "Phil. Hackaert"
+    ],
+    "wikidataId": "Q560528",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacob_Philipp_Hackert",
+    "ulanId": "500009300",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob%20Philipp%20Hackert%20by%20Wilhelm%20Titel%201806.jpg?width=1200",
+    "naissance": "1737-09-15",
+    "deces": "1807-04-28",
+    "villeNaissance": "Prenzlau",
+    "paysNaissance": "Allemagne",
+    "nationalites": [
+      "Allemagne"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Classicisme"
+    ],
+    "epoques": [
+      "XVIIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Jacob Philipp Hackert"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1737,
+    "anneeDeces": 1807,
+    "oeuvresIds": [
+      "Q19900867",
+      "Q19938918",
+      "Q19984726",
+      "Q21716453",
+      "Q27971272",
+      "Q50105805",
+      "Q50109462",
+      "Q60475162",
+      "Q71030974"
+    ],
+    "nombreOeuvres": 9,
+    "musees": []
   },
   {
     "id": "jacob-van-ruisdael",
@@ -15555,6 +18786,45 @@ export const ARTISTES: Artiste[] = [
         "nombre": 2
       }
     ]
+  },
+  {
+    "id": "jean-delville",
+    "nom": "Jean Delville",
+    "alias": [],
+    "wikidataId": "Q1395469",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_Delville",
+    "ulanId": "500027312",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20de%20Jean%20Delville.png?width=1200",
+    "naissance": "1867-01-19",
+    "deces": "1953-01-19",
+    "villeNaissance": "Louvain",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Symbolisme"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Jean Delville"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1867,
+    "anneeDeces": 1953,
+    "oeuvresIds": [
+      "Q131342256",
+      "Q61664925"
+    ],
+    "nombreOeuvres": 2,
+    "musees": []
   },
   {
     "id": "jean-emile-laboureur",
@@ -17205,6 +20475,61 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "johann-heinrich-fussli",
+    "nom": "Johann Heinrich Füssli",
+    "alias": [
+      "Fuseli",
+      "Heinrich Füssli",
+      "Henry Fuseli",
+      "Hans Heinrich Füssli",
+      "Heinrich (III) Füssli",
+      "Johann Heinrich Füssly",
+      "Johann Heinrich Fuseli",
+      "Henri Fusseli",
+      "Johann Heinrich Fusslin",
+      "Henry Fuessli",
+      "R. A. Henry Fuseli",
+      "Jean-Henri Fuseli"
+    ],
+    "wikidataId": "Q122382",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Johann_Heinrich_F%C3%BCssli",
+    "ulanId": "500115235",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20fuseli%20por%20James%20Northcote%201778.jpg?width=1200",
+    "naissance": "1741-02-07",
+    "deces": "1825-04-16",
+    "villeNaissance": "Zurich",
+    "paysNaissance": "Suisse",
+    "nationalites": [
+      "Suisse",
+      "Royaume-Uni"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Romantisme",
+      "Néo-classicisme"
+    ],
+    "epoques": [
+      "XVIIIe siècle",
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Johann Heinrich Füssli"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1741,
+    "anneeDeces": 1825,
+    "oeuvresIds": [
+      "Q2317837",
+      "Q61893796"
+    ],
+    "nombreOeuvres": 2,
+    "musees": []
+  },
+  {
     "id": "johannes-vermeer",
     "nom": "Johannes Vermeer",
     "alias": [
@@ -17283,6 +20608,52 @@ export const ARTISTES: Artiste[] = [
         "nombre": 2
       }
     ]
+  },
+  {
+    "id": "john-collier",
+    "nom": "John Collier",
+    "alias": [
+      "John Maler Collier",
+      "Hon. Collier",
+      "John, Hon. Collier",
+      "Hon. John Collier",
+      "John Collier (1850-1934)",
+      "The Hon. John Collier",
+      "John II Collier"
+    ],
+    "wikidataId": "Q453972",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Collier",
+    "ulanId": "500032470",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Collier%2C%20Marian%20-%20Portrait%20of%20John%20Collier%20-%20circa%201882-1883.jpg?width=1200",
+    "naissance": "1850-01-27",
+    "deces": "1934-04-11",
+    "villeNaissance": "Londres",
+    "paysNaissance": "Royaume-Uni",
+    "nationalites": [
+      "Royaume-Uni"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Pré-raphaélisme"
+    ],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "John Collier"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1850,
+    "anneeDeces": 1934,
+    "oeuvresIds": [
+      "Q17300273"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
   },
   {
     "id": "john-constable",
@@ -17457,6 +20828,144 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "john-frederick-lewis",
+    "nom": "John Frederick Lewis",
+    "alias": [
+      "J. F. Lewis",
+      "John Frederick Lewis (1805-1876)",
+      "Spanish Lewis",
+      "John Lewis"
+    ],
+    "wikidataId": "Q1391078",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Frederick_Lewis",
+    "ulanId": "500007820",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Frederick%20Lewis%20by%20Sir%20William%20Boxall.jpg?width=1200",
+    "naissance": "1805-07-14",
+    "deces": "1876-08-15",
+    "villeNaissance": "Londres",
+    "paysNaissance": "Royaume-Uni",
+    "nationalites": [
+      "Royaume-Uni"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Orientalisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "John Frederick Lewis"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1805,
+    "anneeDeces": 1876,
+    "oeuvresIds": [
+      "Q119081133",
+      "Q119117759",
+      "Q119752008",
+      "Q119891345",
+      "Q16038717",
+      "Q1659359",
+      "Q19923987",
+      "Q19923990",
+      "Q19923996",
+      "Q23739178",
+      "Q23760211",
+      "Q28533255",
+      "Q28533570",
+      "Q28539527",
+      "Q28554484",
+      "Q50820198",
+      "Q98146076",
+      "Q98148009"
+    ],
+    "nombreOeuvres": 18,
+    "musees": [
+      {
+        "id": "national-gallery",
+        "nombre": 3
+      }
+    ]
+  },
+  {
+    "id": "john-martin",
+    "nom": "John Martin",
+    "alias": [
+      "John Martin I",
+      "John, I Martin",
+      "J. Martin",
+      "Martin",
+      "Jonathan Martin",
+      "John Martin (painter)"
+    ],
+    "wikidataId": "Q937096",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Martin",
+    "ulanId": "500023063",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Martin%20by%20Henry%20Warren.jpg?width=1200",
+    "naissance": "1789-07-19",
+    "deces": "1854-02-17",
+    "villeNaissance": "Haydon Bridge",
+    "paysNaissance": "Royaume-Uni",
+    "nationalites": [
+      "Royaume-Uni"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques",
+      "Arts décoratifs",
+      "Architecture"
+    ],
+    "mouvements": [
+      "Romantisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "John Martin"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1789,
+    "anneeDeces": 1854,
+    "oeuvresIds": [
+      "Q106805270",
+      "Q130260356",
+      "Q16934315",
+      "Q18685516",
+      "Q18939074",
+      "Q20183897",
+      "Q20197079",
+      "Q20354444",
+      "Q20354585",
+      "Q20354594",
+      "Q20354600",
+      "Q20354730",
+      "Q20354732",
+      "Q20354735",
+      "Q20354793",
+      "Q23701367",
+      "Q23734067",
+      "Q30557635",
+      "Q4884677",
+      "Q6748553",
+      "Q7397516",
+      "Q7732151"
+    ],
+    "nombreOeuvres": 22,
+    "musees": [
+      {
+        "id": "national-gallery",
+        "nombre": 4
+      }
+    ]
+  },
+  {
     "id": "john-rathbone",
     "nom": "John Rathbone",
     "alias": [
@@ -17614,6 +21123,65 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "john-trumbull",
+    "nom": "John Trumbull",
+    "alias": [
+      "Trumbull",
+      "Trumbul",
+      "John Tumbull",
+      "Esq. John Trumbull",
+      "John Trumbull Esq",
+      "J. Trumbull",
+      "Tumbull",
+      "Trumbule",
+      "Col. Trumbull"
+    ],
+    "wikidataId": "Q369263",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Trumbull",
+    "ulanId": "500016000",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self%20Portrait%20by%20John%20Trumbull%20circa%201802.jpeg?width=1200",
+    "naissance": "1756-06-06",
+    "deces": "1843-11-10",
+    "villeNaissance": "Lebanon",
+    "paysNaissance": "États-Unis",
+    "nationalites": [
+      "États-Unis"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Architecture"
+    ],
+    "mouvements": [
+      "Romantisme"
+    ],
+    "epoques": [
+      "XVIIIe siècle",
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "John Trumbull"
+    ],
+    "region": "Amériques",
+    "anneeNaissance": 1756,
+    "anneeDeces": 1843,
+    "oeuvresIds": [
+      "Q106856413",
+      "Q19924921",
+      "Q19925424",
+      "Q20179908",
+      "Q28796812",
+      "Q28796814",
+      "Q3173195",
+      "Q3212180",
+      "Q49281240",
+      "Q49281539",
+      "Q7646706"
+    ],
+    "nombreOeuvres": 11,
+    "musees": []
+  },
+  {
     "id": "john-william-waterhouse",
     "nom": "John William Waterhouse",
     "alias": [
@@ -17694,6 +21262,56 @@ export const ARTISTES: Artiste[] = [
         "nombre": 4
       }
     ]
+  },
+  {
+    "id": "joos-de-momper",
+    "nom": "Joos de Momper",
+    "alias": [
+      "Joos de Momper II",
+      "Joos de (II) Momper",
+      "Monsù Mamper Fiamengo",
+      "Joos II de Momper",
+      "Joeys Momper",
+      "Joos de, the younger Momper",
+      "Joos Momper",
+      "Momport of Italy",
+      "Joos de, the younger Mompart",
+      "Joes de, II Momper",
+      "Joes Momper",
+      "Joos de, the younger Montper"
+    ],
+    "wikidataId": "Q560548",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Joos_de_Momper",
+    "ulanId": "500029526",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dyck%20Anthonis%20van%20-%20Etching%20of%20Joost%20de%20Momper%20the%20Younger%2C%20fifth%20state%20-%20circa%201632%20to%201641.jpg?width=1200",
+    "naissance": "1564",
+    "deces": "1635-02-05",
+    "villeNaissance": "Anvers",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XVIe siècle",
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Joos de Momper"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1564,
+    "anneeDeces": 1635,
+    "oeuvresIds": [
+      "Q7766701"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
   },
   {
     "id": "joos-van-cleve",
@@ -17843,6 +21461,72 @@ export const ARTISTES: Artiste[] = [
     "musees": [
       {
         "id": "national-gallery",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "joseph-marie-vien",
+    "nom": "Joseph-Marie Vien",
+    "alias": [
+      "Joseph Vien",
+      "Marie-Joseph Vien",
+      "Vien père",
+      "Joseph Marie, Comte Vien",
+      "Joseph Marie, I Vien",
+      "Joseph-Marie, the elder Vien",
+      "Joseph-Marie Vien the Elder",
+      "Joseph Marie le Vien",
+      "J. Marie Vien",
+      "le Vien",
+      "M. Vien. Fait à Rome",
+      "Vien"
+    ],
+    "wikidataId": "Q647934",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Joseph-Marie_Vien",
+    "ulanId": "500018830",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JMVien.jpg?width=1200",
+    "naissance": "1716-06-18",
+    "deces": "1809-03-27",
+    "villeNaissance": "Montpellier",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XVIIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Joseph-Marie Vien"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1716,
+    "anneeDeces": 1809,
+    "oeuvresIds": [
+      "Q115673670",
+      "Q115748709",
+      "Q131468734",
+      "Q15648184",
+      "Q17583496",
+      "Q19005358",
+      "Q29214708",
+      "Q3208356",
+      "Q81759335",
+      "Q92998752"
+    ],
+    "nombreOeuvres": 10,
+    "musees": [
+      {
+        "id": "musee-des-augustins-de-toulouse",
+        "nombre": 1
+      },
+      {
+        "id": "musee-des-beaux-arts-de-reims",
         "nombre": 1
       }
     ]
@@ -18008,6 +21692,56 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "juan-bautista-martinez-del-mazo",
+    "nom": "Juan Bautista Martínez del Mazo",
+    "alias": [
+      "Juan del Mazo",
+      "Juan Bautista del Mazo Martínez",
+      "Juan Bautista del Mazo",
+      "Juan Baup. ta del mazo",
+      "Ju. o Bap. ta del maço",
+      "Ju. o Bap. ta maço",
+      "Juan Bautista Martínez del Maço",
+      "Juan Martínez del Mazo",
+      "Juan Baptiste Del Mazo",
+      "Juan B. Del Mazo",
+      "Jean Baptiste Del Mazo",
+      "Mazo"
+    ],
+    "wikidataId": "Q771658",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Juan_Bautista_Mart%C3%ADnez_del_Mazo",
+    "ulanId": "500031769",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20familia%20del%20pintor%20Juan%20Bautista%20Mart%C3%ADnez%20del%20Mazo.jpg?width=1200",
+    "naissance": "1612",
+    "deces": "1667-02-10",
+    "villeNaissance": "Cuenca",
+    "paysNaissance": "Espagne",
+    "nationalites": [
+      "Espagne"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Baroque"
+    ],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Juan Bautista Martínez del Mazo"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1612,
+    "anneeDeces": 1667,
+    "oeuvresIds": [
+      "Q1130759"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
   },
   {
     "id": "juan-gris",
@@ -18385,6 +22119,64 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "kasimir-malevitch",
+    "nom": "Kasimir Malevitch",
+    "alias": [
+      "Kazimir Malevich",
+      "Malévitch",
+      "Malevich",
+      "Casimir Malévitch",
+      "Kazimierz Malewicz",
+      "Kazimir Malevitch",
+      "Kazymyr Malevych",
+      "Kazymyr Severynovych Malevych",
+      "Kazimir Severinovich Malevich"
+    ],
+    "nomNaissance": "Казиміръ Малевичъ",
+    "wikidataId": "Q130777",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Kasimir_Malevitch",
+    "ulanId": "500004959",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Casimir%20Malevich%20photo.jpg?width=1200",
+    "naissance": "1879-02-11",
+    "deces": "1935-05-15",
+    "villeNaissance": "Kiev",
+    "paysNaissance": "Ukraine",
+    "nationalites": [
+      "Ukraine"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Arts graphiques",
+      "Arts décoratifs"
+    ],
+    "mouvements": [
+      "Suprématisme",
+      "Constructivisme"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Kasimir Malevitch"
+    ],
+    "anneeNaissance": 1879,
+    "anneeDeces": 1935,
+    "oeuvresIds": [
+      "Q1170315",
+      "Q1523506",
+      "Q17086791",
+      "Q18112999",
+      "Q21086420",
+      "Q28914341",
+      "Q4518897",
+      "Q579455"
+    ],
+    "nombreOeuvres": 8,
+    "musees": []
+  },
+  {
     "id": "kawamura-kiyoo",
     "nom": "Kawamura Kiyoo",
     "alias": [
@@ -18500,6 +22292,92 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "le-bernin",
+    "nom": "Le Bernin",
+    "alias": [
+      "Gianlorenzo Bernini",
+      "Bernin",
+      "Cavaliere Bernini",
+      "Gian Lorenzo Bernini",
+      "Bernini",
+      "Cav.O Bernino",
+      "Cavaliere Bernino",
+      "Giov. Lorenzo Bernini",
+      "Gian Bernini",
+      "le Chev. Bernin",
+      "C. Bernin",
+      "cav.re Bernini"
+    ],
+    "wikidataId": "Q160538",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Le_Bernin",
+    "ulanId": "500032022",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gian%20Lorenzo%20Bernini%2C%20self-portrait%2C%20c1623.jpg?width=1200",
+    "naissance": "1598-12-07",
+    "deces": "1680-11-28",
+    "villeNaissance": "Naples",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Sculpture",
+      "Peinture",
+      "Architecture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Baroque"
+    ],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Le Bernin"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1598,
+    "anneeDeces": 1680,
+    "oeuvresIds": [
+      "Q1333433",
+      "Q15206103",
+      "Q1566690",
+      "Q16060269",
+      "Q16060299",
+      "Q1808677",
+      "Q19571152",
+      "Q2352789",
+      "Q2439030",
+      "Q2755218",
+      "Q29600886",
+      "Q3497625",
+      "Q3647645",
+      "Q3647650",
+      "Q3733361",
+      "Q4656688",
+      "Q4945054",
+      "Q5002061",
+      "Q5002063",
+      "Q5002065",
+      "Q5002067",
+      "Q5002075",
+      "Q5212750",
+      "Q6777716",
+      "Q6807341",
+      "Q733893",
+      "Q7401650",
+      "Q7402408",
+      "Q7591669",
+      "Q7604478",
+      "Q766487",
+      "Q7772874",
+      "Q7848306",
+      "Q945850"
+    ],
+    "nombreOeuvres": 34,
+    "musees": []
   },
   {
     "id": "le-caravage",
@@ -19084,6 +22962,53 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "leon-spilliaert",
+    "nom": "Léon Spilliaert",
+    "alias": [
+      "Leontius Petrus Ludovicus Spilliaert"
+    ],
+    "wikidataId": "Q1394505",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/L%C3%A9on_Spilliaert",
+    "ulanId": "500018978",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20L%C3%A9on%20Spilliaert.jpg?width=1200",
+    "naissance": "1881-07-28",
+    "deces": "1946-11-23",
+    "villeNaissance": "Ostende",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Expressionnisme",
+      "Symbolisme"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Léon Spilliaert"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1881,
+    "anneeDeces": 1946,
+    "oeuvresIds": [
+      "Q20200601",
+      "Q20891801",
+      "Q21648031",
+      "Q22247533",
+      "Q22274442",
+      "Q47498728",
+      "Q57080618"
+    ],
+    "nombreOeuvres": 7,
+    "musees": []
   },
   {
     "id": "leon-francois-comerre",
@@ -19904,6 +23829,57 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "lucas-cranach-le-jeune",
+    "nom": "Lucas Cranach le Jeune",
+    "alias": [
+      "Lucas Cranach II",
+      "Lucas (II) Cranach",
+      "the younger Lucas Cranach",
+      "Lucas, the younger Cranach",
+      "Lucas Cranach",
+      "Lucas Cranach The Younger",
+      "Cranach der Jüngere",
+      "Lucas, d. J. Cranach",
+      "jun. Lucas Cranach",
+      "Lucas Cranach D. Jung.",
+      "Lucas Cranach d. Jüngere",
+      "Lucas d. Jüngere Cranach"
+    ],
+    "wikidataId": "Q170339",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Lucas_Cranach_le_Jeune",
+    "ulanId": "500017755",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20Cranach%20d.J.%20-%20Das%20Abendmahl%2C%20Ausschnitt%20mit%20Mundschenk%20(Johanniskirche%20Dessau).jpg?width=1200",
+    "naissance": "1515-10-04",
+    "deces": "1586-01-25",
+    "villeNaissance": "Wittemberg",
+    "paysNaissance": "Allemagne",
+    "nationalites": [
+      "Allemagne"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Renaissance en Europe du Nord"
+    ],
+    "epoques": [
+      "XVIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Lucas Cranach le Jeune"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1515,
+    "anneeDeces": 1586,
+    "oeuvresIds": [
+      "Q3937596"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
     "id": "lucien-simon",
     "nom": "Lucien Simon",
     "alias": [
@@ -20033,6 +24009,48 @@ export const ARTISTES: Artiste[] = [
         "nombre": 3
       }
     ]
+  },
+  {
+    "id": "maitre-de-flemalle",
+    "nom": "Maître de Flémalle",
+    "alias": [
+      "Master of the Merode Triptych",
+      "Master of Flemalle",
+      "Meister von Flémalle",
+      "Maître de l'autel de Mérode",
+      "Flémalle",
+      "Master of Mérode",
+      "Der Meister von Flemalle"
+    ],
+    "wikidataId": "Q653719",
+    "naissance": "1400",
+    "deces": "1500",
+    "datesApproximatives": true,
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Primitifs flamands"
+    ],
+    "epoques": [
+      "XVe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Maître de Flémalle"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1400,
+    "anneeDeces": 1500,
+    "oeuvresIds": [
+      "Q18508785",
+      "Q18508794"
+    ],
+    "nombreOeuvres": 2,
+    "musees": []
   },
   {
     "id": "maitre-de-la-madone-andre",
@@ -20437,6 +24455,97 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "marie-guillemine-benoist",
+    "nom": "Marie-Guillemine Benoist",
+    "alias": [
+      "Marie-Guillemine de Laville-Leroux",
+      "Marie-Guillemine Laville-Leroux",
+      "Marie Guilhelmine Benoist",
+      "Marie Guilhemine Benoist",
+      "Marie Benoist",
+      "Mme Benoist",
+      "Marie Laville-Leroux",
+      "Marie-Guillemine née Leroulx-Delaville",
+      "Marie Guilhelmine Benoits",
+      "Marie Guilhelmine Benoit",
+      "Marie-Guillemine Leroulx-Delaville",
+      "Marie Guilhelmine De Laville-Leroux"
+    ],
+    "nomNaissance": "Marie-Guillemine de Laville-Leroux",
+    "wikidataId": "Q118810",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Marie-Guillemine_Benoist",
+    "ulanId": "500017979",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie-Guillemine%20Benoist%20-%20Self-portrait%2C%201786.jpg?width=1200",
+    "naissance": "1768-12-18",
+    "deces": "1826-10-08",
+    "villeNaissance": "Paris",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Néo-classicisme"
+    ],
+    "epoques": [
+      "XVIIIe siècle",
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Marie-Guillemine Benoist"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1768,
+    "anneeDeces": 1826,
+    "oeuvresIds": [
+      "Q1923320",
+      "Q23039042"
+    ],
+    "nombreOeuvres": 2,
+    "musees": []
+  },
+  {
+    "id": "martha-stettler",
+    "nom": "Martha Stettler",
+    "alias": [
+      "Marthe Stettler"
+    ],
+    "nomNaissance": "Adelheid Fanny Martha Stettler",
+    "wikidataId": "Q2654919",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Martha_Stettler",
+    "ulanId": "500010086",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martha%20stettler%20Alice%20dannenberg%201894.jpg?width=1200",
+    "naissance": "1870-09-25",
+    "deces": "1945-12-16",
+    "villeNaissance": "Berne",
+    "paysNaissance": "Suisse",
+    "nationalites": [
+      "Suisse"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Martha Stettler"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1870,
+    "anneeDeces": 1945,
+    "oeuvresIds": [
+      "Q22063694"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
     "id": "martin-rico",
     "nom": "Martín Rico",
     "alias": [
@@ -20796,6 +24905,72 @@ export const ARTISTES: Artiste[] = [
     "musees": [
       {
         "id": "art-institute-of-chicago",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "maurice-quentin-de-la-tour",
+    "nom": "Maurice-Quentin de La Tour",
+    "alias": [
+      "Maurice Quentin Delatour",
+      "Quentin de La Tour",
+      "Maurice Quentin de Latour",
+      "Quentin de Latour",
+      "Maurice-Quentin de Delatour",
+      "Maurice de la Tour",
+      "Maurice Quentin Latour",
+      "M. E., de La Tour",
+      "Maurice Quentin La Tour",
+      "M. de la Tour",
+      "Latour",
+      "de la Tour"
+    ],
+    "wikidataId": "Q314655",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Maurice-Quentin_de_La_Tour",
+    "ulanId": "500001160",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20de%20La%20Tour.jpg?width=1200",
+    "naissance": "1704-09-05",
+    "deces": "1788-02-17",
+    "villeNaissance": "Saint-Quentin",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Rococo"
+    ],
+    "epoques": [
+      "XVIIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Maurice-Quentin de La Tour"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1704,
+    "anneeDeces": 1788,
+    "oeuvresIds": [
+      "Q104372712",
+      "Q122068870",
+      "Q122149329",
+      "Q20181182",
+      "Q31607",
+      "Q34785293",
+      "Q71828572"
+    ],
+    "nombreOeuvres": 7,
+    "musees": [
+      {
+        "id": "musee-carnavalet",
+        "nombre": 1
+      },
+      {
+        "id": "musee-cognacq-jay",
         "nombre": 1
       }
     ]
@@ -21173,6 +25348,43 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "monogrammiste-de-brunswick",
+    "nom": "Monogrammiste de Brunswick",
+    "alias": [
+      "Master of the Brunswick Monogram",
+      "Braunschweig Monogrammist",
+      "Brunswick Monogrammist"
+    ],
+    "wikidataId": "Q541119",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Monogrammiste_de_Brunswick",
+    "ulanId": "500005311",
+    "naissance": "1501",
+    "deces": "1600",
+    "datesApproximatives": true,
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XVIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Monogrammiste de Brunswick"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1501,
+    "anneeDeces": 1600,
+    "oeuvresIds": [
+      "Q17324382"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
   },
   {
     "id": "nelie-jacquemart",
@@ -21756,6 +25968,61 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "pablo-picasso",
+    "nom": "Pablo Picasso",
+    "alias": [
+      "Pablo Diego Francisco de Paula Nepomuceno Cipriano de la Santisíma Trinidad Ruiz y Picasso",
+      "Pablo Diego José Francisco de Paula Juan Nepomuceno Crispín Crispiniano de la Santissima Trinidad Ruiz Blasco Picasso",
+      "Pablo Diego José Francisco de Paula Juan Nepomuceno Crispín Crispiniano de la Santísima Trinidad María de los Remedios Alarcón y Herrera Ruiz Picasso",
+      "Pablo Ruys",
+      "P. Picasso",
+      "Pablo Ruys Picasso",
+      "Pablo Diego José Francisco de Paula Juan Nepomuceno Cipriano de la Santísima Trinidad Ruiz Picasso",
+      "Pablo Diego José Francisco de Paula Juan Nepomuceno Crispín Cipriano de la Santísima Trinidad María de los Remedios Alarcón y Herrera Ruiz Picasso",
+      "Pablo Ruiz",
+      "Pablo Ruiz y Picasso"
+    ],
+    "nomNaissance": "Pablo Diego José Francisco de Paula Juan Nepomuceno María de los Remedios Cipriano de la Santísima Trinidad Ruiz y Picasso",
+    "wikidataId": "Q5593",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pablo_Picasso",
+    "ulanId": "500009666",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo%20picasso%201.jpg?width=1200",
+    "naissance": "1881-10-25",
+    "deces": "1973-04-08",
+    "villeNaissance": "Malaga",
+    "paysNaissance": "Espagne",
+    "nationalites": [
+      "Espagne"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Sculpture",
+      "Arts graphiques",
+      "Arts décoratifs",
+      "Photographie"
+    ],
+    "mouvements": [
+      "Cubisme",
+      "Surréalisme",
+      "Post-impressionnisme"
+    ],
+    "epoques": [
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Pablo Picasso"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1881,
+    "anneeDeces": 1973,
+    "oeuvresIds": [
+      "Q175036"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
   },
   {
     "id": "palma-le-vieux",
@@ -22847,6 +27114,62 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "peder-m-rk-m-nsted",
+    "nom": "Peder Mørk Mønsted",
+    "alias": [
+      "Peder Mønsted",
+      "Peter Mönsted",
+      "Peder Moensted",
+      "Peter Moensted",
+      "Peder Monstedt"
+    ],
+    "wikidataId": "Q448207",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Peder_M%C3%B8rk_M%C3%B8nsted",
+    "ulanId": "500048160",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigvard%20Hansen%20-%20Maleren%20Peder%20M%C3%B8nsted%20ved%20staffeliet%20-%201895.png?width=1200",
+    "naissance": "1859-12-10",
+    "deces": "1941-06-20",
+    "villeNaissance": "Grenå",
+    "paysNaissance": "Danemark",
+    "nationalites": [
+      "Danemark"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Peder Mørk Mønsted"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1859,
+    "anneeDeces": 1941,
+    "oeuvresIds": [
+      "Q105285043",
+      "Q105468779",
+      "Q118451837",
+      "Q123680205",
+      "Q137782951",
+      "Q137783244",
+      "Q137792073",
+      "Q137796694",
+      "Q137796742",
+      "Q137801288",
+      "Q137801356",
+      "Q137801398",
+      "Q137806791",
+      "Q137806850",
+      "Q137861001"
+    ],
+    "nombreOeuvres": 15,
+    "musees": []
+  },
+  {
     "id": "peder-severin-kr-yer",
     "nom": "Peder Severin Krøyer",
     "alias": [
@@ -23829,6 +28152,121 @@ export const ARTISTES: Artiste[] = [
     "musees": [
       {
         "id": "national-gallery",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "pieter-brueghel-le-jeune",
+    "nom": "Pieter Brueghel le Jeune",
+    "alias": [
+      "Pieter Brueghel II",
+      "Pieter II Brueghel",
+      "Brueghel d'Enfer",
+      "Peter Petersz Brueghel the Young",
+      "Brughel d'Enfer",
+      "Pieter, the younger Bruguel",
+      "Hellish Breughel",
+      "Pieter, the younger Brughell",
+      "Pieter Bruegel",
+      "Pieter, the younger Bruegel",
+      "Peter, the younger Breughel",
+      "Pieter II Breugel"
+    ],
+    "wikidataId": "Q255828",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pieter_Brueghel_le_Jeune",
+    "ulanId": "500023420",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Dyck%20Pieter%20Brueghel%20the%20Younger.jpg?width=1200",
+    "naissance": "1564",
+    "deces": "1638",
+    "villeNaissance": "Bruxelles",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XVIe siècle",
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Pieter Brueghel le Jeune"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1564,
+    "anneeDeces": 1638,
+    "oeuvresIds": [
+      "Q123933696",
+      "Q60649455"
+    ],
+    "nombreOeuvres": 2,
+    "musees": [
+      {
+        "id": "palais-des-beaux-arts-de-lille",
+        "nombre": 1
+      }
+    ]
+  },
+  {
+    "id": "pieter-claesz",
+    "nom": "Pieter Claesz",
+    "alias": [
+      "Claesz. Pieter",
+      "Pieter Claasz",
+      "Claes Pieters",
+      "Pieter Claes",
+      "Pieter Claessen",
+      "Pieter Claass",
+      "Pieter claezs",
+      "Pieter Clasien",
+      "P. Classen",
+      "Piter Classen",
+      "Pr. Claes",
+      "Pieter Claese"
+    ],
+    "wikidataId": "Q354832",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pieter_Claesz",
+    "ulanId": "500115282",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Claesz.%20-%20Still%20Life%20with%20a%20Self-portrait%20(Self-portrait%20in%20glass%20ball).jpg?width=1200",
+    "naissance": "1596",
+    "deces": "1660",
+    "datesApproximatives": true,
+    "villeNaissance": "Berchem",
+    "paysNaissance": "Belgique",
+    "nationalites": [
+      "Belgique",
+      "Pays-Bas"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Age d’or de l’art hollandais"
+    ],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Pieter Claesz"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1596,
+    "anneeDeces": 1660,
+    "oeuvresIds": [
+      "Q113685854",
+      "Q17276208",
+      "Q20268602"
+    ],
+    "nombreOeuvres": 3,
+    "musees": [
+      {
+        "id": "art-institute-of-chicago",
         "nombre": 1
       }
     ]
@@ -25107,6 +29545,52 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "santiago-rusinol",
+    "nom": "Santiago Rusiñol",
+    "alias": [
+      "Santiago Russinyol i Prats",
+      "Santiago Russinyol",
+      "Rusinol",
+      "Santiago Rusiñol Y Prats",
+      "Rusinol S.",
+      "Santiago Rusiñol Prats",
+      "Santiago Rusiñol i Prats"
+    ],
+    "nomNaissance": "Santiago Rusiñol i Prats",
+    "wikidataId": "Q366930",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Santiago_Rusi%C3%B1ol",
+    "ulanId": "500028749",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Santiago%20Rusi%C3%B1ol%2C%20de%20Kaulak.jpg?width=1200",
+    "naissance": "1861-02-25",
+    "deces": "1931-06-13",
+    "villeNaissance": "Barcelone",
+    "paysNaissance": "Espagne",
+    "nationalites": [
+      "Espagne"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Santiago Rusiñol"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1861,
+    "anneeDeces": 1931,
+    "oeuvresIds": [
+      "Q109587407",
+      "Q23935139"
+    ],
+    "nombreOeuvres": 2,
+    "musees": []
+  },
+  {
     "id": "sebastiano-del-piombo",
     "nom": "Sebastiano del Piombo",
     "alias": [
@@ -25202,6 +29686,67 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "sofonisba-anguissola",
+    "nom": "Sofonisba Anguissola",
+    "alias": [
+      "Sophonisbes Anguisola villagran",
+      "Moncada Angosciola toledo",
+      "Lomellino Sofonisba Anguissola",
+      "Sofonisba Anguisciola",
+      "Sofonisba Angosciola",
+      "Sofonisba de Moncada",
+      "Lomellino Sofonisba Angosciola",
+      "Sophonisba Angosciola",
+      "Moncada Anguisciola",
+      "Moncada Angussola",
+      "Moncada Anguissola",
+      "Sofonisba Lomellino"
+    ],
+    "wikidataId": "Q236038",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Sofonisba_Anguissola",
+    "ulanId": "500115561",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sofonisba%20Anguissola%2C%20Selvportr%C3%A6t%20ved%20staffeliet%2C%201556%2C%20Museum%20Castle%20in%20%C5%81a%C5%84cut.jpg?width=1200",
+    "naissance": "1532",
+    "deces": "1625-11-16",
+    "villeNaissance": "Crémone",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Maniérisme",
+      "Renaissance"
+    ],
+    "epoques": [
+      "XVIe siècle",
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Sofonisba Anguissola"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1532,
+    "anneeDeces": 1625,
+    "oeuvresIds": [
+      "Q15974358",
+      "Q23008305",
+      "Q23009844",
+      "Q23010333",
+      "Q23011388",
+      "Q23012270",
+      "Q23015472",
+      "Q23048746",
+      "Q3630761",
+      "Q98232301"
+    ],
+    "nombreOeuvres": 10,
+    "musees": []
   },
   {
     "id": "suzanne-valadon",
@@ -25321,6 +29866,47 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "taddeo-gaddi",
+    "nom": "Taddeo Gaddi",
+    "alias": [
+      "Taddeus Gaddi de Florentia",
+      "Taddeo di Gaddo Gaddi",
+      "Gaddi",
+      "Schüler von Giotto Taddeo Gaddi"
+    ],
+    "wikidataId": "Q315835",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Taddeo_Gaddi",
+    "ulanId": "500115669",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerchia%20dell'angelico%2C%20ritratto%20dei%20pittori%20taddeo%2C%20gaddo%20e%20agnolo%20gaddi%20(probabilmente%20un'insegna%20di%20bottega)%2C%201440-50%20ca.%2002.jpg?width=1200",
+    "naissance": "1300",
+    "deces": "1366",
+    "villeNaissance": "Florence",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Architecture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "Moyen Âge"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Taddeo Gaddi"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1300,
+    "anneeDeces": 1366,
+    "oeuvresIds": [
+      "Q116955599"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
     "id": "theo-van-rysselberghe",
     "nom": "Théo Van Rysselberghe",
     "alias": [
@@ -25435,6 +30021,74 @@ export const ARTISTES: Artiste[] = [
       {
         "id": "musee-de-l-histoire-de-france",
         "nombre": 2
+      }
+    ]
+  },
+  {
+    "id": "theodore-gericault",
+    "nom": "Théodore Géricault",
+    "alias": [
+      "Jean Louis André Théodore Géricault",
+      "Gericault",
+      "Louis André Théodore Géricault",
+      "Théodore de Géricault",
+      "Teodor Zheriko",
+      "Jean Louis Andre Theodore Gericaule",
+      "Jean Louis Theodore Gericault",
+      "Jean Louis Andre Gericault",
+      "I. L. Gericault",
+      "Jean Louis Th. Gericault",
+      "Jean Louis Theodor Gericault",
+      "Gericault Jean-Louis Andre-Theodore"
+    ],
+    "nomNaissance": "Jean-Louis André Théodore Géricault",
+    "wikidataId": "Q184212",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault",
+    "ulanId": "500115562",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Horace%20Vernet%2C%20Jean-Louis-Andr%C3%A9-Th%C3%A9odore%20Gericault%2C%20probably%201822%20or%201823%2C%201998.84%2C%20MET.jpg?width=1200",
+    "naissance": "1791-09-26",
+    "deces": "1824-01-26",
+    "villeNaissance": "Rouen",
+    "paysNaissance": "France",
+    "nationalites": [
+      "France"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Arts graphiques",
+      "Sculpture"
+    ],
+    "mouvements": [
+      "Romantisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Théodore Géricault"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1791,
+    "anneeDeces": 1824,
+    "oeuvresIds": [
+      "Q114354399",
+      "Q212616",
+      "Q2459266",
+      "Q29855616",
+      "Q3210764",
+      "Q3611769",
+      "Q429753"
+    ],
+    "nombreOeuvres": 7,
+    "musees": [
+      {
+        "id": "musee-bonnat-helleu",
+        "nombre": 1
+      },
+      {
+        "id": "musee-des-beaux-arts-de-lyon",
+        "nombre": 1
       }
     ]
   },
@@ -26236,6 +30890,52 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "vilhelm-hammersh-i",
+    "nom": "Vilhelm Hammershøi",
+    "alias": [
+      "Vilhelm Hammershi",
+      "Wilhelm Hammershoi",
+      "Wilhelm Hammershi",
+      "Wilhelm Hammershoey",
+      "W. Hammershoi"
+    ],
+    "wikidataId": "Q380706",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Vilhelm_Hammersh%C3%B8i",
+    "ulanId": "500000827",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm%20Hammersh%C3%B8i%2C%20by%20Vilhelm%20Hammersh%C3%B8i.jpg?width=1200",
+    "naissance": "1864-05-15",
+    "deces": "1916-02-13",
+    "villeNaissance": "Copenhague",
+    "paysNaissance": "Danemark",
+    "nationalites": [
+      "Danemark"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Vilhelm Hammershøi"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1864,
+    "anneeDeces": 1916,
+    "oeuvresIds": [
+      "Q18573841",
+      "Q20268319",
+      "Q20354158",
+      "Q20745460",
+      "Q4310524"
+    ],
+    "nombreOeuvres": 5,
+    "musees": []
+  },
+  {
     "id": "vincent-van-gogh",
     "nom": "Vincent van Gogh",
     "alias": [
@@ -26566,6 +31266,53 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "viviano-codazzi",
+    "nom": "Viviano Codazzi",
+    "alias": [
+      "A. Viviani Codazzi",
+      "Viviano Codacci",
+      "Vivano Codazzi",
+      "Vibiano Codazzi",
+      "Viviani di Roma",
+      "Viviale Codazzi",
+      "Viriano Codazzi",
+      "Viano Codazzi",
+      "Viviano Codagora",
+      "Bibiano Codazzi",
+      "Viviani Codazzi",
+      "Viano"
+    ],
+    "wikidataId": "Q2553051",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Viviano_Codazzi",
+    "ulanId": "500006322",
+    "naissance": "1604",
+    "deces": "1670-11-05",
+    "villeNaissance": "Bergame",
+    "paysNaissance": "Italie",
+    "nationalites": [
+      "Italie"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [],
+    "epoques": [
+      "XVIIe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "Viviano Codazzi"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1604,
+    "anneeDeces": 1670,
+    "oeuvresIds": [
+      "Q29017592"
+    ],
+    "nombreOeuvres": 1,
+    "musees": []
+  },
+  {
     "id": "william-blake",
     "nom": "William Blake",
     "alias": [
@@ -26702,6 +31449,49 @@ export const ARTISTES: Artiste[] = [
     ]
   },
   {
+    "id": "william-dyce",
+    "nom": "William Dyce",
+    "alias": [
+      "Dyce",
+      "W. Dyce"
+    ],
+    "wikidataId": "Q2095630",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/William_Dyce",
+    "ulanId": "500026892",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Dyce%207.jpg?width=1200",
+    "naissance": "1806-09-19",
+    "deces": "1864-02-14",
+    "villeNaissance": "Aberdeen",
+    "paysNaissance": "Royaume-Uni",
+    "nationalites": [
+      "Royaume-Uni"
+    ],
+    "disciplines": [
+      "Peinture"
+    ],
+    "mouvements": [
+      "Pré-raphaélisme"
+    ],
+    "epoques": [
+      "XIXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "William Dyce"
+    ],
+    "region": "Europe",
+    "anneeNaissance": 1806,
+    "anneeDeces": 1864,
+    "oeuvresIds": [
+      "Q119072372",
+      "Q19968974",
+      "Q27959762",
+      "Q27959789"
+    ],
+    "nombreOeuvres": 4,
+    "musees": []
+  },
+  {
     "id": "william-hogarth",
     "nom": "William Hogarth",
     "alias": [
@@ -26796,6 +31586,79 @@ export const ARTISTES: Artiste[] = [
         "nombre": 1
       }
     ]
+  },
+  {
+    "id": "william-merritt-chase",
+    "nom": "William Merritt Chase",
+    "alias": [
+      "William Merrit Chase",
+      "William M. Chase",
+      "William Chase",
+      "Wm M. Chase",
+      "Chase William Merritt",
+      "W.M. Chase",
+      "Chase W.M.",
+      "W.M M. Chase"
+    ],
+    "wikidataId": "Q265820",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/William_Merritt_Chase",
+    "ulanId": "500115356",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Merritt%20Chase.jpg?width=1200",
+    "naissance": "1849-11-01",
+    "deces": "1916-10-25",
+    "villeNaissance": "Nineveh",
+    "paysNaissance": "États-Unis",
+    "nationalites": [
+      "États-Unis"
+    ],
+    "disciplines": [
+      "Peinture",
+      "Photographie",
+      "Arts graphiques"
+    ],
+    "mouvements": [
+      "Impressionnisme"
+    ],
+    "epoques": [
+      "XIXe siècle",
+      "XXe siècle"
+    ],
+    "oeuvresIncontournablesIds": [],
+    "nomsCatalogue": [
+      "William Merritt Chase"
+    ],
+    "region": "Amériques",
+    "anneeNaissance": 1849,
+    "anneeDeces": 1916,
+    "oeuvresIds": [
+      "Q104032530",
+      "Q17000146",
+      "Q17038842",
+      "Q19924646",
+      "Q19924651",
+      "Q19924685",
+      "Q19963628",
+      "Q20170971",
+      "Q20170982",
+      "Q20190485",
+      "Q20441598",
+      "Q20441603",
+      "Q20777347",
+      "Q27897413",
+      "Q27897949",
+      "Q28553304",
+      "Q28797264",
+      "Q30089312",
+      "Q31441958",
+      "Q46632407",
+      "Q46938295",
+      "Q5298283",
+      "Q60503334",
+      "Q64576457",
+      "Q97959451"
+    ],
+    "nombreOeuvres": 25,
+    "musees": []
   },
   {
     "id": "william-turner",

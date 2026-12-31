@@ -16,5 +16,23 @@
   "statut": "brouillon",
   "id": "Q17490851",
   "ville": "Paris",
-  "pays": "France"
+  "pays": "France",
+  "analyse": {
+    "version": 3,
+    "ratio": 2.212,
+    "luminosite": 57,
+    "contraste": 18,
+    "saturation": 14,
+    "dominante": "bleu",
+    "couleurs": [
+      {
+        "nom": "bleu",
+        "poids": 0.72
+      },
+      {
+        "nom": "gris",
+        "poids": 0.27
+      }
+    ]
+  }
 }

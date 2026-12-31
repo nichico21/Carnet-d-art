@@ -17,5 +17,23 @@
   "id": "Q21401882",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "39 × 42 cm"
+  "dimensions": "39 × 42 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.119,
+    "luminosite": 28,
+    "contraste": 36,
+    "saturation": 40,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.78
+      },
+      {
+        "nom": "orange",
+        "poids": 0.16
+      }
+    ]
+  }
 }

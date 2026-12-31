@@ -17,5 +17,27 @@
   "id": "Q3873324",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "66 × 82 cm"
+  "dimensions": "66 × 82 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.25,
+    "luminosite": 49,
+    "contraste": 28,
+    "saturation": 15,
+    "dominante": "gris",
+    "couleurs": [
+      {
+        "nom": "gris",
+        "poids": 0.49
+      },
+      {
+        "nom": "bleu",
+        "poids": 0.23
+      },
+      {
+        "nom": "marron",
+        "poids": 0.17
+      }
+    ]
+  }
 }

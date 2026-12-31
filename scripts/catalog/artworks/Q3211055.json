@@ -17,5 +17,31 @@
   "id": "Q3211055",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "124 × 123 cm"
+  "dimensions": "124 × 123 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.975,
+    "luminosite": 43,
+    "contraste": 43,
+    "saturation": 29,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.41
+      },
+      {
+        "nom": "bleu",
+        "poids": 0.22
+      },
+      {
+        "nom": "gris",
+        "poids": 0.15
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.07
+      }
+    ]
+  }
 }

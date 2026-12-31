@@ -17,5 +17,27 @@
   "id": "Q17519113",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "144.8 × 193.7 cm"
+  "dimensions": "144.8 × 193.7 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.263,
+    "luminosite": 27,
+    "contraste": 36,
+    "saturation": 38,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.54
+      },
+      {
+        "nom": "noir",
+        "poids": 0.25
+      },
+      {
+        "nom": "vert",
+        "poids": 0.11
+      }
+    ]
+  }
 }

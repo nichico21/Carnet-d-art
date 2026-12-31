@@ -17,5 +17,23 @@
   "id": "Q219271",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "78.7 × 78.7 cm"
+  "dimensions": "78.7 × 78.7 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.98,
+    "luminosite": 53,
+    "contraste": 42,
+    "saturation": 50,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.6
+      },
+      {
+        "nom": "orange",
+        "poids": 0.3
+      }
+    ]
+  }
 }

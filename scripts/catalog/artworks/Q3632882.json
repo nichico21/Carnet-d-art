@@ -17,5 +17,31 @@
   "id": "Q3632882",
   "ville": "Paris",
   "pays": "France",
-  "dimensions": "60 × 82 cm"
+  "dimensions": "60 × 82 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.374,
+    "luminosite": 49,
+    "contraste": 30,
+    "saturation": 21,
+    "dominante": "bleu",
+    "couleurs": [
+      {
+        "nom": "bleu",
+        "poids": 0.42
+      },
+      {
+        "nom": "gris",
+        "poids": 0.21
+      },
+      {
+        "nom": "marron",
+        "poids": 0.18
+      },
+      {
+        "nom": "vert",
+        "poids": 0.14
+      }
+    ]
+  }
 }

@@ -17,5 +17,31 @@
   "id": "Q552040",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "17.1 × 17.3 cm"
+  "dimensions": "17.1 × 17.3 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 1.01,
+    "luminosite": 38,
+    "contraste": 26,
+    "saturation": 31,
+    "dominante": "bleu",
+    "couleurs": [
+      {
+        "nom": "bleu",
+        "poids": 0.34
+      },
+      {
+        "nom": "marron",
+        "poids": 0.26
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.17
+      },
+      {
+        "nom": "vert",
+        "poids": 0.1
+      }
+    ]
+  }
 }

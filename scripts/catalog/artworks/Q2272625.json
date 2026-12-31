@@ -17,5 +17,31 @@
   "id": "Q2272625",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "143 × 122 cm"
+  "dimensions": "143 × 122 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.865,
+    "luminosite": 37,
+    "contraste": 52,
+    "saturation": 41,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.42
+      },
+      {
+        "nom": "noir",
+        "poids": 0.14
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.11
+      },
+      {
+        "nom": "gris",
+        "poids": 0.11
+      }
+    ]
+  }
 }

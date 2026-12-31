@@ -17,5 +17,31 @@
   "id": "Q1245388",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "27.9 × 22.4 cm"
+  "dimensions": "27.9 × 22.4 cm",
+  "analyse": {
+    "version": 3,
+    "ratio": 0.805,
+    "luminosite": 30,
+    "contraste": 42,
+    "saturation": 34,
+    "dominante": "marron",
+    "couleurs": [
+      {
+        "nom": "marron",
+        "poids": 0.36
+      },
+      {
+        "nom": "noir",
+        "poids": 0.36
+      },
+      {
+        "nom": "bleu",
+        "poids": 0.13
+      },
+      {
+        "nom": "jaune",
+        "poids": 0.1
+      }
+    ]
+  }
 }

@@ -5,7 +5,7 @@ import { colors } from '../theme/colors';
 import { fonts } from '../theme/typography';
 
 /** Le champ de recherche du catalogue : on tape le nom d'une œuvre ou d'un artiste, la liste se réduit au fil de la frappe. */
-export function RechercheOeuvres({ valeur, onChange }: { valeur: string; onChange: (texte: string) => void }) {
+export function RechercheOeuvres({ valeur, onChange, autoFocus }: { valeur: string; onChange: (texte: string) => void; autoFocus?: boolean }) {
   return (
     <View style={styles.champ}>
       <Ionicons name="search" size={18} color={colors.textSecondary} />
@@ -15,6 +15,7 @@ export function RechercheOeuvres({ valeur, onChange }: { valeur: string; onChang
         onChangeText={onChange}
         placeholder="Rechercher une œuvre ou un artiste"
         placeholderTextColor={colors.textSecondary}
+        autoFocus={autoFocus}
         autoCorrect={false}
         autoCapitalize="none"
         returnKeyType="search"

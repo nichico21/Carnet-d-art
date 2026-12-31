@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Animated, Keyboard, Modal, PanResponder, Pressable, ScrollView, StatusBar, StyleSheet, Text, View } from 'react-native';
+import { Animated, Keyboard, Modal, PanResponder, Pressable, ScrollView, StatusBar, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { Image } from 'expo-image';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -49,12 +49,12 @@ interface Props {
   onToggleFavori: () => void;
   onNavigateTab: (tab: string) => void;
   onOuvrirBoutique: (artworkId: string) => void;
-  /** La liste dans laquelle on parcourt les œuvres (celle du catalogue) : si elle est donnée, on passe à l'œuvre suivante ou précédente en balayant l'image. */
+  /** La liste dans laquelle on parcourt les œuvres (celle du catalogue) : si elle est donnée, on passe à l'œuvre suivante ou précédente en balayant la fiche. */
   liste?: readonly Artwork[];
   onChangerOeuvre?: (oeuvre: Artwork) => void;
 }
 
-/** Distance (en points) à partir de laquelle un balayage change d'œuvre. */
+/** Distance (en points) à partir de laquelle un balayage de la fiche change d'œuvre. */
 const SEUIL_BALAYAGE = 70;
 
 export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, onToggleFavori, onNavigateTab, onOuvrirBoutique, liste, onChangerOeuvre }: Props) {
@@ -77,22 +77,33 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
   const ArtisteDetail = composantArtiste();
   const MuseeDetail = composantMusee();
 
-  // Balayer l'image vers la gauche ouvre l'œuvre suivante de la liste, vers la droite la précédente
+  // Balayer la fiche vers la gauche ouvre l'œuvre suivante de la liste, vers la droite la précédente.
+  // Les deux rangées qui défilent horizontalement (les volets, les pastilles des œuvres liées) gardent leur propre défilement.
+  const { width: largeurEcran } = useWindowDimensions();
   const glisse = useRef(new Animated.Value(0)).current;
+  const zoneHorizontale = useRef(false);
+  const largeurRef = useRef(largeurEcran);
+  largeurRef.current = largeurEcran;
   const voisines = useMemo(() => {
-    const aucune = { precedente: null as Artwork | null, suivante: null as Artwork | null, rang: 0, total: 0 };
+    const aucune = { precedente: null as Artwork | null, suivante: null as Artwork | null };
     if (!artwork || !liste) return aucune;
     const i = liste.findIndex((a) => a.id === artwork.id);
     if (i < 0) return aucune;
-    return { precedente: liste[i - 1] ?? null, suivante: liste[i + 1] ?? null, rang: i + 1, total: liste.length };
+    return { precedente: liste[i - 1] ?? null, suivante: liste[i + 1] ?? null };
   }, [artwork, liste]);
   const voisinesRef = useRef(voisines);
   voisinesRef.current = voisines;
   const changerRef = useRef(onChangerOeuvre);
   changerRef.current = onChangerOeuvre;
+  const revenir = () => Animated.spring(glisse, { toValue: 0, useNativeDriver: true }).start();
   const balayage = useRef(
     PanResponder.create({
-      onMoveShouldSetPanResponder: (_e, g) => !!changerRef.current && Math.abs(g.dx) > 14 && Math.abs(g.dx) > 1.6 * Math.abs(g.dy),
+      onStartShouldSetPanResponderCapture: () => {
+        zoneHorizontale.current = false;
+        return false;
+      },
+      onMoveShouldSetPanResponderCapture: (_e, g) =>
+        !!changerRef.current && !zoneHorizontale.current && Math.abs(g.dx) > 16 && Math.abs(g.dx) > 2 * Math.abs(g.dy),
       onPanResponderTerminationRequest: () => false,
       onPanResponderMove: (_e, g) => {
         const v = voisinesRef.current;
@@ -102,17 +113,20 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
       onPanResponderRelease: (_e, g) => {
         const v = voisinesRef.current;
         const assez = Math.abs(g.dx) > SEUIL_BALAYAGE || (Math.abs(g.vx) > 0.6 && Math.abs(g.dx) > 30);
-        const cible = !assez ? null : g.dx < 0 ? v.suivante : v.precedente;
-        if (cible && changerRef.current) {
-          changerRef.current(cible);
-          glisse.setValue(0);
-        } else {
-          Animated.spring(glisse, { toValue: 0, useNativeDriver: true }).start();
+        const vers = g.dx < 0 ? 1 : -1; // 1 : on va à la suivante, la fiche sort par la gauche
+        const cible = !assez ? null : vers === 1 ? v.suivante : v.precedente;
+        if (!cible || !changerRef.current) {
+          revenir();
+          return;
         }
+        // la fiche sort, la nouvelle entre par le côté opposé
+        Animated.timing(glisse, { toValue: -vers * largeurRef.current, duration: 120, useNativeDriver: true }).start(() => {
+          changerRef.current?.(cible);
+          glisse.setValue(vers * largeurRef.current);
+          Animated.timing(glisse, { toValue: 0, duration: 170, useNativeDriver: true }).start();
+        });
       },
-      onPanResponderTerminate: () => {
-        Animated.spring(glisse, { toValue: 0, useNativeDriver: true }).start();
-      },
+      onPanResponderTerminate: () => revenir(),
     }),
   ).current;
 
@@ -192,7 +206,7 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
       case 'Contribution':
         return <ContributionVolet key={a.id} artwork={a} note={note} onChangeNote={onChangeNote} onFocusBloc={remonterVers} />;
       case 'Œuvres liées':
-        return <OeuvresLieesVolet key={a.id} artwork={a} onOuvrir={setOeuvreLiee} />;
+        return <OeuvresLieesVolet key={a.id} artwork={a} onOuvrir={setOeuvreLiee} onToucherRangee={() => (zoneHorizontale.current = true)} />;
       case 'Contenu lié':
         return <ContenuLieVolet artwork={a} onOuvrir={ouvrirContenu} />;
       default:
@@ -204,18 +218,18 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
     <Modal visible={artwork !== null} animationType="slide" onRequestClose={onClose} statusBarTranslucent>
       {artwork && (
         <View style={styles.container}>
-                    <ScrollView ref={defileur} bounces={false} keyboardShouldPersistTaps="handled" onLayout={(e) => setHauteurVue(e.nativeEvent.layout.height)} contentContainerStyle={{ paddingBottom: 32 + clavier }}>
-            <Animated.View {...balayage.panHandlers} style={{ transform: [{ translateX: glisse }] }}>
-              <Hero artwork={artwork} onClose={onClose} favori={favori} onToggleFavori={basculerFavori} nbCollections={idsCollections.length} onRanger={() => setRangement(true)} position={voisines.total > 1 ? `${voisines.rang} / ${voisines.total}` : undefined} />
-            </Animated.View>
+          <Animated.View style={{ flex: 1, transform: [{ translateX: glisse }] }} {...balayage.panHandlers}>
+            <ScrollView ref={defileur} bounces={false} keyboardShouldPersistTaps="handled" onLayout={(e) => setHauteurVue(e.nativeEvent.layout.height)} contentContainerStyle={{ paddingBottom: 32 + clavier }}>
+            <Hero artwork={artwork} onClose={onClose} favori={favori} onToggleFavori={basculerFavori} nbCollections={idsCollections.length} onRanger={() => setRangement(true)} />
             <Entete artwork={artwork} imageArtiste={champ<string>(fiches.artiste, 'imageUrl')} imageMusee={champ<string>(fiches.musee, 'imageUrl')} onArtiste={ouvrirArtiste} onMusee={ouvrirMusee} />
                         <View onLayout={(e) => setHauteurOnglets(e.nativeEvent.layout.height)}>
-              <Onglets actif={onglet} onChange={setOnglet} />
+              <Onglets actif={onglet} onChange={setOnglet} onToucher={() => (zoneHorizontale.current = true)} />
             </View>
                         <View style={{ minHeight: Math.max(0, hauteurVue - hauteurOnglets) }} onLayout={(e) => (yVolet.current = e.nativeEvent.layout.y)}>
               {volet(artwork)}
             </View>
-          </ScrollView>
+            </ScrollView>
+          </Animated.View>
 
           <CustomTabBar
             active="Carnet"
@@ -245,7 +259,7 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
 }
 
 /** L'image de l'œuvre, rien d'autre : les boutons en haut, le cœur en bas à droite, et un toucher pour la voir en plein écran. */
-function Hero({ artwork, onClose, favori, onToggleFavori, nbCollections, onRanger, position }: { artwork: Artwork; onClose: () => void; favori: boolean; onToggleFavori: () => void; nbCollections: number; onRanger: () => void; position?: string }) {
+function Hero({ artwork, onClose, favori, onToggleFavori, nbCollections, onRanger }: { artwork: Artwork; onClose: () => void; favori: boolean; onToggleFavori: () => void; nbCollections: number; onRanger: () => void }) {
   const insets = useSafeAreaInsets();
   // Dans une fenêtre Android, la valeur de la bibliothèque peut être trop petite :
   // on prend le plus grand de deux nombres (la sienne et la hauteur de la barre d'état)
@@ -301,12 +315,6 @@ function Hero({ artwork, onClose, favori, onToggleFavori, nbCollections, onRange
         </Pressable>
       ) : null}
 
-      {position ? (
-        <View style={styles.position} pointerEvents="none">
-          <Text style={styles.positionTexte}>{position}</Text>
-        </View>
-      ) : null}
-
       <Pressable style={styles.favoriButton} onPress={onToggleFavori} accessibilityRole="button" accessibilityLabel={favori ? 'Retirer des favoris' : 'Ajouter aux favoris'}>
         <Ionicons name={favori ? 'heart' : 'heart-outline'} size={20} color={favori ? colors.negative : colors.textPrimary} />
       </Pressable>
@@ -353,9 +361,9 @@ function Entete({
 }
 
 /** Les cinq volets : une rangée de titres, soulignés en rouge pour le volet ouvert ; elle défile si l'écran est trop étroit. */
-function Onglets({ actif, onChange }: { actif: Onglet; onChange: (onglet: Onglet) => void }) {
+function Onglets({ actif, onChange, onToucher }: { actif: Onglet; onChange: (onglet: Onglet) => void; onToucher: () => void }) {
   return (
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.ongletsScroll} contentContainerStyle={styles.ongletsRow}>
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} onTouchStart={onToucher} style={styles.ongletsScroll} contentContainerStyle={styles.ongletsRow}>
       {ONGLETS.map((o) => (
         <Pressable key={o} onPress={() => onChange(o)} style={styles.ongletItem} accessibilityRole="tab" accessibilityState={{ selected: o === actif }}>
           <Text style={[styles.ongletText, o === actif && styles.ongletTextActif]}>{o}</Text>
@@ -375,8 +383,6 @@ const styles = StyleSheet.create({
   iconButton: { width: 36, height: 36, borderRadius: 18, backgroundColor: 'rgba(0,0,0,0.35)', alignItems: 'center', justifyContent: 'center' },
   favoriButton: { position: 'absolute', right: 16, bottom: 14, width: 40, height: 40, borderRadius: 20, backgroundColor: colors.surface, alignItems: 'center', justifyContent: 'center' },
     collectionBouton: { position: 'absolute', right: 64, bottom: 14, width: 40, height: 40, borderRadius: 20, backgroundColor: colors.surface, alignItems: 'center', justifyContent: 'center' },
-  position: { position: 'absolute', left: 16, bottom: 14, paddingHorizontal: 10, paddingVertical: 5, borderRadius: 12, backgroundColor: 'rgba(0,0,0,0.45)' },
-  positionTexte: { fontFamily: fonts.uiMedium, fontSize: 12, color: '#FFFFFF' },
   viewerBackdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.95)', alignItems: 'center', justifyContent: 'center' },
   viewerClose: { position: 'absolute', right: 16, width: 36, height: 36, borderRadius: 18, backgroundColor: 'rgba(255,255,255,0.15)', alignItems: 'center', justifyContent: 'center' },
   entete: { paddingHorizontal: 20, paddingTop: 12 },

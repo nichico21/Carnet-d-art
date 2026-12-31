@@ -27,10 +27,11 @@ interface Props {
 }
 
 const CATEGORIES: { cle: keyof FiltresActifs; label: string; facette: keyof Props['facettes'] }[] = [
+  // l'ordre des menus déroulants, de gauche à droite
+  { cle: 'artiste', label: 'Artiste', facette: 'artistes' },
+  { cle: 'mouvement', label: 'Mouvement', facette: 'mouvements' },
   { cle: 'epoque', label: 'Époque', facette: 'epoques' },
   { cle: 'musee', label: 'Musée', facette: 'musees' },
-  { cle: 'mouvement', label: 'Mouvement', facette: 'mouvements' },
-  { cle: 'artiste', label: 'Artiste', facette: 'artistes' },
   { cle: 'genre', label: 'Genre', facette: 'genres' },
 ];
 

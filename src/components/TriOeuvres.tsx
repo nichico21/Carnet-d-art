@@ -13,6 +13,9 @@ interface Props {
   nombre: number;
   ordre: OrdreOeuvres;
   onChange: (ordre: OrdreOeuvres) => void;
+  /** Si elle est donnée, une loupe (dans un rond comme celui du tri) s'ajoute à côté : elle ouvre ou ferme la recherche par nom. */
+  onRecherche?: () => void;
+  rechercheActive?: boolean;
 }
 
 /**
@@ -20,7 +23,7 @@ interface Props {
  * Un tri chronologique actif colore l'icône et affiche son nom à côté. L'icône ouvre une fenêtre
  * qui monte du bas pour choisir l'ordre.
  */
-export function TriOeuvres({ nombre, ordre, onChange }: Props) {
+export function TriOeuvres({ nombre, ordre, onChange, onRecherche, rechercheActive }: Props) {
   const [ouvert, setOuvert] = useState(false);
   const actif = ordre !== 'aleatoire';
 
@@ -30,18 +33,27 @@ export function TriOeuvres({ nombre, ordre, onChange }: Props) {
         {formaterNombre(nombre)} {nombre > 1 ? 'œuvres' : 'œuvre'}
       </Text>
 
-      <Pressable
-        onPress={() => setOuvert(true)}
-        hitSlop={8}
-        style={styles.declencheur}
-        accessibilityRole="button"
-        accessibilityLabel="Trier les œuvres"
-      >
-        {actif ? <Text style={styles.ordreActif}>{LIBELLES_ORDRE_COURTS[ordre]}</Text> : null}
-        <View style={[styles.icone, actif ? styles.iconeActive : null]}>
-          <MaterialIcons name="filter-list" size={22} color={actif ? colors.surface : colors.textPrimary} />
-        </View>
-      </Pressable>
+      <View style={styles.droite}>
+        {onRecherche ? (
+          <Pressable onPress={onRecherche} hitSlop={8} accessibilityRole="button" accessibilityLabel="Rechercher une œuvre ou un artiste">
+            <View style={[styles.icone, rechercheActive ? styles.iconeActive : null]}>
+              <Ionicons name="search" size={19} color={rechercheActive ? colors.surface : colors.textPrimary} />
+            </View>
+          </Pressable>
+        ) : null}
+        <Pressable
+          onPress={() => setOuvert(true)}
+          hitSlop={8}
+          style={styles.declencheur}
+          accessibilityRole="button"
+          accessibilityLabel="Trier les œuvres"
+        >
+          {actif ? <Text style={styles.ordreActif}>{LIBELLES_ORDRE_COURTS[ordre]}</Text> : null}
+          <View style={[styles.icone, actif ? styles.iconeActive : null]}>
+            <MaterialIcons name="filter-list" size={22} color={actif ? colors.surface : colors.textPrimary} />
+          </View>
+        </Pressable>
+      </View>
 
       <Modal visible={ouvert} transparent animationType="slide" onRequestClose={() => setOuvert(false)}>
         <View style={styles.voile}>
@@ -76,6 +88,7 @@ export function TriOeuvres({ nombre, ordre, onChange }: Props) {
 const styles = StyleSheet.create({
   ligne: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 20, paddingBottom: 10 },
   compte: { fontFamily: fonts.ui, fontSize: 13, color: colors.textSecondary },
+  droite: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   declencheur: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   ordreActif: { fontFamily: fonts.uiMedium, fontSize: 12.5, color: colors.accent },
   icone: { width: 36, height: 36, borderRadius: 18, backgroundColor: colors.stone, alignItems: 'center', justifyContent: 'center' },

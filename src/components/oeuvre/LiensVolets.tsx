@@ -30,7 +30,7 @@ const SOUS_ONGLETS_LIEES = [
 ] as const;
 type CleLiees = (typeof SOUS_ONGLETS_LIEES)[number]['cle'];
 
-export function OeuvresLieesVolet({ artwork, onOuvrir }: { artwork: Artwork; onOuvrir: (oeuvre: Artwork) => void }) {
+export function OeuvresLieesVolet({ artwork, onOuvrir, onToucherRangee }: { artwork: Artwork; onOuvrir: (oeuvre: Artwork) => void; onToucherRangee?: () => void }) {
   const { width } = useWindowDimensions();
   const liees = useMemo(() => oeuvresLiees(artwork, ARTWORKS), [artwork]);
   const listes: Record<CleLiees, Artwork[]> = { artiste: liees.memeArtiste, mouvement: liees.memeMouvement, theme: liees.memeTheme };
@@ -41,7 +41,7 @@ export function OeuvresLieesVolet({ artwork, onOuvrir }: { artwork: Artwork; onO
 
   return (
     <View>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.pastilles}>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} onTouchStart={onToucherRangee} contentContainerStyle={styles.pastilles}>
         {SOUS_ONGLETS_LIEES.map((s) => {
           const on = s.cle === actif.cle;
           return (

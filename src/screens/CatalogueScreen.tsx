@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Ionicons } from '@expo/vector-icons';
 import { useNavigation } from '@react-navigation/native';
 import { ARTWORKS, FACETTES } from '../data/artworks.generated';
 import { ARTISTES } from '../data/artistes.generated';
@@ -49,6 +50,7 @@ export function CatalogueScreen() {
   const [filtres, setFiltres] = useState<FiltresActifs>({});
   const [ordre, setOrdre] = useState<OrdreOeuvres>('aleatoire');
   const [recherche, setRecherche] = useState('');
+  const [rechercheOuverte, setRechercheOuverte] = useState(false);
   const liste = useRef<FlatList<Rangee>>(null);
   // les époques de la liste de filtres sont classées du plus ancien siècle au plus récent
   const facettes = useMemo(() => ({ ...FACETTES, epoques: trierEpoques(FACETTES.epoques) }), []);
@@ -93,6 +95,12 @@ export function CatalogueScreen() {
     return ecouterFiltreCatalogue(appliquer);
   }, []);
 
+  const basculerRecherche = () => {
+    if (rechercheOuverte) setRecherche('');
+    setRechercheOuverte(!rechercheOuverte);
+    liste.current?.scrollToOffset({ offset: 0, animated: false });
+  };
+
   const changerRecherche = (texte: string) => {
     setRecherche(texte);
     liste.current?.scrollToOffset({ offset: 0, animated: false });
@@ -105,18 +113,17 @@ export function CatalogueScreen() {
 
   return (
     <SafeAreaView style={styles.container} edges={['top']}>
-      <Text style={styles.header}>Catalogue</Text>
-
-      <View style={styles.ongletsRow}>
-        {SOUS_ONGLETS.map((o) => (
-          <Pressable
-            key={o}
-            style={[styles.onglet, sousOnglet === o && styles.ongletActif]}
-            onPress={() => setSousOnglet(o)}
-          >
-            <Text style={[styles.ongletText, sousOnglet === o && styles.ongletTextActif]}>{o}</Text>
-          </Pressable>
-        ))}
+      <View style={styles.enteteLigne}>
+        <Text style={styles.header}>{sousOnglet === 'Mon carnet' ? 'Mon carnet' : 'Catalogue'}</Text>
+        <Pressable
+          style={[styles.etoile, sousOnglet === 'Mon carnet' && styles.etoileActive]}
+          onPress={() => setSousOnglet(sousOnglet === 'Mon carnet' ? 'Catalogue' : 'Mon carnet')}
+          hitSlop={8}
+          accessibilityRole="button"
+          accessibilityLabel={sousOnglet === 'Mon carnet' ? 'Revenir au catalogue' : 'Voir mon carnet'}
+        >
+          <Ionicons name={sousOnglet === 'Mon carnet' ? 'star' : 'star-outline'} size={21} color={sousOnglet === 'Mon carnet' ? colors.surface : colors.textPrimary} />
+        </Pressable>
       </View>
 
       <View style={styles.vuesRow}>
@@ -130,9 +137,11 @@ export function CatalogueScreen() {
 
       {vue === 'Œuvres' && <FilterBar facettes={facettes} filtres={filtres} onChange={setFiltres} />}
 
-      {vue === 'Œuvres' && <RechercheOeuvres valeur={recherche} onChange={changerRecherche} />}
+      {vue === 'Œuvres' && data.length > 0 && (
+        <TriOeuvres nombre={visibles.length} ordre={ordre} onChange={changerOrdre} onRecherche={basculerRecherche} rechercheActive={rechercheOuverte} />
+      )}
 
-      {vue === 'Œuvres' && data.length > 0 && <TriOeuvres nombre={visibles.length} ordre={ordre} onChange={changerOrdre} />}
+      {vue === 'Œuvres' && rechercheOuverte && <RechercheOeuvres valeur={recherche} onChange={changerRecherche} autoFocus />}
 
       {vue === 'Œuvres' && (
         visibles.length === 0 ? (
@@ -232,23 +241,10 @@ export function CatalogueScreen() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background },
-  header: {
-    fontFamily: fonts.display,
-    fontSize: 38,
-    color: colors.textPrimary,
-    paddingHorizontal: 20,
-    paddingTop: 8,
-  },
-  ongletsRow: { flexDirection: 'row', gap: 10, paddingHorizontal: 20, paddingTop: 14, paddingBottom: 14 },
-  onglet: {
-    paddingHorizontal: 18,
-    paddingVertical: 11,
-    borderRadius: 26,
-    backgroundColor: colors.stone,
-  },
-  ongletActif: { backgroundColor: colors.textPrimary },
-  ongletText: { fontFamily: fonts.display, fontSize: 18, color: colors.textPrimary },
-  ongletTextActif: { color: colors.surface },
+  enteteLigne: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 20, paddingTop: 8, paddingBottom: 12 },
+  header: { fontFamily: fonts.display, fontSize: 38, color: colors.textPrimary },
+  etoile: { width: 40, height: 40, borderRadius: 20, backgroundColor: colors.stone, alignItems: 'center', justifyContent: 'center' },
+  etoileActive: { backgroundColor: colors.accent },
   vuesRow: {
     flexDirection: 'row',
     gap: 22,

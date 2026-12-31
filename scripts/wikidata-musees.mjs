@@ -74,7 +74,7 @@ export async function fetchJsonWikimedia(url, { fetchFn = fetch, pause = attendr
     if ((res.status === 429 || res.status === 503) && essai < attentes.length) {
       const demande = Number(res.headers?.get?.('retry-after'));
       const valide = Number.isFinite(demande) && demande > 0;
-      const secondes = valide ? Math.min(demande, 30) : null;
+      const secondes = valide ? Math.min(demande + 1, 120) : null;
       await pause(secondes !== null ? secondes * 1000 : attentes[essai]);
       continue;
     }

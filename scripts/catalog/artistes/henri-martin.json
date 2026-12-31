@@ -1,0 +1,38 @@
+{
+  "id": "henri-martin",
+  "nom": "Henri Martin",
+  "alias": [
+    "Henri Jean Guillaume Martin",
+    "H. Martin",
+    "H. De Martin",
+    "Martin H.",
+    "Henri-G. Martin"
+  ],
+  "nomNaissance": "Henri Jean Guillaume Martin",
+  "wikidataId": "Q177978",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri_Martin_(peintre)",
+  "ulanId": "500025616",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%2C%20Henri-Guillaume%2C%20peintre%2C%20BNF%20Gallica.jpg?width=1200",
+  "naissance": "1860-08-05",
+  "deces": "1943-11-12",
+  "villeNaissance": "Toulouse",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Impressionnisme",
+    "Pointillisme",
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri Martin"
+  ]
+}

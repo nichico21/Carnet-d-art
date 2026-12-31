@@ -1,0 +1,47 @@
+{
+  "id": "andrea-del-verrocchio",
+  "nom": "Andrea del Verrocchio",
+  "alias": [
+    "Andrea Verrocchio",
+    "Andrea Verrochio",
+    "Verrocchio",
+    "Andrea Del Verrochio",
+    "Andrea di Michele Cioni Verrocchio",
+    "Andrea di Michele di Cione",
+    "Andrea di Michele di Francesco Cioni Verrocchio",
+    "Andrea di Michele di Francesco Cioni",
+    "Verochio",
+    "A. Verochio",
+    "A. Verocchio",
+    "Andrea Choni"
+  ],
+  "nomNaissance": "Andrea di Michele Cioni",
+  "wikidataId": "Q183458",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Andrea_del_Verrocchio",
+  "ulanId": "500003951",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9%20Verrochio.jpg?width=1200",
+  "naissance": "1435",
+  "deces": "1488-10-07",
+  "datesApproximatives": true,
+  "villeNaissance": "Florence",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts décoratifs",
+    "Sculpture",
+    "Architecture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Andrea del Verrocchio"
+  ]
+}

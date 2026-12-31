@@ -1,0 +1,42 @@
+{
+  "id": "johannes-vermeer",
+  "nom": "Johannes Vermeer",
+  "alias": [
+    "Vermeer de Delft",
+    "Vermer",
+    "Vander Meer de Delft",
+    "Jan Vermeer Delft",
+    "de Delfet Vander-Meer",
+    "De Delfsche van der Meer",
+    "Vermeer van van Delft",
+    "J. Vermeer of Delft",
+    "Jan Van Der Meer Der Altere",
+    "Jan van Der Meer",
+    "of Delft V. der Meer",
+    "Vermeer van Delft"
+  ],
+  "wikidataId": "Q41264",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Johannes_Vermeer",
+  "ulanId": "500032927",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cropped%20version%20of%20Jan%20Vermeer%20van%20Delft%20002.jpg?width=1200",
+  "naissance": "1632-10",
+  "deces": "1675-12-15",
+  "villeNaissance": "Delft",
+  "paysNaissance": "Pays-Bas",
+  "nationalites": [
+    "Pays-Bas"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Age d’or de l’art hollandais",
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Johannes Vermeer"
+  ]
+}

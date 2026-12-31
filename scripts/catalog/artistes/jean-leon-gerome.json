@@ -1,0 +1,38 @@
+{
+  "id": "jean-leon-gerome",
+  "nom": "Jean-Léon Gérôme",
+  "alias": [
+    "Gérôme",
+    "Jean Gérôme",
+    "L.G. Gerome",
+    "J.L. Gerome",
+    "L. Gerome",
+    "Léon Gérôme"
+  ],
+  "wikidataId": "Q212499",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-L%C3%A9on_G%C3%A9r%C3%B4me",
+  "ulanId": "500115563",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Leon%20Gerome.jpg?width=1200",
+  "naissance": "1824-05-11",
+  "deces": "1904-01-10",
+  "villeNaissance": "Vesoul",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Art académique",
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean-Léon Gérôme"
+  ]
+}

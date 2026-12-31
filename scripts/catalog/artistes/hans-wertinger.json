@@ -1,0 +1,30 @@
+{
+  "id": "hans-wertinger",
+  "nom": "Hans Wertinger",
+  "alias": [
+    "Hans von Wertinger",
+    "Genannt Schwabmaler Hans Wertinger",
+    "Wertinger"
+  ],
+  "wikidataId": "Q3127027",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hans_Wertinger",
+  "ulanId": "500008595",
+  "naissance": "1465",
+  "deces": "1533",
+  "villeNaissance": "Landshut",
+  "paysNaissance": "Allemagne",
+  "nationalites": [
+    "Allemagne"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XVe siècle",
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Hans Wertinger"
+  ]
+}

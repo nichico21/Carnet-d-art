@@ -1,0 +1,31 @@
+{
+  "id": "piet-verhaert",
+  "nom": "Piet Verhaert",
+  "alias": [
+    "Pieter Verhaert",
+    "Pierre Verhart",
+    "Pierre Verhaert",
+    "Piet Verhart"
+  ],
+  "wikidataId": "Q981091",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Piet_Verhaert",
+  "ulanId": "500042625",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Piet%20Verhaert.gif?width=1200",
+  "naissance": "1852-02-25",
+  "deces": "1908-08-04",
+  "villeNaissance": "Anvers",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Piet Verhaert"
+  ]
+}

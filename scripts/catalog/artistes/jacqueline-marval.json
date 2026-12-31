@@ -1,0 +1,33 @@
+{
+  "id": "jacqueline-marval",
+  "nom": "Jacqueline Marval",
+  "alias": [
+    "Jacquelin Marval",
+    "Marie Jacques",
+    "Marie Joséphine Vallet"
+  ],
+  "nomNaissance": "Marie-Joséphine Vallet",
+  "wikidataId": "Q3157759",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacqueline_Marval",
+  "ulanId": "500032078",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marval%20Jacqueline%20devant%20le%20portrait.jpg?width=1200",
+  "naissance": "1866-10-19",
+  "deces": "1932-05-28",
+  "villeNaissance": "Quaix-en-Chartreuse",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Sculpture"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jacqueline Marval"
+  ]
+}

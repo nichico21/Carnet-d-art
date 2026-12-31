@@ -1,0 +1,28 @@
+{
+  "id": "charles-cordier",
+  "nom": "Charles Cordier",
+  "alias": [
+    "Charles Henri Joseph Cordier"
+  ],
+  "wikidataId": "Q714875",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Charles_Cordier",
+  "ulanId": "500062076",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Cordier%20sculpteur%20BNF%20Gallica.jpg?width=1200",
+  "naissance": "1827-10-19",
+  "deces": "1905-04-29",
+  "villeNaissance": "Cambrai",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Photographie"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Charles Cordier"
+  ]
+}

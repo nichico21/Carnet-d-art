@@ -1,0 +1,39 @@
+{
+  "id": "jean-baptiste-oudry",
+  "nom": "Jean-Baptiste Oudry",
+  "alias": [
+    "OUDRY Jean-Baptiste",
+    "Houdrie of Paris",
+    "Jean Baptiste Audry",
+    "J.-B. Oudry",
+    "J. B. Oudri",
+    "B. Oudry",
+    "Jan Baptist Oudry",
+    "C. Audrü",
+    "Jean Bapt. Oudry",
+    "J. B. Siméon Oudry",
+    "Jan Baptiste Oudry",
+    "Jean B Oudry"
+  ],
+  "wikidataId": "Q737137",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Oudry",
+  "ulanId": "500021906",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste%20Perronneau%20-%20J-B.%20Oudry.jpg?width=1200",
+  "naissance": "1686-03-17",
+  "deces": "1755-04-30",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean-Baptiste Oudry"
+  ]
+}

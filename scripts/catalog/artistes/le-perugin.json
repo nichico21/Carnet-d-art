@@ -1,0 +1,42 @@
+{
+  "id": "le-perugin",
+  "nom": "Le Pérugin",
+  "alias": [
+    "Pietro Vannucci",
+    "Il Perugino",
+    "Perugino",
+    "Pietro di Cristoforo di Vannucci",
+    "Pedro Perugeno",
+    "Pietro di Cristoforo di Vannucci Perugino",
+    "Pietro di Cristoforo Vannucci",
+    "Pietro Vannucci Perugino",
+    "Pietro Perugini",
+    "Pedro Perujeno",
+    "Pietro Di Cristoforo Vanucci Perugino",
+    "Pietro Pérugin"
+  ],
+  "wikidataId": "Q5827",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Le_P%C3%A9rugin",
+  "ulanId": "500024544",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro%20Perugino%20031.jpg?width=1200",
+  "naissance": "1448",
+  "deces": "1523",
+  "villeNaissance": "Città della Pieve",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle",
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Le Pérugin"
+  ]
+}

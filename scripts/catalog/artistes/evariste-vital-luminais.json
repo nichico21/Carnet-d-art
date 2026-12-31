@@ -1,0 +1,28 @@
+{
+  "id": "evariste-vital-luminais",
+  "nom": "Évariste-Vital Luminais",
+  "alias": [
+    "Évariste Luminais",
+    "Luminais"
+  ],
+  "wikidataId": "Q2060248",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/%C3%89variste-Vital_Luminais",
+  "ulanId": "500029692",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Photographie%20Evariste-Vital%20Luminais.jpg?width=1200",
+  "naissance": "1821-10-13",
+  "deces": "1896-05-14",
+  "villeNaissance": "Nantes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Évariste-Vital Luminais"
+  ]
+}

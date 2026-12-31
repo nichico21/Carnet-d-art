@@ -1,0 +1,42 @@
+{
+  "id": "cornelis-huysmans",
+  "nom": "Cornelis Huysmans",
+  "alias": [
+    "Cornelis Huysmans de Malines",
+    "Cornelis Hausmann",
+    "Cornelis Huysman",
+    "Cornelis Huijsman",
+    "Cornelisz Huysmans",
+    "Cornelis Huysmann",
+    "Corneille Huysmans",
+    "Corneille Huysmanns",
+    "Cornelis Haussman",
+    "Michael van Huysman",
+    "Cornelis Huysmans van Mechelen",
+    "Cornelis Huisman"
+  ],
+  "wikidataId": "Q323617",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Cornelis_Huysmans",
+  "ulanId": "500012695",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Cornelis%20Huysmans.jpg?width=1200",
+  "naissance": "1648-04-02",
+  "deces": "1727-06-01",
+  "villeNaissance": "Anvers",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle",
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Cornelis Huysmans"
+  ]
+}

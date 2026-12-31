@@ -1,0 +1,28 @@
+{
+  "id": "paris-bordone",
+  "nom": "Pâris Bordone",
+  "alias": [
+    "Paris Bordon",
+    "Bordone"
+  ],
+  "wikidataId": "Q366081",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/P%C3%A2ris_Bordone",
+  "ulanId": "500018343",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bordon%2C%20Paris%20-%20Autorretrato%2C%20P000372.jpg?width=1200",
+  "naissance": "1500-07",
+  "deces": "1571-01-19",
+  "villeNaissance": "Trévise",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Pâris Bordone"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "raphael",
+  "nom": "Raphaël",
+  "alias": [
+    "Raffaello Sanzio",
+    "Santi Raphael",
+    "Rafael Sanzio",
+    "Raffaello Sanzio da Urbino",
+    "Raffale Sanzio"
+  ],
+  "wikidataId": "Q5597",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_(peintre)",
+  "ulanId": "500023578",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello%20Sanzio.jpg?width=1200",
+  "naissance": "1483-04-06",
+  "deces": "1520-04-06",
+  "villeNaissance": "Urbino",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Architecture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Renaissance",
+    "Haute Renaissance"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Raphaël"
+  ]
+}

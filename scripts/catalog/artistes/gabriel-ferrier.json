@@ -1,0 +1,33 @@
+{
+  "id": "gabriel-ferrier",
+  "nom": "Gabriel Ferrier",
+  "alias": [
+    "Gabriel Joseph Marie Augustin Ferrier",
+    "Gabriel Ferrière",
+    "G. Ferrier",
+    "Ferrier"
+  ],
+  "wikidataId": "Q3093735",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gabriel_Ferrier",
+  "ulanId": "500018235",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Petit-Ferrier.jpg?width=1200",
+  "naissance": "1847-09-29",
+  "deces": "1914-06-06",
+  "villeNaissance": "Nîmes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Gabriel Ferrier"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "charles-de-tournemine",
+  "nom": "Charles de Tournemine",
+  "alias": [
+    "Charles-Émile Vacher de Tournemine",
+    "Charles-Émile de Tournemine",
+    "Charles Emile de Vacher de Tournemine",
+    "Charles Emile de Benezit Vacher de Tournemine",
+    "Charles Emile Vacher de Touraine",
+    "Charles Emil de Tournemine"
+  ],
+  "wikidataId": "Q2960711",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Charles_de_Tournemine",
+  "ulanId": "500030118",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tournemine%2C%20Charles%20de%2C%20H%C3%A9lios%20photo.%2C%20BNF%20Gallica.jpg?width=1200",
+  "naissance": "1812-10-25",
+  "deces": "1872-12-22",
+  "villeNaissance": "Toulon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Charles de Tournemine"
+  ]
+}

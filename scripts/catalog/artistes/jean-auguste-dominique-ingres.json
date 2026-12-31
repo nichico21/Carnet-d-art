@@ -1,0 +1,44 @@
+{
+  "id": "jean-auguste-dominique-ingres",
+  "nom": "Jean-Auguste-Dominique Ingres",
+  "alias": [
+    "Dominique Ingres",
+    "Ingres",
+    "Zhan Ogi︠u︡st Dominik Ėngr",
+    "Jean Dominique Auguste Ingres",
+    "Jean Auguste Ingres",
+    "Jean-Dominique Ingres",
+    "J.A.D. Ingres",
+    "JAD Ingres",
+    "Jean Aug. D. Ingres",
+    "Ingres Jean Auguste Dominique",
+    "Ingres Jean-Auguste",
+    "J.-August Ingres"
+  ],
+  "wikidataId": "Q23380",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Auguste-Dominique_Ingres",
+  "ulanId": "500028037",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingres%2C%20Self-portrait.jpg?width=1200",
+  "naissance": "1780-08-29",
+  "deces": "1867-01-14",
+  "villeNaissance": "Montauban",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Architecture"
+  ],
+  "mouvements": [
+    "Romantisme",
+    "Néo-classicisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean-Auguste-Dominique Ingres"
+  ]
+}

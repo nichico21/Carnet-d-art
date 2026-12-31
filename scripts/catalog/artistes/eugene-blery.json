@@ -1,0 +1,29 @@
+{
+  "id": "eugene-blery",
+  "nom": "Eugène Bléry",
+  "alias": [
+    "Eugene-Stanislas-Aleandre Blery",
+    "Eugène-Stanislas-Alexandre Bléry"
+  ],
+  "wikidataId": "Q5579015",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Bl%C3%A9ry",
+  "ulanId": "500044552",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20BLERY%20photographi%C3%A9%20par%20Nadar.JPG?width=1200",
+  "naissance": "1808-03-03",
+  "deces": "1887-06-07",
+  "villeNaissance": "Fontainebleau",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Arts graphiques",
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Eugène Bléry"
+  ]
+}

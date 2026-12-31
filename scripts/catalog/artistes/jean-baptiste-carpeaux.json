@@ -1,0 +1,36 @@
+{
+  "id": "jean-baptiste-carpeaux",
+  "nom": "Jean-Baptiste Carpeaux",
+  "alias": [
+    "Jules Carpeaux",
+    "Ernest Blagny",
+    "Jean Pierre Carpeaux",
+    "Carpeaux",
+    "J. B. Carpeaux"
+  ],
+  "wikidataId": "Q182791",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Carpeaux",
+  "ulanId": "500115348",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste%20Carpeaux%20self-portrait%20-%20Fontaine%202000%20p25.jpg?width=1200",
+  "naissance": "1827-05-11",
+  "deces": "1875-10-12",
+  "villeNaissance": "Valenciennes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Romantisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean-Baptiste Carpeaux"
+  ]
+}

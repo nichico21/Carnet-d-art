@@ -1,0 +1,43 @@
+{
+  "id": "william-bouguereau",
+  "nom": "William Bouguereau",
+  "alias": [
+    "Adolphe William Bouguereau",
+    "William Adolphe Bouguereau",
+    "William Bougereau",
+    "Adolphe Williams Bouguereau",
+    "W.M Bouguereau",
+    "Bougereau",
+    "W.A. Bouguereau",
+    "W Bourgureau",
+    "W. Bouguereau",
+    "Wm Bouguereau",
+    "W. Bourguereau",
+    "Bougeureau"
+  ],
+  "nomNaissance": "Adolphe Williams Bouguereau",
+  "wikidataId": "Q483992",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/William_Bouguereau",
+  "ulanId": "500011205",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William-Adolphe%20Bouguereau%20photo.jpg?width=1200",
+  "naissance": "1825-11-30",
+  "deces": "1905-08-19",
+  "villeNaissance": "La Rochelle",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Art académique",
+    "Synthétisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "William Bouguereau"
+  ]
+}

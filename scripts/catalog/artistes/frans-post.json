@@ -1,0 +1,42 @@
+{
+  "id": "frans-post",
+  "nom": "Frans Post",
+  "alias": [
+    "Frans Jansz Poost",
+    "François Post",
+    "Franz Post",
+    "Frans Jansz. Postar B.podt",
+    "Posto Frans Janszoon",
+    "Fran. Postar",
+    "Posto Frans Jansz",
+    "O Franç. Postar",
+    "Posto Frantz",
+    "Posto Franchois",
+    "Correio francoys",
+    "Frans Janszoon Post"
+  ],
+  "wikidataId": "Q577489",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Frans_Post",
+  "ulanId": "500017077",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20-%20Frans%20Post%20(Worcester%20Art%20Museum).jpg?width=1200",
+  "naissance": "1612-11-17",
+  "deces": "1680-02-17",
+  "villeNaissance": "Haarlem",
+  "paysNaissance": "Pays-Bas",
+  "nationalites": [
+    "Pays-Bas"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Frans Post"
+  ]
+}

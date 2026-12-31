@@ -1,0 +1,30 @@
+{
+  "id": "henry-scott-tuke",
+  "nom": "Henry Scott Tuke",
+  "alias": [
+    "Henry Tuke",
+    "Tuke"
+  ],
+  "wikidataId": "Q463962",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henry_Scott_Tuke",
+  "ulanId": "500022433",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Henry%20Scott%20Tuke%2C%20artist%20(1858-1929)%20%E2%80%93%20Tate%20Archive.jpg?width=1200",
+  "naissance": "1858-06-12",
+  "deces": "1929-03-13",
+  "villeNaissance": "York",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Photographie"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henry Scott Tuke"
+  ]
+}

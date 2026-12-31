@@ -1,0 +1,34 @@
+{
+  "id": "antoine-guillemet",
+  "nom": "Antoine Guillemet",
+  "alias": [
+    "Jean Baptiste Antoine Guillemet",
+    "Jean Baptiste Antoine Guillaumet",
+    "Guillemet"
+  ],
+  "wikidataId": "Q586332",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine_Guillemet",
+  "ulanId": "500028567",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine%20Guillemet%201878.JPG?width=1200",
+  "naissance": "1841-06-30",
+  "deces": "1918-05-19",
+  "villeNaissance": "Chantilly",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Réalisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Antoine Guillemet"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "adele-romany",
+  "nom": "Adèle Romany",
+  "alias": [
+    "Adèle de Romance",
+    "Adèle Romanée",
+    "Marie-Jeanne Mercier",
+    "Marie-Jeanne de Romance",
+    "Marie-Jeanne Romanée",
+    "Marie Jeanne Romany",
+    "Jeanne Marie Mercier",
+    "Madame Romanée",
+    "Marie Jeanne Romance",
+    "Adèle-Romance Romany",
+    "Marie-Jeanne Mercier Romany"
+  ],
+  "nomNaissance": "Marie-Jeanne Mercier",
+  "wikidataId": "Q18560543",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ad%C3%A8le_Romany",
+  "ulanId": "500006494",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adele%20Romany%20(attributed%20to)%20-%20Presumed%20self-portrait.jpg?width=1200",
+  "naissance": "1769-12-07",
+  "deces": "1846-06-07",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Adèle Romany"
+  ]
+}

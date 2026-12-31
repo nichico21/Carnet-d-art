@@ -1,0 +1,32 @@
+{
+  "id": "antoine-chintreuil",
+  "nom": "Antoine Chintreuil",
+  "alias": [
+    "A. Chintreuil",
+    "Chintreuil",
+    "Chintreuiil"
+  ],
+  "wikidataId": "Q2615268",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine_Chintreuil",
+  "ulanId": "500023425",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine%20Chintreuil.jpg?width=1200",
+  "naissance": "1814-05-15",
+  "deces": "1873-08-08",
+  "villeNaissance": "Pont-de-Vaux",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Réalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Antoine Chintreuil"
+  ]
+}

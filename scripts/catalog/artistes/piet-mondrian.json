@@ -1,0 +1,37 @@
+{
+  "id": "piet-mondrian",
+  "nom": "Piet Mondrian",
+  "alias": [
+    "Mondriaan",
+    "Piet Cornelis Mondrian",
+    "Piet Cornelies Mondrian"
+  ],
+  "nomNaissance": "Pieter Cornelis Mondriaan",
+  "wikidataId": "Q151803",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Piet_Mondrian",
+  "ulanId": "500004972",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Piet%20Mondriaan.jpg?width=1200",
+  "naissance": "1872-03-07",
+  "deces": "1944-02-01",
+  "villeNaissance": "Amersfoort",
+  "paysNaissance": "Pays-Bas",
+  "nationalites": [
+    "Pays-Bas"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Post-impressionnisme",
+    "De Stijl",
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Piet Mondrian"
+  ]
+}

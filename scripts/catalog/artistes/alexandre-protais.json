@@ -1,0 +1,28 @@
+{
+  "id": "alexandre-protais",
+  "nom": "Alexandre Protais",
+  "alias": [
+    "Alexandre Charles Paul Protais"
+  ],
+  "nomNaissance": "Alexandre Charles Paul Protais",
+  "wikidataId": "Q3370449",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Alexandre_Protais",
+  "ulanId": "500008317",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Protais%2C%20Paul%20Alexandre%2C%20par%20Mulnier%2C%20BNF%20Gallica.jpg?width=1200",
+  "naissance": "1825-10-17",
+  "deces": "1890-01-25",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Alexandre Protais"
+  ]
+}

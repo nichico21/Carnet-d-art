@@ -1,0 +1,37 @@
+{
+  "id": "albert-marquet",
+  "nom": "Albert Marquet",
+  "alias": [
+    "Pierre-Albert Marquet",
+    "Alʹber Marke",
+    "Marquet A.",
+    "A. Marquet",
+    "Marquet",
+    "Pierre Léopold Albert Marquet"
+  ],
+  "nomNaissance": "Pierre Léopold Albert Marquet",
+  "wikidataId": "Q267858",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Albert_Marquet",
+  "ulanId": "500022386",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait%20Albert%20Marquet%20(1904).jpg?width=1200",
+  "naissance": "1875-03-27",
+  "deces": "1947-06-14",
+  "villeNaissance": "Bordeaux",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Fauvisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Albert Marquet"
+  ]
+}

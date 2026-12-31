@@ -1,0 +1,41 @@
+{
+  "id": "felix-vallotton",
+  "nom": "Félix Vallotton",
+  "alias": [
+    "F. Vallotton",
+    "Félix-Emile-Jean Vallotton",
+    "Félix-Édouard Vallotton"
+  ],
+  "nomNaissance": "Félix Édouard Vallotton",
+  "wikidataId": "Q123740",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Vallotton",
+  "ulanId": "500017056",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vallotton-Autoportrait.jpg?width=1200",
+  "naissance": "1865-12-28",
+  "deces": "1925-12-29",
+  "villeNaissance": "Lausanne",
+  "paysNaissance": "Suisse",
+  "nationalites": [
+    "Suisse",
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Nabis",
+    "Impressionnisme",
+    "Symbolisme",
+    "Post-impressionnisme",
+    "Art nouveau"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Q123740 (à corriger)"
+  ]
+}

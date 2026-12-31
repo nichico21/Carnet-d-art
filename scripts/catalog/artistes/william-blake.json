@@ -1,0 +1,36 @@
+{
+  "id": "william-blake",
+  "nom": "William Blake",
+  "alias": [
+    "W. Blake",
+    "Blake",
+    "Uil'iam Bleik"
+  ],
+  "wikidataId": "Q41513",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/William_Blake",
+  "ulanId": "500012489",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20by%20Thomas%20Phillips.jpg?width=1200",
+  "naissance": "1757-11-28",
+  "deces": "1827-08-12",
+  "villeNaissance": "Londres",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Sculpture",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Romantisme"
+  ],
+  "epoques": [
+    "XVIIIe siècle",
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "William Blake"
+  ]
+}

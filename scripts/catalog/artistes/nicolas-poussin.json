@@ -1,0 +1,36 @@
+{
+  "id": "nicolas-poussin",
+  "nom": "Nicolas Poussin",
+  "alias": [
+    "Nicola Poussin",
+    "Nicolo Poussin",
+    "Le Poussin",
+    "Niccolo Pussino",
+    "Poussin",
+    "Nicholas Poussin"
+  ],
+  "wikidataId": "Q41554",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Nicolas_Poussin",
+  "ulanId": "500005036",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20078.jpg?width=1200",
+  "naissance": "1594-06",
+  "deces": "1665-11-19",
+  "villeNaissance": "Les Andelys",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Classicisme"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Nicolas Poussin"
+  ]
+}

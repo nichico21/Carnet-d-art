@@ -1,0 +1,24 @@
+{
+  "id": "jean-turcan",
+  "nom": "Jean Turcan",
+  "wikidataId": "Q3174870",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_Turcan",
+  "ulanId": "500054631",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Turcan%20(photo).jpg?width=1200",
+  "naissance": "1846-09-13",
+  "deces": "1895-01-03",
+  "villeNaissance": "Arles",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Sculpture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean Turcan"
+  ]
+}

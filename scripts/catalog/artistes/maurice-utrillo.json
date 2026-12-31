@@ -1,0 +1,35 @@
+{
+  "id": "maurice-utrillo",
+  "nom": "Maurice Utrillo",
+  "alias": [
+    "Utrillo",
+    "Maurice Valadon",
+    "Maurice Utrillo-Valadon",
+    "Utrillo M.",
+    "M. Utrillo"
+  ],
+  "wikidataId": "Q108301",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Maurice_Utrillo",
+  "ulanId": "500008404",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Utrillo%2C%20ca.%201915-1920.jpg?width=1200",
+  "naissance": "1883-12-26",
+  "deces": "1955-11-05",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Ecole de Paris"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Maurice Utrillo"
+  ]
+}

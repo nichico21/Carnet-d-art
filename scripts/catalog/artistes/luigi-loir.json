@@ -1,0 +1,31 @@
+{
+  "id": "luigi-loir",
+  "nom": "Luigi Loir",
+  "alias": [
+    "Aloys Francois Joseph Loir",
+    "Loir",
+    "L. Loir"
+  ],
+  "wikidataId": "Q974735",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Luigi_Loir",
+  "ulanId": "500000853",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luigi%20Loir.jpg?width=1200",
+  "naissance": "1845-01-22",
+  "deces": "1916-02-09",
+  "villeNaissance": "Gorizia",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Arts graphiques",
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Luigi Loir"
+  ]
+}

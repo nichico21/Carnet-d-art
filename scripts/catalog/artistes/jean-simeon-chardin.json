@@ -1,0 +1,39 @@
+{
+  "id": "jean-simeon-chardin",
+  "nom": "Jean Siméon Chardin",
+  "alias": [
+    "Simon Sharden",
+    "Jean-Baptiste Simeon Chardin",
+    "Jean Chardijn",
+    "Jean Baptiste Chardin",
+    "Zhan Batist Simeon Sharden",
+    "Zhak-Batist Simeon Sharden",
+    "J. Chardin",
+    "M. Chardin",
+    "S. Chardin",
+    "J. B. S. Chardin",
+    "J.B. Chardin",
+    "Jean Baptiste Simon Chardin"
+  ],
+  "nomNaissance": "Jean Baptiste Siméon Chardin",
+  "wikidataId": "Q207447",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_Sim%C3%A9on_Chardin",
+  "ulanId": "500115331",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chardin%20pastel%20selfportrait.jpg?width=1200",
+  "naissance": "1699-11-02",
+  "deces": "1779-12-06",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean Siméon Chardin"
+  ]
+}

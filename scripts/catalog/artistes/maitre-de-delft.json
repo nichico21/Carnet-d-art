@@ -1,0 +1,20 @@
+{
+  "id": "maitre-de-delft",
+  "nom": "Maître de Delft",
+  "alias": [
+    "Meester van Delft",
+    "Master Of Delft",
+    "Meister Von Delft"
+  ],
+  "wikidataId": "Q1918675",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ma%C3%AEtre_de_Delft",
+  "ulanId": "500006634",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Master%20of%20Delft%20-%20The%20Crucifixion-%20Central%20Panel%20-%20Google%20Art%20Project.jpg?width=1200",
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "nomsCatalogue": [
+    "Maître de Delft"
+  ]
+}

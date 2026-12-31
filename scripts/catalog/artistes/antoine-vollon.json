@@ -1,0 +1,32 @@
+{
+  "id": "antoine-vollon",
+  "nom": "Antoine Vollon",
+  "alias": [
+    "A. Vollon",
+    "Ant. Vollon",
+    "Vollon A.",
+    "Vollon",
+    "Vollon Antoine"
+  ],
+  "wikidataId": "Q587078",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine_Vollon",
+  "ulanId": "500014118",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vollon%20by%20Petit-1900.png?width=1200",
+  "naissance": "1833-04-20",
+  "deces": "1900-08-27",
+  "villeNaissance": "Lyon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Antoine Vollon"
+  ]
+}

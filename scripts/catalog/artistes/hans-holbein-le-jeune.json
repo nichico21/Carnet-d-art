@@ -1,0 +1,43 @@
+{
+  "id": "hans-holbein-le-jeune",
+  "nom": "Hans Holbein le Jeune",
+  "alias": [
+    "Orbens",
+    "the younger Hans Holbein",
+    "Hans Ubeno",
+    "Hans II Holbein",
+    "Olvens",
+    "Holbin",
+    "Hanshulben",
+    "Hulbeine",
+    "Hans Olbeius",
+    "Hans Ulbens",
+    "Hol-bein",
+    "Olbens"
+  ],
+  "wikidataId": "Q48319",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hans_Holbein_le_Jeune",
+  "ulanId": "500005259",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%2C%20self-portrait.jpg?width=1200",
+  "naissance": "1497",
+  "deces": "1543-11-29",
+  "villeNaissance": "Augsbourg",
+  "paysNaissance": "Allemagne",
+  "nationalites": [
+    "Suisse",
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Renaissance en Europe du Nord"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Hans Holbein le Jeune"
+  ]
+}

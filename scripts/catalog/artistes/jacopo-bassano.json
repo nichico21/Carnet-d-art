@@ -1,0 +1,41 @@
+{
+  "id": "jacopo-bassano",
+  "nom": "Jacopo Bassano",
+  "alias": [
+    "Bassan",
+    "Le Bassan",
+    "Jacques dal Ponte",
+    "Jacopo dal Ponte",
+    "Giacomo dal Ponte",
+    "Jacopo da Ponte",
+    "Giaccoms Bassan",
+    "Jacopo Bassa Vecchio",
+    "Gio. Bassano",
+    "Il Bassan Vecchio",
+    "Giacomo Da Ponte Il Bassano",
+    "Jacobo Basan"
+  ],
+  "wikidataId": "Q346502",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacopo_Bassano",
+  "ulanId": "500003126",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20da%20Ponte%20012.jpg?width=1200",
+  "naissance": "1510",
+  "deces": "1592-02-14",
+  "villeNaissance": "Bassano del Grappa",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Ecole vénitienne"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jacopo Bassano"
+  ]
+}

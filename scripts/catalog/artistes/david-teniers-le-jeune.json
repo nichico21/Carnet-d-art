@@ -1,0 +1,42 @@
+{
+  "id": "david-teniers-le-jeune",
+  "nom": "David Teniers le Jeune",
+  "alias": [
+    "David Teniers",
+    "David Teniers II",
+    "David (II) Teniers",
+    "David Teniers, the Younger",
+    "David Teniers the Younger (Flemish, 1610–1690) (Artic, 1936.125)",
+    "David, the younger Teniers",
+    "David Tenier",
+    "David Toniers",
+    "David Tuniers",
+    "David Terniers",
+    "David Tesniere",
+    "David Tenirs"
+  ],
+  "wikidataId": "Q335022",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/David_Teniers_le_Jeune",
+  "ulanId": "500001443",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20David%20Teniers.jpg?width=1200",
+  "naissance": "1610",
+  "deces": "1690-04-25",
+  "villeNaissance": "Anvers",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "David Teniers le Jeune"
+  ]
+}

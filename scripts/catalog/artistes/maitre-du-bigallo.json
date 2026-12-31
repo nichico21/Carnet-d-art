@@ -1,0 +1,27 @@
+{
+  "id": "maitre-du-bigallo",
+  "nom": "Maître du Bigallo",
+  "alias": [
+    "Master of the Bigallo Crucifix",
+    "Master of Bigallo",
+    "Bigallo-Meister",
+    "Maestro del Bigallo",
+    "Bigallo Master",
+    "Master of the Bigallo",
+    "Master of the Bigallo Crucifixion"
+  ],
+  "wikidataId": "Q1172702",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ma%C3%AEtre_du_Bigallo",
+  "ulanId": "500020424",
+  "naissance": "1150",
+  "datesApproximatives": true,
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "Moyen Âge"
+  ],
+  "nomsCatalogue": [
+    "Maître du Bigallo"
+  ]
+}

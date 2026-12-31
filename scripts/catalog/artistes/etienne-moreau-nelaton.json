@@ -1,0 +1,34 @@
+{
+  "id": "etienne-moreau-nelaton",
+  "nom": "Étienne Moreau-Nélaton",
+  "alias": [
+    "A. Moreau-Nelaton",
+    "Adolphe Etienne Auguste Moreau-Nelaton",
+    "E. Moreau-Nelaton",
+    "Étienne Adolphe Moreau-Nélaton"
+  ],
+  "wikidataId": "Q289951",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/%C3%89tienne_Moreau-N%C3%A9laton",
+  "ulanId": "500043492",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89tienne%20Moreau-N%C3%A9laton%20(1859-1927).jpg?width=1200",
+  "naissance": "1859-12-02",
+  "deces": "1927-04-25",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Arts graphiques",
+    "Peinture",
+    "Photographie",
+    "Arts décoratifs"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Étienne Moreau-Nélaton"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "carolus-duran",
+  "nom": "Carolus-Duran",
+  "alias": [
+    "Charles Auguste Émile Durant",
+    "Charles-Emile-Auguste Durand",
+    "Emile-Auguste Carolus-Duran",
+    "Charles Emile Auguste Duran Carolus-Duran",
+    "Charles Durand",
+    "Charles Carolus-Duran",
+    "Charles Emile Auguste Carolus-Duran",
+    "Emile Carolus-Duran",
+    "Carolus Durand",
+    "Carolus",
+    "E.A. Carolus Duran",
+    "c. Duran"
+  ],
+  "wikidataId": "Q274901",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Carolus-Duran",
+  "ulanId": "500115346",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Carolus-Duran.jpg?width=1200",
+  "naissance": "1837-07-04",
+  "deces": "1917-02-18",
+  "villeNaissance": "Lille",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Carolus-Duran"
+  ]
+}

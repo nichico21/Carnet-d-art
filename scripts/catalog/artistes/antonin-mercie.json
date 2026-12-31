@@ -1,0 +1,36 @@
+{
+  "id": "antonin-mercie",
+  "nom": "Antonin Mercié",
+  "alias": [
+    "Marius Jean Antoine Mercié",
+    "Marius Jean A. Mercié",
+    "A. Mercie",
+    "Jean Marius Antonin Mercie",
+    "Antoine Mercie",
+    "Marius-Jean-Antonin Mercié",
+    "Mercié",
+    "M Mercié"
+  ],
+  "wikidataId": "Q2274629",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antonin_Merci%C3%A9",
+  "ulanId": "500024368",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramon%20Casas%20-%20MNAC-%20Antonin%20Merci%C3%A9-%20027262-D%20006411.jpg?width=1200",
+  "naissance": "1845-10-29",
+  "deces": "1916-12-13",
+  "villeNaissance": "Toulouse",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Antonin Mercié"
+  ]
+}

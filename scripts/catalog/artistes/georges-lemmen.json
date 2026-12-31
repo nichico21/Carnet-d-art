@@ -1,0 +1,35 @@
+{
+  "id": "georges-lemmen",
+  "nom": "Georges Lemmen",
+  "alias": [
+    "Georges G. Lemmen",
+    "Georges Joseph Laurent Lemmen",
+    "Lemmen"
+  ],
+  "wikidataId": "Q1963612",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Georges_Lemmen",
+  "ulanId": "500025073",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Lemmen%20-.jpg?width=1200",
+  "naissance": "1865-11-25",
+  "deces": "1916-07-15",
+  "villeNaissance": "Schaerbeek",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Pointillisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Georges Lemmen"
+  ]
+}

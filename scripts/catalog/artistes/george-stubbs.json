@@ -1,0 +1,41 @@
+{
+  "id": "george-stubbs",
+  "nom": "George Stubbs",
+  "alias": [
+    "R. A. George Stubbs",
+    "George Stubs",
+    "G. Stubbs",
+    "Stubs",
+    "Geo Stubbs",
+    "Stubbs",
+    "Stubbs Geo",
+    "Geo. F. Stubbs",
+    "R.A. Stubbs",
+    "Mr. Stubbs",
+    "Stubbs G."
+  ],
+  "wikidataId": "Q381728",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/George_Stubbs",
+  "ulanId": "500032263",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Stubbs%20-%20self%20portrait.jpg?width=1200",
+  "naissance": "1724-08-24",
+  "deces": "1806-07-10",
+  "villeNaissance": "Liverpool",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Romantisme"
+  ],
+  "epoques": [
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "George Stubbs"
+  ]
+}

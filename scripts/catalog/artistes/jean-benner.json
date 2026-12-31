@@ -1,0 +1,28 @@
+{
+  "id": "jean-benner",
+  "nom": "Jean Benner",
+  "alias": [
+    "Jean Benner the Younger"
+  ],
+  "wikidataId": "Q866077",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_Benner",
+  "ulanId": "500040632",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Benner%2C%20ca.%201900.png?width=1200",
+  "naissance": "1836-03-28",
+  "deces": "1906-10-28",
+  "villeNaissance": "Mulhouse",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France",
+    "Suisse"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean Benner"
+  ]
+}

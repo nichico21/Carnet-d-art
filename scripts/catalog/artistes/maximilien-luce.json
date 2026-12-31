@@ -1,0 +1,34 @@
+{
+  "id": "maximilien-luce",
+  "nom": "Maximilien Luce",
+  "alias": [
+    "Maximillian Luce",
+    "Maximilian Luce",
+    "Luce"
+  ],
+  "wikidataId": "Q545293",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Maximilien_Luce",
+  "ulanId": "500007137",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilien%20Luce%20-%20Autoportrait%20-%20Mus%C3%A9e%20d%C3%A9partemental%20Maurice%20Denis.jpg?width=1200",
+  "naissance": "1858-03-13",
+  "deces": "1941-02-06",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Pointillisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Maximilien Luce"
+  ]
+}

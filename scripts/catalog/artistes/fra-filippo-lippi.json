@@ -1,0 +1,42 @@
+{
+  "id": "fra-filippo-lippi",
+  "nom": "Fra Filippo Lippi",
+  "alias": [
+    "Fra Lippo Lippi",
+    "Filippo di Tommaso",
+    "Filippo Lippi",
+    "Lippi Filippino",
+    "Filippo di Tommaso Lippi",
+    "Lippo Lippi",
+    "F. Filippo Lippi",
+    "Fra Filippo",
+    "Lippi F.",
+    "Fra Filippo del Carmine",
+    "Lippi",
+    "Filippo"
+  ],
+  "wikidataId": "Q205148",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fra_Filippo_Lippi",
+  "ulanId": "500019158",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lippi%20z13.jpg?width=1200",
+  "naissance": "1406",
+  "deces": "1469-10-08",
+  "datesApproximatives": true,
+  "villeNaissance": "Florence",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Fra Filippo Lippi"
+  ]
+}

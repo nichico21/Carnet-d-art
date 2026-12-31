@@ -1,0 +1,26 @@
+{
+  "id": "herbert-ward",
+  "nom": "Herbert Ward",
+  "wikidataId": "Q17421995",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Herbert_Ward",
+  "ulanId": "500054653",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Herbert%20ward.jpg?width=1200",
+  "naissance": "1863-01-11",
+  "deces": "1919-08-05",
+  "villeNaissance": "Londres",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Herbert Ward"
+  ]
+}

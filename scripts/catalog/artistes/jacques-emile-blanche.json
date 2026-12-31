@@ -1,0 +1,38 @@
+{
+  "id": "jacques-emile-blanche",
+  "nom": "Jacques-Émile Blanche",
+  "alias": [
+    "Jacques Blanche",
+    "Emile Blanche",
+    "Émile Jacque",
+    "Emil Jacques Blanche",
+    "Jacque Emile Blanche",
+    "Blanche J.",
+    "Blanche",
+    "Jacques E. Blanche",
+    "Jaques Emile Blanche"
+  ],
+  "wikidataId": "Q936710",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacques-%C3%89mile_Blanche",
+  "ulanId": "500019208",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-%C3%89mile%20Blanche%20-%20Portrait%20de%20l'artiste%20-%20PPP3738%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg?width=1200",
+  "naissance": "1861-01-31",
+  "deces": "1942-09-30",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Photographie"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jacques-Émile Blanche"
+  ]
+}

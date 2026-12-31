@@ -1,0 +1,32 @@
+{
+  "id": "marcel-baschet",
+  "nom": "Marcel Baschet",
+  "alias": [
+    "Marcel-André Baschet",
+    "André-Marcel Baschet"
+  ],
+  "wikidataId": "Q3288650",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Marcel_Baschet",
+  "ulanId": "500009550",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Baschet%201918.jpg?width=1200",
+  "naissance": "1862-08-05",
+  "deces": "1941-12-28",
+  "villeNaissance": "Gagny",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Art académique"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Marcel Baschet"
+  ]
+}

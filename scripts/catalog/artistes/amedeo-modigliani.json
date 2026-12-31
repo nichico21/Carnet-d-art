@@ -1,0 +1,36 @@
+{
+  "id": "amedeo-modigliani",
+  "nom": "Amedeo Modigliani",
+  "alias": [
+    "Amedeo Modiljani",
+    "Modì",
+    "Amīdivū Mūdilyānī",
+    "Amedeo Modilʹi︠a︡ni",
+    "Dedo"
+  ],
+  "wikidataId": "Q120993",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Amedeo_Modigliani",
+  "ulanId": "500026509",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amedeo%20Modigliani%201918%20restored.jpg?width=1200",
+  "naissance": "1884-07-12",
+  "deces": "1920-01-24",
+  "villeNaissance": "Livourne",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Art moderne"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Amedeo Modigliani"
+  ]
+}

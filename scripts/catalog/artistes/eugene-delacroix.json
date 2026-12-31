@@ -1,0 +1,34 @@
+{
+  "id": "eugene-delacroix",
+  "nom": "Eugène Delacroix",
+  "alias": [
+    "Ferdinand Victor Eugène Delacroix",
+    "Delacroix",
+    "Ferdinand-Eugene-Victor Delacroix"
+  ],
+  "wikidataId": "Q33477",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix",
+  "ulanId": "500115509",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20-%20Eug%C3%A8ne%20Delacroix%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20RF%2025.jpg?width=1200",
+  "naissance": "1798-04-26",
+  "deces": "1863-08-13",
+  "villeNaissance": "Saint-Maurice",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Photographie"
+  ],
+  "mouvements": [
+    "Romantisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Eugène Delacroix"
+  ]
+}

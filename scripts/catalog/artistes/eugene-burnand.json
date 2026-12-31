@@ -1,0 +1,35 @@
+{
+  "id": "eugene-burnand",
+  "nom": "Eugène Burnand",
+  "alias": [
+    "E. Burnand",
+    "Eug. Burnand",
+    "Eugène Charles Louis Burnand"
+  ],
+  "wikidataId": "Q681448",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Burnand",
+  "ulanId": "500031007",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Burnand%20Self%20portrait%201915.jpg?width=1200",
+  "naissance": "1850-08-30",
+  "deces": "1921-02-04",
+  "villeNaissance": "Moudon",
+  "paysNaissance": "Suisse",
+  "nationalites": [
+    "Suisse"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Architecture"
+  ],
+  "mouvements": [
+    "Naturalisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Eugène Burnand"
+  ]
+}

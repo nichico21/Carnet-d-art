@@ -1,0 +1,33 @@
+{
+  "id": "henri-leopold-levy",
+  "nom": "Henri-Léopold Lévy",
+  "alias": [
+    "Henri Levy",
+    "Emile Lévy",
+    "Léopold Henry Lévy",
+    "Levy",
+    "Henry levy",
+    "H. Levy"
+  ],
+  "nomNaissance": "Henry Léopold Levy",
+  "wikidataId": "Q531662",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri-L%C3%A9opold_L%C3%A9vy",
+  "ulanId": "500020046",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry-L%C3%A9opold%20L%C3%A9vy%20by%20Nadar.png?width=1200",
+  "naissance": "1840-09-23",
+  "deces": "1904-12-29",
+  "villeNaissance": "rue Saint-Dizier",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri-Léopold Lévy"
+  ]
+}

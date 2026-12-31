@@ -1,0 +1,30 @@
+{
+  "id": "victor-mottez",
+  "nom": "Victor Mottez",
+  "alias": [
+    "Victor-Louis Mottez"
+  ],
+  "wikidataId": "Q668411",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Victor_Mottez",
+  "ulanId": "500020891",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mottez%20Victor%20(autoportrait).jpg?width=1200",
+  "naissance": "1809-02-13",
+  "deces": "1897-06-07",
+  "villeNaissance": "Lille",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Néo-classicisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Victor Mottez"
+  ]
+}

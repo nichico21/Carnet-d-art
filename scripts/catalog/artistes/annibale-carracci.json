@@ -1,0 +1,43 @@
+{
+  "id": "annibale-carracci",
+  "nom": "Annibale Carracci",
+  "alias": [
+    "Aníbal Carracci",
+    "Annibale Carrache",
+    "Anibali Caracci",
+    "Annibal Le Carrache",
+    "Anibal Caraggi",
+    "Anibal Caraccioli",
+    "Anibale Carraccia",
+    "Anibale Carraccio",
+    "Anibale Caracci",
+    "Anibal Corache",
+    "Ann. Carracci",
+    "Annabali Caracci"
+  ],
+  "wikidataId": "Q7824",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Annibale_Carracci",
+  "ulanId": "500115350",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Annibale%20Carracci%20-%20Self-portrait.jpg?width=1200",
+  "naissance": "1560-11-03",
+  "deces": "1609-07-15",
+  "villeNaissance": "Bologne",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIe siècle",
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Annibale Carracci"
+  ]
+}

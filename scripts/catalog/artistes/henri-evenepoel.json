@@ -1,0 +1,37 @@
+{
+  "id": "henri-evenepoel",
+  "nom": "Henri Evenepoel",
+  "alias": [
+    "Henri Jacques Edouard Evenepoel",
+    "Henri Jacques Evenepoel",
+    "Evenepoel",
+    "Henri Jacques Evenpoel"
+  ],
+  "nomNaissance": "Henri Jacques-Edouard Evenepoel",
+  "wikidataId": "Q2980574",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri_Evenepoel",
+  "ulanId": "500004458",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Evenepoel%20selfportrait%201899.png?width=1200",
+  "naissance": "1872-10-03",
+  "deces": "1899-12-27",
+  "villeNaissance": "Nice",
+  "paysNaissance": "France",
+  "nationalites": [
+    "Belgique",
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Photographie"
+  ],
+  "mouvements": [
+    "Fauvisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri Evenepoel"
+  ]
+}

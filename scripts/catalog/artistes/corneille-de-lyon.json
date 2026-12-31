@@ -1,0 +1,39 @@
+{
+  "id": "corneille-de-lyon",
+  "nom": "Corneille de Lyon",
+  "alias": [
+    "Corneille",
+    "Corneille de La Haye",
+    "Cornelis de Lyon",
+    "Cornelis de la Haye",
+    "Claude Corneille",
+    "Corneille de la Chapelle",
+    "Cornelis van der Capelle(n)",
+    "Cornelis van de Capelle",
+    "Corneille de Laye",
+    "C. De Lyon",
+    "de Lyon Corneille"
+  ],
+  "nomNaissance": "Corneille de la Haye",
+  "wikidataId": "Q720941",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Corneille_de_Lyon",
+  "ulanId": "500115387",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corneille%20de%20Lyon%20-%20Self-portrait%20(copy%20attributed%20to%20Claude%20Mellan%2C%20Albertina%20inv%20no%2032802).jpg?width=1200",
+  "naissance": "1505",
+  "deces": "1575-11",
+  "datesApproximatives": true,
+  "villeNaissance": "La Haye",
+  "paysNaissance": "Pays-Bas",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Corneille de Lyon"
+  ]
+}

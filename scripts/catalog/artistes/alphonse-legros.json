@@ -1,0 +1,33 @@
+{
+  "id": "alphonse-legros",
+  "nom": "Alphonse Legros",
+  "alias": [
+    "A. Legros"
+  ],
+  "wikidataId": "Q957538",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Alphonse_Legros",
+  "ulanId": "500013515",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Legros%20-%20David%20Wilkie%20Wynfield.jpg?width=1200",
+  "naissance": "1837-05-08",
+  "deces": "1911-12-08",
+  "villeNaissance": "Dijon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France",
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Réalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Alphonse Legros"
+  ]
+}

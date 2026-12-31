@@ -1,0 +1,42 @@
+{
+  "id": "jacques-fouquieres",
+  "nom": "Jacques Fouquières",
+  "alias": [
+    "Jaques Fouquières",
+    "Jacques Fouquier",
+    "Jacob Focquier",
+    "Jacques Focquier",
+    "Jacques Fouceel",
+    "Jacques Foucquier",
+    "Jacob Fouquier",
+    "Jacques Fouquiere",
+    "Jacques Fourque",
+    "Fockiers",
+    "Jacques Fouquiers",
+    "Jacques Fouqueire"
+  ],
+  "wikidataId": "Q327364",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacques_Fouqui%C3%A8res",
+  "ulanId": "500115143",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20Jacques%20Fouquier%2C%20RP-P-2004-73-16.jpg?width=1200",
+  "naissance": "1590-12",
+  "deces": "1655",
+  "villeNaissance": "Anvers",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique",
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jacques Fouquières"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "jan-mabuse",
+  "nom": "Jan Mabuse",
+  "alias": [
+    "Jean de Maubeuge",
+    "Jean Gossart",
+    "Jan Gossaert Mabuse",
+    "Jan Gossaert van Mabuse",
+    "Jan of Maubeuge",
+    "Jennyn de Waele",
+    "Jan de Maubege",
+    "Nicasius Gossaert van Mauberge",
+    "Jan Maubeuge",
+    "Nicasius Gossart van Mauberge",
+    "Nicasius Gossaert Mauberge",
+    "Jan van Henegouwe"
+  ],
+  "wikidataId": "Q346952",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jan_Mabuse",
+  "ulanId": "500009353",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Gossart%20-%20Portrait%20of%20a%20Man%20(Self-Portrait)%2C%20circa%201520-1525%2C%201951.6.jpg?width=1200",
+  "naissance": "1478",
+  "deces": "1532-10-01",
+  "villeNaissance": "Maubeuge",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jan Mabuse"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "jules-bastien-lepage",
+  "nom": "Jules Bastien-Lepage",
+  "wikidataId": "Q541859",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jules_Bastien-Lepage",
+  "ulanId": "500015744",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/065%20Jules-Bastien%20Le%20Page%20Portrait%20de%20l'artiste.jpg?width=1200",
+  "naissance": "1848-11-01",
+  "deces": "1884-12-10",
+  "villeNaissance": "Damvillers",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jules Bastien-Lepage"
+  ]
+}

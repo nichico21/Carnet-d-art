@@ -1,0 +1,39 @@
+{
+  "id": "henri-lebasque",
+  "nom": "Henri Lebasque",
+  "alias": [
+    "Henri Le Basque",
+    "Henri-Joseph Lebasque",
+    "Henri Baptiste Lebasque",
+    "H. Le Basque",
+    "Lebasque",
+    "H. Lebasque",
+    "Lebasque H.",
+    "J.-H. Lebasque"
+  ],
+  "wikidataId": "Q1596249",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri_Lebasque",
+  "ulanId": "500028600",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lebasque%20autoportrait.jpg?width=1200",
+  "naissance": "1865-09-25",
+  "deces": "1937-08-07",
+  "villeNaissance": "Champigné",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Post-impressionnisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri Lebasque"
+  ]
+}

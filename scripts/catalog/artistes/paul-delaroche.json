@@ -1,0 +1,38 @@
+{
+  "id": "paul-delaroche",
+  "nom": "Paul Delaroche",
+  "alias": [
+    "Hippolyte-Paul Delaroche",
+    "Hippolyte Delaroche",
+    "Paul Hippolyte Delaroche",
+    "Paul de Laroche",
+    "Delaroche",
+    "P. De la Roche",
+    "P. Delaroche",
+    "Paul De la Roche"
+  ],
+  "nomNaissance": "Paul Hippolyte Delaroche",
+  "wikidataId": "Q322582",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Paul_Delaroche",
+  "ulanId": "500115439",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Delaroche%20autoportrait%20fusain%201838.jpg?width=1200",
+  "naissance": "1797-07-17",
+  "deces": "1856-11-04",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Photographie",
+    "Arts graphiques",
+    "Sculpture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Paul Delaroche"
+  ]
+}

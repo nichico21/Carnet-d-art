@@ -1,0 +1,32 @@
+{
+  "id": "gustave-moreau",
+  "nom": "Gustave Moreau",
+  "alias": [
+    "G. Moreau",
+    "Moreau"
+  ],
+  "wikidataId": "Q203828",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gustave_Moreau",
+  "ulanId": "500115776",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GustaveMoreau02.jpg?width=1200",
+  "naissance": "1826-04-06",
+  "deces": "1898-04-18",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Peinture"
+  ],
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Gustave Moreau"
+  ]
+}

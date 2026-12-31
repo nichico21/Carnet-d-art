@@ -1,0 +1,35 @@
+{
+  "id": "frederic-bazille",
+  "nom": "Frédéric Bazille",
+  "alias": [
+    "Jean Frédéric Bazille",
+    "Frederick Bazille",
+    "Bazille"
+  ],
+  "nomNaissance": "Jean Frédéric Bazille",
+  "wikidataId": "Q207298",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Bazille",
+  "ulanId": "500004356",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bazille%2C%20Fr%C3%A9d%C3%A9ric%2C%20album%20Manet%2C%20BNF%20Gallica.jpg?width=1200",
+  "naissance": "1841-12-06",
+  "deces": "1870-11-28",
+  "villeNaissance": "Montpellier",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Impressionnisme",
+    "Ecole de Barbizon",
+    "Réalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Frédéric Bazille"
+  ]
+}

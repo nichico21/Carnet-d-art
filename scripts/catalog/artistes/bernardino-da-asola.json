@@ -1,0 +1,28 @@
+{
+  "id": "bernardino-da-asola",
+  "nom": "Bernardino da Asola",
+  "alias": [
+    "Bernardino da Brescia",
+    "Bernardino da Asola da Brescia"
+  ],
+  "wikidataId": "Q2898912",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Bernardino_da_Asola",
+  "ulanId": "500018762",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Attributed%20to%20Bernardino%20da%20Asola%20-%20The%20Death%20of%20Saint%20Peter%20Martyr%20-%20Google%20Art%20Project.jpg?width=1200",
+  "naissance": "1490",
+  "deces": "1540",
+  "villeNaissance": "Asola",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Bernardino da Asola"
+  ]
+}

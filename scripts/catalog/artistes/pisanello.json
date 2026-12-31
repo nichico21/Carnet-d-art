@@ -1,0 +1,42 @@
+{
+  "id": "pisanello",
+  "nom": "Pisanello",
+  "alias": [
+    "Antonio Puccio di Giovanni di Cerreto",
+    "Antonio Pisanello",
+    "Antonio di Puccio di Giovanni de Cereto",
+    "Il Pisanello",
+    "Antonio Pisano",
+    "Vittore Pisanello",
+    "Vittore Pisano",
+    "Antonio di Puccio Pisano",
+    "Antonio di Puccio da Cereto",
+    "Antonio Pisano Pisanello",
+    "Antonio di Puccio Pisano Pisanello",
+    "Spisanello"
+  ],
+  "wikidataId": "Q311082",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pisanello",
+  "ulanId": "500027080",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20marescotti%2C%20pisanello.JPG?width=1200",
+  "naissance": "1395",
+  "deces": "1455",
+  "villeNaissance": "Pise",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Pisanello"
+  ]
+}

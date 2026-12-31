@@ -11621,7 +11621,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q1560719",
     "titre": "Œillet, Lys, Lys, Rose",
-    "artiste": "Q155626 (à corriger)",
+    "artiste": "John Singer Sargent",
     "annee": "1885",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Carnation%2C%20Lily%2C%20Lily%2C%20Rose%20-%20Google%20Art%20Project.jpg",
     "technique": "peinture à l'huile",
@@ -14232,7 +14232,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q17490669",
     "titre": "Louis-Alfred Natanson",
-    "artiste": "Q123740 (à corriger)",
+    "artiste": "Félix Vallotton",
     "annee": "1906",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Vallotton%20Alfred-Athis%20Natanson.jpg",
     "technique": "peinture à l'huile",
@@ -14604,7 +14604,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q17490788",
     "titre": "Autoportrait",
-    "artiste": "Q123740 (à corriger)",
+    "artiste": "Félix Vallotton",
     "annee": "1897",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%2C%20par%20F%C3%A9lix%20Vallotton.jpg",
     "technique": "peinture à l'huile",
@@ -15877,7 +15877,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q17491076",
     "titre": "Clair de lune",
-    "artiste": "Q123740 (à corriger)",
+    "artiste": "Félix Vallotton",
     "annee": "1895",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20Vallotton%2C%201895c%20-%20Clair%20de%20lune.jpg",
     "technique": "peinture à l'huile",
@@ -16448,7 +16448,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q17491277",
     "titre": "Portrait d'Édouard Pailleron",
-    "artiste": "Q155626 (à corriger)",
+    "artiste": "John Singer Sargent",
     "annee": "1879",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Edouard%20Pailleron%20-%20DO%201986%2017%20-%20Mus%C3%A9e%20d%27Orsay.jpg",
     "technique": "peinture à l'huile",
@@ -18954,7 +18954,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q17492918",
     "titre": "Le Dîner, effet de lampe",
-    "artiste": "Q123740 (à corriger)",
+    "artiste": "Félix Vallotton",
     "annee": "1899",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix%20vallotton%2C%20la%20cena%2C%20effetto%20di%20lampada%2C%201899.JPG",
     "technique": "peinture à l'huile",
@@ -31066,7 +31066,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q20262293",
     "titre": "Nude",
-    "artiste": "Q123740 (à corriger)",
+    "artiste": "Félix Vallotton",
     "annee": "1911",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vallotton%20-%20Nude%2C%201911%2C%201945.18.jpg",
     "technique": "peinture à l'huile",
@@ -32471,7 +32471,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q20266537",
     "titre": "Study for Prophets",
-    "artiste": "Q155626 (à corriger)",
+    "artiste": "John Singer Sargent",
     "annee": "1905",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sargent%20-%20Study%20of%20Two%20Bedouins%2C%201905-6%2C%201996.447.jpg",
     "technique": "peinture à l'huile",
@@ -32575,7 +32575,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q20267153",
     "titre": "Mrs. Charles Gifford Dyer (Mary Anthony)",
-    "artiste": "Q155626 (à corriger)",
+    "artiste": "John Singer Sargent",
     "annee": "1880",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicago%20art%20inst%20singer%20sargent%20m%20dyer.JPG",
     "technique": "peinture à l'huile",
@@ -32788,7 +32788,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q20267796",
     "titre": "Madame Paul Escudier (Louise Lefèvre)",
-    "artiste": "Q155626 (à corriger)",
+    "artiste": "John Singer Sargent",
     "annee": "1882",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sargent%20-%20Madame%20Paul%20Escudier%20%28Louise%20Lefevre%29%2C%201882%2C%202007.391.jpg",
     "technique": "peinture à l'huile",
@@ -32818,7 +32818,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q20267842",
     "titre": "Mrs. Charles Deering (Marion Denison Whipple)",
-    "artiste": "Q155626 (à corriger)",
+    "artiste": "John Singer Sargent",
     "annee": "1888",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%20-%20Mrs.%20Charles%20Deering%20%28Marion%20Denison%20Whipple%29%20-%209.2002%20-%20Art%20Institute%20of%20Chicago.jpg",
     "technique": "peinture à l'huile",
@@ -57151,7 +57151,7 @@ export const ARTWORKS: Artwork[] = [
   {
     "id": "Q582428",
     "titre": "Héraklès archer",
-    "artiste": "Q314350 (à corriger)",
+    "artiste": "Antoine Bourdelle",
     "annee": "1909",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Herakles%20the%20Archer%20-%20MET%20-%2024.232.jpg",
     "technique": "bronze",
@@ -66845,7 +66845,7 @@ export const FACETTES = {
       "nombre": 6
     },
     {
-      "valeur": "Q155626 (à corriger)",
+      "valeur": "John Singer Sargent",
       "nombre": 6
     },
     {
@@ -66881,7 +66881,7 @@ export const FACETTES = {
       "nombre": 5
     },
     {
-      "valeur": "Q123740 (à corriger)",
+      "valeur": "Félix Vallotton",
       "nombre": 5
     },
     {
@@ -68257,7 +68257,7 @@ export const FACETTES = {
       "nombre": 1
     },
     {
-      "valeur": "Q314350 (à corriger)",
+      "valeur": "Antoine Bourdelle",
       "nombre": 1
     },
     {

@@ -1,0 +1,28 @@
+{
+  "id": "hippolyte-berteaux",
+  "nom": "Hippolyte Berteaux",
+  "alias": [
+    "Hippolyte Dominique Berteaux"
+  ],
+  "wikidataId": "Q18604414",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hippolyte_Berteaux",
+  "ulanId": "500101787",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippolyte%20Berteaux%2C%20peintre.png?width=1200",
+  "naissance": "1843-03-28",
+  "deces": "1926-10-17",
+  "villeNaissance": "Saint-Quentin",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Hippolyte Berteaux"
+  ]
+}

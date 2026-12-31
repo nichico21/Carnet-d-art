@@ -1,0 +1,36 @@
+{
+  "id": "arthur-hughes",
+  "nom": "Arthur Hughes",
+  "alias": [
+    "Arthur Hugues",
+    "Hughes",
+    "Arthur II Hughes",
+    "A. Hughes",
+    "A. Hugues",
+    "Arthur Hughes II"
+  ],
+  "wikidataId": "Q434575",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Arthur_Hughes",
+  "ulanId": "500013142",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Hughes%20by%20Arthur%20Hughes.jpg?width=1200",
+  "naissance": "1832-01-27",
+  "deces": "1915-12-22",
+  "villeNaissance": "Londres",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Pré-raphaélisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Arthur Hughes"
+  ]
+}

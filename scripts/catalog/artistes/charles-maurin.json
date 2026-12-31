@@ -1,0 +1,32 @@
+{
+  "id": "charles-maurin",
+  "nom": "Charles Maurin",
+  "alias": [
+    "Jean-Baprtiste Joseph Antonin Charles Maurin"
+  ],
+  "wikidataId": "Q371549",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Charles_Maurin",
+  "ulanId": "500128033",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20maurin.jpg?width=1200",
+  "naissance": "1856-04-01",
+  "deces": "1914-07-22",
+  "villeNaissance": "Le Puy-en-Velay",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Charles Maurin"
+  ]
+}

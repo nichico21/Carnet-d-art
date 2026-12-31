@@ -1,0 +1,30 @@
+{
+  "id": "paul-guigou",
+  "nom": "Paul Guigou",
+  "alias": [
+    "Paul Camille Guigou",
+    "Guigou",
+    "P. Guigou"
+  ],
+  "wikidataId": "Q2348377",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Paul_Guigou",
+  "ulanId": "500003022",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self%20Portrait%201869%20Paul%20Guigou.jpg?width=1200",
+  "naissance": "1834-02-15",
+  "deces": "1871-12-21",
+  "villeNaissance": "Villars",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Arts graphiques",
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Paul Guigou"
+  ]
+}

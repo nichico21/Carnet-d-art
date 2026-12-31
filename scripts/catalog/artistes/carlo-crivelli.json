@@ -1,0 +1,32 @@
+{
+  "id": "carlo-crivelli",
+  "nom": "Carlo Crivelli",
+  "alias": [
+    "Karlo Krivelli",
+    "Carlo Giovanni Crivelli",
+    "Crivelli"
+  ],
+  "wikidataId": "Q348024",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Carlo_Crivelli_(peintre)",
+  "ulanId": "500005092",
+  "naissance": "1430",
+  "deces": "1490",
+  "datesApproximatives": true,
+  "villeNaissance": "Venise",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Gothique"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Carlo Crivelli"
+  ]
+}

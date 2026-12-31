@@ -1,0 +1,31 @@
+{
+  "id": "gustave-le-gray",
+  "nom": "Gustave Le Gray",
+  "alias": [
+    "Jean-Baptiste-Gustave Le Gray",
+    "J. B. Gustave Le Gray",
+    "Gustave Legray",
+    "Jean Baptiste Gustave Legray"
+  ],
+  "wikidataId": "Q982549",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gustave_Le_Gray",
+  "ulanId": "500000537",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait%20Gustave%20Le%20Gray%2C%20cropped.jpg?width=1200",
+  "naissance": "1820-08-30",
+  "deces": "1884-07-29",
+  "villeNaissance": "Villiers-le-Bel",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Photographie",
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Gustave Le Gray"
+  ]
+}

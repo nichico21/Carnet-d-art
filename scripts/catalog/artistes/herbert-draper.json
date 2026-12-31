@@ -1,0 +1,34 @@
+{
+  "id": "herbert-draper",
+  "nom": "Herbert Draper",
+  "alias": [
+    "Herbert James Draper",
+    "Draper Herbert James",
+    "Luchii"
+  ],
+  "wikidataId": "Q918605",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Herbert_Draper",
+  "ulanId": "500013777",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Herbert%20James%20Draper.jpg?width=1200",
+  "naissance": "1863-11-26",
+  "deces": "1920-09-22",
+  "villeNaissance": "Londres",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Classicisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Herbert Draper"
+  ]
+}

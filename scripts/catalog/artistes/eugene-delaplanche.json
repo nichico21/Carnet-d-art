@@ -1,0 +1,29 @@
+{
+  "id": "eugene-delaplanche",
+  "nom": "Eugène Delaplanche",
+  "alias": [
+    "Delaplanche",
+    "E. Delaplanche"
+  ],
+  "wikidataId": "Q1356062",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Delaplanche",
+  "ulanId": "500028375",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delaplanche.png?width=1200",
+  "naissance": "1836-02-28",
+  "deces": "1891-01-10",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Eugène Delaplanche"
+  ]
+}

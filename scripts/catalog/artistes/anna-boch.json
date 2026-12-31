@@ -1,0 +1,33 @@
+{
+  "id": "anna-boch",
+  "nom": "Anna Boch",
+  "alias": [
+    "Anna Rosalie Boch"
+  ],
+  "wikidataId": "Q466668",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Anna_Boch",
+  "ulanId": "500022508",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20Boch%20in%20Her%20Studio%201893.jpg?width=1200",
+  "naissance": "1848-02-10",
+  "deces": "1936-02-23",
+  "villeNaissance": "Saint-Vaast",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "France",
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Pointillisme",
+    "Impressionnisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Anna Boch"
+  ]
+}

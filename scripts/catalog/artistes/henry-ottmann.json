@@ -1,0 +1,32 @@
+{
+  "id": "henry-ottmann",
+  "nom": "Henry Ottmann",
+  "alias": [
+    "Henri Ottmann",
+    "Henri Ottman",
+    "Ottmann"
+  ],
+  "wikidataId": "Q3132990",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henry_Ottmann",
+  "ulanId": "500017192",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Ottmann%20(1877-1927).jpg?width=1200",
+  "naissance": "1877-04-10",
+  "deces": "1927-06-01",
+  "villeNaissance": "Ancenis",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Post-impressionnisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henry Ottmann"
+  ]
+}

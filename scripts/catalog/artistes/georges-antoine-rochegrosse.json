@@ -1,0 +1,38 @@
+{
+  "id": "georges-antoine-rochegrosse",
+  "nom": "Georges-Antoine Rochegrosse",
+  "alias": [
+    "Georges Rochegrosse",
+    "Rochegrosse",
+    "Georges-Antoine-Marie Rochegrosse",
+    "Antoine Georges Marie",
+    "Georges Rochergrosse"
+  ],
+  "nomNaissance": "Antoine Georges Marie Rochegrosse",
+  "wikidataId": "Q346846",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Georges-Antoine_Rochegrosse",
+  "ulanId": "500053678",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rochegrosse%20Henri%20Manuel.jpg?width=1200",
+  "naissance": "1859-08-02",
+  "deces": "1938-07-11",
+  "villeNaissance": "Versailles",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Symbolisme",
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Georges-Antoine Rochegrosse"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "giovanni-boldini",
+  "nom": "Giovanni Boldini",
+  "alias": [
+    "Boldini",
+    "Jean Boldini",
+    "J. Boldini",
+    "Boldini G.",
+    "G. Boldini",
+    "A. Boldini",
+    "Giov. Boldini"
+  ],
+  "wikidataId": "Q362003",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giovanni_Boldini",
+  "ulanId": "500024511",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Boldini%201926%20(2).jpg?width=1200",
+  "naissance": "1842-12-31",
+  "deces": "1931-01-11",
+  "villeNaissance": "Ferrare",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Giovanni Boldini"
+  ]
+}

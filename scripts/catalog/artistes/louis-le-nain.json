@@ -1,0 +1,32 @@
+{
+  "id": "louis-le-nain",
+  "nom": "Louis Le Nain",
+  "alias": [
+    "le Nain",
+    "Le Naine",
+    "Louis Lenain",
+    "L. Lenain",
+    "Le nain louis",
+    "L. Le Nain"
+  ],
+  "wikidataId": "Q736207",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Louis_Le_Nain",
+  "ulanId": "500006680",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine%20Le%20Nain%2C%20Portrait%20pr%C3%A9sum%C3%A9%20des%20fr%C3%A8res%20Le%20Nain%2C%20dit%20L%E2%80%99Atelier%2C%20XVIIe%20si%C3%A8cle%2C%20toile%2C%20Grande-Bretagne%2C%20collection%20priv%C3%A9e.jpg?width=1200",
+  "naissance": "1593",
+  "deces": "1648-05-23",
+  "villeNaissance": "Laon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Louis Le Nain"
+  ]
+}

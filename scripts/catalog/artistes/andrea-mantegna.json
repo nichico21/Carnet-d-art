@@ -1,0 +1,43 @@
+{
+  "id": "andrea-mantegna",
+  "nom": "Andrea Mantegna",
+  "alias": [
+    "Mantegna",
+    "Andrea Mantegno",
+    "Andrea Mantuani",
+    "Andrea Mantenia",
+    "And. Mantgna",
+    "An. Mantegna",
+    "Manteignes",
+    "A. Mantegna",
+    "Andrea Blaise",
+    "André Mantegne",
+    "Andria Mantegnia",
+    "And. Mantegna"
+  ],
+  "wikidataId": "Q5681",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Andrea_Mantegna",
+  "ulanId": "500004218",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Mantegna%20049%20detail%20possible%20self-portrait.jpg?width=1200",
+  "naissance": "1431",
+  "deces": "1506-09-13",
+  "villeNaissance": "Isola Mantegna",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Sculpture"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Andrea Mantegna"
+  ]
+}

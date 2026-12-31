@@ -1,0 +1,44 @@
+{
+  "id": "giovanni-bellini",
+  "nom": "Giovanni Bellini",
+  "alias": [
+    "Giovanni Bellein",
+    "Giovanni Bellinj",
+    "Giovanni Bellino",
+    "Ioannes Bellinus",
+    "Giovanni Bellin",
+    "Giovanni di Bellino",
+    "Jean Béllin",
+    "Jean Bellino",
+    "Jan de Bellini",
+    "Giouanni Bellino",
+    "John Bellini",
+    "Giovanni de Bellini"
+  ],
+  "wikidataId": "Q17169",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giovanni_Bellini",
+  "ulanId": "500019244",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portr%C3%A6t%20af%20den%20venezianske%20maler%20Giovanni%20Bellini.jpg?width=1200",
+  "naissance": "1430",
+  "deces": "1516-11-29",
+  "datesApproximatives": true,
+  "villeNaissance": "Venise",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Architecture"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Giovanni Bellini"
+  ]
+}

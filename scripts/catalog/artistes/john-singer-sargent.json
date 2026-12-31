@@ -1,0 +1,40 @@
+{
+  "id": "john-singer-sargent",
+  "nom": "John Singer Sargent",
+  "alias": [
+    "John-Singer Sargent",
+    "J.S. Sargent",
+    "John Sargent",
+    "J. Singer Sargent",
+    "J. Sargent",
+    "John S. Sargent",
+    "JS Sargent"
+  ],
+  "wikidataId": "Q155626",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Singer_Sargent",
+  "ulanId": "500023972",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Singer%20Sargent%201903.jpg?width=1200",
+  "naissance": "1856-01-12",
+  "deces": "1925-04-14",
+  "villeNaissance": "Florence",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "États-Unis",
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Architecture"
+  ],
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Q155626 (à corriger)"
+  ]
+}

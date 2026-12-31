@@ -1,0 +1,43 @@
+{
+  "id": "le-caravage",
+  "nom": "Le Caravage",
+  "alias": [
+    "Michel-Ange de Caravage",
+    "Caravaggio Amerighi",
+    "Michel-Ange Merisi",
+    "Le Caravage de la Belle Ville",
+    "Caravacci",
+    "Michelangelo Caravagli",
+    "Michelangelo Caraveggio",
+    "Michelangelo di Caravaggio",
+    "Michelangelo Merisi da Carravaggio",
+    "Michael Angelo da Carravaggio",
+    "Michelangelo Caravaggi",
+    "Michel Caravaggi"
+  ],
+  "nomNaissance": "Michelangelo Merisi",
+  "wikidataId": "Q42207",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Le_Caravage",
+  "ulanId": "500115312",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bild-Ottavio%20Leoni%2C%20Caravaggio.jpg?width=1200",
+  "naissance": "1571-09-29",
+  "deces": "1610-07-18",
+  "villeNaissance": "Milan",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIe siècle",
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Le Caravage"
+  ]
+}

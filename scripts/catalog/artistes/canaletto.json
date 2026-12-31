@@ -1,0 +1,43 @@
+{
+  "id": "canaletto",
+  "nom": "Canaletto",
+  "alias": [
+    "Giovanni Antonio Canal",
+    "Antonio Canal",
+    "Canaletto Giovanni Antonio Canal",
+    "Antonio Kanale",
+    "Antonio Canelitti",
+    "Antonio Caneletti",
+    "Giovanni Antonio Canaletto",
+    "Antonio Canuletti",
+    "Antonio Kanaletto",
+    "Antonio Giovanni Canaletto",
+    "Antonio Canletti",
+    "Antonio Kannaletti"
+  ],
+  "nomNaissance": "Giovanni Antonio Canal",
+  "wikidataId": "Q182664",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Canaletto",
+  "ulanId": "500115269",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Antonio%20Canal.jpg?width=1200",
+  "naissance": "1697-10-18",
+  "deces": "1768-04-20",
+  "villeNaissance": "Venise",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Rococo"
+  ],
+  "epoques": [
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Canaletto"
+  ]
+}

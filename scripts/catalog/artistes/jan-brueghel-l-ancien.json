@@ -1,0 +1,40 @@
+{
+  "id": "jan-brueghel-l-ancien",
+  "nom": "Jan Brueghel l'Ancien",
+  "alias": [
+    "Bruegel de Velours",
+    "Jan Bruegel l'ancien",
+    "Jan Bruegel I",
+    "Jan I Brueghel",
+    "Jan Brueghel I",
+    "Old Brueghel",
+    "Jan, il vecchio Brucoli",
+    "Jan Broeghel",
+    "Flower Breughel",
+    "Velvet Brueghel",
+    "Jan Breughal",
+    "Fluwelen Breugel"
+  ],
+  "wikidataId": "Q209050",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jan_Brueghel_l'Ancien",
+  "ulanId": "500007095",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20van%20Dyck%20(possibly)%20-%20Portrait%20of%20Jan%20Brueghel%20the%20Elder.jpg?width=1200",
+  "naissance": "1568",
+  "deces": "1625-01-13",
+  "villeNaissance": "Bruxelles",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XVIe siècle",
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jan Brueghel l'Ancien"
+  ]
+}

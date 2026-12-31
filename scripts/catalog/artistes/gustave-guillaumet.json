@@ -1,0 +1,33 @@
+{
+  "id": "gustave-guillaumet",
+  "nom": "Gustave Guillaumet",
+  "alias": [
+    "Gustave Achille Guillaumet"
+  ],
+  "nomNaissance": "Gustave Achille Guillaumet",
+  "wikidataId": "Q2916703",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gustave_Guillaumet",
+  "ulanId": "500008773",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Guillaumet%20portrait%2001.jpg?width=1200",
+  "naissance": "1840-03-25",
+  "deces": "1887-03-14",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Gustave Guillaumet"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "maitre-de-la-madone-andre",
+  "nom": "Maître de la Madone André",
+  "alias": [
+    "Master of the André Madonna",
+    "Master of the Andre Virgin",
+    "Master of the Jacquemart-André Madonna"
+  ],
+  "wikidataId": "Q1121874",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Master_of_the_Andr%C3%A9_Virgin",
+  "ulanId": "500012873",
+  "naissance": "1500",
+  "deces": "1600",
+  "datesApproximatives": true,
+  "villeNaissance": "Bruges",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Maître de la Madone André"
+  ]
+}

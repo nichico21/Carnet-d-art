@@ -1,0 +1,45 @@
+{
+  "id": "parmigianino",
+  "nom": "Parmigianino",
+  "alias": [
+    "Francesco Mazzola",
+    "Le Parmesan",
+    "Francesco Mazzuola",
+    "Il Parmigianino",
+    "Girolamo Francesco Maria Mazzola",
+    "Parmigiano",
+    "Francesco Mazzuoli",
+    "Francesco Massola",
+    "Mazzuoli Parmigiano",
+    "Parmegianino",
+    "Francesco Mazzoli",
+    "Parmeggianino"
+  ],
+  "wikidataId": "Q9348",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Parmigianino",
+  "ulanId": "500012615",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Parmigianino%20Selfportrait.jpg?width=1200",
+  "naissance": "1503-01-11",
+  "deces": "1540-08-24",
+  "villeNaissance": "Parme",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Architecture",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Haute Renaissance",
+    "Maniérisme"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Parmigianino"
+  ]
+}

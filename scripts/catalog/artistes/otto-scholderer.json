@@ -1,0 +1,28 @@
+{
+  "id": "otto-scholderer",
+  "nom": "Otto Scholderer",
+  "wikidataId": "Q465304",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Otto_Scholderer",
+  "ulanId": "500029904",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Scholderer%20Selbstbildnis%201885-86.jpg?width=1200",
+  "naissance": "1834-01-25",
+  "deces": "1902-01-22",
+  "villeNaissance": "Francfort-sur-le-Main",
+  "paysNaissance": "royaume des Francs",
+  "nationalites": [
+    "Allemagne"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Romantisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Otto Scholderer"
+  ]
+}

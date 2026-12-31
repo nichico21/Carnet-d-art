@@ -1,0 +1,37 @@
+{
+  "id": "john-william-waterhouse",
+  "nom": "John William Waterhouse",
+  "alias": [
+    "J. W. Waterhouse",
+    "John Waterhouse",
+    "Nino Waterhouse"
+  ],
+  "wikidataId": "Q212754",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_William_Waterhouse",
+  "ulanId": "500027032",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20William%20Waterhouse%20001.jpg?width=1200",
+  "naissance": "1849-04-06",
+  "deces": "1917-02-11",
+  "villeNaissance": "Rome",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Pré-raphaélisme",
+    "Art académique",
+    "Impressionnisme",
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "John William Waterhouse"
+  ]
+}

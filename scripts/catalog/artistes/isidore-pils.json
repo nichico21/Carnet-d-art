@@ -1,0 +1,32 @@
+{
+  "id": "isidore-pils",
+  "nom": "Isidore Pils",
+  "alias": [
+    "Isidore-Alexandre-Augustin Pils",
+    "Pils"
+  ],
+  "nomNaissance": "Isidore Alexandre Auguste Pils",
+  "wikidataId": "Q708968",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Isidore_Pils",
+  "ulanId": "500022835",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isidore%20Pils%20-%20Maurice%20Leloir.jpg?width=1200",
+  "naissance": "1815-11-07",
+  "deces": "1875-09-03",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Isidore Pils"
+  ]
+}

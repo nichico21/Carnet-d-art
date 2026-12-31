@@ -1,0 +1,32 @@
+{
+  "id": "henri-gervex",
+  "nom": "Henri Gervex",
+  "alias": [
+    "Henri Alexandre Gervex",
+    "H. Gervex",
+    "Henry Gervex",
+    "Gervex"
+  ],
+  "wikidataId": "Q956102",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri_Gervex",
+  "ulanId": "500010238",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HenriGervex.jpg?width=1200",
+  "naissance": "1852-09-10",
+  "deces": "1929-06-07",
+  "villeNaissance": "Montmartre",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri Gervex"
+  ]
+}

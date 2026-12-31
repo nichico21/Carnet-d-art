@@ -1,0 +1,33 @@
+{
+  "id": "hippolyte-flandrin",
+  "nom": "Hippolyte Flandrin",
+  "alias": [
+    "Jean Hippolyte Flandrin",
+    "Hippolyte-Jean Flandrin",
+    "Flandrin"
+  ],
+  "wikidataId": "Q472235",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hippolyte_Flandrin",
+  "ulanId": "500115336",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flandrin%2C%20Hippolyte%2C%20BNF%20Gallica%20Reutlinger.jpg?width=1200",
+  "naissance": "1809-03-23",
+  "deces": "1864-03-21",
+  "villeNaissance": "Lyon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Néo-classicisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Hippolyte Flandrin"
+  ]
+}

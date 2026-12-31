@@ -1,0 +1,48 @@
+{
+  "id": "vassily-kandinsky",
+  "nom": "Vassily Kandinsky",
+  "alias": [
+    "Vasily Kandinsky",
+    "Wassily Kandinsky",
+    "Vassili Kandinski",
+    "Vassili Kandinsky",
+    "Vasily Vasilyevich Kandinsky",
+    "Kandinsky",
+    "Vasilĭi Vasilʹevich Kandinskĭi",
+    "Vasilij Vasil'evič Kandinskij",
+    "Wahsili Kang-ting-ssu-chi",
+    "Basile W. Kandinsky",
+    "Vasilij Vasilijevitch Kandynski",
+    "W. Kandinsky"
+  ],
+  "wikidataId": "Q61064",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Vassily_Kandinsky",
+  "ulanId": "500021093",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wassily%20kandinsky.jpg?width=1200",
+  "naissance": "1866-11-22",
+  "deces": "1944-12-13",
+  "villeNaissance": "Moscou",
+  "paysNaissance": "Russie",
+  "nationalites": [
+    "Russie",
+    "France",
+    "Allemagne"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Sculpture",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Expressionnisme",
+    "Symbolisme",
+    "Bauhaus"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Vassily Kandinsky"
+  ]
+}

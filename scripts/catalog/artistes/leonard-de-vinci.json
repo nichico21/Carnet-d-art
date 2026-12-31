@@ -1,0 +1,36 @@
+{
+  "id": "leonard-de-vinci",
+  "nom": "Léonard de Vinci",
+  "alias": [
+    "Leonardo da Vinci"
+  ],
+  "nomNaissance": "Leonardo di ser Piero da Vinci",
+  "wikidataId": "Q762",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci",
+  "ulanId": "500010879",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco%20Melzi%20-%20Portrait%20of%20Leonardo.png?width=1200",
+  "naissance": "1452-04-15",
+  "deces": "1519-05-02",
+  "villeNaissance": "Anchiano",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Architecture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Haute Renaissance",
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle",
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Léonard de Vinci"
+  ]
+}

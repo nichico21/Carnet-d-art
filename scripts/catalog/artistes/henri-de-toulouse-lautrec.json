@@ -1,0 +1,43 @@
+{
+  "id": "henri-de-toulouse-lautrec",
+  "nom": "Henri de Toulouse-Lautrec",
+  "alias": [
+    "Toulouse Lautrec",
+    "Henri Toulouse Lautrec",
+    "Henri Marie Raymond De Toulouse-Lautrec",
+    "For Toulouse-Lautrec see Lautrec",
+    "Treclau",
+    "Lautrec",
+    "De Lautrec",
+    "Henri-Marie-Raymond de Toulouse-Lautrec Montfa",
+    "H. de Toulouse Lautrev",
+    "Henri De Toulouse Lauterec",
+    "Lautrec Toulouse",
+    "Henry Toulouse-Lautrec"
+  ],
+  "wikidataId": "Q82445",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec",
+  "ulanId": "500029114",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Photolautrec.jpg?width=1200",
+  "naissance": "1864-11-24",
+  "deces": "1901-09-09",
+  "villeNaissance": "Albi",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Arts graphiques",
+    "Peinture",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Post-impressionnisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri de Toulouse-Lautrec"
+  ]
+}

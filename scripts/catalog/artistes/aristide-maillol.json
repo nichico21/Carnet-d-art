@@ -1,0 +1,37 @@
+{
+  "id": "aristide-maillol",
+  "nom": "Aristide Maillol",
+  "alias": [
+    "Aristide-Joseph-Bonaventure Maillol",
+    "Maillol",
+    "A. Maillol"
+  ],
+  "nomNaissance": "Aristide Bonaventure Jean Maillol",
+  "wikidataId": "Q153920",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Aristide_Maillol",
+  "ulanId": "500001596",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maillol1925.jpg?width=1200",
+  "naissance": "1861-12-08",
+  "deces": "1944-09-27",
+  "villeNaissance": "Banyuls-sur-Mer",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Nabis",
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Aristide Maillol"
+  ]
+}

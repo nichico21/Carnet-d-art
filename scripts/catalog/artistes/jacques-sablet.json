@@ -1,0 +1,35 @@
+{
+  "id": "jacques-sablet",
+  "nom": "Jacques Sablet",
+  "alias": [
+    "Jacques Henri Sablet",
+    "Sablet jeune",
+    "Sablet le jeune",
+    "Jacques Henri Sablé",
+    "M. Sablet le jeune",
+    "M. Sablet jeune",
+    "Sablé",
+    "Jacob Henri Sablet"
+  ],
+  "wikidataId": "Q6120859",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacques_Henri_Sablet",
+  "ulanId": "500032173",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20Sablet%2C%20par%20lui-m%C3%AAme.jpg?width=1200",
+  "naissance": "1749-01-28",
+  "deces": "1803-04-04",
+  "villeNaissance": "Morges",
+  "paysNaissance": "Suisse",
+  "nationalites": [
+    "Suisse",
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jacques Sablet"
+  ]
+}

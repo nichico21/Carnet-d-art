@@ -1,0 +1,33 @@
+{
+  "id": "caspar-david-friedrich",
+  "nom": "Caspar David Friedrich",
+  "alias": [
+    "Kaspar David Fridrikh",
+    "C. D. Friedrich",
+    "Kaspar David Friedrich",
+    "Friedrich Caspar David"
+  ],
+  "wikidataId": "Q104884",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Caspar_David_Friedrich",
+  "ulanId": "500116242",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%2C%20Selvportr%C3%A6t%2C%201800%2C%20KKSgb5006%2C%20Statens%20Museum%20for%20Kunst.jpg?width=1200",
+  "naissance": "1774-09-05",
+  "deces": "1840-05-07",
+  "villeNaissance": "Greifswald",
+  "paysNaissance": "Allemagne",
+  "nationalites": [
+    "Allemagne",
+    "Suède"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Caspar David Friedrich"
+  ]
+}

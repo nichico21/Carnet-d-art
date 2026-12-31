@@ -1,0 +1,43 @@
+{
+  "id": "guido-reni",
+  "nom": "Guido Reni",
+  "alias": [
+    "Le Guide",
+    "Guidoraine",
+    "Guido Bolognes",
+    "Il Guido",
+    "Guid Reni",
+    "Guido Rena",
+    "Guido René",
+    "Grido Reni",
+    "Guido Reno",
+    "Guido Ren",
+    "Guidoreno",
+    "Guido Reyna"
+  ],
+  "wikidataId": "Q109061",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Guido_Reni",
+  "ulanId": "500030334",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guido%20Reni%20-%20Self-portrait%202.jpg?width=1200",
+  "naissance": "1575-11-04",
+  "deces": "1642-08-18",
+  "villeNaissance": "Bologne",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Guido Reni"
+  ]
+}

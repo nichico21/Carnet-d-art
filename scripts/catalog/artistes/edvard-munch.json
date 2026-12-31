@@ -1,0 +1,36 @@
+{
+  "id": "edvard-munch",
+  "nom": "Edvard Munch",
+  "alias": [
+    "Édouard Munch",
+    "Munch",
+    "Edv. Munch",
+    "Eduard Munch",
+    "E. Munch"
+  ],
+  "wikidataId": "Q41406",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Edvard_Munch",
+  "ulanId": "500032949",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%201933-2.jpg?width=1200",
+  "naissance": "1863-12-12",
+  "deces": "1944-01-23",
+  "villeNaissance": "Ådalsbruk",
+  "paysNaissance": "Norvège",
+  "nationalites": [
+    "Norvège"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Symbolisme",
+    "Expressionnisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Edvard Munch"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "robert-delaunay",
+  "nom": "Robert Delaunay",
+  "alias": [
+    "Robert Victor Félix Delaunay",
+    "Robert Delaunay II",
+    "Robert Delaunay (1885-1941)",
+    "Delaunay",
+    "Robert II Delaunay"
+  ],
+  "wikidataId": "Q33978",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Robert_Delaunay",
+  "ulanId": "500023463",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Delaunay%20portrait%20photograph.jpg?width=1200",
+  "naissance": "1885-04-12",
+  "deces": "1941-10-25",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Orphisme",
+    "Pointillisme"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Robert Delaunay"
+  ]
+}

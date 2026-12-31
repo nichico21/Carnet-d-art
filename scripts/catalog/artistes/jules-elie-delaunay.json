@@ -1,0 +1,30 @@
+{
+  "id": "jules-elie-delaunay",
+  "nom": "Jules-Élie Delaunay",
+  "alias": [
+    "Élie Delaunay",
+    "J. Delaunay",
+    "J. E. Delaunay",
+    "Delaunay"
+  ],
+  "wikidataId": "Q745313",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jules-%C3%89lie_Delaunay",
+  "ulanId": "500023462",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules-elie%20delaunay%20autoprtrait.jpg?width=1200",
+  "naissance": "1828-06-13",
+  "deces": "1891-09-05",
+  "villeNaissance": "Nantes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jules-Élie Delaunay"
+  ]
+}

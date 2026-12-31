@@ -1,0 +1,36 @@
+{
+  "id": "fernand-cormon",
+  "nom": "Fernand Cormon",
+  "alias": [
+    "Fernand Anne Piestre",
+    "Fernand Piestre Cormon",
+    "Fernand Piestre",
+    "Cormon"
+  ],
+  "nomNaissance": "Fernand-Anne Piestre",
+  "wikidataId": "Q457098",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fernand_Cormon",
+  "ulanId": "500115385",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20Cormon%201910-15.jpg?width=1200",
+  "naissance": "1845-12-24",
+  "deces": "1924-03-20",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Art académique"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Fernand Cormon"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "fabius-brest",
+  "nom": "Fabius Brest",
+  "alias": [
+    "Germain Fabius Brest",
+    "Fabius Germain Joseph Brest",
+    "F. Brest",
+    "Brest"
+  ],
+  "wikidataId": "Q746267",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fabius_Brest",
+  "ulanId": "500104168",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fabius%20Brest%202.jpg?width=1200",
+  "naissance": "1823-07-31",
+  "deces": "1900-11-05",
+  "villeNaissance": "Marseille",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Fabius Brest"
+  ]
+}

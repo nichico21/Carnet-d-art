@@ -1,0 +1,23 @@
+{
+  "id": "louis-pastour",
+  "nom": "Louis Pastour",
+  "wikidataId": "Q3262848",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Louis_Pastour",
+  "ulanId": "500060953",
+  "naissance": "1876-06-26",
+  "deces": "1948-12-06",
+  "villeNaissance": "Cannes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Louis Pastour"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "henry-wallis",
+  "nom": "Henry Wallis",
+  "alias": [
+    "H. Wallis"
+  ],
+  "wikidataId": "Q977276",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henry_Wallis",
+  "ulanId": "500000862",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Wallis.jpg?width=1200",
+  "naissance": "1830-02-21",
+  "deces": "1916-12-20",
+  "villeNaissance": "Londres",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Pré-raphaélisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henry Wallis"
+  ]
+}

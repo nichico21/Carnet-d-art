@@ -1,0 +1,25 @@
+{
+  "id": "henri-paul-motte",
+  "nom": "Henri-Paul Motte",
+  "wikidataId": "Q355600",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri-Paul_Motte",
+  "ulanId": "500016515",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri-Paul%20Motte%20portrait%20section.jpg?width=1200",
+  "naissance": "1846-12-15",
+  "deces": "1922-03-25",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri-Paul Motte"
+  ]
+}

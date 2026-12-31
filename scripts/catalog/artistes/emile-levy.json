@@ -1,0 +1,34 @@
+{
+  "id": "emile-levy",
+  "nom": "Émile Lévy",
+  "alias": [
+    "Levy",
+    "E. Levy",
+    "Lévy Em.",
+    "Em. Levy"
+  ],
+  "wikidataId": "Q3588633",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/%C3%89mile_L%C3%A9vy",
+  "ulanId": "500002366",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emile%20L%C3%A9vy%20par%20Nadar.jpg?width=1200",
+  "naissance": "1826-08-29",
+  "deces": "1890-08-04",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Art académique"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Émile Lévy"
+  ]
+}

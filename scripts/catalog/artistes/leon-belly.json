@@ -1,0 +1,32 @@
+{
+  "id": "leon-belly",
+  "nom": "Léon Belly",
+  "alias": [
+    "Leon Adolphe Auguste Belly",
+    "Belly",
+    "Bellay"
+  ],
+  "wikidataId": "Q3270722",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/L%C3%A9on_Belly",
+  "ulanId": "500017922",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Belly.jpg?width=1200",
+  "naissance": "1827-04-18",
+  "deces": "1877-03-24",
+  "villeNaissance": "Saint-Omer",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Léon Belly"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "jean-louis-hamon",
+  "nom": "Jean-Louis Hamon",
+  "alias": [
+    "Hamon",
+    "Hammon",
+    "J.-L. HAMON"
+  ],
+  "wikidataId": "Q728189",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Louis_Hamon",
+  "ulanId": "500008596",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Louis%20Hamon.jpg?width=1200",
+  "naissance": "1821-05-05",
+  "deces": "1874-05-29",
+  "villeNaissance": "Plouha",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Art académique"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean-Louis Hamon"
+  ]
+}

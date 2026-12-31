@@ -1,0 +1,43 @@
+{
+  "id": "antoine-van-dyck",
+  "nom": "Antoine van Dyck",
+  "alias": [
+    "Antoon Van Dijck",
+    "Anthony Van Dyck",
+    "Anton Van Dyck",
+    "Antonin van Dyck",
+    "A. v. Dyk",
+    "Antonie van Dyck",
+    "Vandicche",
+    "Van-Deyck",
+    "Anthony van Dyck Sir",
+    "Antonis van Dyck",
+    "Wan Dick",
+    "Chevaliér van Dyk"
+  ],
+  "nomNaissance": "Anthonio",
+  "wikidataId": "Q150679",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine_van_Dyck",
+  "ulanId": "500115190",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Anthony%20van%20Dyck%20-%20Self-portrait.jpg?width=1200",
+  "naissance": "1599-03-22",
+  "deces": "1641-12-09",
+  "villeNaissance": "Anvers",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Antoine van Dyck"
+  ]
+}

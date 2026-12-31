@@ -1,0 +1,33 @@
+{
+  "id": "grant-wood",
+  "nom": "Grant Wood",
+  "alias": [
+    "Grant DeVolson Wood",
+    "Wood"
+  ],
+  "nomNaissance": "Grant DeVolson Wood",
+  "wikidataId": "Q217434",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Grant_Wood",
+  "ulanId": "500031056",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grant%20Wood.jpg?width=1200",
+  "naissance": "1891-02-13",
+  "deces": "1942-02-12",
+  "villeNaissance": "Anamosa",
+  "paysNaissance": "États-Unis",
+  "nationalites": [
+    "États-Unis"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Réalisme américain"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Grant Wood"
+  ]
+}

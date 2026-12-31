@@ -1,0 +1,36 @@
+{
+  "id": "thomas-eakins",
+  "nom": "Thomas Eakins",
+  "alias": [
+    "Eakins",
+    "Thomas Cowperthwait Eakins",
+    "Thomas Cowperthwaite Eakins",
+    "C.D. Cook"
+  ],
+  "wikidataId": "Q214905",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Thomas_Eakins",
+  "ulanId": "500115198",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eakins%20selfportrait.jpg?width=1200",
+  "naissance": "1844-07-25",
+  "deces": "1916-06-25",
+  "villeNaissance": "Philadelphie",
+  "paysNaissance": "États-Unis",
+  "nationalites": [
+    "États-Unis"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Photographie"
+  ],
+  "mouvements": [
+    "Réalisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Thomas Eakins"
+  ]
+}

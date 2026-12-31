@@ -1,0 +1,33 @@
+{
+  "id": "gustave-caillebotte",
+  "nom": "Gustave Caillebotte",
+  "alias": [
+    "Gustav Caillebotte",
+    "Caillebotte"
+  ],
+  "wikidataId": "Q295144",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gustave_Caillebotte",
+  "ulanId": "500011706",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caillebotteautoportrait.jpg?width=1200",
+  "naissance": "1848-08-19",
+  "deces": "1894-02-21",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Architecture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Gustave Caillebotte"
+  ]
+}

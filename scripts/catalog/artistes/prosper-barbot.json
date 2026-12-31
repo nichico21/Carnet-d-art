@@ -1,0 +1,23 @@
+{
+  "id": "prosper-barbot",
+  "nom": "Prosper Barbot",
+  "wikidataId": "Q3407757",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Prosper_Barbot",
+  "ulanId": "500021968",
+  "naissance": "1798-05-21",
+  "deces": "1878-10-12",
+  "villeNaissance": "Nantes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Prosper Barbot"
+  ]
+}

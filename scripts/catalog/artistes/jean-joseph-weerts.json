@@ -1,0 +1,28 @@
+{
+  "id": "jean-joseph-weerts",
+  "nom": "Jean-Joseph Weerts",
+  "wikidataId": "Q3166545",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Joseph_Weerts",
+  "ulanId": "500020250",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Weerts%20(2).jpg?width=1200",
+  "naissance": "1846-05-01",
+  "deces": "1927-09-28",
+  "villeNaissance": "Roubaix",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Art académique"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean-Joseph Weerts"
+  ]
+}

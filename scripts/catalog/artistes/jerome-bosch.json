@@ -1,0 +1,46 @@
+{
+  "id": "jerome-bosch",
+  "nom": "Jérôme Bosch",
+  "alias": [
+    "Jeronimus Bosch",
+    "Hieronymus Bosch van Aken",
+    "Hieronymus Bosch",
+    "Jheronnimus Van Aken Bosch",
+    "Hieronymus van Aken",
+    "Jeronimo Bosch",
+    "Jeroen van Aken",
+    "Ambrosius Bosch",
+    "Hieronymus van Aeken",
+    "Jeronimo Bosque",
+    "Jheronimus van Aeken",
+    "Jeroen Bosch"
+  ],
+  "nomNaissance": "Jheronimus van Aken",
+  "wikidataId": "Q130531",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Bosch",
+  "ulanId": "500000759",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jheronimus%20Bosch%20(cropped).jpg?width=1200",
+  "naissance": "1450",
+  "deces": "1516-08-09",
+  "datesApproximatives": true,
+  "villeNaissance": "Bois-le-Duc",
+  "paysNaissance": "Pays-Bas",
+  "nationalites": [
+    "Pays-Bas"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Primitifs flamands",
+    "Renaissance en Europe du Nord"
+  ],
+  "epoques": [
+    "XVe siècle",
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jérôme Bosch"
+  ]
+}

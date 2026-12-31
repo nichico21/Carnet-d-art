@@ -1,0 +1,33 @@
+{
+  "id": "abel-faivre",
+  "nom": "Abel Faivre",
+  "alias": [
+    "Jules Abel Faivre",
+    "Jules A. Faivre",
+    "Jules Faivre",
+    "Jules Abel Favre",
+    "M.r Faivre"
+  ],
+  "nomNaissance": "Jules Abel Augustin Faivre",
+  "wikidataId": "Q2821502",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Abel_Faivre",
+  "ulanId": "500042434",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abel%20Faivre.jpg?width=1200",
+  "naissance": "1867-03-30",
+  "deces": "1945-08-13",
+  "villeNaissance": "Lyon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Arts graphiques",
+    "Peinture"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Abel Faivre"
+  ]
+}

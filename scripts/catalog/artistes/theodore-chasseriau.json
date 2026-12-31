@@ -1,0 +1,31 @@
+{
+  "id": "theodore-chasseriau",
+  "nom": "Théodore Chassériau",
+  "alias": [
+    "Chasseriau"
+  ],
+  "wikidataId": "Q342467",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Th%C3%A9odore_Chass%C3%A9riau",
+  "ulanId": "500115358",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chasseriau-Redingote.jpg?width=1200",
+  "naissance": "1819-09-20",
+  "deces": "1856-10-08",
+  "villeNaissance": "El Limón",
+  "paysNaissance": "République dominicaine",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Romantisme",
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Théodore Chassériau"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "paul-serusier",
+  "nom": "Paul Sérusier",
+  "alias": [
+    "Sérusier",
+    "Louis Paul Henri Sérusier",
+    "Paul Séruzier"
+  ],
+  "wikidataId": "Q326606",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Paul_S%C3%A9rusier",
+  "ulanId": "500029078",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serusier-picture.jpg?width=1200",
+  "naissance": "1864-11-09",
+  "deces": "1927-10-07",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Synthétisme",
+    "Nabis",
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Paul Sérusier"
+  ]
+}

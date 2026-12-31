@@ -1,0 +1,34 @@
+{
+  "id": "donatello",
+  "nom": "Donatello",
+  "alias": [
+    "Donato di Niccolo di Betto Bardi",
+    "Donatello Donato"
+  ],
+  "nomNaissance": "Donato di Niccolò di Betto Bardi",
+  "wikidataId": "Q37562",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Donatello",
+  "ulanId": "500026022",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uffizi%20Donatello.jpg?width=1200",
+  "naissance": "1386",
+  "deces": "1466-12-13",
+  "datesApproximatives": true,
+  "villeNaissance": "Florence",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Peinture"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Donatello"
+  ]
+}

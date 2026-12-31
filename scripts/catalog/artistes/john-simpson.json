@@ -1,0 +1,26 @@
+{
+  "id": "john-simpson",
+  "nom": "John Simpson",
+  "alias": [
+    "John Philip Simpson"
+  ],
+  "wikidataId": "Q18600468",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Simpson_(artist)",
+  "ulanId": "500002236",
+  "naissance": "1782",
+  "deces": "1847",
+  "villeNaissance": "Londres",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "John Simpson"
+  ]
+}

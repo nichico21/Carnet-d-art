@@ -1,0 +1,38 @@
+{
+  "id": "edouard-detaille",
+  "nom": "Édouard Detaille",
+  "alias": [
+    "Jean Baptiste Édouard Detaille",
+    "Jean Baptiste Detaille",
+    "Detaille E.",
+    "Edouard Jean Baptiste Detaille",
+    "Detaille",
+    "E. Detaille",
+    "Ed. Detaille",
+    "Detaille Edouard"
+  ],
+  "wikidataId": "Q724148",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/%C3%89douard_Detaille",
+  "ulanId": "500014480",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20Mulnier%20-%20%C3%89douard%20Detaille.jpg?width=1200",
+  "naissance": "1848-10-05",
+  "deces": "1912-12-24",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Art académique"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Édouard Detaille"
+  ]
+}

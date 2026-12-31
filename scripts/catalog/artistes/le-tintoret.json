@@ -1,0 +1,36 @@
+{
+  "id": "le-tintoret",
+  "nom": "Le Tintoret",
+  "alias": [
+    "Tintoretto",
+    "Il Furioso",
+    "Jacopo di Giovanni Battista Robusti",
+    "Jacopo Comin",
+    "Jacopo Tintoretto"
+  ],
+  "wikidataId": "Q9319",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Le_Tintoret",
+  "ulanId": "500011407",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tintoretto%20-%20Self-Portrait%20as%20a%20Young%20Man%2C%20ca.%201548%2C%20CAI.103%20(cropped).jpg?width=1200",
+  "naissance": "1519",
+  "deces": "1594-05-31",
+  "villeNaissance": "Venise",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Maniérisme",
+    "Ecole vénitienne"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Le Tintoret"
+  ]
+}

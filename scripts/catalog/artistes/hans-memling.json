@@ -1,0 +1,44 @@
+{
+  "id": "hans-memling",
+  "nom": "Hans Memling",
+  "alias": [
+    "Hans Hemelinck",
+    "Hans van Brugge",
+    "Jan van Memmelynghe",
+    "Memling",
+    "Hans Hemling",
+    "Hans Memmelinck",
+    "Hans Mamline",
+    "Khans Memling",
+    "John of Bruges",
+    "Jan Memlinc",
+    "Hans Hemmeling",
+    "Hans Memlinc"
+  ],
+  "wikidataId": "Q106851",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hans_Memling",
+  "ulanId": "500005611",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Memling%20-%20Self-portrait.jpg?width=1200",
+  "naissance": "1435",
+  "deces": "1494-08-11",
+  "datesApproximatives": true,
+  "villeNaissance": "Seligenstadt",
+  "paysNaissance": "Allemagne",
+  "nationalites": [
+    "Belgique",
+    "Allemagne"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Primitifs flamands"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Hans Memling"
+  ]
+}

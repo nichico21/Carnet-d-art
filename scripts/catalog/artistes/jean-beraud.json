@@ -1,0 +1,30 @@
+{
+  "id": "jean-beraud",
+  "nom": "Jean Béraud",
+  "alias": [
+    "Béraud",
+    "J. Beraud"
+  ],
+  "wikidataId": "Q461907",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_B%C3%A9raud",
+  "ulanId": "500013652",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20B%C3%A9raud%2C%20by%20Jean%20B%C3%A9raud.jpg?width=1200",
+  "naissance": "1849-01-12",
+  "deces": "1935-10-04",
+  "villeNaissance": "Saint-Pétersbourg",
+  "paysNaissance": "Russie",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean Béraud"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "lorenzo-lotto",
+  "nom": "Lorenzo Lotto",
+  "alias": [
+    "Laurent Lotto",
+    "Lorenzo Lotti",
+    "Laurentius Lotus",
+    "L. Lotto",
+    "Lotto Lorenzo",
+    "L. Lotti",
+    "Lazzaro Lotti",
+    "Lorenzo Lotto da Bergamo",
+    "Lotto",
+    "Lorenzo Loto",
+    "Lorenzo Lot",
+    "Loti"
+  ],
+  "wikidataId": "Q310973",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Lorenzo_Lotto",
+  "ulanId": "500015631",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lotto%20Lorenzo%20(attributed)%20presumably%20self%20portrait%2031862-p.jpg?width=1200",
+  "naissance": "1480",
+  "deces": "1556",
+  "villeNaissance": "Venise",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Haute Renaissance",
+    "Maniérisme"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Lorenzo Lotto"
+  ]
+}

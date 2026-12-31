@@ -1,0 +1,39 @@
+{
+  "id": "charles-de-la-fosse",
+  "nom": "Charles de La Fosse",
+  "alias": [
+    "Charles Delafosse",
+    "Charles de Lafosse",
+    "Charles La Cosse",
+    "Charles La Fosse",
+    "Carl de la Fosse",
+    "La Fosse",
+    "Fosey",
+    "Monsieur de la Fosse",
+    "C. La Fosse",
+    "Ch. Lafosse",
+    "N. La Fosse",
+    "Karl de la Fosse"
+  ],
+  "wikidataId": "Q1066580",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Charles_de_La_Fosse",
+  "ulanId": "500032738",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20de%20la%20Fosse.jpg?width=1200",
+  "naissance": "1636-06-15",
+  "deces": "1716-12-13",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Charles de La Fosse"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "henri-regnault",
+  "nom": "Henri Regnault",
+  "alias": [
+    "Henri-Georges-Alexandre Regnault",
+    "Henri Alexandre Georges Regnault",
+    "Henri A. Regnault",
+    "Alexandre-Georges-Henri Regnault"
+  ],
+  "nomNaissance": "Alexandre Georges Henri Regnault",
+  "wikidataId": "Q553571",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri_Regnault",
+  "ulanId": "500022082",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Regnault%20par%20Berthaud%20BNF%20Gallica.jpg?width=1200",
+  "naissance": "1843-10-31",
+  "deces": "1871-01-19",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri Regnault"
+  ]
+}

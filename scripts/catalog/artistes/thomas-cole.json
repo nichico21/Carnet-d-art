@@ -1,0 +1,33 @@
+{
+  "id": "thomas-cole",
+  "nom": "Thomas Cole",
+  "alias": [
+    "T. Cole",
+    "Cole"
+  ],
+  "wikidataId": "Q334001",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Thomas_Cole",
+  "ulanId": "500028323",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomascole2.jpg?width=1200",
+  "naissance": "1801-02-01",
+  "deces": "1848-02-11",
+  "villeNaissance": "Bolton",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "États-Unis",
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Hudson River School"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Thomas Cole"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "albert-bierstadt",
+  "nom": "Albert Bierstadt",
+  "alias": [
+    "Bierstadt"
+  ],
+  "wikidataId": "Q77132",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Albert_Bierstadt",
+  "ulanId": "500001248",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bierstadt.jpg?width=1200",
+  "naissance": "1830-01-07",
+  "deces": "1902-02-18",
+  "villeNaissance": "Solingen",
+  "paysNaissance": "Allemagne",
+  "nationalites": [
+    "Allemagne",
+    "États-Unis"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Photographie",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Hudson River School"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Albert Bierstadt"
+  ]
+}

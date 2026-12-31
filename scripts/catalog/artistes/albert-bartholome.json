@@ -1,0 +1,36 @@
+{
+  "id": "albert-bartholome",
+  "nom": "Albert Bartholomé",
+  "alias": [
+    "Paul Albert Bartholomé",
+    "Paul Bartholomé",
+    "A. Bartholome"
+  ],
+  "nomNaissance": "Paul-Albert Bartholomé",
+  "wikidataId": "Q1389252",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Albert_Bartholom%C3%A9",
+  "ulanId": "500022258",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CFP-2%20Bartholom%C3%A9%20(1).jpg?width=1200",
+  "naissance": "1848-08-29",
+  "deces": "1928-10-30",
+  "villeNaissance": "Thiverval-Grignon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Sculpture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Romantisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Albert Bartholomé"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jan-steen",
+  "nom": "Jan Steen",
+  "alias": [
+    "Jan Havickszoon Steen",
+    "Jan Havicksz. Steen",
+    "Jan Steen Middeleeuwse maker",
+    "Jan Havicz. Steen",
+    "Jansteen",
+    "Steen Jan",
+    "Steens",
+    "Johann Steen",
+    "Joan. Stein",
+    "J. Steene",
+    "Jane Steen",
+    "Jaan Steen"
+  ],
+  "nomNaissance": "Jan Havicksz. Steen",
+  "wikidataId": "Q205863",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jan_Steen",
+  "ulanId": "500115664",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1670%20Jan%20Havicksz.%20Steen%20-%20zelfportret.jpg?width=1200",
+  "naissance": "1626",
+  "deces": "1679-02-03",
+  "villeNaissance": "Leyde",
+  "paysNaissance": "Pays-Bas",
+  "nationalites": [
+    "Pays-Bas"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Age d’or de l’art hollandais"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jan Steen"
+  ]
+}

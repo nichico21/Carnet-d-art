@@ -1,0 +1,42 @@
+{
+  "id": "georges-de-la-tour",
+  "nom": "Georges de La Tour",
+  "alias": [
+    "La Tour",
+    "Georges du Mesnil La Tour",
+    "Georges Dumesnil La Tour",
+    "Georges du Mesnil de La Tour",
+    "Latour",
+    "G. De La Tour",
+    "de la Tour",
+    "Georges Latour",
+    "Claude du Menil de La Tour",
+    "Ménil La Tour",
+    "Georges de Latour",
+    "Sr. Latour"
+  ],
+  "wikidataId": "Q203371",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Georges_de_La_Tour",
+  "ulanId": "500012114",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Tour.jpg?width=1200",
+  "naissance": "1593-03-13",
+  "deces": "1652-01-30",
+  "villeNaissance": "Vic-sur-Seille",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Baroque"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Georges de La Tour"
+  ]
+}

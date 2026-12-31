@@ -1,0 +1,32 @@
+{
+  "id": "henri-rouart",
+  "nom": "Henri Rouart",
+  "alias": [
+    "Henri Stanislaus Rouart",
+    "Henri-Stanislas Rouart",
+    "Stanislas-Henri Rouart"
+  ],
+  "wikidataId": "Q1606016",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri_Rouart",
+  "ulanId": "500053759",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Rouart%20por%20Degas.JPG?width=1200",
+  "naissance": "1833-10-02",
+  "deces": "1912-01-02",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri Rouart"
+  ]
+}

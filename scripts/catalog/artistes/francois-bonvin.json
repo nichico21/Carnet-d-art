@@ -1,0 +1,36 @@
+{
+  "id": "francois-bonvin",
+  "nom": "François Bonvin",
+  "alias": [
+    "Bonvin François",
+    "François Bonvin (Saint)",
+    "F.Cois Bonvin",
+    "F.S. Bonvin",
+    "F. Bonvin",
+    "Bonvin"
+  ],
+  "wikidataId": "Q1357683",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Bonvin",
+  "ulanId": "500011069",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Bonvin%2C%20by%20Fran%C3%A7ois%20Bonvin.jpg?width=1200",
+  "naissance": "1817-11-22",
+  "deces": "1887-12-19",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Réalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "François Bonvin"
+  ]
+}

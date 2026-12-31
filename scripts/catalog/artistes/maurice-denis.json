@@ -1,0 +1,36 @@
+{
+  "id": "maurice-denis",
+  "nom": "Maurice Denis",
+  "alias": [
+    "Moris Deni",
+    "M. Denis",
+    "Denis"
+  ],
+  "nomNaissance": "Maurice Amédée Eugène Denis",
+  "wikidataId": "Q440369",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Maurice_Denis",
+  "ulanId": "500032673",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice%20Denis%20-%20photo%20Henri%20Manuel.jpg?width=1200",
+  "naissance": "1870-11-25",
+  "deces": "1943-11-13",
+  "villeNaissance": "Granville",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Arts graphiques",
+    "Peinture"
+  ],
+  "mouvements": [
+    "Symbolisme",
+    "Synthétisme",
+    "Nabis"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Maurice Denis"
+  ]
+}

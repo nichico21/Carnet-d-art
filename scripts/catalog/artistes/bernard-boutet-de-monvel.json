@@ -1,0 +1,31 @@
+{
+  "id": "bernard-boutet-de-monvel",
+  "nom": "Bernard Boutet de Monvel",
+  "alias": [
+    "Boutet de Monvel",
+    "Charles Boutet de Monvel"
+  ],
+  "wikidataId": "Q2897585",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Bernard_Boutet_de_Monvel",
+  "ulanId": "500019513",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernard%20Boutet%20de%20Monvel.jpg?width=1200",
+  "naissance": "1881-08-09",
+  "deces": "1949-10-28",
+  "villeNaissance": "Paris Centre",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Sculpture",
+    "Architecture"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Bernard Boutet de Monvel"
+  ]
+}

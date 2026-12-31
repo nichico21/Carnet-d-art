@@ -1,0 +1,38 @@
+{
+  "id": "edward-burne-jones",
+  "nom": "Edward Burne-Jones",
+  "alias": [
+    "Sir Edward Coley Burne-Jones",
+    "Sir Edward Coley Burne-Jones, Bt",
+    "Edward Coley Burne-Jones",
+    "Sir Burne-Jones",
+    "E. Burne-Jones",
+    "Sir Edward Burne-Jones",
+    "Burne Jones"
+  ],
+  "wikidataId": "Q216406",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Edward_Burne-Jones",
+  "ulanId": "500001381",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Hollyer%20portrait%20of%20Edward%20Burne-Jones%20c1882.jpg?width=1200",
+  "naissance": "1833-08-28",
+  "deces": "1898-06-17",
+  "villeNaissance": "Birmingham",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Pré-raphaélisme",
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Edward Burne-Jones"
+  ]
+}

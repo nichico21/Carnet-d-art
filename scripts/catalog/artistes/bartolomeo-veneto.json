@@ -1,0 +1,29 @@
+{
+  "id": "bartolomeo-veneto",
+  "nom": "Bartolomeo Veneto",
+  "alias": [
+    "Bartolommeo Veneto",
+    "Veneto Bartholomeo",
+    "Veneziano Bartolommeo"
+  ],
+  "wikidataId": "Q809520",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Bartolomeo_Veneto",
+  "ulanId": "500008467",
+  "naissance": "1502",
+  "deces": "1555",
+  "villeNaissance": "Italie du Nord",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Bartolomeo Veneto"
+  ]
+}

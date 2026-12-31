@@ -1,0 +1,45 @@
+{
+  "id": "jan-van-eyck",
+  "nom": "Jan van Eyck",
+  "alias": [
+    "The inventor of Painting in Oil John van Eyck",
+    "Jean van Eick",
+    "John van Eick",
+    "Johannes van Eyck",
+    "Johnab. Eyck",
+    "Van Ecke",
+    "Jean van Eyck",
+    "J. V. Eycke",
+    "Jvan Eyck",
+    "John of Brughes",
+    "Van Eick",
+    "Vannuch"
+  ],
+  "wikidataId": "Q102272",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jan_van_Eyck",
+  "ulanId": "500116209",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Eyck%20-%20Portrait%20of%20a%20Man%20(Self%20Portrait%3F)%201433.jpg?width=1200",
+  "naissance": "1390",
+  "deces": "1441-06-09",
+  "datesApproximatives": true,
+  "villeNaissance": "Maseyk",
+  "paysNaissance": "Belgique",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Architecture"
+  ],
+  "mouvements": [
+    "Primitifs flamands",
+    "Renaissance en Europe du Nord"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jan van Eyck"
+  ]
+}

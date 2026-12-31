@@ -1,0 +1,33 @@
+{
+  "id": "alexandre-cabanel",
+  "nom": "Alexandre Cabanel",
+  "alias": [
+    "Alexander Cabanel",
+    "A. Cabanel",
+    "Alex Cabanel",
+    "Cabanel"
+  ],
+  "wikidataId": "Q310437",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Alexandre_Cabanel",
+  "ulanId": "500004789",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Self%20Portrait%20(Alexandre%20Cabanel).jpg?width=1200",
+  "naissance": "1823-09-28",
+  "deces": "1889-01-23",
+  "villeNaissance": "Montpellier",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Art académique"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Alexandre Cabanel"
+  ]
+}

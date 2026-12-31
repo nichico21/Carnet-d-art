@@ -1,0 +1,31 @@
+{
+  "id": "evert-pieters",
+  "nom": "Evert Pieters",
+  "alias": [
+    "Evart Pieters",
+    "Pieters",
+    "Pieters E.",
+    "E. Pieters"
+  ],
+  "wikidataId": "Q2137843",
+  "wikipediaUrl": "https://en.wikipedia.org/wiki/Evert_Pieters",
+  "ulanId": "500032147",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Evert%20Pieters.jpg?width=1200",
+  "naissance": "1856-12-11",
+  "deces": "1932-02-17",
+  "villeNaissance": "Amsterdam",
+  "paysNaissance": "Pays-Bas",
+  "nationalites": [
+    "Pays-Bas"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Evert Pieters"
+  ]
+}

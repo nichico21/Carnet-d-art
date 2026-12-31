@@ -1,0 +1,43 @@
+{
+  "id": "pinturicchio",
+  "nom": "Pinturicchio",
+  "alias": [
+    "Bernardino Pintoricchio",
+    "ernardino di Betto di Biagio",
+    "Bernardino di Betto Pintoricchio",
+    "Penturicchio",
+    "Bernardo Biagio",
+    "Le Pinturicchio",
+    "Bernardino di Betto Pinturicchio",
+    "Bernardino Pinturicchio",
+    "Bernardino Di Betto-Benedetto Di Biagio Pintoricchio",
+    "Bernardino Betti",
+    "Bernardino di Betto-Benedetto di Biagio Pinturicchio",
+    "Il Pintoricchio"
+  ],
+  "wikidataId": "Q5591",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pinturicchio",
+  "ulanId": "500023716",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinturicchio%20self.jpg?width=1200",
+  "naissance": "1454",
+  "deces": "1513-12-11",
+  "villeNaissance": "Pérouse",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle",
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Pinturicchio"
+  ]
+}

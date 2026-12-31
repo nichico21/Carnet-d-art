@@ -1,0 +1,40 @@
+{
+  "id": "jules-dupre",
+  "nom": "Jules Dupré",
+  "alias": [
+    "Jules-Louis Dupre",
+    "J. Dupré",
+    "I. Dupré",
+    "Jul. Dupre",
+    "Dupre",
+    "Juels Dupré",
+    "Dupré J.",
+    "Dupre Jules",
+    "Jules-L. Dupré"
+  ],
+  "nomNaissance": "Jules Louis Dupré",
+  "wikidataId": "Q959212",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jules_Dupr%C3%A9",
+  "ulanId": "500029859",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules%20Dupr%C3%A9%20autoportrait.jpg?width=1200",
+  "naissance": "1811-04-05",
+  "deces": "1889-10-06",
+  "villeNaissance": "Nantes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Ecole de Barbizon"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jules Dupré"
+  ]
+}

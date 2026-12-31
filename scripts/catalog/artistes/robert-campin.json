@@ -1,0 +1,30 @@
+{
+  "id": "robert-campin",
+  "nom": "Robert Campin",
+  "alias": [
+    "Campin"
+  ],
+  "wikidataId": "Q80442",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Robert_Campin",
+  "ulanId": "500021163",
+  "naissance": "1375",
+  "deces": "1444-04-26",
+  "villeNaissance": "Valenciennes",
+  "paysNaissance": "France",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Primitifs flamands"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Robert Campin"
+  ]
+}

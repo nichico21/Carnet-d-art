@@ -1,0 +1,44 @@
+{
+  "id": "gerard-david",
+  "nom": "Gérard David",
+  "alias": [
+    "Gérard Jansz David",
+    "Gheeraedt Davidt",
+    "Gherat Davit",
+    "Gheeraert David",
+    "Gerard Davit",
+    "Gerard Davidt",
+    "Gheeraedt Davit",
+    "Gherat Davidt",
+    "Gherat David",
+    "Gheeraert Davit",
+    "Gheeraedt David",
+    "Gheeraert Davidt"
+  ],
+  "wikidataId": "Q333380",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/G%C3%A9rard_David",
+  "ulanId": "500025998",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerard%20David%20selfportrait%20in%20The%20Virgin%20among%20the%20VirginsFXD.jpg?width=1200",
+  "naissance": "1460",
+  "deces": "1523-08-13",
+  "datesApproximatives": true,
+  "villeNaissance": "Oudewater",
+  "paysNaissance": "Pays-Bas",
+  "nationalites": [
+    "Belgique"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Primitifs flamands"
+  ],
+  "epoques": [
+    "XVe siècle",
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Gérard David"
+  ]
+}

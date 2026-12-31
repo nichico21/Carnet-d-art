@@ -1,0 +1,43 @@
+{
+  "id": "francois-boucher",
+  "nom": "François Boucher",
+  "alias": [
+    "François Bouché",
+    "François Bouchet",
+    "François Bourcher",
+    "François Bouchez",
+    "Francois, the elder Boucher",
+    "Fransua Bushe",
+    "Francis Boucher",
+    "Suite de Boucher.",
+    "M. Boucher pere",
+    "Fr Boucher",
+    "F. Boucher",
+    "pere Boucher"
+  ],
+  "wikidataId": "Q180932",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Boucher",
+  "ulanId": "500032143",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Boucher%20par%20Gustav%20Lundberg%201741.jpg?width=1200",
+  "naissance": "1703-09-29",
+  "deces": "1770-05-30",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Rococo"
+  ],
+  "epoques": [
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "François Boucher"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "francois-tortebat",
+  "nom": "François Tortebat",
+  "wikidataId": "Q21638792",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Tortebat",
+  "ulanId": "500111901",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois%20Tortebat%20MET%20DP832582.jpg?width=1200",
+  "naissance": "1616",
+  "deces": "1690-06-04",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Arts graphiques",
+    "Peinture"
+  ],
+  "epoques": [
+    "XVIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Simon Vouet"
+  ]
+}

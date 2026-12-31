@@ -1,0 +1,35 @@
+{
+  "id": "paul-baudry",
+  "nom": "Paul Baudry",
+  "alias": [
+    "Paul Jacques Aimé Baudry",
+    "Baudry",
+    "Jacques-Aimé-Paul Baudry",
+    "P. Baudry"
+  ],
+  "nomNaissance": "Paule Saint Mordé Baudry",
+  "wikidataId": "Q911575",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Paul_Baudry",
+  "ulanId": "500021687",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20de%20Paul%20Baudry%20(1828-1886)%2C%20peintre%2C%20PH41709.jpg?width=1200",
+  "naissance": "1828-11-07",
+  "deces": "1886-01-17",
+  "villeNaissance": "La Roche-sur-Yon",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Art académique"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Paul Baudry"
+  ]
+}

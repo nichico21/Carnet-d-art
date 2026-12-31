@@ -1,0 +1,32 @@
+{
+  "id": "charles-filiger",
+  "nom": "Charles Filiger",
+  "alias": [
+    "Charles Filliger"
+  ],
+  "wikidataId": "Q2060942",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Charles_Filiger",
+  "ulanId": "500013144",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Filiger%20portrait%20of%20filiger%20in%20his%20studio%20in%20paris%201888.jpg?width=1200",
+  "naissance": "1863-11-28",
+  "deces": "1928-01-11",
+  "villeNaissance": "Thann",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Synthétisme",
+    "Symbolisme"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Charles Filiger"
+  ]
+}

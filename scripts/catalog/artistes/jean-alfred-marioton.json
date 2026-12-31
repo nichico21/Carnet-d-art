@@ -1,0 +1,24 @@
+{
+  "id": "jean-alfred-marioton",
+  "nom": "Jean Alfred Marioton",
+  "wikidataId": "Q16735623",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_Alfred_Marioton",
+  "ulanId": "500157172",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marioton-1905-Gu%C3%A9rinet-0-4d%C3%A9tail.jpg?width=1200",
+  "naissance": "1863-09-03",
+  "deces": "1903-04-06",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean Alfred Marioton"
+  ]
+}

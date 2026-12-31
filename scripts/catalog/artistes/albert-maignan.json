@@ -1,0 +1,30 @@
+{
+  "id": "albert-maignan",
+  "nom": "Albert Maignan",
+  "alias": [
+    "Albert Pierre René Maignan",
+    "Albert Pierre Rene",
+    "P.R. Albert Maignan"
+  ],
+  "nomNaissance": "Albert Pierre René Maignan",
+  "wikidataId": "Q2831372",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Albert_Maignan",
+  "ulanId": "500032571",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Photographie%20d'Albert%20Maignan.jpg?width=1200",
+  "naissance": "1845-10-14",
+  "deces": "1908-09-29",
+  "villeNaissance": "Beaumont-sur-Sarthe",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Albert Maignan"
+  ]
+}

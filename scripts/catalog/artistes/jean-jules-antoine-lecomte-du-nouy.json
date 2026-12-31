@@ -1,0 +1,38 @@
+{
+  "id": "jean-jules-antoine-lecomte-du-nouy",
+  "nom": "Jean-Jules-Antoine Lecomte du Nouÿ",
+  "alias": [
+    "Jules-Jean-Antoine Lecomte du Nouÿ",
+    "Lecomte du Nouy",
+    "Jean Jules Antoine Lecomte de Nouy",
+    "Jean Lecomte du Nouÿ",
+    "Le Comte Du Nouy",
+    "Lecomte-du-Nony"
+  ],
+  "wikidataId": "Q707904",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Jules-Antoine_Lecomte_du_Nou%C3%BF",
+  "ulanId": "500022329",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lecomte%20du%20No%C3%BCy%20by%20Nadar.jpg?width=1200",
+  "naissance": "1842-06-10",
+  "deces": "1923-02-19",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Sculpture",
+    "Peinture"
+  ],
+  "mouvements": [
+    "Orientalisme",
+    "Art académique"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean-Jules-Antoine Lecomte du Nouÿ"
+  ]
+}

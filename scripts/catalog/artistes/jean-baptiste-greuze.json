@@ -1,0 +1,42 @@
+{
+  "id": "jean-baptiste-greuze",
+  "nom": "Jean-Baptiste Greuze",
+  "alias": [
+    "Greuze",
+    "Jean-Baptiste Gruze",
+    "Jean-Baptiste Creuze",
+    "Jean-Baptiste De Gruse",
+    "Jean-Baptiste Greuse",
+    "Jean-Baptiste Creuse",
+    "Jean-Baptiste Cruise",
+    "Jean-Baptiste Grouse",
+    "Zhan-Batist Grëz",
+    "Jean-Baptiste Gruce",
+    "J. B. Greuse",
+    "M. Greuze"
+  ],
+  "wikidataId": "Q347139",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Greuze",
+  "ulanId": "500000119",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Baptiste%20Greuze%20-%20Self-Portrait.jpg?width=1200",
+  "naissance": "1725-08-21",
+  "deces": "1805-03-21",
+  "villeNaissance": "Tournus",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Rococo"
+  ],
+  "epoques": [
+    "XVIIIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Jean-Baptiste Greuze"
+  ]
+}

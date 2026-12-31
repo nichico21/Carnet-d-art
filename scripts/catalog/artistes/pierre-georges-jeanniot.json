@@ -1,0 +1,33 @@
+{
+  "id": "pierre-georges-jeanniot",
+  "nom": "Pierre Georges Jeanniot",
+  "alias": [
+    "Georges Jeanniot",
+    "Jeanniot",
+    "Pierre George Jeanniot",
+    "Jeanniot [rayé]",
+    "George Jeanniot"
+  ],
+  "wikidataId": "Q3385198",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pierre_Georges_Jeanniot",
+  "ulanId": "500030160",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeanniot%2C%20Pierre%20Georges%2C%20BNF%20Gallica.jpg?width=1200",
+  "naissance": "1848-07-02",
+  "deces": "1934-01-02",
+  "villeNaissance": "Plainpalais",
+  "paysNaissance": "Suisse",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XIXe siècle",
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Pierre Georges Jeanniot"
+  ]
+}

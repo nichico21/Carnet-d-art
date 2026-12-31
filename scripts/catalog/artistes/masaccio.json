@@ -1,0 +1,41 @@
+{
+  "id": "masaccio",
+  "nom": "Masaccio",
+  "alias": [
+    "53 RPZ",
+    "Tommaso di Ser Giovanni di Simone",
+    "Mazachcho",
+    "Mazzacio",
+    "Tommaso di Ser Giovanni di Mone Cassai",
+    "Massacio",
+    "Tommaso Di Giovanni Di Simone Guidi Masaccio",
+    "Tommaso di ser Giovanni di Mone Guidi",
+    "Tommaso Guidi Masaccio",
+    "Mesaccio",
+    "Tommaso di Giovanni di Simone Guidi",
+    "Massaccio"
+  ],
+  "wikidataId": "Q5811",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Masaccio",
+  "ulanId": "500026649",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Masaccio%20Self%20Portrait.jpg?width=1200",
+  "naissance": "1401-12-21",
+  "deces": "1428",
+  "villeNaissance": "San Giovanni Valdarno",
+  "paysNaissance": "Italie",
+  "nationalites": [
+    "Italie"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Renaissance"
+  ],
+  "epoques": [
+    "XVe siècle"
+  ],
+  "nomsCatalogue": [
+    "Masaccio"
+  ]
+}

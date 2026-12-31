@@ -1,0 +1,30 @@
+{
+  "id": "frederick-walker",
+  "nom": "Frederick Walker",
+  "alias": [
+    "F. Walker",
+    "Fred Walker",
+    "Frederick Walker the Elder"
+  ],
+  "wikidataId": "Q5498976",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Frederick_Walker",
+  "ulanId": "500011862",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Walker%20photo.jpg?width=1200",
+  "naissance": "1840-05-26",
+  "deces": "1875-06-04",
+  "villeNaissance": "Londres",
+  "paysNaissance": "Royaume-Uni",
+  "nationalites": [
+    "Royaume-Uni"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Frederick Walker"
+  ]
+}

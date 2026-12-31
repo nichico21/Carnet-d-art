@@ -1,0 +1,35 @@
+{
+  "id": "gustave-boulanger",
+  "nom": "Gustave Boulanger",
+  "alias": [
+    "Gustave Rodophe Boulanger",
+    "Gustave Clarence Rodolphe Boulanger",
+    "Gustave Rodolphe Clarence Boulanger",
+    "Boulanger",
+    "G. Boulanger"
+  ],
+  "nomNaissance": "Rodolphe Clarance Boulanger",
+  "wikidataId": "Q726564",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gustave_Boulanger",
+  "ulanId": "500024407",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Boulanger%20by%20Eug%C3%A8ne%20Pirou.png?width=1200",
+  "naissance": "1824-04-05",
+  "deces": "1888-09-23",
+  "villeNaissance": "Paris",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture"
+  ],
+  "mouvements": [
+    "Orientalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Gustave Boulanger"
+  ]
+}

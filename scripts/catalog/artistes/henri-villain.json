@@ -1,0 +1,23 @@
+{
+  "id": "henri-villain",
+  "nom": "Henri Villain",
+  "wikidataId": "Q3132162",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Henri_Villain",
+  "naissance": "1878-06-20",
+  "deces": "1938-11-26",
+  "villeNaissance": "Châteaudun",
+  "paysNaissance": "France",
+  "nationalites": [
+    "France"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques"
+  ],
+  "epoques": [
+    "XXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Henri Villain"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "winslow-homer",
+  "nom": "Winslow Homer",
+  "alias": [
+    "W.m Homer",
+    "Homer",
+    "Homer W.",
+    "Wm. Homer",
+    "Wm. (unidentified) Homer",
+    "W. Homer"
+  ],
+  "wikidataId": "Q344838",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Winslow_Homer",
+  "ulanId": "500019202",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow%20Homer%20by%20Sarony.jpeg?width=1200",
+  "naissance": "1836-02-24",
+  "deces": "1910-09-29",
+  "villeNaissance": "Boston",
+  "paysNaissance": "États-Unis",
+  "nationalites": [
+    "États-Unis"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Photographie",
+    "Arts graphiques"
+  ],
+  "mouvements": [
+    "Réalisme"
+  ],
+  "epoques": [
+    "XIXe siècle"
+  ],
+  "nomsCatalogue": [
+    "Winslow Homer"
+  ]
+}

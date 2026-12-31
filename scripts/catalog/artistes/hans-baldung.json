@@ -1,0 +1,34 @@
+{
+  "id": "hans-baldung",
+  "nom": "Hans Baldung",
+  "alias": [
+    "Grun Baldung",
+    "Hans Baldung Grien"
+  ],
+  "wikidataId": "Q164696",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Hans_Baldung",
+  "ulanId": "500024290",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kw11%200012025%2020190129%20001%20Baldung%20Jugendliches%20Selbstbildnis.jpg?width=1200",
+  "naissance": "1480",
+  "deces": "1545-09",
+  "datesApproximatives": true,
+  "villeNaissance": "Schwäbisch Gmünd",
+  "paysNaissance": "Allemagne",
+  "nationalites": [
+    "Allemagne"
+  ],
+  "disciplines": [
+    "Peinture",
+    "Arts graphiques",
+    "Arts décoratifs"
+  ],
+  "mouvements": [
+    "Renaissance en Europe du Nord"
+  ],
+  "epoques": [
+    "XVIe siècle"
+  ],
+  "nomsCatalogue": [
+    "Hans Baldung"
+  ]
+}

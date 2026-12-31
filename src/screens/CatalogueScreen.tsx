@@ -16,6 +16,7 @@ import { ArtworkDetail } from '../components/ArtworkDetail';
 import { ECART_GRILLE, MARGE_LISTE, RangeeOeuvres, useRangees } from '../components/RangeeOeuvres';
 import { BlocMosaiqueOeuvres, useMosaique } from '../components/BlocMosaiqueOeuvres';
 import { OeuvreFlux, PleinEcranOeuvre } from '../components/OeuvreFlux';
+import { BarreProgression, VISIBILITE_PROGRESSION, useProgression } from '../components/ProgressionOeuvres';
 import { MouvementsView } from '../components/MouvementsView';
 import { RechercheOeuvres } from '../components/RechercheOeuvres';
 import { FilterBar, FiltresActifs } from '../components/FilterBar';
@@ -35,7 +36,7 @@ const SOUS_ONGLETS = ['Catalogue', 'Mon carnet'] as const;
 const VUES = ['Œuvres', 'Mouvements', 'Artistes', 'Musées'] as const;
 
 /** Réglages communs aux trois affichages des œuvres. */
-const REGLAGES_LISTE = { removeClippedSubviews: true, keyboardShouldPersistTaps: 'handled', keyboardDismissMode: 'on-drag' } as const;
+const REGLAGES_LISTE = { removeClippedSubviews: true, keyboardShouldPersistTaps: 'handled', keyboardDismissMode: 'on-drag', viewabilityConfig: VISIBILITE_PROGRESSION } as const;
 
 export function CatalogueScreen() {
   const navigation = useNavigation();
@@ -82,6 +83,12 @@ export function CatalogueScreen() {
   const visibles = useMemo(() => filtrerParRecherche(affichees, recherche), [affichees, recherche]);
   const rangees = useRangees(visibles);
   const mosaique = useMosaique(visibles, affichage === 'mosaique');
+  const quantites = useMemo(() => {
+    if (affichage === 'grille') return rangees.map((r) => r.cases.length);
+    if (affichage === 'mosaique') return mosaique.map((b) => b.cases.length);
+    return visibles.map(() => 1);
+  }, [affichage, rangees, mosaique, visibles]);
+  const progression = useProgression(quantites);
 
   // Une fiche d'œuvre peut demander d'ouvrir le catalogue filtré sur un artiste ou un musée
   useEffect(() => {
@@ -150,6 +157,7 @@ export function CatalogueScreen() {
           </Text>
         ) : (
           <>
+            <BarreProgression part={progression.part} marge={affichage === 'flux' ? 0 : MARGE_LISTE} />
             {affichage === 'grille' && (
               <FlatList
                 ref={liste}
@@ -160,6 +168,7 @@ export function CatalogueScreen() {
                 initialNumToRender={6}
                 maxToRenderPerBatch={4}
                 windowSize={7}
+                onViewableItemsChanged={progression.onVisibles}
                 {...REGLAGES_LISTE}
               />
             )}
@@ -173,6 +182,7 @@ export function CatalogueScreen() {
                 initialNumToRender={3}
                 maxToRenderPerBatch={3}
                 windowSize={7}
+                onViewableItemsChanged={progression.onVisibles}
                 {...REGLAGES_LISTE}
               />
             )}
@@ -186,6 +196,7 @@ export function CatalogueScreen() {
                 initialNumToRender={2}
                 maxToRenderPerBatch={2}
                 windowSize={5}
+                onViewableItemsChanged={progression.onVisibles}
                 {...REGLAGES_LISTE}
               />
             )}

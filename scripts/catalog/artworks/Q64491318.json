@@ -11,7 +11,7 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Orientalisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,19 @@
         "poids": 0.14
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Orientalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

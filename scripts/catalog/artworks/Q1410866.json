@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Renaissance",
+  "themes": [
+    "Saints et Martyrs"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,18 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Renaissance"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

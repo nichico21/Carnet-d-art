@@ -11,8 +11,10 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Art académique",
+  "themes": [
+    "Guerres et batailles"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +37,19 @@
         "poids": 0.29
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Art académique"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Gris",
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

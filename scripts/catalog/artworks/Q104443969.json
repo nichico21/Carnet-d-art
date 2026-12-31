@@ -11,8 +11,11 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Symbolisme",
+  "themes": [
+    "Jardins",
+    "Fleurs"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,21 @@
         "poids": 0.13
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Symbolisme",
+    "Pointillisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Orange",
+      "Vert",
+      "Rose"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

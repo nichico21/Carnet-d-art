@@ -11,7 +11,7 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Art naïf",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,20 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Art naïf"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Vert",
+      "Bleu",
+      "Jaune / Or"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

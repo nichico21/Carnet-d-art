@@ -11,8 +11,11 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Réalisme",
+  "themes": [
+    "Paysage",
+    "Ciel"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,20 @@
         "poids": 0.07
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Réalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Claire / Plein jour"
+    ],
+    "palette": [
+      "Blanc",
+      "Bleu",
+      "Jaune / Or"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

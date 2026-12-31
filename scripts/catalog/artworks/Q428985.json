@@ -7,8 +7,10 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Impressionnisme",
+  "themes": [
+    "Portraits d'artistes"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +37,20 @@
         "poids": 0.16
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

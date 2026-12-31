@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Néo-classicisme",
+  "themes": [
+    "Nu"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,20 @@
         "poids": 0.14
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Néo-classicisme",
+    "Art académique"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Vert"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

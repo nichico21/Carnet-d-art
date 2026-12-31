@@ -7,8 +7,10 @@
   "lieuConservation": "musée Jacquemart-André",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Classicisme",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +37,18 @@
         "poids": 0.18
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Classicisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre"
+    ],
+    "palette": [
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

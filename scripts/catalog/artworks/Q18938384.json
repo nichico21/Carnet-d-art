@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Fauvisme",
+  "themes": [
+    "Autoportraits d'artistes"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,21 @@
         "poids": 0.1
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Fauvisme",
+    "Orphisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Claire / Plein jour",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

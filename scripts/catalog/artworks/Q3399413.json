@@ -11,11 +11,17 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Primitifs flamands",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
   "pourquoi_ca_compte": null,
-  "statut": "brouillon"
+  "statut": "brouillon",
+  "mouvements": [
+    "Primitifs flamands"
+  ],
+  "qualifieLe": "2026-12-31"
 }

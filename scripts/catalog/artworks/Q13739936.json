@@ -11,8 +11,11 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Néo-classicisme",
+  "themes": [
+    "Personnages historiques",
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,20 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Néo-classicisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Rouge"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

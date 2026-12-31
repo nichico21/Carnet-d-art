@@ -7,8 +7,12 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Post-impressionnisme",
+  "themes": [
+    "Fêtes, repas et loisirs",
+    "Musique et danse",
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +47,19 @@
         "poids": 0.11
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Vert"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

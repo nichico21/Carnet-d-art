@@ -11,8 +11,11 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Impressionnisme",
+  "themes": [
+    "Paysage",
+    "Bord de mer"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,20 @@
         "poids": 0.13
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Bleu",
+      "Vert",
+      "Gris"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

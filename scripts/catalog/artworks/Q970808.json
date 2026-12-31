@@ -11,8 +11,10 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Classicisme",
+  "themes": [
+    "Biblique"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +41,19 @@
         "poids": 0.07
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Classicisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

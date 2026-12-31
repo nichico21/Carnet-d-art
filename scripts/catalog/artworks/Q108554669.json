@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Réalisme américain",
+  "themes": [
+    "Scène de vie quotidienne"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,32 @@
         "poids": 0.12
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Réalisme américain"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Bleu",
+      "Vert",
+      "Gris"
+    ],
+    "emotions": {
+      "types": [
+        "Solitude",
+        "Mélancolie"
+      ],
+      "intensite": "Calme",
+      "valence": "Négative"
+    },
+    "facture": "Lisse",
+    "figuration": "Réaliste",
+    "densite": "Épurée",
+    "composition": "Centrée"
+  },
+  "qualifieLe": "2026-12-31"
 }

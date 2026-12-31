@@ -11,8 +11,11 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Art académique",
+  "themes": [
+    "Portraits",
+    "Salomé"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,20 @@
         "poids": 0.09
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Art académique",
+    "Orientalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Jaune / Or"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

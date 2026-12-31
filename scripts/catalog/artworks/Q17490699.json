@@ -7,8 +7,10 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Symbolisme",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -38,5 +40,20 @@
         "poids": 0.12
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Orange",
+      "Vert"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

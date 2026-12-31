@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Haute Renaissance",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -17,5 +19,20 @@
   "id": "Q3937545",
   "ville": "Londres",
   "pays": "Royaume-Uni",
-  "dimensions": "85 × 68.2 cm"
+  "dimensions": "85 × 68.2 cm",
+  "mouvements": [
+    "Haute Renaissance"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Sombre"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir",
+      "Gris"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

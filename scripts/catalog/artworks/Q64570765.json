@@ -11,8 +11,11 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Naturalisme",
+  "themes": [
+    "Animaux de la forêt",
+    "Forêt"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,20 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Naturalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Vert",
+      "Orange"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

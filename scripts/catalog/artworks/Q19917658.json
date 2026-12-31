@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Art moderne",
+  "themes": [
+    "Nu"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -31,5 +33,18 @@
         "poids": 0.9
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Art moderne"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

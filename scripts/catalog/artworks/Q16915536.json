@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Réalisme",
+  "themes": [
+    "Nu"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,20 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Réalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Moyenne / Diffuse",
+      "Claire / Plein jour"
+    ],
+    "palette": [
+      "Bleu",
+      "Blanc"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

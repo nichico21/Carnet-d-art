@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Haute Renaissance",
+  "themes": [
+    "Salomé"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,22 @@
         "poids": 0.06
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Haute Renaissance",
+    "Renaissance"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

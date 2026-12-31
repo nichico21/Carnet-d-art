@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Pré-raphaélisme",
+  "themes": [
+    "Vénus / Aphrodite"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,20 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Pré-raphaélisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Rouge",
+      "Blanc",
+      "Orange"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

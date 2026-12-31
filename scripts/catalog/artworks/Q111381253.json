@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Maniérisme",
+  "themes": [
+    "Vierge à l'Enfant"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,20 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Maniérisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Rouge"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

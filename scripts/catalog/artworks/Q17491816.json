@@ -11,8 +11,10 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Art académique",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,21 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Art académique"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Noir",
+      "Brun / Terre",
+      "Orange"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

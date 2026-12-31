@@ -7,8 +7,12 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Ecole vénitienne",
+  "themes": [
+    "Famille",
+    "Enfance",
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +47,21 @@
         "poids": 0.07
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Ecole vénitienne"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

@@ -11,7 +11,7 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Symbolisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,19 @@
         "poids": 0.06
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Bleu",
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

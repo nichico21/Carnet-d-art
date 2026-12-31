@@ -11,7 +11,7 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Age d’or de l’art hollandais",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -39,5 +39,20 @@
         "poids": 0.06
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Age d’or de l’art hollandais"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

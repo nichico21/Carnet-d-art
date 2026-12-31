@@ -11,11 +11,27 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Haute Renaissance",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
   "pourquoi_ca_compte": null,
-  "statut": "brouillon"
+  "statut": "brouillon",
+  "mouvements": [
+    "Haute Renaissance"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre"
+    ],
+    "palette": [
+      "Noir",
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

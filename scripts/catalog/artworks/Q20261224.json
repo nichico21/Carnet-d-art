@@ -11,8 +11,11 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Symbolisme",
+  "themes": [
+    "Fleurs",
+    "Natures mortes et vanités"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +42,18 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Symbolisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Froide",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

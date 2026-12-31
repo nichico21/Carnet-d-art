@@ -7,8 +7,10 @@
   "lieuConservation": "Musée d'Orsay",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Naturalisme",
+  "themes": [
+    "Biblique"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,19 @@
         "poids": 0.13
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Naturalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Jaune / Or",
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

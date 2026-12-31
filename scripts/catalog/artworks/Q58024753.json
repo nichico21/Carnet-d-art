@@ -11,8 +11,11 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Nabis",
+  "themes": [
+    "Travail et métiers",
+    "Paysage"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +42,19 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Nabis"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Vert"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

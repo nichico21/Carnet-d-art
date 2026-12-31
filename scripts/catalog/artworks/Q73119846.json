@@ -11,11 +11,15 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Art académique",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
   "pourquoi_ca_compte": null,
-  "statut": "brouillon"
+  "statut": "brouillon",
+  "mouvements": [
+    "Art académique"
+  ],
+  "qualifieLe": "2026-12-31"
 }

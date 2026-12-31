@@ -7,8 +7,11 @@
   "lieuConservation": "musée Jacquemart-André",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Baroque",
+  "themes": [
+    "Paysage",
+    "Ciel"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +38,19 @@
         "poids": 0.2
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Baroque",
+    "Age d’or de l’art hollandais"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

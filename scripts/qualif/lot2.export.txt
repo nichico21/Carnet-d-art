@@ -1,0 +1,92 @@
+# Qualifications — lot2 (2026-12-31)
+{"id":"Q683274","mouvements":["Impressionnisme"],"themes":[],"caracteristiques":{"temperature":"Froide","luminosite":["Contrastée"],"palette":["Bleu","Brun / Terre","Vert"]}}
+{"id":"Q21711372","mouvements":["Baroque"],"themes":[],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre"],"palette":["Brun / Terre","Noir","Gris"]}}
+{"id":"Q19689027","mouvements":["Age d’or de l’art hollandais"],"themes":[],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Noir"]}}
+{"id":"Q73119846","mouvements":["Art académique"],"themes":[],"caracteristiques":{}}
+{"id":"Q650635","mouvements":["Age d’or de l’art hollandais"],"themes":[],"caracteristiques":{"temperature":"Chaude","luminosite":["Moyenne / Diffuse"],"palette":["Brun / Terre"]}}
+{"id":"Q677682","mouvements":["Haute Renaissance"],"themes":[],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Contrastée"],"palette":["Bleu","Brun / Terre","Orange"]}}
+{"id":"Q64491318","mouvements":["Orientalisme"],"themes":[],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Contrastée"],"palette":["Brun / Terre","Bleu"]}}
+{"id":"Q17492402","mouvements":["Symbolisme"],"themes":[],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Contrastée"],"palette":["Bleu","Brun / Terre"]}}
+{"id":"Q3829104","mouvements":["Impressionnisme"],"themes":["Scène de vie quotidienne","Travail et métiers"],"caracteristiques":{"temperature":"Chaude","luminosite":["Moyenne / Diffuse"],"palette":["Brun / Terre","Gris"]}}
+{"id":"Q3643182","mouvements":["Post-impressionnisme"],"themes":["Fleurs","Natures mortes et vanités"],"caracteristiques":{"temperature":"Froide","luminosite":["Contrastée"],"palette":["Gris","Bleu"]}}
+{"id":"Q2070487","mouvements":["Impressionnisme"],"themes":["Paysage","Bord de mer"],"caracteristiques":{"temperature":"Chaude","luminosite":["Moyenne / Diffuse"],"palette":["Bleu","Vert","Gris"]}}
+{"id":"Q19900658","mouvements":["Hudson River School"],"themes":["Biblique"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Noir"]}}
+{"id":"Q16995784","mouvements":["Impressionnisme"],"themes":["Scène de vie quotidienne","Nu"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Rouge","Violet"]}}
+{"id":"Q84492948","mouvements":["Classicisme"],"themes":["Divinités de l'Olympe","Hercule / Héraclès"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Noir"]}}
+{"id":"Q18822365","mouvements":["Réalisme"],"themes":[],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée","Moyenne / Diffuse"],"palette":["Brun / Terre","Vert","Jaune / Or"]}}
+{"id":"Q18010861","mouvements":["Age d’or de l’art hollandais"],"themes":["Famille"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée","Sombre"],"palette":["Brun / Terre","Noir"]}}
+{"id":"Q3232117","mouvements":["Naturalisme"],"themes":["Biblique"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Jaune / Or","Brun / Terre"]}}
+{"id":"Q19966728","mouvements":["Rococo"],"themes":[],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Violet","Rouge"]}}
+{"id":"Q15290965","mouvements":["Impressionnisme"],"themes":["Bateaux","Fêtes, repas et loisirs"],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Contrastée"],"palette":["Bleu","Brun / Terre"]}}
+{"id":"Q2385427","mouvements":["Impressionnisme"],"themes":["Scène de vie quotidienne"],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Claire / Plein jour"],"palette":["Bleu","Brun / Terre"]}}
+{"id":"Q7539742","mouvements":["Pré-raphaélisme"],"themes":["Sommeil"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Noir","Violet"]}}
+{"id":"Q20266354","mouvements":["Impressionnisme"],"themes":["Paysage","Rivière"],"caracteristiques":{"temperature":"Froide","luminosite":["Claire / Plein jour"],"palette":["Vert","Bleu","Brun / Terre"]}}
+{"id":"Q20261224","mouvements":["Symbolisme"],"themes":["Fleurs","Natures mortes et vanités"],"caracteristiques":{"temperature":"Froide","luminosite":["Moyenne / Diffuse"],"palette":["Brun / Terre"]}}
+{"id":"Q3651370","mouvements":["Fauvisme","Post-impressionnisme"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Rouge","Blanc","Bleu"]}}
+{"id":"Q27700210","mouvements":["Baroque"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Noir","Brun / Terre"]}}
+{"id":"Q20266349","mouvements":["Synthétisme","Impressionnisme"],"themes":["Paysage","Bord de mer","Bateaux"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée","Moyenne / Diffuse"],"palette":["Brun / Terre","Jaune / Or","Bleu"]}}
+{"id":"Q20266381","mouvements":["Romantisme"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre"],"palette":["Noir","Brun / Terre"]}}
+{"id":"Q428985","mouvements":["Impressionnisme"],"themes":["Portraits d'artistes"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Noir"]}}
+{"id":"Q24055777","mouvements":["Pré-raphaélisme"],"themes":["Vénus / Aphrodite"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Rouge","Blanc","Orange"]}}
+{"id":"Q32496","mouvements":["Age d’or de l’art hollandais"],"themes":["Bethsabée"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Noir","Brun / Terre","Gris"]}}
+{"id":"Q23936259","mouvements":["Orientalisme"],"themes":["Autoportraits d'artistes"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Noir","Brun / Terre"]}}
+{"id":"Q61996527","mouvements":["Pré-raphaélisme","Esthétisme"],"themes":["Amour et couple","Mort et deuil"],"caracteristiques":{"temperature":"Froide","luminosite":["Contrastée","Moyenne / Diffuse"],"palette":["Bleu","Gris","Brun / Terre"]}}
+{"id":"Q19826735","mouvements":["Pré-raphaélisme","Esthétisme"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Orange"]}}
+{"id":"Q17490699","mouvements":["Symbolisme"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Orange","Vert"]}}
+{"id":"Q104443969","mouvements":["Symbolisme","Pointillisme"],"themes":["Jardins","Fleurs"],"caracteristiques":{"temperature":"Chaude","luminosite":["Moyenne / Diffuse"],"palette":["Orange","Vert","Rose"]}}
+{"id":"Q39013","mouvements":["Réalisme"],"themes":["Nu"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Gris"]}}
+{"id":"Q5002063","mouvements":["Baroque"],"themes":["Personnages historiques","Portraits"],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Sombre","Contrastée"],"palette":["Noir","Gris"]}}
+{"id":"Q3205630","mouvements":["Impressionnisme"],"themes":["Scène historique","Marine","Bateaux"],"caracteristiques":{"temperature":"Froide","luminosite":["Moyenne / Diffuse"],"palette":["Bleu"]}}
+{"id":"Q64570765","mouvements":["Naturalisme"],"themes":["Animaux de la forêt","Forêt"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre"],"palette":["Brun / Terre","Vert","Orange"]}}
+{"id":"Q18938384","mouvements":["Fauvisme","Orphisme"],"themes":["Autoportraits d'artistes"],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Claire / Plein jour","Contrastée"],"palette":["Brun / Terre","Bleu"]}}
+{"id":"Q3937545","mouvements":["Haute Renaissance"],"themes":["Portraits"],"caracteristiques":{"temperature":"Froide","luminosite":["Sombre"],"palette":["Brun / Terre","Noir","Gris"]}}
+{"id":"Q595707","mouvements":["Haute Renaissance"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Noir","Brun / Terre"]}}
+{"id":"Q20275863","mouvements":["Nabis"],"themes":["Paysage"],"caracteristiques":{"palette":["Jaune / Or","Vert","Orange"],"temperature":"Chaude","luminosite":["Moyenne / Diffuse"]}}
+{"id":"Q17027477","mouvements":["Post-impressionnisme"],"themes":["Fêtes, repas et loisirs","Musique et danse","Portraits"],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Contrastée"],"palette":["Brun / Terre","Vert"]}}
+{"id":"Q20539856","mouvements":["Orientalisme"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Noir","Brun / Terre"]}}
+{"id":"Q15709560","mouvements":["Art académique"],"themes":["Guerres et batailles"],"caracteristiques":{"temperature":"Froide","luminosite":["Contrastée"],"palette":["Gris","Brun / Terre"]}}
+{"id":"Q122680879","mouvements":["Réalisme","Romantisme"],"themes":[],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Jaune / Or","Noir"]}}
+{"id":"Q58024753","mouvements":["Nabis"],"themes":["Travail et métiers","Paysage"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre"],"palette":["Brun / Terre","Vert"]}}
+{"id":"Q83578494","mouvements":["Réalisme"],"themes":["Paysage","Ciel"],"caracteristiques":{"temperature":"Froide","luminosite":["Claire / Plein jour"],"palette":["Blanc","Bleu","Jaune / Or"]}}
+{"id":"Q17492121","mouvements":["Orientalisme"],"themes":["Mort et deuil"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Noir","Brun / Terre"]}}
+{"id":"Q111381253","mouvements":["Maniérisme"],"themes":["Vierge à l'Enfant"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Rouge"]}}
+{"id":"Q3324484","mouvements":["Baroque"],"themes":["Saints et Martyrs","Mort et deuil"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Noir"]}}
+{"id":"Q10368659","mouvements":["Art naïf"],"themes":[],"caracteristiques":{"temperature":"Froide","luminosite":["Moyenne / Diffuse"],"palette":["Vert","Bleu","Jaune / Or"]}}
+{"id":"Q3207931","mouvements":["Baroque"],"themes":["Scène de vie quotidienne","Travail et métiers","Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Gris"]}}
+{"id":"Q60515151","mouvements":["Art académique"],"themes":["Fauves","Montagne"],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Claire / Plein jour"],"palette":["Bleu","Blanc","Gris"]}}
+{"id":"Q3937792","mouvements":["Haute Renaissance"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre"],"palette":["Noir","Brun / Terre"]}}
+{"id":"Q18331954","mouvements":["Cubisme"],"themes":["Musique et danse"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Orange","Gris"]}}
+{"id":"Q18167078","mouvements":["Rococo"],"themes":["Personnages historiques","Grèce antique","Fêtes, repas et loisirs"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Blanc"],"densite":"Foisonnante","composition":"Centrée","facture":"Lisse","figuration":"Réaliste"}}
+{"id":"Q1410866","mouvements":["Renaissance"],"themes":["Saints et Martyrs"],"caracteristiques":{"temperature":"Chaude","luminosite":["Moyenne / Diffuse"],"palette":["Brun / Terre"]}}
+{"id":"Q7190014","mouvements":["Pré-raphaélisme"],"themes":[],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Contrastée"],"palette":["Gris","Brun / Terre","Bleu"]}}
+{"id":"Q17505564","mouvements":["Art académique","Orientalisme"],"themes":["Portraits","Salomé"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Jaune / Or"]}}
+{"id":"Q544488","mouvements":["Baroque"],"themes":["Fauves"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Noir","Gris"]}}
+{"id":"Q17491252","mouvements":["Réalisme"],"themes":[],"caracteristiques":{"temperature":"Chaude","luminosite":["Moyenne / Diffuse"],"palette":["Jaune / Or","Brun / Terre","Orange"]}}
+{"id":"Q2303840","mouvements":["Renaissance"],"themes":["Saints et Martyrs"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Orange"]}}
+{"id":"Q4097113","mouvements":["Ecole de Paris"],"themes":["Scène de vie quotidienne","Enfance"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée","Moyenne / Diffuse"],"palette":["Brun / Terre","Jaune / Or","Rouge"]}}
+{"id":"Q6119366","mouvements":["Maniérisme"],"themes":["Chevaux","Saints et Martyrs"],"caracteristiques":{}}
+{"id":"Q16915536","mouvements":["Réalisme"],"themes":["Nu"],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Moyenne / Diffuse","Claire / Plein jour"],"palette":["Bleu","Blanc"]}}
+{"id":"Q19917658","mouvements":["Art moderne"],"themes":["Nu"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre"]}}
+{"id":"Q122459501","mouvements":["Classicisme"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre"],"palette":["Brun / Terre"]}}
+{"id":"Q970808","mouvements":["Classicisme"],"themes":["Biblique"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Bleu"]}}
+{"id":"Q3080509","mouvements":["Néo-classicisme","Art académique"],"themes":["Nu"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Vert"]}}
+{"id":"Q523974","mouvements":["Age d’or de l’art hollandais"],"themes":["Paysage urbain"],"caracteristiques":{"temperature":"Chaude","luminosite":["Claire / Plein jour","Contrastée"],"palette":["Brun / Terre","Blanc"]}}
+{"id":"Q20266535","mouvements":["Néo-classicisme"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre"],"palette":["Noir","Brun / Terre","Jaune / Or"]}}
+{"id":"Q18397539","mouvements":["Haute Renaissance","Renaissance"],"themes":["Salomé"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Noir","Bleu"]}}
+{"id":"Q119096447","mouvements":["Synthétisme"],"themes":["Mort et deuil"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre"]}}
+{"id":"Q20856047","mouvements":["Baroque","Age d’or de l’art hollandais"],"themes":["Paysage","Ciel"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre"]}}
+{"id":"Q7769468","mouvements":["Hudson River School"],"themes":["Mythologie"],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Contrastée"],"palette":["Brun / Terre"]}}
+{"id":"Q18686590","mouvements":["Renaissance en Europe du Nord","Maniérisme"],"themes":["Travail et métiers"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre"],"palette":["Brun / Terre"]}}
+{"id":"Q3500414","mouvements":["Baroque"],"themes":["Fêtes, repas et loisirs"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Noir"]}}
+{"id":"Q3937550","mouvements":["Ecole vénitienne"],"themes":["Famille","Enfance","Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Noir","Bleu"]}}
+{"id":"Q17491816","mouvements":["Art académique"],"themes":["Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Noir","Brun / Terre","Orange"]}}
+{"id":"Q119891345","mouvements":["Orientalisme"],"themes":["Fauves"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Vert"]}}
+{"id":"Q108554669","mouvements":["Réalisme américain"],"themes":["Scène de vie quotidienne"],"caracteristiques":{"temperature":"Froide","luminosite":["Contrastée"],"palette":["Bleu","Vert","Gris"],"emotions":{"types":["Solitude","Mélancolie"],"intensite":"Calme","valence":"Négative"},"facture":"Lisse","figuration":"Réaliste","densite":"Épurée","composition":"Centrée"}}
+{"id":"Q2471800","mouvements":["Baroque"],"themes":["Fêtes, repas et loisirs"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Noir","Brun / Terre"]}}
+{"id":"Q3185287","mouvements":["Post-impressionnisme"],"themes":["Autoportraits d'artistes"],"caracteristiques":{"temperature":"Froide","luminosite":["Nocturne"],"palette":["Bleu","Vert","Brun / Terre"]}}
+{"id":"Q2911543","mouvements":["Pré-raphaélisme"],"themes":["Portraits","Biblique"],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Bleu"]}}
+{"id":"Q3399413","mouvements":["Primitifs flamands"],"themes":["Portraits"],"caracteristiques":{}}
+{"id":"Q2344593","mouvements":["Art académique"],"themes":["Amour et couple","Baisers","Mythologie","Psyché","Enfance"],"caracteristiques":{"temperature":"Équilibrée","luminosite":["Claire / Plein jour","Contrastée"],"palette":["Bleu","Brun / Terre"]}}
+{"id":"Q28796766","mouvements":["Romantisme"],"themes":[],"caracteristiques":{"temperature":"Chaude","luminosite":["Contrastée"],"palette":["Brun / Terre","Jaune / Or"]}}
+{"id":"Q13739936","mouvements":["Néo-classicisme"],"themes":["Personnages historiques","Portraits"],"caracteristiques":{"temperature":"Chaude","luminosite":["Sombre","Contrastée"],"palette":["Brun / Terre","Rouge"]}}
+{"id":"Q18572291","mouvements":["Maniérisme"],"themes":["Fruits et légumes","Portraits"],"caracteristiques":{"temperature":"Froide","luminosite":["Sombre"],"palette":["Brun / Terre","Vert"]}}

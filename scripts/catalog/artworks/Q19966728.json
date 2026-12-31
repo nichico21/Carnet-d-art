@@ -11,7 +11,7 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Rococo",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,21 @@
         "poids": 0.09
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Rococo"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Violet",
+      "Rouge"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

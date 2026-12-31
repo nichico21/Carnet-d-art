@@ -11,8 +11,10 @@
   "pays": "France",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Baroque",
+  "themes": [
+    "Fauves"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,21 @@
         "poids": 0.06
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Baroque"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir",
+      "Gris"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

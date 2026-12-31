@@ -11,8 +11,11 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Classicisme",
+  "themes": [
+    "Divinités de l'Olympe",
+    "Hercule / Héraclès"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,20 @@
         "poids": 0.06
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Classicisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

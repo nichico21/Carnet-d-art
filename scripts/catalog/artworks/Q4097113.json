@@ -11,8 +11,11 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Ecole de Paris",
+  "themes": [
+    "Scène de vie quotidienne",
+    "Enfance"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +46,21 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Ecole de Paris"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée",
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Jaune / Or",
+      "Rouge"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

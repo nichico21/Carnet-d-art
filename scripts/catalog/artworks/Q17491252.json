@@ -11,7 +11,7 @@
   "pays": "France",
   "localisationSuspecte": true,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Réalisme",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,20 @@
         "poids": 0.1
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Réalisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Jaune / Or",
+      "Brun / Terre",
+      "Orange"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

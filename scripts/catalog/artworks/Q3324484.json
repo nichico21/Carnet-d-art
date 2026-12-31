@@ -11,8 +11,11 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Baroque",
+  "themes": [
+    "Saints et Martyrs",
+    "Mort et deuil"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +42,20 @@
         "poids": 0.13
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Baroque"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

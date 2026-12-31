@@ -11,11 +11,18 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Maniérisme",
+  "themes": [
+    "Chevaux",
+    "Saints et Martyrs"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
   "pourquoi_ca_compte": null,
-  "statut": "brouillon"
+  "statut": "brouillon",
+  "mouvements": [
+    "Maniérisme"
+  ],
+  "qualifieLe": "2026-12-31"
 }

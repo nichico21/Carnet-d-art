@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Cubisme",
+  "themes": [
+    "Musique et danse"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -39,5 +41,20 @@
         "poids": 0.08
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Cubisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Orange",
+      "Gris"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

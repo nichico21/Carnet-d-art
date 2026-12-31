@@ -7,8 +7,10 @@
   "lieuConservation": "National Gallery",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Age d’or de l’art hollandais",
+  "themes": [
+    "Famille"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +37,20 @@
         "poids": 0.11
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Age d’or de l’art hollandais"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée",
+      "Sombre"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

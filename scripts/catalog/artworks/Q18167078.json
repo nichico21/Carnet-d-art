@@ -11,8 +11,12 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Rococo",
+  "themes": [
+    "Personnages historiques",
+    "Grèce antique",
+    "Fêtes, repas et loisirs"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +47,23 @@
         "poids": 0.05
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Rococo"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Blanc"
+    ],
+    "densite": "Foisonnante",
+    "composition": "Centrée",
+    "facture": "Lisse",
+    "figuration": "Réaliste"
+  },
+  "qualifieLe": "2026-12-31"
 }

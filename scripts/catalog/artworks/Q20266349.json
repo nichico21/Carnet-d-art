@@ -11,8 +11,12 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Synthétisme",
+  "themes": [
+    "Paysage",
+    "Bord de mer",
+    "Bateaux"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +47,22 @@
         "poids": 0.09
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Synthétisme",
+    "Impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée",
+      "Moyenne / Diffuse"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Jaune / Or",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

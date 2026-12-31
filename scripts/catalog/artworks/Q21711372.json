@@ -11,7 +11,7 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
+  "mouvement": "Baroque",
   "themes": [],
   "description_formelle": null,
   "contexte_creation": null,
@@ -43,5 +43,20 @@
         "poids": 0.09
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Baroque"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre"
+    ],
+    "palette": [
+      "Brun / Terre",
+      "Noir",
+      "Gris"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

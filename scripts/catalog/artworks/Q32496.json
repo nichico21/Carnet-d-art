@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Age d’or de l’art hollandais",
+  "themes": [
+    "Bethsabée"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -35,5 +37,21 @@
         "poids": 0.41
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Age d’or de l’art hollandais"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Sombre",
+      "Contrastée"
+    ],
+    "palette": [
+      "Noir",
+      "Brun / Terre",
+      "Gris"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

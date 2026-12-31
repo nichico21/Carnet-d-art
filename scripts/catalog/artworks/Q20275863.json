@@ -11,11 +11,28 @@
   "pays": "États-Unis",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Nabis",
+  "themes": [
+    "Paysage"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
   "pourquoi_ca_compte": null,
-  "statut": "brouillon"
+  "statut": "brouillon",
+  "mouvements": [
+    "Nabis"
+  ],
+  "caracteristiques": {
+    "palette": [
+      "Jaune / Or",
+      "Vert",
+      "Orange"
+    ],
+    "temperature": "Chaude",
+    "luminosite": [
+      "Moyenne / Diffuse"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

@@ -11,8 +11,10 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": false,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Fauvisme",
+  "themes": [
+    "Portraits"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +45,21 @@
         "poids": 0.06
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Fauvisme",
+    "Post-impressionnisme"
+  ],
+  "caracteristiques": {
+    "temperature": "Chaude",
+    "luminosite": [
+      "Contrastée"
+    ],
+    "palette": [
+      "Rouge",
+      "Blanc",
+      "Bleu"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

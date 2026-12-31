@@ -11,8 +11,14 @@
   "pays": "À compléter",
   "localisationSuspecte": false,
   "contenuSensible": true,
-  "mouvement": null,
-  "themes": [],
+  "mouvement": "Art académique",
+  "themes": [
+    "Amour et couple",
+    "Baisers",
+    "Mythologie",
+    "Psyché",
+    "Enfance"
+  ],
   "description_formelle": null,
   "contexte_creation": null,
   "anecdote": null,
@@ -43,5 +49,20 @@
         "poids": 0.11
       }
     ]
-  }
+  },
+  "mouvements": [
+    "Art académique"
+  ],
+  "caracteristiques": {
+    "temperature": "Équilibrée",
+    "luminosite": [
+      "Claire / Plein jour",
+      "Contrastée"
+    ],
+    "palette": [
+      "Bleu",
+      "Brun / Terre"
+    ]
+  },
+  "qualifieLe": "2026-12-31"
 }

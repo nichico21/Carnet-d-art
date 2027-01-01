@@ -52,6 +52,42 @@
    "image": "oeuvres/Q1218349.webp"
   },
   {
+   "id": "Q19018655",
+   "mur": "blanche-ouest",
+   "x": 0,
+   "y": 1.65,
+   "rotation": 0,
+   "hauteur": 1.607,
+   "largeur": 1.286,
+   "cadre": "noir-fin",
+   "lumiere": 1,
+   "image": "oeuvres/Q19018655.webp"
+  },
+  {
+   "id": "Q1170315",
+   "mur": "blanche-cloison1-nord",
+   "x": 0,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.795,
+   "largeur": 0.795,
+   "cadre": "caisse-blanche",
+   "lumiere": 1,
+   "image": "oeuvres/Q1170315.webp"
+  },
+  {
+   "id": "Q17086791",
+   "mur": "blanche-cloison1-sud",
+   "x": 0,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.53,
+   "largeur": 0.51,
+   "cadre": "caisse-blanche",
+   "lumiere": 1,
+   "image": "oeuvres/Q17086791.webp"
+  },
+  {
    "id": "Q105009168",
    "mur": "graphite-est",
    "x": 0,

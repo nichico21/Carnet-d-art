@@ -14,7 +14,7 @@ function matiere(nom, d, texture) {
 }
 
 export async function chargerCadres(texture) {
-  const defs = await (await fetch('cadres.json')).json();
+  const defs = await (await fetch('cadres.json', { cache: 'no-cache' })).json();
   for (const [nom, d] of Object.entries(defs)) {
     d.largeur = d.section[d.section.length - 1][0];
     d.profondeur = Math.max(...d.section.map((p) => p[1]));

@@ -25,7 +25,8 @@ function texture(url, couleur = false, repete = true) {
   const t = chargeur.load(url); if (couleur) t.colorSpace = THREE.SRGBColorSpace; if (repete) t.wrapS = t.wrapT = THREE.RepeatWrapping; textures.push(t); return t;
 }
 const repeter = (t, n) => { t.repeat.set(n, n); return t; };
-const json = async (u) => { const r = await fetch(u); if (!r.ok) throw new Error(`${u} (${r.status})`); return r.json(); };
+// « no-cache » : toujours vérifier auprès du serveur, sinon une visite tout juste publiée reste inconnue du navigateur
+const json = async (u) => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(`${u} (${r.status})`); return r.json(); };
 
 let niveau, sol; const caches = [];
 const qualite = creerQualite((n) => {

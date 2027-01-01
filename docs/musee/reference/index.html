@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<title>Salle de référence – Carnet d'art</title><meta name="theme-color" content="#171513">
+<style>
+:root{--fond:#F7F5F0;--encre:#171513;--gris:#716E6A;--trait:#E4E0D9;--bordeaux:#9E2345;--serif:'Cormorant Garamond','Iowan Old Style',Palatino,Georgia,serif}
+html,body{margin:0;height:100%;background:#171513;overflow:hidden;touch-action:none;font-family:system-ui,sans-serif;color:var(--encre);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--bordeaux);outline-offset:2px}
+#c{display:block;width:100%;height:100%;outline:0}
+.verre{background:rgba(23,21,19,.42);color:#fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#joy{position:fixed;left:calc(20px + env(safe-area-inset-left));bottom:calc(28px + env(safe-area-inset-bottom));width:116px;height:116px;border-radius:50%;background:rgba(23,21,19,.2);border:1px solid rgba(255,255,255,.55);touch-action:none}
+#knob{position:absolute;inset:32px;border-radius:50%;background:rgba(255,255,255,.82)}
+@media (pointer:fine){#joy{opacity:.55;transform:scale(.8);transform-origin:left bottom}}
+#outils{position:fixed;right:calc(14px + env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));display:flex;gap:8px}
+#outils button{width:44px;height:44px;border:0;border-radius:50%;padding:0;display:grid;place-items:center}#outils svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#mus.off{opacity:.55}#mus .barre{display:none}#mus.off .barre{display:block}
+#msg{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));transform:translateX(-50%);padding:9px 16px;border-radius:20px;font-size:14px;max-width:80vw;text-align:center;opacity:0;transition:opacity .4s;pointer-events:none}#msg.vu{opacity:1}
+#voir{position:fixed;right:calc(18px + env(safe-area-inset-right));bottom:calc(40px + env(safe-area-inset-bottom));max-width:min(56vw,320px);padding:12px 16px;border:0;border-radius:4px;background:var(--fond);text-align:left;opacity:0;transform:translateY(8px);pointer-events:none;transition:.25s;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+#voir.vu{opacity:1;transform:none;pointer-events:auto}#vt{display:block;font:italic 19px/1.15 var(--serif)}#va{display:block;font-size:13px;color:var(--gris);margin-top:2px}#voir b{display:block;margin-top:8px;font-size:13px;font-weight:600;color:var(--bordeaux)}
+.volet{position:fixed;inset:0;display:flex;align-items:flex-end;justify-content:center;background:rgba(23,21,19,.5);opacity:0;visibility:hidden;transition:.25s}.volet.vu{opacity:1;visibility:visible}
+.volet>div{background:var(--fond);width:100%;max-height:88%;overflow:auto;touch-action:pan-y;box-sizing:border-box;padding:22px 22px calc(24px + env(safe-area-inset-bottom));position:relative}
+.volet h2{font:500 30px/1.1 var(--serif);margin:16px 0 4px;text-wrap:balance}.volet h3{font-size:14px;font-weight:600;margin:20px 0 8px}
+.ferme{position:sticky;float:right;top:0;width:44px;height:44px;margin:-12px -12px 8px 0;border:0;border-radius:50%;background:var(--fond);font-size:24px;line-height:1;z-index:1}
+#fimg{display:block;max-width:100%;max-height:46vh;margin:0 auto;clear:both}#fa{margin:0;color:var(--gris);font-size:16px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:18px 0 0;padding-top:16px;border-top:1px solid var(--trait);font-size:15px}dt{color:var(--gris)}dd{margin:0}
+.plein{margin-top:20px;width:100%;padding:14px;border:0;border-radius:4px;background:var(--bordeaux);color:#fff;font-weight:600}.plein[hidden]{display:none}
+.choix{display:flex;flex-wrap:wrap;gap:8px}.choix button,#sens{padding:10px 14px;min-height:44px;border:1px solid var(--trait);border-radius:4px;background:none;font-size:15px}.choix .on{background:var(--encre);color:#fff;border-color:var(--encre)}
+.credits{margin:22px 0 0;color:var(--gris);font-size:13px;line-height:1.5}.credits a{color:inherit}
+@media (min-width:760px){.volet{align-items:stretch;justify-content:flex-end}.volet>div{width:420px;max-height:none;padding:28px}}
+#accueil{position:fixed;inset:0;background:var(--fond);display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;transition:opacity .9s,visibility .9s}#accueil.fini{opacity:0;visibility:hidden}
+#accueil h1{font:500 40px/1.05 var(--serif);margin:0;max-width:12em;text-wrap:balance}#etat{color:var(--gris);margin:12px 0 24px;font-size:15px}#jauge{width:180px;height:2px;background:var(--trait)}#barre{height:100%;background:var(--bordeaux);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+#mesure{position:fixed;left:14px;top:calc(14px + env(safe-area-inset-top));max-width:44vw;padding:8px 12px;font-size:11px;line-height:1.45;font-variant-numeric:tabular-nums;border-radius:4px}#mesure[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}</script>
+</head><body>
+<canvas id="c" tabindex="0" aria-label="Visite de la salle en trois dimensions"></canvas>
+<div id="joy"><div id="knob"></div></div>
+<div id="outils">
+  <button id="mus" class="verre" aria-label="Musique" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path class="barre" d="M3 3l18 18"/></svg></button>
+  <button id="rg" class="verre" aria-label="Réglages"><svg viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button>
+</div>
+<div id="msg" class="verre" role="status"></div><div id="mesure" class="verre" hidden></div>
+<button id="voir"><span id="vt"></span><span id="va"></span><b>Voir la fiche</b></button>
+<div id="fiche" class="volet" role="dialog" aria-labelledby="ft"><div><button class="ferme" id="fx" aria-label="Fermer">×</button><img id="fimg" alt=""><h2 id="ft"></h2><p id="fa"></p><dl id="fl"></dl><button id="fc" class="plein" hidden>Voir la fiche complète</button></div></div>
+<div id="reg" class="volet" role="dialog" aria-label="Réglages"><div><button class="ferme" id="rx" aria-label="Fermer">×</button><h2>Réglages</h2>
+  <h3>Qualité de l'image</h3><div class="choix" id="rq"></div><h3>Commandes</h3><button id="sens">Inverser le sens du regard</button>
+  <p class="credits">Images des œuvres : Wikimedia Commons, domaine public. Sculptures, cuir et plâtre : <a href="https://polyhaven.com">Poly Haven</a> (CC0). Musique : Satie, Gymnopédie n° 1, Musopen.</p></div></div>
+<div id="accueil"><h1 id="titre">Salle de référence</h1><p id="etat">Préparation de la salle</p><div id="jauge"><div id="barre"></div></div></div>
+<script type="module" src="js/principal.js"></script>
+</body></html>

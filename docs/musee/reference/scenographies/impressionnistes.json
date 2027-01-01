@@ -1,0 +1,127 @@
+{
+ "version": 1,
+ "salle": "classique-ivoire",
+ "titre": "Autour des impressionnistes",
+ "oeuvres": [
+  {
+   "id": "Q5966403",
+   "mur": "nord",
+   "x": -5.175,
+   "y": 1.66,
+   "rotation": 0,
+   "hauteur": 0.56,
+   "largeur": 0.46,
+   "cadre": "gorge",
+   "lumiere": 1,
+   "image": "oeuvres/Q5966403.webp"
+  },
+  {
+   "id": "Q2270028",
+   "mur": "nord",
+   "x": -1.725,
+   "y": 1.68,
+   "rotation": 0,
+   "hauteur": 0.75,
+   "largeur": 1.04,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q2270028.webp"
+  },
+  {
+   "id": "Q1766454",
+   "mur": "nord",
+   "x": 1.725,
+   "y": 1.74,
+   "rotation": 0,
+   "hauteur": 1.02,
+   "largeur": 1.46,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q1766454.webp"
+  },
+  {
+   "id": "Q3231771",
+   "mur": "nord",
+   "x": 5.175,
+   "y": 1.66,
+   "rotation": 0,
+   "hauteur": 0.5,
+   "largeur": 0.65,
+   "cadre": "gorge",
+   "lumiere": 1,
+   "image": "oeuvres/Q3231771.webp"
+  },
+  {
+   "id": "Q3877091",
+   "mur": "sud",
+   "x": -5.175,
+   "y": 1.68,
+   "rotation": 0,
+   "hauteur": 0.89,
+   "largeur": 0.93,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q3877091.webp"
+  },
+  {
+   "id": "Q3633456",
+   "mur": "sud",
+   "x": -1.725,
+   "y": 2.08,
+   "rotation": 0,
+   "hauteur": 1.8,
+   "largeur": 0.9,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q3633456.webp"
+  },
+  {
+   "id": "Q3821820",
+   "mur": "sud",
+   "x": 1.725,
+   "y": 1.68,
+   "rotation": 0,
+   "hauteur": 0.85,
+   "largeur": 0.75,
+   "cadre": "noir",
+   "lumiere": 1,
+   "image": "oeuvres/Q3821820.webp"
+  },
+  {
+   "id": "Q3795192",
+   "mur": "sud",
+   "x": 5.175,
+   "y": 1.66,
+   "rotation": 0,
+   "hauteur": 0.585,
+   "largeur": 0.725,
+   "cadre": "gorge",
+   "lumiere": 1,
+   "image": "oeuvres/Q3795192.webp"
+  },
+  {
+   "id": "Q683274",
+   "mur": "ouest",
+   "x": 0,
+   "y": 1.86,
+   "rotation": 0,
+   "hauteur": 1.31,
+   "largeur": 1.76,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q683274.webp"
+  },
+  {
+   "id": "Q2395218",
+   "mur": "vert",
+   "x": 0,
+   "y": 1.62,
+   "rotation": 0,
+   "hauteur": 1.0,
+   "largeur": 0.81,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q2395218.webp"
+  }
+ ]
+}

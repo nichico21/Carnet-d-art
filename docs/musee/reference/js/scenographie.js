@@ -1,0 +1,37 @@
+// Scénographie : quelles œuvres, sur quel mur, où, dans quel cadre. C'est le fichier que l'éditeur écrira.
+//
+// { version: 1, salle: "classique-ivoire", titre: "…",
+//   oeuvres: [{ id: "Q…", mur: "nord", x: -1.7, y: 1.6, rotation: 0, hauteur: 0.56, largeur: 0.46, cadre: "dore", lumiere: 1, image: "…" }] }
+//
+// x : mètres depuis le milieu du mur, vers la droite quand on le regarde. y : hauteur du centre de l'œuvre.
+// hauteur et largeur : mètres, sans le cadre. rotation : degrés. image : facultative (copie locale), sinon celle du catalogue.
+
+export const VERSION = 1;
+const nombre = (v, defaut) => (Number.isFinite(Number(v)) && v !== null && v !== '' ? Number(v) : defaut);
+
+/** Vérifie et complète une scénographie ; renvoie aussi la liste lisible des problèmes. */
+export function verifier(brut, salle, cadres) {
+  const soucis = [], oeuvres = [];
+  for (const o of brut.oeuvres || []) {
+    const mur = salle.murs[o.mur];
+    if (!o.id || !mur) { soucis.push(`${o.id || 'œuvre sans identifiant'} : mur « ${o.mur} » inconnu`); continue; }
+    const cadre = cadres[o.cadre] ? o.cadre : Object.keys(cadres)[0], e = cadres[cadre].largeur;
+    const h = nombre(o.hauteur, 0), l = nombre(o.largeur, 0);
+    if (!(h > 0.03 && l > 0.03)) { soucis.push(`${o.id} : dimensions manquantes`); continue; }
+    const mx = mur.longueur / 2 - l / 2 - e, [bas, haut] = mur.accroche;
+    if (mx < 0 || h + 2 * e > haut - bas) { soucis.push(`${o.id} : trop grande pour le mur`); continue; }
+    const x = Math.max(-mx, Math.min(mx, nombre(o.x, 0))), y = Math.max(bas + h / 2 + e, Math.min(haut - h / 2 - e, nombre(o.y, 1.6)));
+    const n = { id: o.id, mur: o.mur, x, y, rotation: nombre(o.rotation, 0), hauteur: h, largeur: l, cadre, lumiere: Math.max(0, Math.min(2, nombre(o.lumiere, 1))) };
+    if (o.image) n.image = o.image;
+    for (const p of oeuvres) if (p.mur === n.mur && Math.abs(p.x - x) < (p.largeur + l) / 2 + e + cadres[p.cadre].largeur && Math.abs(p.y - y) < (p.hauteur + h) / 2 + e + cadres[p.cadre].largeur) soucis.push(`${n.id} et ${p.id} se chevauchent`);
+    oeuvres.push(n);
+  }
+  return { scenographie: { version: VERSION, salle: salle.id, titre: brut.titre || '', oeuvres }, soucis };
+}
+
+export const serialiser = (s) => JSON.stringify({ ...s, oeuvres: s.oeuvres.map((o) => ({ ...o, x: +o.x.toFixed(3), y: +o.y.toFixed(3) })) }, null, 2);
+
+const cle = (salle) => `musee.scenographie.${salle}`;
+export function enregistrer(s) { try { localStorage.setItem(cle(s.salle), serialiser(s)); return true; } catch (e) { return false; } }
+export function relire(salle) { try { return JSON.parse(localStorage.getItem(cle(salle))); } catch (e) { return null; } }
+export function oublier(salle) { try { localStorage.removeItem(cle(salle)); } catch (e) { /* rien à oublier */ } }

@@ -1,0 +1,238 @@
+{
+ "version": 1,
+ "id": "classique-ivoire",
+ "nom": "Galerie classique, salle ivoire",
+ "yeux": 1.65,
+ "hauteur": 4.9,
+ "rail": 1.75,
+ "echelleLumiere": 8.0,
+ "depart": {
+  "x": -5.9,
+  "z": 1.9,
+  "cap": -72
+ },
+ "zones": [
+  {
+   "nom": "Salle ivoire",
+   "x": [
+    -7.0,
+    7.0
+   ],
+   "z": [
+    -4.5,
+    4.5
+   ]
+  },
+  {
+   "nom": "Passage",
+   "x": [
+    6.5,
+    8.1
+   ],
+   "z": [
+    -1.35,
+    1.35
+   ]
+  },
+  {
+   "nom": "Salle verte",
+   "x": [
+    7.6,
+    13.2
+   ],
+   "z": [
+    -3.5,
+    3.5
+   ]
+  }
+ ],
+ "obstacles": [
+  [
+   -3.6,
+   -0.31,
+   -1.4,
+   0.31
+  ],
+  [
+   1.4,
+   -0.31,
+   3.6,
+   0.31
+  ],
+  [
+   6.08,
+   -3.32,
+   6.68,
+   -2.72
+  ],
+  [
+   6.08,
+   2.72,
+   6.68,
+   3.32
+  ]
+ ],
+ "murs": {
+  "nord": {
+   "salle": "ivoire",
+   "origine": [
+    0,
+    0,
+    -4.5
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 14.0,
+   "hauteur": 4.9,
+   "panneaux": [
+    {
+     "x": -5.175,
+     "largeur": 2.95
+    },
+    {
+     "x": -1.725,
+     "largeur": 2.95
+    },
+    {
+     "x": 1.725,
+     "largeur": 2.95
+    },
+    {
+     "x": 5.175,
+     "largeur": 2.95
+    }
+   ],
+   "accroche": [
+    0.35,
+    4.0
+   ]
+  },
+  "sud": {
+   "salle": "ivoire",
+   "origine": [
+    0,
+    0,
+    4.5
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 14.0,
+   "hauteur": 4.9,
+   "panneaux": [
+    {
+     "x": -5.175,
+     "largeur": 2.95
+    },
+    {
+     "x": -1.725,
+     "largeur": 2.95
+    },
+    {
+     "x": 1.725,
+     "largeur": 2.95
+    },
+    {
+     "x": 5.175,
+     "largeur": 2.95
+    }
+   ],
+   "accroche": [
+    0.35,
+    4.0
+   ]
+  },
+  "ouest": {
+   "salle": "ivoire",
+   "origine": [
+    -7.0,
+    0,
+    0
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 9.0,
+   "hauteur": 4.9,
+   "panneaux": [
+    {
+     "x": -3.125,
+     "largeur": 1.75
+    },
+    {
+     "x": 0.0,
+     "largeur": 3.7
+    },
+    {
+     "x": 3.125,
+     "largeur": 1.75
+    }
+   ],
+   "accroche": [
+    0.35,
+    4.0
+   ]
+  },
+  "est": {
+   "salle": "ivoire",
+   "origine": [
+    7.0,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 9.0,
+   "hauteur": 4.9,
+   "panneaux": [
+    {
+     "x": -3.02,
+     "largeur": 2.21
+    },
+    {
+     "x": 3.02,
+     "largeur": 2.21
+    }
+   ],
+   "accroche": [
+    0.35,
+    4.0
+   ]
+  },
+  "vert": {
+   "salle": "verte",
+   "origine": [
+    13.2,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 7.0,
+   "hauteur": 4.9,
+   "panneaux": [
+    {
+     "x": 0,
+     "largeur": 6.0
+    }
+   ],
+   "accroche": [
+    0.35,
+    4.0
+   ]
+  }
+ }
+}

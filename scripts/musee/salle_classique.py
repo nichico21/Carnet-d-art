@@ -227,8 +227,9 @@ for y in (-P / 2, P / 2):
     plan('mur', [(-L / 2, y, 0), (L / 2, y, 0), (L / 2, y, H), (-L / 2, y, H)], MUR, C)
 plan('mur', [(-L / 2, -P / 2, 0), (-L / 2, P / 2, 0), (-L / 2, P / 2, H), (-L / 2, -P / 2, H)], MUR, C)
 arche = [(-R, 0)] + [(-R * math.cos(t), NAISSANCE + R * math.sin(t)) for t in np.linspace(0, math.pi, 41)] + [(R, 0)]
+K = (R + .04) / R          # le mur s'arrête sous l'encadrement, sinon son arête affleure dans l'ouverture
 for x, d, mat, vers in ((L / 2, P / 2, MUR, C), (X0, PV / 2, VERT, CV)):
-    plan('mur arche', [(x, -d, 0)] + [(x, a, z) for a, z in arche] + [(x, d, 0), (x, d, H), (x, -d, H)], mat, vers)
+    plan('mur arche', [(x, -d, 0)] + [(x, a * K, z if z < NAISSANCE else NAISSANCE + (z - NAISSANCE) * K) for a, z in arche] + [(x, d, 0), (x, d, H), (x, -d, H)], mat, vers)
 for y in (-PV / 2, PV / 2):
     plan('mur vert', [(X0, y, 0), (X0 + LV, y, 0), (X0 + LV, y, H), (X0, y, H)], VERT, CV)
 plan('mur vert', [(X0 + LV, -PV / 2, 0), (X0 + LV, PV / 2, 0), (X0 + LV, PV / 2, H), (X0 + LV, -PV / 2, H)], VERT, CV)
@@ -269,7 +270,8 @@ I = []
 for a, z in arche:
     d = Vector((0, -a, 0)) if z < NAISSANCE else Vector((0, -a, NAISSANCE - z))
     I.append(((L / 2, a, z), d.normalized(), (1, 0, 0)))
-profil('intrados', [(0, 0), (0, .07), (.025, .085), (.025, EP - .085), (0, EP - .07), (0, EP)], I, STUC, pas=.3)
+profil('intrados', [(0, -.006), (0, .07), (.025, .085), (.025, EP - .085), (0, EP - .07), (0, EP + .006)], I,   # déborde un peu sur l'archivolte : pas de jour entre les deux
+       STUC, pas=.3)
 AR = [(0, 0), (.045, 0), (.05, .012), (.05, .055), (.035, .065), (.035, .12), (.05, .13), (.06, .15), (.055, .17), (.03, .185), (0, .19)]
 for x, sx in ((L / 2, -1), (X0, 1)):
     ch = []
@@ -366,7 +368,7 @@ Z = (0, 0, 1)
 
 def long_mur(x0, x1, y0, y1, porte):
     """Chemins de plinthe et de cimaise : tour de la salle, interrompu à l'arche (porte = +1 est, -1 ouest)."""
-    b = R + .19
+    b = R + .163                       # la plinthe meurt dans l'encadrement de l'arche
     if porte > 0:
         return [((x1, b, 0), (-1, 0, 0), Z), ((x1, y1, 0), (-1, -1, 0), Z), ((x0, y1, 0), (1, -1, 0), Z),
                 ((x0, y0, 0), (1, 1, 0), Z), ((x1, y0, 0), (-1, 1, 0), Z), ((x1, -b, 0), (-1, 0, 0), Z)]
@@ -560,6 +562,8 @@ def cuire_details(echantillons):
         lum[o.name] = lisser(o.data, res[0][k:k + n])
         if o.name.startswith('corniche'):
             lum[o.name] = regulariser(o, lum[o.name])
+        if o.name.startswith(('plinthe', 'cimaise')):
+            lum[o.name] = degager_bouts(o, lum[o.name])
         if o.name.startswith('denticules'):            # creux trop étroits pour le calcul
             lum[o.name] = np.maximum(lum[o.name], np.median(lum[o.name], 0) * .45)
         k += n
@@ -593,6 +597,21 @@ def adoucir(me, e, tours=3):
             np.add.at(c, a[:, x], 1)
         v = s / c[:, None]
     return v[g].astype('float32')
+
+
+def degager_bouts(o, e):
+    """Plinthe, cimaise : leurs bouts sont cachés dans l'encadrement de l'arche ; ils prennent la lumière du point voisin."""
+    m = o['points']
+    vi = np.empty(len(o.data.loops), np.int32)
+    o.data.loops.foreach_get('vertex_index', vi)
+    face = np.repeat(np.arange(len(o.data.polygons)), 4)
+    par = {(f, v): i for i, (f, v) in enumerate(zip(face, vi))}
+    fin = vi.max() // m
+    r = e.copy()
+    for i, (f, v) in enumerate(zip(face, vi)):
+        if v // m in (0, fin):
+            r[i] = e[par[(f, v + m if v < m else v - m)]] * .85
+    return r
 
 
 def regulariser(o, e, demi=5):

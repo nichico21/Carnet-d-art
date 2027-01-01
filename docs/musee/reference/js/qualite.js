@@ -12,11 +12,11 @@ export function creerQualite(appliquer) {
   if (NIVEAUX[q]) choix = q;
   const mobile = matchMedia('(pointer: coarse)').matches;
   let niveau = NIVEAUX[choix] ? choix : mobile ? 'moyenne' : 'haute';
-  let n = 0, t = 0, pause = 2, monte = mobile, ips = 0;
+  let n = 0, t = 0, pause = 4, ips = 0, lentes = 0, fluides = 0, essais = 3; // pause : le démarrage saccade toujours un peu
   return {
     get niveau() { return niveau; }, get choix() { return choix; }, get ips() { return ips; },
     demarrer() { appliquer(NIVEAUX[niveau]); },
-    choisir(c) { choix = c; try { localStorage.setItem('musee.qualite', c); } catch (e) { /* idem */ } if (NIVEAUX[c]) niveau = c; n = t = 0; pause = 2; appliquer(NIVEAUX[niveau]); },
+    choisir(c) { choix = c; try { localStorage.setItem('musee.qualite', c); } catch (e) { /* idem */ } if (NIVEAUX[c]) niveau = c; n = t = lentes = fluides = 0; essais = 3; pause = 2; appliquer(NIVEAUX[niveau]); },
     /** À appeler à chaque image, avec la durée réelle depuis la précédente. */
     image(dt) {
       if (dt > 0.5) { n = t = 0; pause = 1; return; } // retour d'un autre onglet
@@ -25,8 +25,12 @@ export function creerQualite(appliquer) {
       ips = n / t; n = t = 0;
       if (choix !== 'auto') return;
       const i = ORDRE.indexOf(niveau);
-      if (ips < 34 && i > 0) { niveau = ORDRE[i - 1]; monte = false; pause = 1.5; appliquer(NIVEAUX[niveau]); }
-      else if (ips > 56 && monte && i < 2) { niveau = ORDRE[i + 1]; monte = false; pause = 1.5; appliquer(NIVEAUX[niveau]); }
+      // deux mesures lentes de suite pour descendre, deux fluides pour remonter ; après trois remontées, on se fixe
+      lentes = ips < 34 ? lentes + 1 : 0; fluides = ips > 54 ? fluides + 1 : 0;
+      const vers = lentes >= 2 && i > 0 ? i - 1 : fluides >= 2 && i < 2 && essais > 0 ? i + 1 : i;
+      if (vers === i) return;
+      if (vers > i) essais--;
+      niveau = ORDRE[vers]; lentes = fluides = 0; pause = 1.5; appliquer(NIVEAUX[niveau]);
     },
   };
 }

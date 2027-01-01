@@ -5,7 +5,7 @@
  "oeuvres": [
   {
    "id": "Q5966403",
-   "mur": "nord",
+   "mur": "ivoire-nord",
    "x": -5.175,
    "y": 1.66,
    "rotation": 0,
@@ -17,7 +17,7 @@
   },
   {
    "id": "Q2270028",
-   "mur": "nord",
+   "mur": "ivoire-nord",
    "x": -1.725,
    "y": 1.68,
    "rotation": 0,
@@ -29,7 +29,7 @@
   },
   {
    "id": "Q1766454",
-   "mur": "nord",
+   "mur": "ivoire-nord",
    "x": 1.725,
    "y": 1.74,
    "rotation": 0,
@@ -41,7 +41,7 @@
   },
   {
    "id": "Q3231771",
-   "mur": "nord",
+   "mur": "ivoire-nord",
    "x": 5.175,
    "y": 1.66,
    "rotation": 0,
@@ -53,7 +53,7 @@
   },
   {
    "id": "Q3877091",
-   "mur": "sud",
+   "mur": "ivoire-sud",
    "x": -5.175,
    "y": 1.68,
    "rotation": 0,
@@ -65,7 +65,7 @@
   },
   {
    "id": "Q3633456",
-   "mur": "sud",
+   "mur": "ivoire-sud",
    "x": -1.725,
    "y": 2.08,
    "rotation": 0,
@@ -77,7 +77,7 @@
   },
   {
    "id": "Q3821820",
-   "mur": "sud",
+   "mur": "ivoire-sud",
    "x": 1.725,
    "y": 1.68,
    "rotation": 0,
@@ -89,7 +89,7 @@
   },
   {
    "id": "Q3795192",
-   "mur": "sud",
+   "mur": "ivoire-sud",
    "x": 5.175,
    "y": 1.66,
    "rotation": 0,
@@ -101,7 +101,7 @@
   },
   {
    "id": "Q683274",
-   "mur": "ouest",
+   "mur": "ivoire-ouest",
    "x": 0,
    "y": 1.86,
    "rotation": 0,
@@ -113,7 +113,7 @@
   },
   {
    "id": "Q2395218",
-   "mur": "vert",
+   "mur": "verte-est",
    "x": 0,
    "y": 1.62,
    "rotation": 0,

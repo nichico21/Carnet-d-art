@@ -3,7 +3,7 @@
   python matieres.py parquet|cadres         écrit dans docs/musee/reference/matieres
   python matieres.py cuir|platre DOSSIER    réduit les images Poly Haven (CC0) déjà téléchargées dans DOSSIER
   python matieres.py sculptures             réduit les images des sculptures de docs/musee/assets
-  python matieres.py lumiere LUMIERE.npy    code la lumière calculée par salle_classique.py puis nettoyée par debruiter.py
+  python matieres.py lumiere LUMIERE.npy SALLE  code la lumière calculée par salle.py puis nettoyée par debruiter.py
 """
 import json, os, sys
 import cv2
@@ -150,11 +150,11 @@ def sculptures():
             ecrire(f'{nom}{s}.webp', cv2.imread(os.path.join(REF, '..', 'assets', nom, 'textures', f'{nom}_{k}_1k.jpg'))[..., ::-1] / 255., q)
 
 
-def lumiere(f):
+def lumiere(f, salle):
     a = np.load(f).astype('float32')
     a = np.nan_to_num(a)
     s = np.sqrt(np.clip(a / PLAFOND_LUM, 0, 1))
-    ecrire('../salle/lumiere.webp', s, 101)        # sans perte : la compression laisserait des pavés sur les murs
+    ecrire(f'../salles/{salle}/lumiere.webp', s, 101)        # sans perte : la compression laisserait des pavés sur les murs
     print('moyenne', a[a > 0].mean(), 'écrêté', (a > PLAFOND_LUM).mean())
 
 

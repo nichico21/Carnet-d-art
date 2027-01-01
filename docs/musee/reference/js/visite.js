@@ -26,8 +26,9 @@ export function creerVisite(salle, $, { surTape }) {
   const libre = (x, z) => {
     for (const [x0, z0, x1, z1] of salle.obstacles) if (x > x0 - 0.28 && x < x1 + 0.28 && z > z0 - 0.28 && z < z1 + 0.28) return false;
     // le passage est un couloir ouvert aux deux bouts : on ne garde de marge que sur ses côtés
-    return salle.zones.some((q, i) => { const mx = i === 1 ? 0 : M, mz = i === 1 ? 0.3 : M; return x >= q.x[0] + mx && x <= q.x[1] - mx && z >= q.z[0] + mz && z <= q.z[1] - mz; });
+    return salle.zones.some((q) => { const mx = q.passage ? 0 : M, mz = q.passage ? 0.3 : M; return x >= q.x[0] + mx && x <= q.x[1] - mx && z >= q.z[0] + mz && z <= q.z[1] - mz; });
   };
+  const passages = salle.zones.filter((q) => q.passage);
   v.pas = (dt) => {
     const k = touches; let ax = jx + (k.d || k.arrowright ? 1 : 0) - (k.q || k.a || k.arrowleft ? 1 : 0), ay = jy + (k.z || k.w || k.arrowup ? 1 : 0) - (k.s || k.arrowdown ? 1 : 0);
     const n = Math.hypot(ax, ay); if (n > 1) { ax /= n; ay /= n; } if (v.fige) ax = ay = 0;
@@ -35,9 +36,9 @@ export function creerVisite(salle, $, { surTape }) {
     v.yaw += (ty - v.yaw) * r; v.pitch += (tp - v.pitch) * r;
     const s = Math.sin(v.yaw), c = Math.cos(v.yaw);
     vx += ((-s * ay + c * ax) * 1.7 - vx) * l; vz += ((-c * ay - s * ax) * 1.7 - vz) * l;
-    const porte = salle.zones[1], px = v.x + vx * dt;
+    const px = v.x + vx * dt, porte = passages.find((q) => v.x > q.x[0] - 0.6 && v.x < q.x[1] + 0.6);
     if (libre(px, v.z)) v.x = px;
-    else if (Math.abs(vx) > 0.3 && v.x > porte.x[0] - 0.6 && v.x < porte.x[1] + 0.6 && Math.abs(v.z) < porte.z[1] + 0.5) { // contre l'arche : on glisse vers l'ouverture
+    else if (porte && Math.abs(vx) > 0.3 && Math.abs(v.z) < porte.z[1] + 0.5) { // contre l'arche : on glisse vers l'ouverture
       const z = v.z - Math.sign(v.z) * Math.abs(vx) * 0.7 * dt; if (libre(v.x, z)) v.z = z;
     } else vx = 0;
     if (libre(v.x, v.z + vz * dt)) v.z += vz * dt; else vz = 0;

@@ -1,0 +1,27 @@
+{
+  "id": "classique-ivoire",
+  "nom": "Galerie classique ivoire",
+  "sol": "chene",
+  "depart": { "x": -5.9, "z": 1.9, "cap": -72 },
+  "salles": [
+    {
+      "id": "ivoire", "nom": "Salle ivoire", "longueur": 14, "largeur": 9, "hauteur": 4.9, "mur": "ivoire",
+      "denticules": true,
+      "panneaux": { "ouest": { "largeurs": [1.75, 3.7, 1.75], "ecart": 0.4 }, "nord": 4, "sud": 4 },
+      "plafond": { "genre": "verriere", "longueur": 8.8, "largeur": 3.7 },
+      "mobilier": [
+        { "type": "banc", "position": [-2.5, 0] },
+        { "type": "banc", "position": [2.5, 0] },
+        { "type": "socle", "position": [6.38, -3.02], "sculpture": "marble_bust_01", "hauteur": 0.56, "angle": -90 },
+        { "type": "socle", "position": [6.38, 3.02], "sculpture": "horse_statue_01", "hauteur": 0.46, "angle": -90 }
+      ],
+      "passage": { "genre": "arche", "rayon": 1.35, "naissance": 2.15 }
+    },
+    {
+      "id": "verte", "nom": "Salle verte", "longueur": 5.6, "largeur": 7, "hauteur": 4.9, "mur": "vert",
+      "moulures": false,
+      "rail": { "retrait": 1.1, "cotes": ["est"] },
+      "plafond": { "genre": "lumineux", "longueur": 3, "largeur": 3.8 }
+    }
+  ]
+}

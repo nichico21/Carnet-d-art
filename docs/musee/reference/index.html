@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
-<title>Salle de référence – Carnet d'art</title><meta name="theme-color" content="#171513">
+<title>Musée – Carnet d'art</title><meta name="theme-color" content="#171513">
 <style>
 :root{--fond:#F7F5F0;--encre:#171513;--gris:#716E6A;--trait:#E4E0D9;--bordeaux:#9E2345;--serif:'Cormorant Garamond','Iowan Old Style',Palatino,Georgia,serif}
 html,body{margin:0;height:100%;background:#171513;overflow:hidden;touch-action:none;font-family:system-ui,sans-serif;color:var(--encre);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
@@ -24,7 +24,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:2p
 #fimg{display:block;max-width:100%;max-height:46vh;margin:0 auto;clear:both}#fa{margin:0;color:var(--gris);font-size:16px}
 dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:18px 0 0;padding-top:16px;border-top:1px solid var(--trait);font-size:15px}dt{color:var(--gris)}dd{margin:0}
 .plein{margin-top:20px;width:100%;padding:14px;border:0;border-radius:4px;background:var(--bordeaux);color:#fff;font-weight:600}.plein[hidden]{display:none}
-.choix{display:flex;flex-wrap:wrap;gap:8px}.choix button,#sens{padding:10px 14px;min-height:44px;border:1px solid var(--trait);border-radius:4px;background:none;font-size:15px}.choix .on{background:var(--encre);color:#fff;border-color:var(--encre)}
+.choix{display:flex;flex-wrap:wrap;gap:8px}.choix button,.choix a,#sens{box-sizing:border-box;color:inherit;text-decoration:none;padding:10px 14px;min-height:44px;border:1px solid var(--trait);border-radius:4px;background:none;font-size:15px}.choix .on{background:var(--encre);color:#fff;border-color:var(--encre)}
 .credits{margin:22px 0 0;color:var(--gris);font-size:13px;line-height:1.5}.credits a{color:inherit}
 @media (min-width:760px){.volet{align-items:stretch;justify-content:flex-end}.volet>div{width:420px;max-height:none;padding:28px}}
 #accueil{position:fixed;inset:0;background:var(--fond);display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;transition:opacity .9s,visibility .9s}#accueil.fini{opacity:0;visibility:hidden}
@@ -44,8 +44,8 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:18px 0 0;padd
 <button id="voir"><span id="vt"></span><span id="va"></span><b>Voir la fiche</b></button>
 <div id="fiche" class="volet" role="dialog" aria-labelledby="ft"><div><button class="ferme" id="fx" aria-label="Fermer">×</button><img id="fimg" alt=""><h2 id="ft"></h2><p id="fa"></p><dl id="fl"></dl><button id="fc" class="plein" hidden>Voir la fiche complète</button></div></div>
 <div id="reg" class="volet" role="dialog" aria-label="Réglages"><div><button class="ferme" id="rx" aria-label="Fermer">×</button><h2>Réglages</h2>
-  <h3>Qualité de l'image</h3><div class="choix" id="rq"></div><h3>Commandes</h3><button id="sens">Inverser le sens du regard</button>
+  <h3>Salle</h3><nav class="choix" id="rs"></nav><h3>Qualité de l'image</h3><div class="choix" id="rq"></div><h3>Commandes</h3><button id="sens">Inverser le sens du regard</button>
   <p class="credits">Images des œuvres : Wikimedia Commons, domaine public. Sculptures, cuir et plâtre : <a href="https://polyhaven.com">Poly Haven</a> (CC0). Musique : Satie, Gymnopédie n° 1, Musopen.</p></div></div>
-<div id="accueil"><h1 id="titre">Salle de référence</h1><p id="etat">Préparation de la salle</p><div id="jauge"><div id="barre"></div></div></div>
+<div id="accueil"><h1 id="titre">Carnet d’art</h1><p id="etat">Préparation de la salle</p><div id="jauge"><div id="barre"></div></div></div>
 <script type="module" src="js/principal.js"></script>
 </body></html>

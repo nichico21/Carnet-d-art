@@ -1,0 +1,12 @@
+[
+ {
+  "salle": "classique-ivoire",
+  "nom": "Galerie ivoire",
+  "scenographie": "impressionnistes"
+ },
+ {
+  "salle": "cabinet-bordeaux",
+  "nom": "Cabinet bordeaux",
+  "scenographie": "petits-formats"
+ }
+]

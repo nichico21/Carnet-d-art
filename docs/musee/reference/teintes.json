@@ -1,0 +1,13 @@
+{
+  "murs": {
+    "ivoire": { "nom": "Ivoire", "couleur": "#e6e0d2", "rebond": [0.80, 0.765, 0.68], "relief": 0.5, "rugosite": 0.9 },
+    "perle": { "nom": "Gris perle", "couleur": "#cfd0cc", "rebond": [0.62, 0.63, 0.60], "relief": 0.5, "rugosite": 0.9 },
+    "vert": { "nom": "Vert profond", "couleur": "#5d7565", "rebond": [0.095, 0.17, 0.125], "relief": 0.6, "rugosite": 0.88 },
+    "bleu": { "nom": "Bleu ardoise", "couleur": "#5b6e84", "rebond": [0.10, 0.155, 0.23], "relief": 0.6, "rugosite": 0.88 },
+    "bordeaux": { "nom": "Bordeaux", "couleur": "#80504f", "rebond": [0.235, 0.06, 0.065], "relief": 0.6, "rugosite": 0.88 }
+  },
+  "sols": {
+    "chene": { "nom": "Chêne brun", "couleur": "#ffffff", "rebond": [0.30, 0.19, 0.115] },
+    "noyer": { "nom": "Noyer", "couleur": "#b39a8c", "rebond": [0.14, 0.066, 0.033] }
+  }
+}

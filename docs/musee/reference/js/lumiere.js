@@ -1,8 +1,8 @@
 // Lumière des œuvres : un projecteur par tableau, calculé directement dans les matières.
 // Rien n'est figé : déplacer une œuvre déplace sa lumière et l'ombre de son cadre.
 import * as THREE from 'three';
+import { MAX_OEUVRES as MAX } from './scenographie.js';
 
-export const MAX = 12;
 export const uniformes = {
   uNb: { value: 0 },
   uSource: { value: Array.from({ length: MAX }, () => new THREE.Vector4()) },   // position, intensité

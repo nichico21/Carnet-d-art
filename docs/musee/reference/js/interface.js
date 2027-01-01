@@ -3,7 +3,7 @@ import { NIVEAUX } from './qualite.js';
 
 const PISTE = 'https://commons.wikimedia.org/wiki/Special:FilePath/Erik%20Satie%20-%20gymnopedies%20-%20la%201%20ere.%20lent%20et%20douloureux.ogg';
 
-export function creerInterface($, { visite, qualite }) {
+export function creerInterface($, { visite, qualite, visites, salle }) {
   let minuteur, affichee = null, retour = null;
   const dire = (t, d = 2600) => { $('msg').textContent = t; $('msg').classList.add('vu'); clearTimeout(minuteur); minuteur = setTimeout(() => $('msg').classList.remove('vu'), d); };
   const cm = (m) => String(Math.round(m * 1000) / 10).replace('.', ',');
@@ -30,6 +30,10 @@ export function creerInterface($, { visite, qualite }) {
   addEventListener('pointerdown', lancer, { once: true });
   $('mus').addEventListener('click', () => { mus = !mus; try { localStorage.setItem('mus', mus ? '1' : '0'); } catch (e) { /* idem */ } if (mus) lancer(); else audio.pause(); etatMus(); }); etatMus();
 
+  $('rs').replaceChildren(...visites.map((v) => {
+    const a = document.createElement('a'), p = new URLSearchParams(location.search); p.delete('scenographie'); p.delete('locale'); p.set('salle', v.salle);
+    a.href = `?${p}`; a.textContent = v.nom; if (v.salle === salle.id) { a.className = 'on'; a.setAttribute('aria-current', 'page'); } return a;
+  }));
   const boutonsQualite = () => $('rq').replaceChildren(...[['auto', 'Automatique'], ...Object.entries(NIVEAUX).map(([k, n]) => [k, n.nom])].map(([k, nom]) => {
     const b = document.createElement('button'); b.textContent = nom; b.className = qualite.choix === k ? 'on' : ''; b.addEventListener('click', () => { qualite.choisir(k); boutonsQualite(); }); return b;
   }));

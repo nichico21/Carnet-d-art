@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { geometrieCadre } from './cadres.js';
 import { eclairer, majLumieres } from './lumiere.js';
 
+export const HORS_REFLET = 1; // calque des petits objets qui ne se voient pas dans le parquet
 const nettoyer = (v) => (v && !/à compléter|non déterminé|^http/i.test(v) ? v : '');
 
 export async function chargerCatalogue(ids) {
@@ -22,7 +23,7 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
 
   function murDe(nom) {
     const m = salle.murs[nom], n = new THREE.Vector3(...m.normale), d = new THREE.Vector3(n.z, 0, -n.x);
-    return { o: new THREE.Vector3(...m.origine), n, d, hauteur: m.hauteur };
+    return { o: new THREE.Vector3(...m.origine), n, d, hauteur: m.hauteur, rail: m.rail };
   }
 
   /** Replace une œuvre d'après sa fiche de scénographie : à rappeler après un déplacement. */
@@ -30,7 +31,7 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
     const s = t.scene, m = murDe(s.mur);
     t.normale = m.n; t.droite = m.d; t.demiL = s.largeur / 2 + cadres[s.cadre].largeur; t.demiH = s.hauteur / 2 + cadres[s.cadre].largeur;
     t.centre = m.o.clone().addScaledVector(m.d, s.x).setY(s.y); t.lumiere = s.lumiere * 1.1;
-    t.source = m.o.clone().addScaledVector(m.d, s.x).addScaledVector(m.n, s.mur === 'vert' ? 1.1 : salle.rail).setY(m.hauteur - 0.16);
+    t.source = m.o.clone().addScaledVector(m.d, s.x).addScaledVector(m.n, m.rail).setY(m.hauteur - 0.16);
     t.groupe.position.copy(t.centre); t.groupe.rotation.set(0, Math.atan2(m.n.x, m.n.z), 0); t.pivot.rotation.z = -THREE.MathUtils.degToRad(s.rotation);
     t.cartel.position.set(t.demiL + 0.17, Math.max(-t.demiH + 0.06, 1.18 - s.y), 0.004);
     t.projecteur.position.copy(t.source); t.projecteur.children[0].lookAt(t.centre); 
@@ -46,6 +47,7 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
     fond.scale.set(0.17, 0.115, 1); face.scale.set(0.168, 0.113, 1); face.position.z = 0.0034; cartel.add(fond, face); g.add(cartel);
     const projecteur = new THREE.Group(), tete = new THREE.Group(), b = new THREE.Mesh(tige, mBlanc); b.position.y = 0.09;
     tete.add(new THREE.Mesh(corps, mBlanc), new THREE.Mesh(verre, mVerre)); projecteur.add(tete, b);
+    for (const o of [cartel, projecteur]) o.traverse((e) => e.layers.set(HORS_REFLET));
     scene.add(g, projecteur);
     const t = { id: s.id, scene: s, groupe: g, pivot, toile, cadre, cartel, face, projecteur };
     toile.userData.oeuvre = t; cadre.userData.oeuvre = t; liste.push(t); placer(t); return t;

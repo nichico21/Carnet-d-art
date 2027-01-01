@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "salle": "cabinet-bordeaux",
+ "titre": "Petits formats, grands regards",
+ "oeuvres": [
+  {
+   "id": "Q3231771",
+   "mur": "cabinet-nord",
+   "x": -2.7,
+   "y": 1.62,
+   "rotation": 0,
+   "hauteur": 0.5,
+   "largeur": 0.65,
+   "cadre": "gorge",
+   "lumiere": 1,
+   "image": "oeuvres/Q3231771.webp"
+  },
+  {
+   "id": "Q2270028",
+   "mur": "cabinet-nord",
+   "x": 0,
+   "y": 1.68,
+   "rotation": 0,
+   "hauteur": 0.75,
+   "largeur": 1.04,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q2270028.webp"
+  },
+  {
+   "id": "Q5966403",
+   "mur": "cabinet-nord",
+   "x": 2.5,
+   "y": 1.62,
+   "rotation": 0,
+   "hauteur": 0.56,
+   "largeur": 0.46,
+   "cadre": "gorge",
+   "lumiere": 1,
+   "image": "oeuvres/Q5966403.webp"
+  },
+  {
+   "id": "Q3877091",
+   "mur": "cabinet-sud",
+   "x": 2.3,
+   "y": 1.68,
+   "rotation": 0,
+   "hauteur": 0.89,
+   "largeur": 0.93,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q3877091.webp"
+  },
+  {
+   "id": "Q3795192",
+   "mur": "cabinet-sud",
+   "x": -0.2,
+   "y": 1.62,
+   "rotation": 0,
+   "hauteur": 0.585,
+   "largeur": 0.725,
+   "cadre": "gorge",
+   "lumiere": 1,
+   "image": "oeuvres/Q3795192.webp"
+  },
+  {
+   "id": "Q3821820",
+   "mur": "cabinet-sud",
+   "x": -2.6,
+   "y": 1.66,
+   "rotation": 0,
+   "hauteur": 0.85,
+   "largeur": 0.75,
+   "cadre": "noir",
+   "lumiere": 1,
+   "image": "oeuvres/Q3821820.webp"
+  },
+  {
+   "id": "Q2395218",
+   "mur": "cabinet-est",
+   "x": 0.3,
+   "y": 1.68,
+   "rotation": 0,
+   "hauteur": 1.0,
+   "largeur": 0.81,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q2395218.webp"
+  },
+  {
+   "id": "Q683274",
+   "mur": "cabinet-ouest",
+   "x": 0,
+   "y": 1.86,
+   "rotation": 0,
+   "hauteur": 1.31,
+   "largeur": 1.76,
+   "cadre": "dore",
+   "lumiere": 1,
+   "image": "oeuvres/Q683274.webp"
+  }
+ ]
+}

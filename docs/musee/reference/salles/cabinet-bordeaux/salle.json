@@ -1,0 +1,130 @@
+{
+ "version": 2,
+ "id": "cabinet-bordeaux",
+ "nom": "Cabinet bordeaux",
+ "yeux": 1.65,
+ "echelleLumiere": 8.0,
+ "sol": "noyer",
+ "depart": {
+  "x": -3.4,
+  "z": 1.9,
+  "cap": -65
+ },
+ "zones": [
+  {
+   "nom": "Cabinet",
+   "x": [
+    -4.5,
+    4.5
+   ],
+   "z": [
+    -3.2,
+    3.2
+   ]
+  }
+ ],
+ "obstacles": [
+  [
+   -0.735,
+   -0.31,
+   0.735,
+   0.31
+  ],
+  [
+   3.6,
+   -2.9,
+   4.2,
+   -2.3
+  ]
+ ],
+ "murs": {
+  "cabinet-nord": {
+   "salle": "cabinet",
+   "origine": [
+    0.0,
+    0,
+    -3.2
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 9,
+   "hauteur": 4.2,
+   "rail": 1.35,
+   "panneaux": [],
+   "accroche": [
+    0.35,
+    3.3
+   ],
+   "ouvertures": []
+  },
+  "cabinet-sud": {
+   "salle": "cabinet",
+   "origine": [
+    0.0,
+    0,
+    3.2
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 9,
+   "hauteur": 4.2,
+   "rail": 1.35,
+   "panneaux": [],
+   "accroche": [
+    0.35,
+    3.3
+   ],
+   "ouvertures": []
+  },
+  "cabinet-ouest": {
+   "salle": "cabinet",
+   "origine": [
+    -4.5,
+    0,
+    0
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 6.4,
+   "hauteur": 4.2,
+   "rail": 1.35,
+   "panneaux": [],
+   "accroche": [
+    0.35,
+    3.3
+   ],
+   "ouvertures": []
+  },
+  "cabinet-est": {
+   "salle": "cabinet",
+   "origine": [
+    4.5,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 6.4,
+   "hauteur": 4.2,
+   "rail": 1.35,
+   "panneaux": [],
+   "accroche": [
+    0.35,
+    3.3
+   ],
+   "ouvertures": []
+  }
+ }
+}

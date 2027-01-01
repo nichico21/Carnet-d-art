@@ -1,0 +1,18 @@
+{
+  "id": "cabinet-bordeaux",
+  "nom": "Cabinet bordeaux",
+  "sol": "noyer",
+  "depart": { "x": -3.4, "z": 1.9, "cap": -65 },
+  "salles": [
+    {
+      "id": "cabinet", "nom": "Cabinet", "longueur": 9, "largeur": 6.4, "hauteur": 4.2, "mur": "bordeaux",
+      "denticules": true, "moulures": false, "cimaise": true,
+      "rail": { "retrait": 1.35 },
+      "plafond": { "genre": "lumineux", "longueur": 4.5, "largeur": 2.8, "intensite": 2 },
+      "mobilier": [
+        { "type": "banc", "position": [0, 0], "places": 2 },
+        { "type": "socle", "position": [3.9, -2.6], "sculpture": "marble_bust_01", "hauteur": 0.56, "angle": -125 }
+      ]
+    }
+  ]
+}

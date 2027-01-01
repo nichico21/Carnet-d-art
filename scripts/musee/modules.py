@@ -4,7 +4,7 @@ Chaque module est une fonction qui ajoute ses formes à la scène ; `salle.py` l
 Repère Blender : x = longueur, y = largeur, z = haut. À l'export : (x, z, -y), le repère de Three.js.
 `coque` reçoit sa lumière dans une image ; `details` et `sculptures`, par sommet.
 """
-import bpy, bmesh, json, math, os
+import bpy, bmesh, json, math, os, random
 import numpy as np
 from mathutils import Matrix, Vector
 
@@ -353,6 +353,32 @@ def plafond_nuit(cx, l, p, h, intensite=1):
     """Plafond fermé : une lueur bleutée très basse, pour deviner les volumes sans les éclairer."""
     plan('plafond', [(cx - l / 2, -p / 2, h), (cx + l / 2, -p / 2, h), (cx + l / 2, p / 2, h), (cx - l / 2, p / 2, h)], STUC, (cx, 0, 1.7))
     eclairer_jour((cx, 0, h - .05), l - 1, p - 1, 4.4 * l * p * intensite, (.80, .88, 1))
+
+
+def filet(x0, x1, y0, y1, h, retrait=.08, largeur=.02, force=16):
+    """Liseré doré lumineux au plafond, à quelques centimètres des murs."""
+    m = matiere('or', (0, 0, 0))
+    b = m.node_tree.nodes['Principled BSDF']
+    b.inputs['Emission Color'].default_value, b.inputs['Emission Strength'].default_value = (1, .62, .26, 1), force
+    a, c, d, e, k = x0 + retrait, x1 - retrait, y0 + retrait, y1 - retrait, largeur / 2
+    for xa, xb, ya, yb in ((a - k, c + k, d - k, d + k), (a - k, c + k, e - k, e + k), (a - k, a + k, d + k, e - k), (c - k, c + k, d + k, e - k)):
+        detail('filet', [(xa, ya, h - .004), (xa, yb, h - .004), (xb, yb, h - .004), (xb, ya, h - .004)], [(0, 1, 2, 3)], m)
+
+
+def etoiles(x0, x1, y0, y1, h, nombre, montee=0):
+    """Mini-spots au plafond, façon ciel étoilé. montee : 0 = répartition égale, 1 = de plus en plus nombreux vers l'est."""
+    hasard, P, V, F = random.Random(nombre), [], [], []
+    for _ in range(nombre * 40):
+        if len(P) == nombre:
+            break
+        x, y = x0 + .35 + (x1 - x0 - .7) * hasard.random() ** (1 / (1 + montee)), hasard.uniform(y0 + .35, y1 - .35)
+        if all((x - u) ** 2 + (y - v) ** 2 > .2 ** 2 for u, v in P):
+            P.append((x, y))
+    for x, y in P:
+        r, n = .008 + .011 * hasard.random() ** 3, len(V)
+        V += [(x + r * math.cos(a), y - r * math.sin(a), h - .003) for a in (i * math.pi / 3 for i in range(6))]
+        F.append(tuple(range(n, n + 6)))
+    detail('etoiles', V, F, matiere('etoile', (.02, .02, .02)))
 
 
 def faisceau(x, y, h, rayon, force=1, couleur=(1, .80, .58)):

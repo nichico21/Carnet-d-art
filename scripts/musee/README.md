@@ -37,7 +37,7 @@ Positions `[x, z]` : depuis le centre de la salle, x vers l'est, z vers le sud.
 | `style` | `classique` (défaut : corniche, plinthe) ou `contemporain` (joint creux, murs nus) |
 | `moulures`, `cimaise`, `denticules` | `true` ou `false` ; par défaut : oui, comme `moulures`, non |
 | `panneaux` | par mur : un nombre, une liste de largeurs, ou `{ "largeurs": …, "ecart": 0.5 }` ; calculés seuls autour d'un passage |
-| `plafond` | `genre` `verriere` (deux pentes) `lumineux` (verre plat), `bandes` (`nombre` de fentes) ou `nuit` (fermé, simple lueur) ; `longueur`, `largeur`, `intensite` |
+| `plafond` | `genre` `verriere` (deux pentes) `lumineux` (verre plat), `bandes` (`nombre` de fentes) ou `nuit` (fermé, simple lueur ; `filet` : liseré doré, `etoiles` : nombre de mini-spots, `montee` : plus nombreux vers l'est) ; `longueur`, `largeur`, `intensite` |
 | `rail` | `retrait` du mur et `cotes` équipés |
 | `passage` | vers la salle suivante : `genre` `arche`, `porte` ou `baie` (sans encadrement), `rayon` (demi-largeur), `naissance` (hauteur des montants) |
 | `faisceaux` | flaques de lumière au sol : `position`, `rayon`, `force` |

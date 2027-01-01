@@ -24,7 +24,10 @@
    "hauteur": 4.6,
    "mur": "nuit",
    "plafond": {
-    "genre": "nuit"
+    "genre": "nuit",
+    "filet": true,
+    "etoiles": 170,
+    "montee": 1.4
    },
    "rail": {
     "retrait": 1.5,
@@ -130,7 +133,9 @@
    "mur": "nuit",
    "plafond": {
     "genre": "nuit",
-    "intensite": 0.8
+    "intensite": 0.8,
+    "filet": true,
+    "etoiles": 170
    },
    "rail": {
     "retrait": 1.5,

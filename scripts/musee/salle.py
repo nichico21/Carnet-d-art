@@ -136,6 +136,10 @@ def construire(p):
             M.plafond_bandes(cx, l, d, h, o['longueur'] / 2, o['largeur'] / 2, o['nombre'], o.get('intensite', 1))
         elif o['genre'] == 'nuit':
             M.plafond_nuit(cx, l, d, h, o.get('intensite', 1))
+            if o.get('filet'):
+                M.filet(x0, x1, y0, y1, h)
+            if o.get('etoiles'):
+                M.etoiles(x0, x1, y0, y1, h, o['etoiles'], o.get('montee', 0))
         else:
             M.plafond(cx, l, d, h, o['genre'], o['longueur'] / 2, o['largeur'] / 2, o.get('intensite', 1))
         if s['est']:
@@ -176,7 +180,7 @@ def construire(p):
                 # inutile si le rail de la salle passe déjà au même endroit
                 px, py, rs = x + n[0] * (e + t) - cx, y + n[1] * (e + t), s['rail']['retrait']
                 if abs((l / 2 if n[0] else d / 2) - rs - abs(px if n[0] else py)) > .06:
-                    M.barre((cx + px, py), long_, c['sens'], h)
+                    M.barre((cx + px, py), long_ * .6, c['sens'], h)
         for f in s['faisceaux']:
             M.faisceau(cx + f['position'][0], -f['position'][1], h, f['rayon'], f.get('force', 1))
         for q in s['mobilier']:

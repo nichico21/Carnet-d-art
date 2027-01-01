@@ -58,6 +58,8 @@ function habiller(gltf, salle, teintes, lumiere) {
     d_bronze: () => eclairer(S({ color: 0x4a3d2c, roughness: 0.42, metalness: 0.75 }), lisse),
     d_bois: () => eclairer(S({ map: texture('matieres/chene.webp', true), normalMap: texture('matieres/chene_normale.webp'), roughnessMap: texture('matieres/chene_rugosite.webp'), roughness: 1 }), lisse),
     d_ombre: () => eclairer(S({ color: 0x1b1a19, roughness: 0.95 }), lisse),
+    d_or: () => new THREE.MeshBasicMaterial({ color: new THREE.Color(1.15, 0.72, 0.32) }),
+    d_etoile: () => new THREE.MeshBasicMaterial({ color: new THREE.Color(1.5, 1.32, 1.05) }),
     d_socle: () => eclairer(S({ color: 0xded9cc, roughness: 0.62 }), lisse),
     d_sculpture_marble_bust_01: () => eclairer(marbre('marble_bust_01', 0.55), lisse),
     d_sculpture_horse_statue_01: () => eclairer(marbre('horse_statue_01', 0.5), lisse),

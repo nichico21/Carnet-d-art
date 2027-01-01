@@ -1,0 +1,520 @@
+{
+ "version": 2,
+ "id": "grande-enfilade",
+ "nom": "Grande enfilade",
+ "yeux": 1.65,
+ "echelleLumiere": 8.0,
+ "sol": "chene",
+ "depart": {
+  "x": -4.9,
+  "z": 1.3,
+  "cap": -78
+ },
+ "zones": [
+  {
+   "nom": "Salle gris perle",
+   "x": [
+    -6.0,
+    6.0
+   ],
+   "z": [
+    -4.0,
+    4.0
+   ]
+  },
+  {
+   "nom": "Passage",
+   "passage": true,
+   "x": [
+    5.5,
+    7.1
+   ],
+   "z": [
+    -1.15,
+    1.15
+   ]
+  },
+  {
+   "nom": "Salle bleue",
+   "x": [
+    6.6,
+    13.6
+   ],
+   "z": [
+    -3.5,
+    3.5
+   ]
+  },
+  {
+   "nom": "Passage",
+   "passage": true,
+   "x": [
+    13.1,
+    14.7
+   ],
+   "z": [
+    -1.25,
+    1.25
+   ]
+  },
+  {
+   "nom": "Salle ivoire",
+   "x": [
+    14.2,
+    21.2
+   ],
+   "z": [
+    -4.0,
+    4.0
+   ]
+  }
+ ],
+ "obstacles": [
+  [
+   -1.603,
+   -0.31,
+   0.603,
+   0.31
+  ],
+  [
+   6.9,
+   -2.9,
+   7.5,
+   -2.3
+  ],
+  [
+   6.9,
+   2.3,
+   7.5,
+   2.9
+  ],
+  [
+   17.39,
+   -0.735,
+   18.01,
+   0.735
+  ]
+ ],
+ "murs": {
+  "perle-nord": {
+   "salle": "perle",
+   "origine": [
+    0.0,
+    0,
+    -4.0
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 12,
+   "hauteur": 4.7,
+   "rail": 1.75,
+   "panneaux": [
+    {
+     "x": -3.933,
+     "largeur": 3.433
+    },
+    {
+     "x": 0.0,
+     "largeur": 3.433
+    },
+    {
+     "x": 3.933,
+     "largeur": 3.433
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": []
+  },
+  "perle-sud": {
+   "salle": "perle",
+   "origine": [
+    0.0,
+    0,
+    4.0
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 12,
+   "hauteur": 4.7,
+   "rail": 1.75,
+   "panneaux": [
+    {
+     "x": -3.933,
+     "largeur": 3.433
+    },
+    {
+     "x": 0.0,
+     "largeur": 3.433
+    },
+    {
+     "x": 3.933,
+     "largeur": 3.433
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": []
+  },
+  "perle-ouest": {
+   "salle": "perle",
+   "origine": [
+    -6.0,
+    0,
+    0
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 8,
+   "hauteur": 4.7,
+   "rail": 1.75,
+   "panneaux": [
+    {
+     "x": -2.75,
+     "largeur": 1.5
+    },
+    {
+     "x": 0.0,
+     "largeur": 3.2
+    },
+    {
+     "x": 2.75,
+     "largeur": 1.5
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": []
+  },
+  "perle-est": {
+   "salle": "perle",
+   "origine": [
+    6.0,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 8,
+   "hauteur": 4.7,
+   "rail": 1.75,
+   "panneaux": [
+    {
+     "x": -2.67,
+     "largeur": 1.9100000000000001
+    },
+    {
+     "x": 2.67,
+     "largeur": 1.9100000000000001
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": [
+    {
+     "x": 0,
+     "largeur": 2.68
+    }
+   ]
+  },
+  "bleue-nord": {
+   "salle": "bleue",
+   "origine": [
+    10.1,
+    0,
+    -3.5
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 7,
+   "hauteur": 4.7,
+   "rail": 1.4,
+   "panneaux": [
+    {
+     "x": -1.7,
+     "largeur": 2.9
+    },
+    {
+     "x": 1.7,
+     "largeur": 2.9
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": []
+  },
+  "bleue-sud": {
+   "salle": "bleue",
+   "origine": [
+    10.1,
+    0,
+    3.5
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 7,
+   "hauteur": 4.7,
+   "rail": 1.4,
+   "panneaux": [
+    {
+     "x": -2.55,
+     "largeur": 1.4
+    },
+    {
+     "x": -0.0,
+     "largeur": 3
+    },
+    {
+     "x": 2.55,
+     "largeur": 1.4
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": []
+  },
+  "bleue-ouest": {
+   "salle": "bleue",
+   "origine": [
+    6.6,
+    0,
+    0
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 7,
+   "hauteur": 4.7,
+   "rail": 1.4,
+   "panneaux": [
+    {
+     "x": -2.42,
+     "largeur": 1.4100000000000001
+    },
+    {
+     "x": 2.42,
+     "largeur": 1.4100000000000001
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": [
+    {
+     "x": 0,
+     "largeur": 2.68
+    }
+   ]
+  },
+  "bleue-est": {
+   "salle": "bleue",
+   "origine": [
+    13.6,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 7,
+   "hauteur": 4.7,
+   "rail": 1.4,
+   "panneaux": [
+    {
+     "x": -2.4699999999999998,
+     "largeur": 1.31
+    },
+    {
+     "x": 2.4699999999999998,
+     "largeur": 1.31
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": [
+    {
+     "x": 0,
+     "largeur": 2.88
+    }
+   ]
+  },
+  "fond-nord": {
+   "salle": "fond",
+   "origine": [
+    17.7,
+    0,
+    -4.0
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 7,
+   "hauteur": 4.7,
+   "rail": 1.6,
+   "panneaux": [
+    {
+     "x": -2.55,
+     "largeur": 1.4
+    },
+    {
+     "x": -0.0,
+     "largeur": 3
+    },
+    {
+     "x": 2.55,
+     "largeur": 1.4
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": []
+  },
+  "fond-sud": {
+   "salle": "fond",
+   "origine": [
+    17.7,
+    0,
+    4.0
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 7,
+   "hauteur": 4.7,
+   "rail": 1.6,
+   "panneaux": [
+    {
+     "x": -2.55,
+     "largeur": 1.4
+    },
+    {
+     "x": -0.0,
+     "largeur": 3
+    },
+    {
+     "x": 2.55,
+     "largeur": 1.4
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": []
+  },
+  "fond-ouest": {
+   "salle": "fond",
+   "origine": [
+    14.2,
+    0,
+    0
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 8,
+   "hauteur": 4.7,
+   "rail": 1.6,
+   "panneaux": [
+    {
+     "x": -2.7199999999999998,
+     "largeur": 1.81
+    },
+    {
+     "x": 2.7199999999999998,
+     "largeur": 1.81
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": [
+    {
+     "x": 0,
+     "largeur": 2.88
+    }
+   ]
+  },
+  "fond-est": {
+   "salle": "fond",
+   "origine": [
+    21.2,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 8,
+   "hauteur": 4.7,
+   "rail": 1.6,
+   "panneaux": [
+    {
+     "x": -2.75,
+     "largeur": 1.5
+    },
+    {
+     "x": 0.0,
+     "largeur": 3.2
+    },
+    {
+     "x": 2.75,
+     "largeur": 1.5
+    }
+   ],
+   "accroche": [
+    0.35,
+    3.8
+   ],
+   "ouvertures": []
+  }
+ }
+}

@@ -8,5 +8,10 @@
   "salle": "cabinet-bordeaux",
   "nom": "Cabinet bordeaux",
   "scenographie": "petits-formats"
+ },
+ {
+  "salle": "grande-enfilade",
+  "nom": "Grande enfilade",
+  "scenographie": "promenade"
  }
 ]

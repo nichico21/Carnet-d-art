@@ -52,6 +52,18 @@
    "image": "oeuvres/Q1218349.webp"
   },
   {
+   "id": "Q2358487",
+   "mur": "blanche-sud",
+   "x": -4.2,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 1.117,
+   "largeur": 1.018,
+   "cadre": "caisse-chene",
+   "lumiere": 1,
+   "image": "oeuvres/Q2358487.webp"
+  },
+  {
    "id": "Q19018655",
    "mur": "blanche-ouest",
    "x": 0,

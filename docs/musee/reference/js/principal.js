@@ -42,10 +42,11 @@ addEventListener('resize', dimensionner); dimensionner();
 function habiller(gltf, salle, teintes, lumiere) {
   const S = (o) => new THREE.MeshStandardMaterial(o), lisse = { sommets: salle.echelleLumiere }, platre = () => repeter(texture('matieres/platre_normale.webp'), 0.55);
   const carte = (o) => S({ ...o, lightMap: lumiere, lightMapIntensity: PLAFOND_LUM * Math.PI });
-  sol = eclairer(carte({ color: teintes.sols[salle.sol].couleur, map: texture('matieres/parquet.webp', true), normalMap: texture('matieres/parquet_normale.webp'), roughnessMap: texture('matieres/parquet_rugosite.webp'), roughness: 1 }), { reflet });
+  const ts = teintes.sols[salle.sol], image = ts.images || 'parquet', auSol = (suite, couleur) => repeter(texture(`matieres/${image}${suite}.webp`, couleur), ts.repetition || 1);
+  sol = eclairer(carte({ color: ts.couleur, map: auSol('', true), normalMap: auSol('_normale'), roughnessMap: auSol('_rugosite'), roughness: 1 }), { reflet });
   const cuir = () => ({ normalMap: repeter(texture('matieres/cuir_normale.webp'), 1.6), roughnessMap: repeter(texture('matieres/cuir_rugosite.webp'), 1.6) });
   const marbre = (nom, rough) => { const f = (x) => { const t = texture(x); t.flipY = false; return t; }; const c = texture(`matieres/${nom}.webp`, true); c.flipY = false; return S({ map: c, normalMap: f(`matieres/${nom}_normale.webp`), roughness: rough }); };
-  const stuc = 0xf0ece2;
+  const stuc = salle.stuc || 0xf0ece2;
   // les matières ne sont créées que si la salle s'en sert
   const M = {
     sol: () => sol,
@@ -54,6 +55,8 @@ function habiller(gltf, salle, teintes, lumiere) {
     d_fer: () => eclairer(S({ color: 0x55524d, roughness: 0.5, metalness: 0.3 }), lisse),
     d_cuir: () => eclairer(S({ color: 0x3a2a22, ...cuir(), roughness: 0.95 }), lisse),
     d_bronze: () => eclairer(S({ color: 0x4a3d2c, roughness: 0.42, metalness: 0.75 }), lisse),
+    d_bois: () => eclairer(S({ map: texture('matieres/chene.webp', true), normalMap: texture('matieres/chene_normale.webp'), roughnessMap: texture('matieres/chene_rugosite.webp'), roughness: 1 }), lisse),
+    d_ombre: () => eclairer(S({ color: 0x1b1a19, roughness: 0.95 }), lisse),
     d_socle: () => eclairer(S({ color: 0xded9cc, roughness: 0.62 }), lisse),
     d_sculpture_marble_bust_01: () => eclairer(marbre('marble_bust_01', 0.55), lisse),
     d_sculpture_horse_statue_01: () => eclairer(marbre('horse_statue_01', 0.5), lisse),

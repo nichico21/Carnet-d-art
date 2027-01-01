@@ -1,7 +1,7 @@
 """Fabrique les images du musée : parquet, dorures des cadres, lumière de la salle.
 
-  python matieres.py parquet|cadres         écrit dans docs/musee/reference/matieres
-  python matieres.py cuir|platre DOSSIER    réduit les images Poly Haven (CC0) déjà téléchargées dans DOSSIER
+  python matieres.py parquet|beton|cadres         écrit dans docs/musee/reference/matieres
+  python matieres.py cuir|platre|chene DOSSIER    réduit les images Poly Haven (CC0) déjà téléchargées dans DOSSIER
   python matieres.py sculptures             réduit les images des sculptures de docs/musee/assets
   python matieres.py lumiere LUMIERE.npy SALLE  code la lumière calculée par salle.py puis nettoyée par debruiter.py
 """
@@ -84,10 +84,30 @@ def parquet(N=2048, cote=2.4, cols=4, rangs=19):
     ecrire('parquet_rugosite.webp', cv2.resize(np.dstack([r * 0, r, r * 0]).astype('float32'), (1024, 1024), interpolation=cv2.INTER_AREA), 80)
 
 
+def beton(N=1024, cote=4.8):
+    """Béton poli clair, raccordable, avec un joint de dilatation au bord de chaque dalle de 4,80 m."""
+    rng = np.random.default_rng(23)
+    nuage = .5 * bruit(rng, N, 130, 130) + .35 * bruit(rng, N, 45, 55) + .2 * bruit(rng, N, 14, 14)
+    grain = bruit(rng, N, 1.2, 1.2)
+    taches = np.clip(bruit(rng, N, 26, 34) - 1.5, 0, 1.5)
+    y, x = np.mgrid[0:N, 0:N].astype('float32') * cote / N
+    d = np.minimum(np.minimum(x, cote - x), np.minimum(y, cote - y))
+    joint = np.clip(1.4 - d / .0045, 0, 1)
+    ton = .655 + .020 * nuage + .006 * grain - .022 * taches
+    a = ton[..., None] * np.array([1, .99, .965], 'float32') * (1 - .42 * joint)[..., None]
+    h = -.0012 * joint + 1.1e-4 * bruit(rng, N, 40, 40) + 1e-5 * grain
+    r_ = .36 + .045 * nuage + .05 * taches + .012 * grain + .4 * joint
+    ecrire('beton.webp', a, 84)
+    ecrire('beton_normale.webp', code(normales(h, cote / N)), 84)
+    ecrire('beton_rugosite.webp', np.dstack([r_ * 0, r_, r_ * 0]), 80)
+
+
 def cadres(U=1024, V=256, longueur=.25):
     """Une bande par famille de cadre : u = le long de la baguette, v = le long du profil (voir cadres.json)."""
     rng = np.random.default_rng(5)
     for nom, d in json.load(open(os.path.join(REF, 'cadres.json'))).items():
+        if 'couleur' in d:                           # cadre uni : pas d'image
+            continue
         arc = sum(np.hypot(*(np.subtract(b, a))) for a, b in zip(d['section'], d['section'][1:]))
         v, u = np.mgrid[0:V, 0:U].astype('float32')
         v, u = (v + .5) / V, u / U * longueur
@@ -136,12 +156,12 @@ def cadres(U=1024, V=256, longueur=.25):
 
 
 def polyhaven(quoi, dossier):
-    src = {'cuir': 'brown_leather', 'platre': 'painted_plaster_wall'}[quoi]
-    for k, nom in (('nor_gl', 'normale'), ('rough', 'rugosite')):
-        if quoi == 'platre' and k == 'rough':
+    src = {'cuir': 'brown_leather', 'platre': 'painted_plaster_wall', 'chene': 'oak_veneer_01'}[quoi]
+    for k, nom in (('nor_gl', 'normale'), ('rough', 'rugosite'), ('diff', '')):
+        if (quoi == 'platre' and k == 'rough') or (quoi != 'chene' and k == 'diff'):
             continue
         a = cv2.imread(os.path.join(dossier, f'{src}_{k}_1k.jpg'))[..., ::-1] / 255.
-        ecrire(f'{quoi}_{nom}.webp', cv2.resize(a, (512, 512), interpolation=cv2.INTER_AREA), 84)
+        ecrire(f'{quoi}_{nom}.webp' if nom else f'{quoi}.webp', cv2.resize(a, (512, 512), interpolation=cv2.INTER_AREA), 84)
 
 
 def sculptures():
@@ -158,7 +178,7 @@ def lumiere(f, salle):
     print('moyenne', a[a > 0].mean(), 'écrêté', (a > PLAFOND_LUM).mean())
 
 
-if sys.argv[1] in ('cuir', 'platre'):
+if sys.argv[1] in ('cuir', 'platre', 'chene'):
     polyhaven(sys.argv[1], sys.argv[2])
 else:
-    {'parquet': parquet, 'sculptures': sculptures, 'cadres': cadres, 'lumiere': lumiere}[sys.argv[1]](*sys.argv[2:])
+    {'parquet': parquet, 'beton': beton, 'sculptures': sculptures, 'cadres': cadres, 'lumiere': lumiere}[sys.argv[1]](*sys.argv[2:])

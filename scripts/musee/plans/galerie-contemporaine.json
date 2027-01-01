@@ -1,0 +1,22 @@
+{
+  "id": "galerie-contemporaine",
+  "nom": "Galerie contemporaine",
+  "sol": "beton",
+  "stuc": "#f1f0ed",
+  "depart": { "x": -5.6, "z": 0.2, "cap": -84 },
+  "salles": [
+    {
+      "id": "blanche", "nom": "Salle blanche", "style": "contemporain", "longueur": 13, "largeur": 10, "hauteur": 4.8, "mur": "blanc",
+      "plafond": { "genre": "bandes", "nombre": 3, "longueur": 9, "largeur": 4.4 },
+      "cloisons": [{ "position": [0.4, 2], "longueur": 4.4, "hauteur": 3.3, "rail": [1.4, 1.05] }],
+      "mobilier": [{ "type": "banc_bois", "position": [0.4, -1.6] }],
+      "passage": { "genre": "baie", "rayon": 1.9, "naissance": 3.9 }
+    },
+    {
+      "id": "graphite", "nom": "Salle graphite", "style": "contemporain", "longueur": 6.5, "largeur": 8, "hauteur": 4.8, "mur": "graphite",
+      "plafond": { "genre": "bandes", "nombre": 2, "longueur": 2.8, "largeur": 3.4, "intensite": 1.3 },
+      "rail": { "retrait": 1.6, "cotes": ["est"] },
+      "mobilier": [{ "type": "banc_bois", "position": [-0.6, 0], "sens": "z" }]
+    }
+  ]
+}

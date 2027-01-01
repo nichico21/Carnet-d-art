@@ -35,6 +35,8 @@ FER = matiere('fer', (.10, .095, .09), .5)
 CUIR = matiere('cuir', (.05, .03, .022), .5)
 BRONZE = matiere('bronze', (.09, .07, .05), .5)
 SOCLE = matiere('socle', (.74, .72, .67), .6)
+BOIS = matiere('bois', (.42, .29, .17), .6)
+OMBRE = matiere('ombre', (.02, .02, .02))
 VERRE = matiere('verre', (.9, .93, .96))
 _b = VERRE.node_tree.nodes['Principled BSDF']
 _b.inputs['Emission Color'].default_value = (.93, .97, 1, 1)
@@ -64,10 +66,13 @@ UV_SOL = lambda p: (p.x / 2.4, p.y / 2.4)
 
 
 # ---------- coque : grands plans, une carte de lumière par plan ----------
-def plan(nom, contour, mat, vers, uv=None, trou=None):
-    """Polygone plan. `vers` : point situé du côté visible. `trou` : indices du rectangle évidé."""
+def plan(nom, contour, mat, vers, uv=None, trou=None, faces=None):
+    """Polygone plan. `vers` : point situé du côté visible. `trou` : les quatre derniers points
+    bordent une ouverture. `faces` : découpage imposé, pour plusieurs ouvertures."""
     pts = [Vector(p) for p in contour]
-    if trou is None:
+    if faces:
+        pass
+    elif trou is None:
         faces = [list(range(len(pts)))]
     else:
         ext, inte = list(range(4)), list(range(4, 8))
@@ -238,10 +243,13 @@ def verre(pts):
     verres.append(objet('verre', me))
 
 
+JOINT = [(.003, 0), (.003, .045), (0, .045)]     # joint creux sombre au pied des murs contemporains
+
+
 # ========== ouvertures ==========
 def contour(genre, r, naissance):
     """Bord d'un passage, du pied gauche au pied droit : (écart à l'axe, hauteur, direction vers l'ouverture)."""
-    if genre == 'porte':
+    if genre != 'arche':
         return [(-r, 0, (1, 0)), (-r, naissance, (1, -1)), (r, naissance, (-1, -1)), (r, 0, (-1, 0))]
     return [(-r, 0, (1, 0))] + [(-r * math.cos(t), naissance + r * math.sin(t), (math.cos(t), -math.sin(t)))
                                for t in np.linspace(0, math.pi, 41)] + [(r, 0, (-1, 0))]
@@ -251,10 +259,17 @@ ARCHIVOLTE = [(0, 0), (.045, 0), (.05, .012), (.05, .055), (.035, .065), (.035, 
 CADRE = .19               # largeur de l'encadrement d'un passage
 
 
-def passage(xa, xb, sol, genre='arche', rayon=1.35, naissance=2.15):
-    """Ouverture entre deux salles, du mur est (xa) au mur ouest suivant (xb). genre : arche ou porte."""
+def passage(xa, xb, sol, mur, genre='arche', rayon=1.35, naissance=2.15):
+    """Ouverture entre deux salles, du mur est (xa) au mur ouest suivant (xb). genre : arche, porte, ou baie (sans encadrement)."""
     bord, ep = contour(genre, rayon, naissance), xb - xa
     plan('seuil', [(xa, -rayon, 0), (xb, -rayon, 0), (xb, rayon, 0), (xa, rayon, 0)], sol, (xa, 0, 1), UV_SOL)
+    if genre == 'baie':
+        m = ((xa + xb) / 2, 0, naissance / 2)
+        for y in (-rayon, rayon):
+            plan('tableau', [(xa, y, 0), (xb, y, 0), (xb, y, naissance), (xa, y, naissance)], mur, m)
+            profil('joint', JOINT, [((x, y, 0), (0, -math.copysign(1, y), 0), Z) for x in (xa, xb)], OMBRE)
+        plan('tableau', [(xa, -rayon, naissance), (xb, -rayon, naissance), (xb, rayon, naissance), (xa, rayon, naissance)], mur, m)
+        return
     profil('intrados', [(0, -.006), (0, .07), (.025, .085), (.025, ep - .085), (0, ep - .07), (0, ep + .006)],   # déborde un peu sur l'archivolte : pas de jour entre les deux
            [((xa, a, z), (0, *n), (1, 0, 0)) for a, z, n in bord], STUC, pas=.3)
     for x, sx in ((xa, -1), (xb, 1)):
@@ -269,13 +284,23 @@ def passage(xa, xb, sol, genre='arche', rayon=1.35, naissance=2.15):
 
 def mur_perce(x, d, h, mat, vers, p):
     """Mur d'enfilade avec son ouverture. Il s'arrête sous l'encadrement, sinon son arête affleure."""
-    bord = [(a - n[0] * .04, z - n[1] * .04 if z else 0) for a, z, n in contour(p['genre'], p['rayon'], p['naissance'])]
+    k = 0 if p['genre'] == 'baie' else .04
+    bord = [(a - n[0] * k, z - n[1] * k if z else 0) for a, z, n in contour(p['genre'], p['rayon'], p['naissance'])]
     plan('mur arche', [(x, -d, 0)] + [(x, a, z) for a, z in bord] + [(x, d, 0), (x, d, h), (x, -d, h)], mat, vers)
 
 
 # ========== plafonds ==========
 ENCADREMENT = [(-.008, .02), (-.008, -.02), (.02, -.035), (.05, -.04), (.07, -.03), (.10, -.03), (.125, -.055), (.16, -.06), (.18, -.045), (.18, 0)]
 DENSITE = dict(verriere=520 / (8.5 * 3.4), lumineux=170 / (2.9 * 3.7))   # lumière du jour, W/m²
+
+
+def eclairer_jour(c, a, b, puissance, couleur):
+    l = bpy.data.lights.new('jour', 'AREA')
+    l.shape = 'RECTANGLE'
+    l.size, l.size_y, l.energy, l.color = a, b, puissance, couleur
+    o = objet('jour', l)
+    o.location = c
+    o.visible_camera = False
 
 
 def plafond(cx, l, p, h, genre, a, b, intensite=1):
@@ -299,14 +324,23 @@ def plafond(cx, l, p, h, genre, a, b, intensite=1):
         for i in range(1, ny):
             boite('fer', (cx, -b + i * 2 * b / ny, h + .31), (2 * a, .03, .05), FER, .004, .3)
     m, z = (.15, h + puits - .02) if genre == 'verriere' else (.05, h + .26)
-    jour = bpy.data.lights.new('jour', 'AREA')
-    jour.shape = 'RECTANGLE'
-    jour.size, jour.size_y = 2 * (a - m), 2 * (b - m)
-    jour.energy = DENSITE[genre] * jour.size * jour.size_y * intensite
-    jour.color = (1, .985, .955) if genre == 'verriere' else (1, .97, .92)
-    o = objet('jour', jour)
-    o.location = (cx, 0, z)
-    o.visible_camera = False
+    la, lb = 2 * (a - m), 2 * (b - m)
+    eclairer_jour((cx, 0, z), la, lb, DENSITE[genre] * la * lb * intensite, (1, .985, .955) if genre == 'verriere' else (1, .97, .92))
+
+
+def plafond_bandes(cx, l, p, h, a, b, n, intensite=1, w=.2):
+    """Plafond blanc percé de n fentes lumineuses de 2a × 2w, réparties sur 2b. Lumière du jour tamisée."""
+    ys = [-p / 2] + [y for i in range(n) for c in [(-b + w + i * 2 * (b - w) / (n - 1)) if n > 1 else 0] for y in (c - w, c + w)] + [p / 2]
+    xs = [cx - l / 2, cx - a, cx + a, cx + l / 2]
+    k = len(ys)
+    plan('plafond', [(x, y, h) for x in xs for y in ys], STUC, (cx, 0, 1.7),
+         faces=[(i * k + j, (i + 1) * k + j, (i + 1) * k + j + 1, i * k + j + 1) for i in range(3) for j in range(k - 1) if not (i == 1 and j % 2)])
+    for y0, y1 in zip(ys[1:-1:2], ys[2:-1:2]):
+        c = (cx, (y0 + y1) / 2, h + .1)
+        for (xa, ya), (xb, yb) in (((cx - a, y0), (cx + a, y0)), ((cx + a, y0), (cx + a, y1)), ((cx + a, y1), (cx - a, y1)), ((cx - a, y1), (cx - a, y0))):
+            plan('puits', [(xa, ya, h), (xb, yb, h), (xb, yb, h + .2), (xa, ya, h + .2)], STUC, c)
+        verre([(cx - a, y0, h + .2), (cx + a, y0, h + .2), (cx + a, y1, h + .2), (cx - a, y1, h + .2)])
+        eclairer_jour((cx, c[1], h + .16), 2 * a - .04, 2 * w - .04, 4.6 * l * p / n * intensite, (1, .99, .975))
 
 
 def verriere(cx, a, b, h, puits):
@@ -377,8 +411,8 @@ PANNEAU = [(0, 0), (.006, .012), (.022, .016), (.03, .028), (.022, .042), (.012,
 
 
 def tour(x0, x1, y0, y1, z, ouest=None, est=None):
-    """Chemins qui longent les murs, interrompus aux passages (rayon du passage ouest, est). Renvoie [(chemin, fermé)]."""
-    bout = lambda x, r, s, n: ((x, s * (r + .163), z), (n, 0, 0), Z)      # meurt dans l'encadrement du passage
+    """Chemins qui longent les murs, interrompus aux passages (demi-largeur à laisser libre à l'ouest, à l'est). Renvoie [(chemin, fermé)]."""
+    bout = lambda x, r, s, n: ((x, s * r, z), (n, 0, 0), Z)
     so, se, ne, no = rect_h(x0, x1, y0, y1, z)
     if est and ouest:
         return [([bout(x1, est, 1, -1), ne, no, bout(x0, ouest, 1, 1)], False), ([bout(x0, ouest, -1, 1), so, se, bout(x1, est, -1, -1)], False)]
@@ -389,9 +423,9 @@ def tour(x0, x1, y0, y1, z, ouest=None, est=None):
     return [([so, se, ne, no], True)]
 
 
-def moulure(nom, section, chemins):
+def moulure(nom, section, chemins, mat=STUC):
     for c, ferme in chemins:
-        profil(nom, section, c, STUC, ferme)
+        profil(nom, section, c, mat, ferme)
 
 
 def repere(c, nx, ny):
@@ -410,6 +444,11 @@ def panneau(M, cx, w, z0, z1):
     profil('panneau', PANNEAU, ch, STUC, True)
 
 
+def barre(c, longueur, sens, h):
+    """Tronçon de rail isolé, au-dessus d'une cloison."""
+    boite('rail', (*c, h - .018), (longueur, .045, .036) if sens == 'x' else (.045, longueur, .036), STUC, .003, .4)
+
+
 def rail(x0, x1, y0, y1, h, retrait, cotes):
     """Rail d'éclairage au plafond (les projecteurs, mobiles, sont posés par la page)."""
     a0, a1, b0, b1 = x0 + retrait, x1 - retrait, y0 + retrait, y1 - retrait
@@ -421,7 +460,39 @@ def rail(x0, x1, y0, y1, h, retrait, cotes):
             boite('rail', (a1 if c == 'est' else a0, 0, h - .018), (.045, (y1 - y0) - 3 if seul else b1 - b0, .036), STUC, .003, .4)
 
 
+def cloison(x, y, longueur, hauteur, epaisseur, sens, mat):
+    """Mur libre au milieu d'une salle, accrochable sur ses deux grandes faces."""
+    a, b = (longueur / 2, epaisseur / 2) if sens == 'x' else (epaisseur / 2, longueur / 2)
+    c = [(x - a, y - b), (x + a, y - b), (x + a, y + b), (x - a, y + b)]
+    for (xa, ya), (xb, yb) in zip(c, c[1:] + c[:1]):
+        dehors = (x + ((xa + xb) / 2 - x) * 3, y + ((ya + yb) / 2 - y) * 3, 1)
+        plan('cloison', [(xa, ya, 0), (xb, yb, 0), (xb, yb, hauteur), (xa, ya, hauteur)], mat, dehors)
+    plan('cloison', [(*q, hauteur) for q in c], mat, (x, y, hauteur + 1))
+    profil('joint', JOINT, rect_h(x - a, x + a, y - b, y + b, 0, -1), OMBRE, True)
+    obstacles.append([x - a, -y - b, x + a, -y + b])
+
+
 # ========== mobilier ==========
+def tourner(objets, x, y):
+    for o in objets:
+        o.data.transform(Matrix.Translation((x, y, 0)) @ Matrix.Rotation(math.pi / 2, 4, 'Z') @ Matrix.Translation((-x, -y, 0)))
+
+
+def banc_bois(x, y, longueur=1.9, sens='x'):
+    """Banc contemporain : une planche de chêne épaisse sur deux joues."""
+    avant = len(details)
+    p = boite('planche', (x, y, .415), (longueur, .46, .06), BOIS, .004, .12)
+    for q in p.data.uv_layers[0].data:      # le fil du bois suit la longueur
+        q.uv = (q.uv.y, q.uv.x)
+    for s in (-1, 1):
+        boite('joue', (x + s * (longueur / 2 - .22), y, .1925), (.05, .42, .385), BOIS, .003, .08)
+    a, b = longueur / 2, .23
+    if sens != 'x':
+        a, b = b, a
+        tourner(details[avant:], x, y)
+    obstacles.append([x - a, -y - b, x + a, -y + b])
+
+
 def banc(x, y, places=3, sens='x'):
     """Banc de cuir à une, deux ou trois assises, le long de x ou de y."""
     avant, demi = len(details), places * .735 / 2
@@ -440,8 +511,7 @@ def banc(x, y, places=3, sens='x'):
     a, b = demi, .31
     if sens != 'x':
         a, b = b, a
-        for o in details[avant:]:
-            o.data.transform(Matrix.Translation((x, y, 0)) @ Matrix.Rotation(math.pi / 2, 4, 'Z') @ Matrix.Translation((-x, -y, 0)))
+        tourner(details[avant:], x, y)
     obstacles.append([x - a, -y - b, x + a, -y + b])
 
 

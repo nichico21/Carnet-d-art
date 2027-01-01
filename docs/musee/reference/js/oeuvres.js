@@ -23,7 +23,7 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
 
   function murDe(nom) {
     const m = salle.murs[nom], n = new THREE.Vector3(...m.normale), d = new THREE.Vector3(n.z, 0, -n.x);
-    return { o: new THREE.Vector3(...m.origine), n, d, hauteur: m.hauteur, rail: m.rail };
+    return { o: new THREE.Vector3(...m.origine), n, d, plafond: m.plafond || m.hauteur, rail: m.rail };
   }
 
   /** Replace une œuvre d'après sa fiche de scénographie : à rappeler après un déplacement. */
@@ -31,7 +31,7 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
     const s = t.scene, m = murDe(s.mur);
     t.normale = m.n; t.droite = m.d; t.demiL = s.largeur / 2 + cadres[s.cadre].largeur; t.demiH = s.hauteur / 2 + cadres[s.cadre].largeur;
     t.centre = m.o.clone().addScaledVector(m.d, s.x).setY(s.y); t.lumiere = s.lumiere * 1.1;
-    t.source = m.o.clone().addScaledVector(m.d, s.x).addScaledVector(m.n, m.rail).setY(m.hauteur - 0.16);
+    t.source = m.o.clone().addScaledVector(m.d, s.x).addScaledVector(m.n, m.rail).setY(m.plafond - 0.16);
     t.groupe.position.copy(t.centre); t.groupe.rotation.set(0, Math.atan2(m.n.x, m.n.z), 0); t.pivot.rotation.z = -THREE.MathUtils.degToRad(s.rotation);
     t.cartel.position.set(t.demiL + 0.17, Math.max(-t.demiH + 0.06, 1.18 - s.y), 0.004);
     t.projecteur.position.copy(t.source); t.projecteur.children[0].lookAt(t.centre); 

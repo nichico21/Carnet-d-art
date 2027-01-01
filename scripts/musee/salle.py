@@ -20,11 +20,15 @@ def lire(nom):
     p = json.load(open(os.path.join(ICI, 'plans', nom + '.json')))
     x = None
     for i, s in enumerate(p['salles']):
-        s.setdefault('moulures', True)
+        moderne = s.setdefault('style', 'classique') == 'contemporain'
+        s.setdefault('moulures', not moderne)
         s.setdefault('denticules', False)
         s.setdefault('cimaise', s['moulures'])
         s.setdefault('panneaux', {})
         s.setdefault('mobilier', [])
+        for c in s.setdefault('cloisons', []):
+            for k, v in dict(sens='x', epaisseur=.4, hauteur=s['hauteur'] - 1.4, rail=[1.4, 1.4]).items():
+                c.setdefault(k, v)
         s['rail'] = dict(dict(retrait=1.75, cotes=['nord', 'sud', 'est', 'ouest']), **s.get('rail', {}))
         s['x0'] = -s['longueur'] / 2 if x is None else x
         s['x1'] = s['x0'] + s['longueur']
@@ -52,7 +56,7 @@ def murs_de(s):
     for nom, c, n, long_, trou in (('nord', (s['cx'], p / 2), (0, -1), l, None), ('sud', (s['cx'], -p / 2), (0, 1), l, None),
                                    ('ouest', (s['x0'], 0), (1, 0), p, s['ouest']), ('est', (s['x1'], 0), (-1, 0), p, s['est'])):
         if trou:
-            bord = trou['rayon'] + .19
+            bord = trou['rayon'] + (0 if trou['genre'] == 'baie' else .19)
             reste = long_ / 2 - bord
             t = [(sg * (bord + reste / 2), reste - .75) for sg in (-1, 1)] if reste > 1.35 else []
         else:
@@ -82,8 +86,8 @@ def verifier(p, teintes):
             if not e:
                 continue
             haut = e['naissance'] + (e['rayon'] + .28 if e['genre'] == 'arche' else .3)
-            if haut > s['hauteur'] - .64:
-                dire(s, 'passage trop haut pour la corniche')
+            if haut > s['hauteur'] - (.64 if s['style'] == 'classique' else 0):
+                dire(s, 'passage trop haut')
             if e['rayon'] + .25 > s['largeur'] / 2:
                 dire(s, 'passage trop large')
         for nom, m in murs_de(s).items():
@@ -91,11 +95,11 @@ def verifier(p, teintes):
                 if w < .5 or abs(x) + w / 2 > m['longueur'] / 2 - .05:
                     dire(s, f'panneaux du mur {nom} : ne tiennent pas')
                     break
-        for q in s['mobilier']:
+        for q in s['mobilier'] + [dict(c, type='cloison') for c in s['cloisons']]:
             x, z = q['position']
             dx, dz = (.3, .3)
-            if q['type'] == 'banc':
-                dx, dz = q.get('places', 3) * .3675, .31
+            if q['type'] != 'socle':
+                dx, dz = dict(banc=(q.get('places', 3) * .3675, .31), banc_bois=(q.get('longueur', 1.9) / 2, .23), cloison=(q.get('longueur', 0) / 2, q.get('epaisseur', 0) / 2))[q['type']]
                 if q.get('sens', 'x') == 'z':
                     dx, dz = dz, dx
             if abs(x) + dx > s['longueur'] / 2 or abs(z) + dz > s['largeur'] / 2:
@@ -123,14 +127,22 @@ def construire(p):
             else:
                 M.plan('mur', [(x, y0, 0), (x, y1, 0), (x, y1, h), (x, y0, h)], mur, vers)
         o = s['plafond']
-        M.plafond(cx, l, d, h, o['genre'], o['longueur'] / 2, o['largeur'] / 2, o.get('intensite', 1))
+        if o['genre'] == 'bandes':
+            M.plafond_bandes(cx, l, d, h, o['longueur'] / 2, o['largeur'] / 2, o['nombre'], o.get('intensite', 1))
+        else:
+            M.plafond(cx, l, d, h, o['genre'], o['longueur'] / 2, o['largeur'] / 2, o.get('intensite', 1))
         if s['est']:
-            M.passage(x1, x1 + EPAISSEUR, sol, **s['est'])
-        M.corniche(x0, x1, y0, y1, h, s['denticules'])
+            M.passage(x1, x1 + EPAISSEUR, sol, mur, **s['est'])
+        moderne = s['style'] == 'contemporain'
+        if not moderne:
+            M.corniche(x0, x1, y0, y1, h, s['denticules'])
         t = s['rail']['retrait']
         M.rail(x0, x1, y0, y1, h, t, s['rail']['cotes'])
-        r = [e['rayon'] if e else None for e in (s['ouest'], s['est'])]
-        M.moulure('plinthe', M.PLINTHE, M.tour(x0, x1, y0, y1, 0, *r))
+        r = [e['rayon'] + (0 if e['genre'] == 'baie' else .163) if e else None for e in (s['ouest'], s['est'])]
+        if moderne:
+            M.moulure('joint', M.JOINT, M.tour(x0, x1, y0, y1, 0, *r), M.OMBRE)
+        else:
+            M.moulure('plinthe', M.PLINTHE, M.tour(x0, x1, y0, y1, 0, *r))
         if s['cimaise']:
             M.moulure('cimaise', M.CIMAISE, M.tour(x0, x1, y0, y1, .78, *r))
         for nom, m in murs_de(s).items():
@@ -142,13 +154,28 @@ def construire(p):
                     M.panneau(R, x, w, .36, .68)
             trou = m['trou']
             murs[f"{s['id']}-{nom}"] = dict(
-                salle=s['id'], origine=[a, 0, -b], normale=[nx, 0, -ny], longueur=m['longueur'], hauteur=h, rail=t,
-                panneaux=[dict(x=x, largeur=w) for x, w in m['panneaux']] if s['moulures'] else [], accroche=[.35, round(h - .9, 3)],
+                salle=s['id'], origine=[a, 0, -b], normale=[nx, 0, -ny], longueur=m['longueur'], hauteur=h, plafond=h, rail=t,
+                panneaux=[dict(x=x, largeur=w) for x, w in m['panneaux']] if s['moulures'] else [], accroche=[.2, round(h - .35, 3)] if moderne else [.35, round(h - .9, 3)],
                 ouvertures=[dict(x=0, largeur=round(2 * (trou['rayon'] + .19), 3))] if trou else [])
+        for i, c in enumerate(s['cloisons']):
+            x, y, long_ = cx + c['position'][0], -c['position'][1], c['longueur']
+            M.cloison(x, y, long_, c['hauteur'], c['epaisseur'], c['sens'], mur)
+            for nom, sg, t in zip(('nord', 'sud') if c['sens'] == 'x' else ('est', 'ouest'), (1, -1), c['rail']):
+                n = (0, sg) if c['sens'] == 'x' else (sg, 0)
+                e = c['epaisseur'] / 2
+                murs[f"{s['id']}-cloison{i + 1}-{nom}"] = dict(
+                    salle=s['id'], origine=[x + n[0] * e, 0, -(y + n[1] * e)], normale=[n[0], 0, -n[1]], longueur=long_, hauteur=c['hauteur'],
+                    plafond=h, rail=t, panneaux=[], accroche=[.2, round(c['hauteur'] - .2, 3)], ouvertures=[])
+                # inutile si le rail de la salle passe déjà au même endroit
+                px, py, rs = x + n[0] * (e + t) - cx, y + n[1] * (e + t), s['rail']['retrait']
+                if abs((l / 2 if n[0] else d / 2) - rs - abs(px if n[0] else py)) > .06:
+                    M.barre((cx + px, py), long_, c['sens'], h)
         for q in s['mobilier']:
             x, y = cx + q['position'][0], -q['position'][1]
             if q['type'] == 'banc':
                 M.banc(x, y, q.get('places', 3), q.get('sens', 'x'))
+            elif q['type'] == 'banc_bois':
+                M.banc_bois(x, y, q.get('longueur', 1.9), q.get('sens', 'x'))
             else:
                 M.socle(x, y, q['sculpture'], q['hauteur'], math.radians(q.get('angle', 0)))
     return murs
@@ -160,7 +187,7 @@ def fiche(p, murs, obstacles, ech):
         zones.append(dict(nom=s['nom'], x=[s['x0'], s['x1']], z=[-s['largeur'] / 2, s['largeur'] / 2]))
         if s['est']:
             zones.append(dict(nom='Passage', passage=True, x=[s['x1'] - .5, s['x1'] + EPAISSEUR + .5], z=[-s['est']['rayon'], s['est']['rayon']]))
-    return dict(version=2, id=p['id'], nom=p['nom'], yeux=1.65, echelleLumiere=ech, sol=p['sol'], depart=p['depart'],
+    return dict(version=2, id=p['id'], nom=p['nom'], yeux=1.65, echelleLumiere=ech, sol=p['sol'], stuc=p.get('stuc', '#f0ece2'), depart=p['depart'],
                 zones=zones, obstacles=[[round(v, 3) for v in o] for o in obstacles], murs=murs)
 
 

@@ -6,11 +6,11 @@ Tout ce qui est mobile (œuvres, cadres, cartels, projecteurs, ombres des cadres
 | Fichier | Rôle |
 |---|---|
 | `plans/*.json` | une salle ou une enfilade, décrite par un assemblage de modules |
-| `modules.py` | les modules : murs, passages, plafonds, corniche, moulures, rail, banc, socle |
+| `modules.py` | les modules : murs, passages, plafonds, corniche, moulures, joint creux, cloison, rail, bancs, socle |
 | `salle.py` | lit un plan, le contrôle, assemble les modules |
 | `cuisson.py` | calcule la lumière (Blender, sans interface) et écrit `salle.glb` |
 | `debruiter.py` | retire le grain du calcul |
-| `matieres.py` | fabrique parquet et dorures, réduit les images Poly Haven, code la lumière |
+| `matieres.py` | fabrique parquet, béton et dorures, réduit les images Poly Haven, code la lumière |
 | `construire.sh` | enchaîne calcul, nettoyage, compression et installation |
 
 Préparation : Python 3.13, puis `pip install bpy numpy opencv-python-headless` (environ 1 Go).
@@ -34,12 +34,14 @@ Positions `[x, z]` : depuis le centre de la salle, x vers l'est, z vers le sud.
 | `depart` | `x`, `z`, `cap` en degrés (0 = nord, -90 = est) |
 | `salles[].longueur`, `largeur`, `hauteur` | dimensions intérieures |
 | `salles[].mur` | une teinte de `murs` dans `teintes.json` |
+| `style` | `classique` (défaut : corniche, plinthe) ou `contemporain` (joint creux, murs nus) |
 | `moulures`, `cimaise`, `denticules` | `true` ou `false` ; par défaut : oui, comme `moulures`, non |
 | `panneaux` | par mur : un nombre, une liste de largeurs, ou `{ "largeurs": …, "ecart": 0.5 }` ; calculés seuls autour d'un passage |
-| `plafond` | `genre` `verriere` (deux pentes) ou `lumineux` (verre plat), `longueur`, `largeur`, `intensite` |
+| `plafond` | `genre` `verriere` (deux pentes) `lumineux` (verre plat) ou `bandes` (`nombre` de fentes) ; `longueur`, `largeur`, `intensite` |
 | `rail` | `retrait` du mur et `cotes` équipés |
-| `passage` | vers la salle suivante : `genre` `arche` ou `porte`, `rayon` (demi-largeur), `naissance` (hauteur des montants) |
-| `mobilier` | `banc` (`places` 1 à 3, `sens` x ou z) ; `socle` (`sculpture`, `hauteur`, `angle`) |
+| `passage` | vers la salle suivante : `genre` `arche`, `porte` ou `baie` (sans encadrement), `rayon` (demi-largeur), `naissance` (hauteur des montants) |
+| `cloisons` | murs libres : `position`, `longueur`, `hauteur`, `epaisseur`, `sens`, `rail` (retrait de chaque face) ; murs nommés `salle-cloison1-nord`… |
+| `mobilier` | `banc` (`places` 1 à 3, `sens` x ou z) ; `banc_bois` (`longueur`, `sens`) ; `socle` (`sculpture`, `hauteur`, `angle`) |
 
 Un nouveau module est une fonction de `modules.py`, appelée depuis `construire` dans `salle.py`.
 
@@ -48,7 +50,7 @@ Un nouveau module est une fonction de `modules.py`, appelée depuis `construire`
 - `salles/NOM/salle.glb`, `lumiere.webp` : formes et lumière du jour ;
 - `salles/NOM/salle.json` : murs nommés `salle-côté` (origine, normale, longueur, panneaux, ouvertures), obstacles, zones de marche, départ ;
 - `teintes.json` : couleurs des murs et des sols, avec celle qui sert aux rebonds de lumière ;
-- `cadres.json` : profils des cadres ; ajouter une famille ici puis lancer `python matieres.py cadres` ;
+- `cadres.json` : profils des cadres ; une famille dorée demande ensuite `python matieres.py cadres`, un cadre uni (`couleur`) ne demande rien ;
 - `scenographies/*.json` : l'accrochage, format décrit en tête de `js/scenographie.js`, 12 œuvres au plus par visite ;
 - `visites.json` : les salles proposées dans les réglages.
 
@@ -59,5 +61,5 @@ Adresse : `?salle=nom` ouvre une salle, `?scenographie=nom` un accrochage préci
 
 ## Licences
 
-Sculptures `marble_bust_01`, `horse_statue_01`, images `brown_leather`, `painted_plaster_wall` : Poly Haven, CC0.
+Sculptures `marble_bust_01`, `horse_statue_01`, images `brown_leather`, `painted_plaster_wall`, `oak_veneer_01` : Poly Haven, CC0.
 Images des œuvres : Wikimedia Commons, peintures du domaine public. Le reste est produit par ces scripts.

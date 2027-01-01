@@ -4,16 +4,22 @@ import { eclairer } from './lumiere.js';
 
 const LONGUEUR = 0.25; // mètres couverts par une image de dorure
 
+function matiere(nom, d, texture) {
+  if (d.couleur) return eclairer(new THREE.MeshStandardMaterial({ color: d.couleur, roughness: d.rugosite }), { fixe: 0.62 });
+  const m = new THREE.MeshStandardMaterial({
+    map: texture(`matieres/cadre_${nom}.webp`, true), normalMap: texture(`matieres/cadre_${nom}_normale.webp`), roughness: 1, metalness: 1, envMapIntensity: 1.6,
+  });
+  m.roughnessMap = m.metalnessMap = texture(`matieres/cadre_${nom}_orm.webp`);
+  return eclairer(m, { fixe: 0.62 });
+}
+
 export async function chargerCadres(texture) {
   const defs = await (await fetch('cadres.json')).json();
   for (const [nom, d] of Object.entries(defs)) {
     d.largeur = d.section[d.section.length - 1][0];
     d.profondeur = Math.max(...d.section.map((p) => p[1]));
-    const m = new THREE.MeshStandardMaterial({
-      map: texture(`matieres/cadre_${nom}.webp`, true), normalMap: texture(`matieres/cadre_${nom}_normale.webp`), roughness: 1, metalness: 1, envMapIntensity: 1.6,
-    });
-    m.roughnessMap = m.metalnessMap = texture(`matieres/cadre_${nom}_orm.webp`);
-    d.materiau = eclairer(m, { fixe: 0.62 });
+    let m; // créée au premier accrochage : une salle ne charge que les cadres qu'elle montre
+    Object.defineProperty(d, 'materiau', { get: () => m || (m = matiere(nom, d, texture)) });
   }
   return defs;
 }

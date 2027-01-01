@@ -79,5 +79,5 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
     t.face.material.map = tx; t.face.material.color.set(0xffffff); t.face.material.needsUpdate = true;
   }
 
-  return { liste, accrocher, placer, image, ecrireCartel, majLumieres: () => majLumieres(liste) };
+  return { liste, accrocher, placer, image, ecrireCartel, majLumieres: () => majLumieres(liste, salle.eclairage?.marge) };
 }

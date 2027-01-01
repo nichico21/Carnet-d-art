@@ -10,10 +10,12 @@ export const uniformes = {
   uDroite: { value: Array.from({ length: MAX }, () => new THREE.Vector4()) },   // axe horizontal, demi-largeur
   uNormale: { value: Array.from({ length: MAX }, () => new THREE.Vector4()) },  // normale du mur, demi-hauteur
   uCouleur: { value: new THREE.Color(1, 0.91, 0.79) },
+  uHalo: { value: 0 },   // lueur derrière les cadres, qui détache l'œuvre du mur (salles obscures)
+  uFixe: { value: 1 },   // lumière reçue par les objets posés par la page : cadres, cartels, projecteurs
 };
 
 const PARS = /* glsl */`
-uniform int uNb; uniform vec4 uSource[${MAX}], uCentre[${MAX}], uDroite[${MAX}], uNormale[${MAX}]; uniform vec3 uCouleur;
+uniform int uNb; uniform vec4 uSource[${MAX}], uCentre[${MAX}], uDroite[${MAX}], uNormale[${MAX}]; uniform vec3 uCouleur; uniform float uHalo, uFixe;
 varying vec3 vMonde;
 vec3 eclatOeuvres;
 vec3 lumiereOeuvres(vec3 p, vec3 n, vec3 vue, float rug, bool ombres){
@@ -51,14 +53,26 @@ float contactCadres(vec3 p){
     o *= 1.0 - 0.42 * exp(-max(dist, 0.0) / 0.05);
   }
   return o;
+}
+// lueur qui s'échappe de derrière les cadres
+vec3 haloCadres(vec3 p){
+  float e = 0.0;
+  for (int i = 0; i < ${MAX}; i++) {
+    if (i >= uNb) break;
+    vec3 q = p - uCentre[i].xyz; if (abs(dot(q, uNormale[i].xyz)) > 0.05) continue;
+    vec2 b = abs(vec2(dot(q, uDroite[i].xyz), q.y)) - vec2(uDroite[i].w, uNormale[i].w);
+    float d = length(max(b, 0.0)); e += 0.6 * exp(-d / 0.11) + 0.4 * exp(-d / 0.42);
+  }
+  return uCouleur * e * uHalo;
 }`;
 
 /**
  * Branche sur une matière la lumière calculée à l'avance et celle des œuvres.
- * options : sommets (lumière par sommet), mur (ombres des cadres), fixe (lumière constante, objets mobiles), reflet (sol)
+ * options : sommets (lumière par sommet), mur (ombres des cadres), fixe (lumière constante, objets mobiles), reflet (sol),
+ * brillance (force du reflet, la même dans l'ombre ; sinon il s'éteint là où la lumière n'arrive pas)
  */
 export function eclairer(m, options = {}) {
-  const { sommets = 0, mur = false, fixe = 0, reflet = null } = options;
+  const { sommets = 0, mur = false, fixe = 0, reflet = null, brillance = 0 } = options;
   m.onBeforeCompile = (s) => {
     Object.assign(s.uniforms, uniformes, reflet ? reflet.uniformes : {});
     s.vertexShader = s.vertexShader
@@ -66,13 +80,13 @@ export function eclairer(m, options = {}) {
       .replace('#include <project_vertex>', `#include <project_vertex>\nvec4 monde_ = vec4(transformed, 1.0);\n#ifdef USE_INSTANCING\nmonde_ = instanceMatrix * monde_;\n#endif\nvMonde = (modelMatrix * monde_).xyz;\n${sommets ? 'vLum = _lum;' : ''}`);
     let maps = THREE.ShaderChunk.lights_fragment_maps.replace('irradiance += getIBLIrradiance( geometryNormal );', '');
     if (sommets) maps = `irradiance += vLum * vLum * ${(sommets * Math.PI).toFixed(4)};\n` + maps;
-    else if (fixe) maps = `irradiance += vec3(1.0, 0.975, 0.94) * ${(fixe * Math.PI).toFixed(4)};\n` + maps;
+    else if (fixe) maps = `irradiance += vec3(1.0, 0.975, 0.94) * uFixe * ${(fixe * Math.PI).toFixed(4)};\n` + maps;
     else maps = maps.replace('irradiance += lightMapIrradiance;', 'irradiance += lightMapTexel.rgb * lightMapTexel.rgb * lightMapIntensity;');
     const corps = /* glsl */`
       ${maps}
       irradiance = mix(vec3(dot(irradiance, vec3(0.3, 0.6, 0.1))), irradiance, 0.5);   // balance des blancs, comme le ferait l'œil
       float clarte = clamp(dot(irradiance, vec3(0.333)) / 2.2, 0.0, 1.0);          // pas de reflets là où la lumière n'arrive pas
-      ${mur ? 'irradiance *= contactCadres(vMonde);' : ''}
+      ${mur ? 'if (uHalo > 0.0) irradiance += haloCadres(vMonde); else irradiance *= contactCadres(vMonde);' : ''}
       vec3 nMonde = inverseTransformDirection(normal, viewMatrix);
       vec3 vueM = normalize(cameraPosition - vMonde);
       irradiance += lumiereOeuvres(vMonde, nMonde, vueM, roughnessFactor, ${mur});
@@ -91,7 +105,7 @@ export function eclairer(m, options = {}) {
             + textureLod(uReflet, e + vec2(t.x, -t.y), lod).rgb + textureLod(uReflet, e - t, lod).rgb) * 0.16;
         float pic = max(r.r, max(r.g, r.b)); r *= min(1.0, (0.75 + 0.25 * min(pic, 2.5)) / max(pic, 0.001) * step(1.0, pic) + step(pic, 1.0));   // la verrière ne voile pas le bois
         float F = 0.035 + 0.62 * pow(1.0 - cosv, 4.0) * (1.0 - roughnessFactor * 0.9);
-        reflectedLight.indirectSpecular = r * F * mix(0.35, 1.0, clarte);
+        reflectedLight.indirectSpecular = r * F * ${brillance ? brillance.toFixed(2) : 'mix(0.35, 1.0, clarte)'};
       }
       #endif`;
     s.fragmentShader = s.fragmentShader
@@ -101,18 +115,21 @@ export function eclairer(m, options = {}) {
       .replace('#include <common>', '#include <common>\n#ifdef REFLET\nuniform mat4 uMatReflet; varying vec4 vRefl;\n#endif')
       .replace('vMonde = (modelMatrix * monde_).xyz;', 'vMonde = (modelMatrix * monde_).xyz;\n#ifdef REFLET\nvRefl = uMatReflet * vec4(vMonde, 1.0);\n#endif');
   };
-  m.customProgramCacheKey = () => JSON.stringify([sommets, mur, fixe, !!reflet]);
+  m.customProgramCacheKey = () => JSON.stringify([sommets, mur, fixe, !!reflet, brillance]);
   m.dithering = true;
   return m;
 }
 
+/** Réglages propres à une salle : { marge, halo, objets }, voir README de scripts/musee. */
+export function reglerSalle({ halo = 0, objets = 1 } = {}) { uniformes.uHalo.value = halo; uniformes.uFixe.value = objets; }
+
 /** Recopie les œuvres accrochées dans les uniformes. À rappeler dès qu'une œuvre bouge. */
-export function majLumieres(oeuvres) {
+export function majLumieres(oeuvres, marge = 0.55) {
   const L = oeuvres.slice(0, MAX);
   uniformes.uNb.value = L.length;
   L.forEach((o, i) => {
     const d = o.source.distanceTo(o.centre);
-    const portee = Math.hypot(o.demiL, o.demiH) + 0.55;
+    const portee = Math.hypot(o.demiL, o.demiH) + marge;
     uniformes.uSource.value[i].set(o.source.x, o.source.y, o.source.z, o.lumiere * d * d);
     uniformes.uCentre.value[i].set(o.centre.x, o.centre.y, o.centre.z, Math.cos(Math.atan(portee / d)));
     uniformes.uDroite.value[i].set(o.droite.x, o.droite.y, o.droite.z, o.demiL);

@@ -43,6 +43,12 @@ _b.inputs['Emission Color'].default_value = (.93, .97, 1, 1)
 _b.inputs['Emission Strength'].default_value = 1.6
 
 
+def assombrir(hexa):
+    """Plafond, rails : la couleur de stuc du plan remplace le blanc pendant le calcul (salles obscures)."""
+    c = [(int(hexa[i:i + 2], 16) / 255) ** 2.2 for i in (1, 3, 5)]
+    STUC.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value = (*c, 1)
+
+
 def teinte_mur(nom):
     return matiere('mur_' + nom, TEINTES['murs'][nom]['rebond'])
 
@@ -341,6 +347,21 @@ def plafond_bandes(cx, l, p, h, a, b, n, intensite=1, w=.2):
             plan('puits', [(xa, ya, h), (xb, yb, h), (xb, yb, h + .2), (xa, ya, h + .2)], STUC, c)
         verre([(cx - a, y0, h + .2), (cx + a, y0, h + .2), (cx + a, y1, h + .2), (cx - a, y1, h + .2)])
         eclairer_jour((cx, c[1], h + .16), 2 * a - .04, 2 * w - .04, 4.6 * l * p / n * intensite, (1, .99, .975))
+
+
+def plafond_nuit(cx, l, p, h, intensite=1):
+    """Plafond fermé : une lueur bleutée très basse, pour deviner les volumes sans les éclairer."""
+    plan('plafond', [(cx - l / 2, -p / 2, h), (cx + l / 2, -p / 2, h), (cx + l / 2, p / 2, h), (cx - l / 2, p / 2, h)], STUC, (cx, 0, 1.7))
+    eclairer_jour((cx, 0, h - .05), l - 1, p - 1, 4.4 * l * p * intensite, (.80, .88, 1))
+
+
+def faisceau(x, y, h, rayon, force=1, couleur=(1, .80, .58)):
+    """Flaque de lumière au sol, aux bords fondus, qui tombe du plafond."""
+    l = bpy.data.lights.new('faisceau', 'SPOT')
+    l.spot_size, l.spot_blend, l.shadow_soft_size = 2 * math.atan(rayon / h), 1, .06
+    l.energy, l.color = 130 * h * h * force, couleur
+    o = objet('faisceau', l)
+    o.location = (x, y, h - .06)
 
 
 def verriere(cx, a, b, h, puits):

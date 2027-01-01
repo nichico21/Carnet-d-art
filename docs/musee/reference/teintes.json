@@ -6,11 +6,13 @@
     "bleu": { "nom": "Bleu ardoise", "couleur": "#5b6e84", "rebond": [0.10, 0.155, 0.23], "relief": 0.6, "rugosite": 0.88 },
     "bordeaux": { "nom": "Bordeaux", "couleur": "#80504f", "rebond": [0.235, 0.06, 0.065], "relief": 0.6, "rugosite": 0.88 },
     "blanc": { "nom": "Blanc", "couleur": "#e4e3df", "rebond": [0.84, 0.835, 0.81], "relief": 0.22, "rugosite": 0.92 },
-    "graphite": { "nom": "Graphite", "couleur": "#5a5c5f", "rebond": [0.10, 0.105, 0.11], "relief": 0.22, "rugosite": 0.92 }
+    "graphite": { "nom": "Graphite", "couleur": "#5a5c5f", "rebond": [0.10, 0.105, 0.11], "relief": 0.22, "rugosite": 0.92 },
+    "nuit": { "nom": "Bleu nuit", "couleur": "#4d5059", "rebond": [0.075, 0.081, 0.10], "relief": 0.3, "rugosite": 0.95 }
   },
   "sols": {
     "chene": { "nom": "Chêne brun", "couleur": "#ffffff", "rebond": [0.30, 0.19, 0.115] },
     "noyer": { "nom": "Noyer", "couleur": "#b39a8c", "rebond": [0.14, 0.066, 0.033] },
-    "beton": { "nom": "Béton poli", "couleur": "#ffffff", "rebond": [0.36, 0.355, 0.34], "images": "beton", "repetition": 0.5 }
+    "beton": { "nom": "Béton poli", "couleur": "#ffffff", "rebond": [0.36, 0.355, 0.34], "images": "beton", "repetition": 0.5 },
+    "beton-nuit": { "nom": "Béton noir satiné", "couleur": "#6f6f73", "rebond": [0.058, 0.058, 0.062], "images": "beton", "repetition": 0.5, "rugosite": 0.62, "brillance": 1.5 }
   }
 }

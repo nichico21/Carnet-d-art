@@ -26,6 +26,9 @@ def lire(nom):
         s.setdefault('cimaise', s['moulures'])
         s.setdefault('panneaux', {})
         s.setdefault('mobilier', [])
+        s.setdefault('faisceaux', [])
+        if s['plafond']['genre'] == 'nuit':
+            s['plafond'].update(longueur=0, largeur=0)
         for c in s.setdefault('cloisons', []):
             for k, v in dict(sens='x', epaisseur=.4, hauteur=s['hauteur'] - 1.4, rail=[1.4, 1.4]).items():
                 c.setdefault(k, v)
@@ -114,6 +117,8 @@ def construire(p):
     import math
     import modules as M
     sol = M.teinte_sol(p['sol'])
+    if 'eclairage' in p:
+        M.assombrir(p['stuc'])
     murs = {}
     for s in p['salles']:
         x0, x1, cx, l, d, h = s['x0'], s['x1'], s['cx'], s['longueur'], s['largeur'], s['hauteur']
@@ -129,6 +134,8 @@ def construire(p):
         o = s['plafond']
         if o['genre'] == 'bandes':
             M.plafond_bandes(cx, l, d, h, o['longueur'] / 2, o['largeur'] / 2, o['nombre'], o.get('intensite', 1))
+        elif o['genre'] == 'nuit':
+            M.plafond_nuit(cx, l, d, h, o.get('intensite', 1))
         else:
             M.plafond(cx, l, d, h, o['genre'], o['longueur'] / 2, o['largeur'] / 2, o.get('intensite', 1))
         if s['est']:
@@ -170,6 +177,8 @@ def construire(p):
                 px, py, rs = x + n[0] * (e + t) - cx, y + n[1] * (e + t), s['rail']['retrait']
                 if abs((l / 2 if n[0] else d / 2) - rs - abs(px if n[0] else py)) > .06:
                     M.barre((cx + px, py), long_, c['sens'], h)
+        for f in s['faisceaux']:
+            M.faisceau(cx + f['position'][0], -f['position'][1], h, f['rayon'], f.get('force', 1))
         for q in s['mobilier']:
             x, y = cx + q['position'][0], -q['position'][1]
             if q['type'] == 'banc':
@@ -187,7 +196,7 @@ def fiche(p, murs, obstacles, ech):
         zones.append(dict(nom=s['nom'], x=[s['x0'], s['x1']], z=[-s['largeur'] / 2, s['largeur'] / 2]))
         if s['est']:
             zones.append(dict(nom='Passage', passage=True, x=[s['x1'] - .5, s['x1'] + EPAISSEUR + .5], z=[-s['est']['rayon'], s['est']['rayon']]))
-    return dict(version=2, id=p['id'], nom=p['nom'], yeux=1.65, echelleLumiere=ech, sol=p['sol'], stuc=p.get('stuc', '#f0ece2'), depart=p['depart'],
+    return dict(version=2, id=p['id'], nom=p['nom'], **({'eclairage': p['eclairage']} if 'eclairage' in p else {}), yeux=1.65, echelleLumiere=ech, sol=p['sol'], stuc=p.get('stuc', '#f0ece2'), depart=p['depart'],
                 zones=zones, obstacles=[[round(v, 3) for v in o] for o in obstacles], murs=murs)
 
 

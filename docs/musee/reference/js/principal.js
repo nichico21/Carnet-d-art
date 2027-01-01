@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
-import { eclairer } from './lumiere.js';
+import { eclairer, reglerSalle } from './lumiere.js';
 import { creerReflet } from './reflet.js';
 import { chargerCadres } from './cadres.js';
 import { verifier, relire } from './scenographie.js';
@@ -44,7 +44,7 @@ function habiller(gltf, salle, teintes, lumiere) {
   const S = (o) => new THREE.MeshStandardMaterial(o), lisse = { sommets: salle.echelleLumiere }, platre = () => repeter(texture('matieres/platre_normale.webp'), 0.55);
   const carte = (o) => S({ ...o, lightMap: lumiere, lightMapIntensity: PLAFOND_LUM * Math.PI });
   const ts = teintes.sols[salle.sol], image = ts.images || 'parquet', auSol = (suite, couleur) => repeter(texture(`matieres/${image}${suite}.webp`, couleur), ts.repetition || 1);
-  sol = eclairer(carte({ color: ts.couleur, map: auSol('', true), normalMap: auSol('_normale'), roughnessMap: auSol('_rugosite'), roughness: 1 }), { reflet });
+  sol = eclairer(carte({ color: ts.couleur, map: auSol('', true), normalMap: auSol('_normale'), roughnessMap: auSol('_rugosite'), roughness: ts.rugosite || 1 }), { reflet, brillance: ts.brillance });
   const cuir = () => ({ normalMap: repeter(texture('matieres/cuir_normale.webp'), 1.6), roughnessMap: repeter(texture('matieres/cuir_rugosite.webp'), 1.6) });
   const marbre = (nom, rough) => { const f = (x) => { const t = texture(x); t.flipY = false; return t; }; const c = texture(`matieres/${nom}.webp`, true); c.flipY = false; return S({ map: c, normalMap: f(`matieres/${nom}_normale.webp`), roughness: rough }); };
   const stuc = salle.stuc || 0xf0ece2;
@@ -81,6 +81,7 @@ async function demarrer() {
   $('titre').textContent = fournie.titre;
   const lumiere = texture(`${ici}/lumiere.webp`, false, false); lumiere.flipY = false; lumiere.channel = 1;
   const [salle, teintes, gltf, cadres] = await Promise.all([json(`${ici}/salle.json`), json('teintes.json'), gl.loadAsync(`${ici}/salle.glb`), chargerCadres(texture)]);
+  reglerSalle(salle.eclairage); if (salle.eclairage?.fond) scene.background.set(salle.eclairage.fond);
   habiller(gltf, salle, teintes, lumiere);
   const brute = (Q.has('locale') && relire(salle.id)) || fournie;
   const { scenographie, soucis } = verifier(brute, salle, cadres); soucis.forEach((s) => console.warn('scénographie :', s));

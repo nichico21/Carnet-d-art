@@ -37,9 +37,10 @@ Positions `[x, z]` : depuis le centre de la salle, x vers l'est, z vers le sud.
 | `style` | `classique` (défaut : corniche, plinthe) ou `contemporain` (joint creux, murs nus) |
 | `moulures`, `cimaise`, `denticules` | `true` ou `false` ; par défaut : oui, comme `moulures`, non |
 | `panneaux` | par mur : un nombre, une liste de largeurs, ou `{ "largeurs": …, "ecart": 0.5 }` ; calculés seuls autour d'un passage |
-| `plafond` | `genre` `verriere` (deux pentes) `lumineux` (verre plat) ou `bandes` (`nombre` de fentes) ; `longueur`, `largeur`, `intensite` |
+| `plafond` | `genre` `verriere` (deux pentes) `lumineux` (verre plat), `bandes` (`nombre` de fentes) ou `nuit` (fermé, simple lueur) ; `longueur`, `largeur`, `intensite` |
 | `rail` | `retrait` du mur et `cotes` équipés |
 | `passage` | vers la salle suivante : `genre` `arche`, `porte` ou `baie` (sans encadrement), `rayon` (demi-largeur), `naissance` (hauteur des montants) |
+| `faisceaux` | flaques de lumière au sol : `position`, `rayon`, `force` |
 | `cloisons` | murs libres : `position`, `longueur`, `hauteur`, `epaisseur`, `sens`, `rail` (retrait de chaque face) ; murs nommés `salle-cloison1-nord`… |
 | `mobilier` | `banc` (`places` 1 à 3, `sens` x ou z) ; `banc_bois` (`longueur`, `sens`) ; `socle` (`sculpture`, `hauteur`, `angle`) |
 
@@ -63,3 +64,12 @@ Adresse : `?salle=nom` ouvre une salle, `?scenographie=nom` un accrochage préci
 
 Sculptures `marble_bust_01`, `horse_statue_01`, images `brown_leather`, `painted_plaster_wall`, `oak_veneer_01` : Poly Haven, CC0.
 Images des œuvres : Wikimedia Commons, peintures du domaine public. Le reste est produit par ces scripts.
+
+## Salles obscures
+
+Un plan peut porter `eclairage` (voir `plans/nocturne.json`) ; `stuc` devient alors la couleur du plafond pendant le calcul aussi.
+
+- `marge` : débord du projecteur autour de l'œuvre, en mètres (0,55 ailleurs) ;
+- `halo` : force de la lueur derrière les cadres ;
+- `objets` : lumière reçue par les cadres, cartels et projecteurs (1 ailleurs) ;
+- `fond` : couleur derrière la salle.

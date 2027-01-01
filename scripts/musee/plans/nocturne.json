@@ -1,0 +1,164 @@
+{
+ "id": "nocturne",
+ "nom": "Nocturne",
+ "sol": "beton-nuit",
+ "stuc": "#3b3d44",
+ "eclairage": {
+  "marge": 0.3,
+  "halo": 2.6,
+  "objets": 0.45,
+  "fond": "#05060a"
+ },
+ "depart": {
+  "x": -7.2,
+  "z": 0,
+  "cap": -90
+ },
+ "salles": [
+  {
+   "id": "nef",
+   "nom": "La nef",
+   "style": "contemporain",
+   "longueur": 16,
+   "largeur": 10,
+   "hauteur": 4.6,
+   "mur": "nuit",
+   "plafond": {
+    "genre": "nuit"
+   },
+   "rail": {
+    "retrait": 1.5,
+    "cotes": [
+     "nord",
+     "sud"
+    ]
+   },
+   "cloisons": [
+    {
+     "position": [
+      -3,
+      -3.3
+     ],
+     "longueur": 3.4,
+     "hauteur": 3.4,
+     "epaisseur": 0.3,
+     "sens": "z",
+     "rail": [
+      1.4,
+      1.4
+     ]
+    },
+    {
+     "position": [
+      -3,
+      3.3
+     ],
+     "longueur": 3.4,
+     "hauteur": 3.4,
+     "epaisseur": 0.3,
+     "sens": "z",
+     "rail": [
+      1.4,
+      1.4
+     ]
+    },
+    {
+     "position": [
+      3,
+      -3.3
+     ],
+     "longueur": 3.4,
+     "hauteur": 3.4,
+     "epaisseur": 0.3,
+     "sens": "z",
+     "rail": [
+      1.4,
+      1.4
+     ]
+    },
+    {
+     "position": [
+      3,
+      3.3
+     ],
+     "longueur": 3.4,
+     "hauteur": 3.4,
+     "epaisseur": 0.3,
+     "sens": "z",
+     "rail": [
+      1.4,
+      1.4
+     ]
+    }
+   ],
+   "faisceaux": [
+    {
+     "position": [
+      -5.4,
+      0
+     ],
+     "rayon": 1.5
+    },
+    {
+     "position": [
+      0,
+      0
+     ],
+     "rayon": 1.5
+    },
+    {
+     "position": [
+      5.4,
+      0
+     ],
+     "rayon": 1.5
+    }
+   ],
+   "passage": {
+    "genre": "baie",
+    "rayon": 1.3,
+    "naissance": 3.1
+   }
+  },
+  {
+   "id": "chambre",
+   "nom": "La chambre étoilée",
+   "style": "contemporain",
+   "longueur": 6,
+   "largeur": 7,
+   "hauteur": 4.6,
+   "mur": "nuit",
+   "plafond": {
+    "genre": "nuit",
+    "intensite": 0.8
+   },
+   "rail": {
+    "retrait": 1.5,
+    "cotes": [
+     "est"
+    ]
+   },
+   "faisceaux": [
+    {
+     "position": [
+      -0.3,
+      0
+     ],
+     "rayon": 1.5,
+     "force": 0.8
+    }
+   ],
+   "mobilier": [
+    {
+     "type": "banc_bois",
+     "position": [
+      -0.3,
+      0
+     ],
+     "sens": "z",
+     "longueur": 1.7
+    }
+   ]
+  }
+ ]
+}

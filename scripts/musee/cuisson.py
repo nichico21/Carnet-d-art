@@ -270,5 +270,6 @@ def cuire(sortie, N, spp, murs=True):
         if 'sculpture' in o:
             q[:, 7] = 1 - q[:, 7]
         G.setdefault('d_' + o.data.materials[0].name, ([], [('POSITION', 3), ('NORMAL', 3), ('TEXCOORD_0', 2), ('_LUM', 3)]))[0].append((q, t))
-    G['verre'] = ([tableau(o.data) for o in verres], [('POSITION', 3), ('NORMAL', 3), ('TEXCOORD_0', 2)])
+    if verres:
+        G['verre'] = ([tableau(o.data) for o in verres], [('POSITION', 3), ('NORMAL', 3), ('TEXCOORD_0', 2)])
     ecrire_glb(os.path.join(sortie, 'salle.glb'), G)

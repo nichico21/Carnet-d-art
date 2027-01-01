@@ -83,11 +83,13 @@ export function eclairer(m, options = {}) {
       #ifdef REFLET
       {
         vec2 e = vRefl.xy / vRefl.w + nMonde.xz * 0.35;
-        float lod = 1.6 + roughnessFactor * 3.2; vec2 t = vec2(0.0035, 0.007) * (0.4 + roughnessFactor * 2.0);
+        float cosv = max(dot(vec3(0.0, 1.0, 0.0), vueM), 0.0);
+        float pres = smoothstep(0.35, 0.8, cosv);   // à ses pieds, le reflet est plus diffus
+        float lod = 1.6 + roughnessFactor * 3.2 + pres * 1.6; vec2 t = vec2(0.0035, 0.007) * (0.4 + roughnessFactor * 2.0) * (1.0 + pres * 5.0);
         vec3 r = textureLod(uReflet, e, lod).rgb * 0.36;
         r += (textureLod(uReflet, e + vec2(t.x, t.y), lod).rgb + textureLod(uReflet, e + vec2(-t.x, t.y), lod).rgb
             + textureLod(uReflet, e + vec2(t.x, -t.y), lod).rgb + textureLod(uReflet, e - t, lod).rgb) * 0.16;
-        float cosv = max(dot(vec3(0.0, 1.0, 0.0), vueM), 0.0);
+        float pic = max(r.r, max(r.g, r.b)); r *= min(1.0, (0.75 + 0.25 * min(pic, 2.5)) / max(pic, 0.001) * step(1.0, pic) + step(pic, 1.0));   // la verrière ne voile pas le bois
         float F = 0.035 + 0.62 * pow(1.0 - cosv, 4.0) * (1.0 - roughnessFactor * 0.9);
         reflectedLight.indirectSpecular = r * F * mix(0.35, 1.0, clarte);
       }

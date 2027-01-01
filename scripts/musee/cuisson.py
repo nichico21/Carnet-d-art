@@ -253,7 +253,7 @@ def cuire(sortie, N, spp, murs=True):
     S.cycles.samples = spp
     S.render.bake.use_pass_color = False
     if murs:                              # « details » garde la lumière des murs déjà calculée
-        bpy.ops.object.bake(type='DIFFUSE', pass_filter={'DIRECT', 'INDIRECT'}, margin=5, use_clear=True)
+        bpy.ops.object.bake(type='DIFFUSE', pass_filter={'DIRECT', 'INDIRECT'}, margin=0, use_clear=True)   # le vide entre les murs guide debruiter.py, qui le comble
         a = np.empty(N * N * 4, np.float32)
         im.pixels.foreach_get(a)
         np.save(os.path.join(sortie, 'lumiere.npy'), a.reshape(N, N, 4)[::-1, :, :3].astype(np.float16))

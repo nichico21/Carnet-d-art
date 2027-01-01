@@ -30,7 +30,8 @@ def lisser(b, p, s):
     return f(b * p[..., None]) / np.maximum(f(p.astype('float32')), 1e-6)[..., None]
 
 
-b = combler(a, plein, 24)
+# on comble avec une valeur déjà lissée : étiré, le grain du bord ferait des stries
+b = np.where(plein[..., None], a, combler(lisser(a, plein, 4), plein, 24)).astype('float32')
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 S = bpy.context.scene

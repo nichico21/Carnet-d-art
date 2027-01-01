@@ -1,0 +1,115 @@
+{
+ "version": 1,
+ "salle": "nocturne",
+ "titre": "Nuits et lumières",
+ "oeuvres": [
+  {
+   "id": "Q1423223",
+   "mur": "nef-cloison1-ouest",
+   "x": 0,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.55,
+   "largeur": 0.71,
+   "cadre": "noir-fin",
+   "lumiere": 1.3,
+   "image": "oeuvres/Q1423223.webp"
+  },
+  {
+   "id": "Q589002",
+   "mur": "nef-cloison2-ouest",
+   "x": 0,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.683,
+   "largeur": 0.512,
+   "cadre": "noir-fin",
+   "lumiere": 1.3,
+   "image": "oeuvres/Q589002.webp"
+  },
+  {
+   "id": "Q1025704",
+   "mur": "nef-cloison3-ouest",
+   "x": 0,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.807,
+   "largeur": 0.653,
+   "cadre": "noir-fin",
+   "lumiere": 1.3,
+   "image": "oeuvres/Q1025704.webp"
+  },
+  {
+   "id": "Q28541859",
+   "mur": "nef-cloison4-ouest",
+   "x": 0,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.543,
+   "largeur": 0.762,
+   "cadre": "noir-fin",
+   "lumiere": 1.3,
+   "image": "oeuvres/Q28541859.webp"
+  },
+  {
+   "id": "Q1070896",
+   "mur": "nef-nord",
+   "x": 0,
+   "y": 1.75,
+   "rotation": 0,
+   "hauteur": 2.21,
+   "largeur": 3.32,
+   "cadre": "noir-fin",
+   "lumiere": 1.3,
+   "image": "oeuvres/Q1070896.webp"
+  },
+  {
+   "id": "Q1464531",
+   "mur": "chambre-est",
+   "x": 0,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.72,
+   "largeur": 0.921,
+   "cadre": "noir-fin",
+   "lumiere": 1.3,
+   "image": "oeuvres/Q1464531.webp"
+  },
+  {
+   "id": "Q27410621",
+   "mur": "nef-nord",
+   "x": -5.6,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.87,
+   "largeur": 0.867,
+   "cadre": "noir-fin",
+   "lumiere": 1.3,
+   "image": "oeuvres/Q27410621.webp"
+  },
+  {
+   "id": "Q17494536",
+   "mur": "nef-sud",
+   "x": -5.6,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.99,
+   "largeur": 1.035,
+   "cadre": "noir-fin",
+   "lumiere": 1.3,
+   "image": "oeuvres/Q17494536.webp"
+  },
+  {
+   "id": "Q5930190",
+   "mur": "nef-nord",
+   "x": 5.6,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.92,
+   "largeur": 0.73,
+   "cadre": "noir-fin",
+   "lumiere": 1.3,
+   "image": "oeuvres/Q5930190.webp"
+  }
+ ]
+}

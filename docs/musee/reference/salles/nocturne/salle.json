@@ -1,0 +1,468 @@
+{
+ "version": 2,
+ "id": "nocturne",
+ "nom": "Nocturne",
+ "eclairage": {
+  "marge": 0.3,
+  "halo": 2.6,
+  "objets": 0.45,
+  "fond": "#05060a"
+ },
+ "yeux": 1.65,
+ "echelleLumiere": 8.0,
+ "sol": "beton-nuit",
+ "stuc": "#3b3d44",
+ "depart": {
+  "x": -7.2,
+  "z": 0,
+  "cap": -90
+ },
+ "zones": [
+  {
+   "nom": "La nef",
+   "x": [
+    -8.0,
+    8.0
+   ],
+   "z": [
+    -5.0,
+    5.0
+   ]
+  },
+  {
+   "nom": "Passage",
+   "passage": true,
+   "x": [
+    7.5,
+    9.1
+   ],
+   "z": [
+    -1.3,
+    1.3
+   ]
+  },
+  {
+   "nom": "La chambre étoilée",
+   "x": [
+    8.6,
+    14.6
+   ],
+   "z": [
+    -3.5,
+    3.5
+   ]
+  }
+ ],
+ "obstacles": [
+  [
+   -3.15,
+   -5.0,
+   -2.85,
+   -1.6
+  ],
+  [
+   -3.15,
+   1.6,
+   -2.85,
+   5.0
+  ],
+  [
+   2.85,
+   -5.0,
+   3.15,
+   -1.6
+  ],
+  [
+   2.85,
+   1.6,
+   3.15,
+   5.0
+  ],
+  [
+   11.07,
+   -0.85,
+   11.53,
+   0.85
+  ]
+ ],
+ "murs": {
+  "nef-nord": {
+   "salle": "nef",
+   "origine": [
+    0.0,
+    0,
+    -5.0
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 16,
+   "hauteur": 4.6,
+   "plafond": 4.6,
+   "rail": 1.5,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.25
+   ],
+   "ouvertures": []
+  },
+  "nef-sud": {
+   "salle": "nef",
+   "origine": [
+    0.0,
+    0,
+    5.0
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 16,
+   "hauteur": 4.6,
+   "plafond": 4.6,
+   "rail": 1.5,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.25
+   ],
+   "ouvertures": []
+  },
+  "nef-ouest": {
+   "salle": "nef",
+   "origine": [
+    -8.0,
+    0,
+    0
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 10,
+   "hauteur": 4.6,
+   "plafond": 4.6,
+   "rail": 1.5,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.25
+   ],
+   "ouvertures": []
+  },
+  "nef-est": {
+   "salle": "nef",
+   "origine": [
+    8.0,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 10,
+   "hauteur": 4.6,
+   "plafond": 4.6,
+   "rail": 1.5,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.25
+   ],
+   "ouvertures": [
+    {
+     "x": 0,
+     "largeur": 2.98
+    }
+   ]
+  },
+  "nef-cloison1-est": {
+   "salle": "nef",
+   "origine": [
+    -2.85,
+    0,
+    -3.3
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 3.4,
+   "hauteur": 3.4,
+   "plafond": 4.6,
+   "rail": 1.4,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.2
+   ],
+   "ouvertures": []
+  },
+  "nef-cloison1-ouest": {
+   "salle": "nef",
+   "origine": [
+    -3.15,
+    0,
+    -3.3
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 3.4,
+   "hauteur": 3.4,
+   "plafond": 4.6,
+   "rail": 1.4,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.2
+   ],
+   "ouvertures": []
+  },
+  "nef-cloison2-est": {
+   "salle": "nef",
+   "origine": [
+    -2.85,
+    0,
+    3.3
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 3.4,
+   "hauteur": 3.4,
+   "plafond": 4.6,
+   "rail": 1.4,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.2
+   ],
+   "ouvertures": []
+  },
+  "nef-cloison2-ouest": {
+   "salle": "nef",
+   "origine": [
+    -3.15,
+    0,
+    3.3
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 3.4,
+   "hauteur": 3.4,
+   "plafond": 4.6,
+   "rail": 1.4,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.2
+   ],
+   "ouvertures": []
+  },
+  "nef-cloison3-est": {
+   "salle": "nef",
+   "origine": [
+    3.15,
+    0,
+    -3.3
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 3.4,
+   "hauteur": 3.4,
+   "plafond": 4.6,
+   "rail": 1.4,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.2
+   ],
+   "ouvertures": []
+  },
+  "nef-cloison3-ouest": {
+   "salle": "nef",
+   "origine": [
+    2.85,
+    0,
+    -3.3
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 3.4,
+   "hauteur": 3.4,
+   "plafond": 4.6,
+   "rail": 1.4,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.2
+   ],
+   "ouvertures": []
+  },
+  "nef-cloison4-est": {
+   "salle": "nef",
+   "origine": [
+    3.15,
+    0,
+    3.3
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 3.4,
+   "hauteur": 3.4,
+   "plafond": 4.6,
+   "rail": 1.4,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.2
+   ],
+   "ouvertures": []
+  },
+  "nef-cloison4-ouest": {
+   "salle": "nef",
+   "origine": [
+    2.85,
+    0,
+    3.3
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 3.4,
+   "hauteur": 3.4,
+   "plafond": 4.6,
+   "rail": 1.4,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.2
+   ],
+   "ouvertures": []
+  },
+  "chambre-nord": {
+   "salle": "chambre",
+   "origine": [
+    11.6,
+    0,
+    -3.5
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 6,
+   "hauteur": 4.6,
+   "plafond": 4.6,
+   "rail": 1.5,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.25
+   ],
+   "ouvertures": []
+  },
+  "chambre-sud": {
+   "salle": "chambre",
+   "origine": [
+    11.6,
+    0,
+    3.5
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 6,
+   "hauteur": 4.6,
+   "plafond": 4.6,
+   "rail": 1.5,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.25
+   ],
+   "ouvertures": []
+  },
+  "chambre-ouest": {
+   "salle": "chambre",
+   "origine": [
+    8.6,
+    0,
+    0
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 7,
+   "hauteur": 4.6,
+   "plafond": 4.6,
+   "rail": 1.5,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.25
+   ],
+   "ouvertures": [
+    {
+     "x": 0,
+     "largeur": 2.98
+    }
+   ]
+  },
+  "chambre-est": {
+   "salle": "chambre",
+   "origine": [
+    14.6,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 7,
+   "hauteur": 4.6,
+   "plafond": 4.6,
+   "rail": 1.5,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.25
+   ],
+   "ouvertures": []
+  }
+ }
+}

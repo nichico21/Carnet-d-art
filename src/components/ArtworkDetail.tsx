@@ -12,6 +12,7 @@ import { Artiste } from '../types/artiste';
 import { Artwork } from '../types/artwork';
 import { Musee } from '../types/musee';
 import { ContenuVeille } from '../types/veille';
+import { Publication } from '../publications/publications';
 import { champ, trouverFiche } from '../oeuvres/liens';
 import { demanderFiltreCatalogue } from '../store/filtreCatalogue';
 import { useCarnet } from '../store/CarnetContext';
@@ -19,6 +20,7 @@ import { CustomTabBar } from '../navigation/CustomTabBar';
 import { colors } from '../theme/colors';
 import { fonts } from '../theme/typography';
 import { OngletsFiche } from './OngletsFiche';
+import { PublicationsModal } from './publications/GrillePublications';
 import { ZoomableImage } from './ZoomableImage';
 import { ContenuDetail } from './veille/ContenuDetail';
 import { LigneIdentite } from './oeuvre/Avatar';
@@ -66,6 +68,7 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
   const [artisteOuvert, setArtisteOuvert] = useState<Artiste | null>(null);
   const [museeOuvert, setMuseeOuvert] = useState<Musee | null>(null);
   const [oeuvreLiee, setOeuvreLiee] = useState<Artwork | null>(null);
+  const [publications, setPublications] = useState<Publication[] | null>(null);
   const [contenuOuvert, setContenuOuvert] = useState<ContenuVeille | null>(null);
     const [rangement, setRangement] = useState(false);
   const { collections } = useCollections();  
@@ -139,6 +142,7 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
     setMuseeOuvert(null);
     setOeuvreLiee(null);
         setContenuOuvert(null);
+    setPublications(null);
     setRangement(false);
     defileur.current?.scrollTo({ y: 0, animated: false });
   }, [idOeuvre]);
@@ -209,7 +213,7 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
       case 'Œuvres liées':
         return <OeuvresLieesVolet key={a.id} artwork={a} onOuvrir={setOeuvreLiee} onToucherRangee={() => (zoneHorizontale.current = true)} />;
       case 'Contenu lié':
-        return <ContenuLieVolet artwork={a} onOuvrir={ouvrirContenu} />;
+        return <ContenuLieVolet key={a.id} artwork={a} onOuvrir={ouvrirContenu} onOuvrirPublications={setPublications} onToucherRangee={() => (zoneHorizontale.current = true)} />;
       default:
         return <BoutiqueVolet artwork={a} onOuvrir={() => onOuvrirBoutique(a.id)} />;
     }
@@ -251,6 +255,7 @@ export function ArtworkDetail({ artwork, onClose, note, onChangeNote, favori, on
             onNavigateTab={onNavigateTab}
             onOuvrirBoutique={onOuvrirBoutique}
           />
+          <PublicationsModal publications={publications} onClose={() => setPublications(null)} />
           <ContenuDetail contenu={contenuOuvert} onClose={() => setContenuOuvert(null)} />
                       <RangerDansCollection visible={rangement} idOeuvre={artwork.id} onFermer={() => setRangement(false)} />
         </View>

@@ -1,6 +1,10 @@
 import React, { useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import { indexerOeuvres } from '../../artistes/artistes';
+import { MODE_DEMO, publicationsDemo } from '../../demo/actualites';
+import { Publication } from '../../publications/publications';
+import { GrillePublications } from '../publications/GrillePublications';
 import { ARTWORKS } from '../../data/artworks.generated';
 import { CONTENUS_VEILLE } from '../../data/veille.generated';
 import { Artwork } from '../../types/artwork';
@@ -45,10 +49,7 @@ export function OeuvresLieesVolet({ artwork, onOuvrir, onToucherRangee }: { artw
         {SOUS_ONGLETS_LIEES.map((s) => {
           const on = s.cle === actif.cle;
           return (
-            <Pressable key={s.cle} onPress={() => setChoix(s.cle)} style={[styles.pastille, on && styles.pastilleActive]} accessibilityRole="tab" accessibilityState={{ selected: on }}>
-              <Text style={[styles.pastilleTexte, on && styles.pastilleTexteActif]}>{s.titre}</Text>
-              <Text style={[styles.pastilleNombre, on && styles.pastilleTexteActif]}>{listes[s.cle].length}</Text>
-            </Pressable>
+            <Pastille key={s.cle} titre={s.titre} nombre={listes[s.cle].length} active={on} onPress={() => setChoix(s.cle)} />
           );
         })}
       </ScrollView>
@@ -60,6 +61,16 @@ export function OeuvresLieesVolet({ artwork, onOuvrir, onToucherRangee }: { artw
         </View>
       )}
     </View>
+  );
+}
+
+/** Un sous-onglet : son titre et le nombre d'éléments qu'il contient. */
+function Pastille({ titre, nombre, active, onPress }: { titre: string; nombre: number; active: boolean; onPress: () => void }) {
+  return (
+    <Pressable onPress={onPress} style={[styles.pastille, active && styles.pastilleActive]} accessibilityRole="tab" accessibilityState={{ selected: active }}>
+      <Text style={[styles.pastilleTexte, active && styles.pastilleTexteActif]}>{titre}</Text>
+      <Text style={[styles.pastilleNombre, active && styles.pastilleTexteActif]}>{nombre}</Text>
+    </Pressable>
   );
 }
 
@@ -77,8 +88,13 @@ function GroupeOeuvres({ titre, liste, largeur, onOuvrir }: { titre: string; lis
 
 // ───────────────────────────── Contenu lié ─────────────────────────────
 
-/** Les contenus de la Veille qui citent l'œuvre, puis ceux qui parlent de son artiste, puis de son mouvement. */
-export function ContenuLieVolet({ artwork, onOuvrir }: { artwork: Artwork; onOuvrir: (contenu: ContenuVeille) => void }) {
+/**
+ * Deux sous-onglets : « Contenu natif », les publications des utilisateurs de Carnet d'art sur l'œuvre (fictives pour l'instant), et
+ * « Contenu externe », les contenus de la Veille qui citent l'œuvre, puis ceux sur son artiste, puis sur son mouvement.
+ */
+export function ContenuLieVolet({ artwork, onOuvrir, onOuvrirPublications, onToucherRangee }: { artwork: Artwork; onOuvrir: (contenu: ContenuVeille) => void; onOuvrirPublications: (publications: Publication[]) => void; onToucherRangee?: () => void }) {
+  const [externe, setExterne] = useState(false);
+  const natives = useMemo(() => (MODE_DEMO ? publicationsDemo(artwork, indexerOeuvres(ARTWORKS)) : []), [artwork]);
   const lies = useMemo(() => contenusLies(artwork, CONTENUS_VEILLE), [artwork]);
   const groupes = [
     { cle: 'directs', titre: 'Lié à cette œuvre', liste: lies.directs },
@@ -86,7 +102,33 @@ export function ContenuLieVolet({ artwork, onOuvrir }: { artwork: Artwork; onOuv
     { cle: 'mouvement', titre: 'Sur le mouvement', liste: lies.mouvement },
   ].filter((g) => g.liste.length > 0);
 
-  if (groupes.length === 0) return <Text style={styles.vide}>Aucun contenu lié pour l'instant.</Text>;
+  const nbExternes = groupes.reduce((n, g) => n + g.liste.length, 0);
+
+  return (
+    <View>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} onTouchStart={onToucherRangee} contentContainerStyle={styles.pastilles}>
+        <Pastille titre="Contenu natif" nombre={natives.length} active={!externe} onPress={() => setExterne(false)} />
+        <Pastille titre="Contenu externe" nombre={nbExternes} active={externe} onPress={() => setExterne(true)} />
+      </ScrollView>
+      {externe ? (
+        nbExternes === 0 ? (
+          <Text style={styles.vide}>Aucun article, podcast ou documentaire lié pour l'instant.</Text>
+        ) : (
+          <GroupesExternes groupes={groupes} onOuvrir={onOuvrir} />
+        )
+      ) : natives.length === 0 ? (
+        <Text style={styles.vide}>Aucune publication sur cette œuvre pour l'instant.</Text>
+      ) : (
+        <View style={styles.natif}>
+          <GrillePublications publications={natives} onOuvrir={onOuvrirPublications} />
+          <Text style={styles.mentionDemo}>Aperçu : ces publications et ces personnes sont fictives.</Text>
+        </View>
+      )}
+    </View>
+  );
+}
+
+function GroupesExternes({ groupes, onOuvrir }: { groupes: { cle: string; titre: string; liste: ContenuVeille[] }[]; onOuvrir: (contenu: ContenuVeille) => void }) {
   return (
     <View style={styles.volet}>
       {groupes.map((g) => (
@@ -130,6 +172,8 @@ export function InvitationBoutique({ description, onOuvrir }: { description: str
 const styles = StyleSheet.create({
   volet: { paddingHorizontal: MARGE, paddingTop: 8 },
   vide: { paddingHorizontal: MARGE, paddingTop: 8, fontFamily: fonts.ui, fontSize: 15, lineHeight: 22, color: colors.textSecondary },
+  natif: { marginTop: 10 },
+  mentionDemo: { paddingHorizontal: MARGE, paddingTop: 12, fontFamily: fonts.ui, fontSize: 13, color: colors.textSecondary },
   groupe: { marginTop: 18 },
   groupeLiees: { marginTop: 10 },
   pastilles: { paddingHorizontal: MARGE, paddingTop: 14, paddingBottom: 6, gap: 8 },

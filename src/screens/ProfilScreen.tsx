@@ -172,7 +172,7 @@ export function ProfilScreen() {
 
                     {onglet === 'actualites' ? (
             <View style={styles.apercu}>
-              <ActualitesProfil visites={visites} onOuvrirOeuvre={setOeuvreOuverte} onOuvrirVisite={setVisiteOuverte} />
+              <ActualitesProfil visites={visites} onOuvrirVisite={setVisiteOuverte} />
             </View>
           ) : null}
 

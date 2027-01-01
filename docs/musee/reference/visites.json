@@ -13,5 +13,10 @@
   "salle": "grande-enfilade",
   "nom": "Grande enfilade",
   "scenographie": "promenade"
+ },
+ {
+  "salle": "galerie-contemporaine",
+  "nom": "Galerie contemporaine",
+  "scenographie": "couleur"
  }
 ]

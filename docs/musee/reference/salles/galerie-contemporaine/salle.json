@@ -1,0 +1,312 @@
+{
+ "version": 2,
+ "id": "galerie-contemporaine",
+ "nom": "Galerie contemporaine",
+ "yeux": 1.65,
+ "echelleLumiere": 8.0,
+ "sol": "beton",
+ "stuc": "#f1f0ed",
+ "depart": {
+  "x": -5.6,
+  "z": 0.2,
+  "cap": -84
+ },
+ "zones": [
+  {
+   "nom": "Salle blanche",
+   "x": [
+    -6.5,
+    6.5
+   ],
+   "z": [
+    -5.0,
+    5.0
+   ]
+  },
+  {
+   "nom": "Passage",
+   "passage": true,
+   "x": [
+    6.0,
+    7.6
+   ],
+   "z": [
+    -1.9,
+    1.9
+   ]
+  },
+  {
+   "nom": "Salle graphite",
+   "x": [
+    7.1,
+    13.6
+   ],
+   "z": [
+    -4.0,
+    4.0
+   ]
+  }
+ ],
+ "obstacles": [
+  [
+   -1.8,
+   1.8,
+   2.6,
+   2.2
+  ],
+  [
+   -0.55,
+   -1.83,
+   1.35,
+   -1.37
+  ],
+  [
+   9.52,
+   -0.95,
+   9.98,
+   0.95
+  ]
+ ],
+ "murs": {
+  "blanche-nord": {
+   "salle": "blanche",
+   "origine": [
+    0.0,
+    0,
+    -5.0
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 13,
+   "hauteur": 4.8,
+   "plafond": 4.8,
+   "rail": 1.75,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.45
+   ],
+   "ouvertures": []
+  },
+  "blanche-sud": {
+   "salle": "blanche",
+   "origine": [
+    0.0,
+    0,
+    5.0
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 13,
+   "hauteur": 4.8,
+   "plafond": 4.8,
+   "rail": 1.75,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.45
+   ],
+   "ouvertures": []
+  },
+  "blanche-ouest": {
+   "salle": "blanche",
+   "origine": [
+    -6.5,
+    0,
+    0
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 10,
+   "hauteur": 4.8,
+   "plafond": 4.8,
+   "rail": 1.75,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.45
+   ],
+   "ouvertures": []
+  },
+  "blanche-est": {
+   "salle": "blanche",
+   "origine": [
+    6.5,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 10,
+   "hauteur": 4.8,
+   "plafond": 4.8,
+   "rail": 1.75,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.45
+   ],
+   "ouvertures": [
+    {
+     "x": 0,
+     "largeur": 4.18
+    }
+   ]
+  },
+  "blanche-cloison1-nord": {
+   "salle": "blanche",
+   "origine": [
+    0.4,
+    0,
+    1.8
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 4.4,
+   "hauteur": 3.3,
+   "plafond": 4.8,
+   "rail": 1.4,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.1
+   ],
+   "ouvertures": []
+  },
+  "blanche-cloison1-sud": {
+   "salle": "blanche",
+   "origine": [
+    0.4,
+    0,
+    2.2
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 4.4,
+   "hauteur": 3.3,
+   "plafond": 4.8,
+   "rail": 1.05,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    3.1
+   ],
+   "ouvertures": []
+  },
+  "graphite-nord": {
+   "salle": "graphite",
+   "origine": [
+    10.35,
+    0,
+    -4.0
+   ],
+   "normale": [
+    0,
+    0,
+    1
+   ],
+   "longueur": 6.5,
+   "hauteur": 4.8,
+   "plafond": 4.8,
+   "rail": 1.6,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.45
+   ],
+   "ouvertures": []
+  },
+  "graphite-sud": {
+   "salle": "graphite",
+   "origine": [
+    10.35,
+    0,
+    4.0
+   ],
+   "normale": [
+    0,
+    0,
+    -1
+   ],
+   "longueur": 6.5,
+   "hauteur": 4.8,
+   "plafond": 4.8,
+   "rail": 1.6,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.45
+   ],
+   "ouvertures": []
+  },
+  "graphite-ouest": {
+   "salle": "graphite",
+   "origine": [
+    7.1,
+    0,
+    0
+   ],
+   "normale": [
+    1,
+    0,
+    0
+   ],
+   "longueur": 8,
+   "hauteur": 4.8,
+   "plafond": 4.8,
+   "rail": 1.6,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.45
+   ],
+   "ouvertures": [
+    {
+     "x": 0,
+     "largeur": 4.18
+    }
+   ]
+  },
+  "graphite-est": {
+   "salle": "graphite",
+   "origine": [
+    13.6,
+    0,
+    0
+   ],
+   "normale": [
+    -1,
+    0,
+    0
+   ],
+   "longueur": 8,
+   "hauteur": 4.8,
+   "plafond": 4.8,
+   "rail": 1.6,
+   "panneaux": [],
+   "accroche": [
+    0.2,
+    4.45
+   ],
+   "ouvertures": []
+  }
+ }
+}

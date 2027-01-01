@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "salle": "galerie-contemporaine",
+ "titre": "La couleur prend le large",
+ "oeuvres": [
+  {
+   "id": "Q18705520",
+   "mur": "blanche-nord",
+   "x": -4.1,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 1.05,
+   "largeur": 0.98,
+   "cadre": "caisse-chene",
+   "lumiere": 1,
+   "image": "oeuvres/Q18705520.webp"
+  },
+  {
+   "id": "Q18705525",
+   "mur": "blanche-nord",
+   "x": 0,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 1.28,
+   "largeur": 2.015,
+   "cadre": "noir-fin",
+   "lumiere": 1,
+   "image": "oeuvres/Q18705525.webp"
+  },
+  {
+   "id": "Q18709472",
+   "mur": "blanche-nord",
+   "x": 4.1,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 0.987,
+   "largeur": 0.956,
+   "cadre": "caisse-chene",
+   "lumiere": 1,
+   "image": "oeuvres/Q18709472.webp"
+  },
+  {
+   "id": "Q1218349",
+   "mur": "blanche-sud",
+   "x": 0,
+   "y": 1.6,
+   "rotation": 0,
+   "hauteur": 1.405,
+   "largeur": 1.892,
+   "cadre": "caisse-blanche",
+   "lumiere": 1,
+   "image": "oeuvres/Q1218349.webp"
+  },
+  {
+   "id": "Q105009168",
+   "mur": "graphite-est",
+   "x": 0,
+   "y": 2.0,
+   "rotation": 0,
+   "hauteur": 3.28,
+   "largeur": 2.4,
+   "cadre": "noir-fin",
+   "lumiere": 1,
+   "image": "oeuvres/Q105009168.webp"
+  }
+ ]
+}

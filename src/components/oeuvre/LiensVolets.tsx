@@ -1,9 +1,10 @@
 import React, { useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { indexerOeuvres } from '../../artistes/artistes';
 import { MODE_DEMO, publicationsDemo } from '../../demo/actualites';
 import { Publication } from '../../publications/publications';
+import { OngletsFiche } from '../OngletsFiche';
 import { GrillePublications } from '../publications/GrillePublications';
 import { ARTWORKS } from '../../data/artworks.generated';
 import { CONTENUS_VEILLE } from '../../data/veille.generated';
@@ -33,26 +34,27 @@ const SOUS_ONGLETS_LIEES = [
   { cle: 'theme', titre: 'De mêmes thèmes', vide: "Pas d'œuvre aux thèmes proches pour l'instant (ou thèmes pas encore définis)." },
 ] as const;
 type CleLiees = (typeof SOUS_ONGLETS_LIEES)[number]['cle'];
+type TitreLiees = (typeof SOUS_ONGLETS_LIEES)[number]['titre'];
 
 export function OeuvresLieesVolet({ artwork, onOuvrir, onToucherRangee }: { artwork: Artwork; onOuvrir: (oeuvre: Artwork) => void; onToucherRangee?: () => void }) {
   const { width } = useWindowDimensions();
   const liees = useMemo(() => oeuvresLiees(artwork, ARTWORKS), [artwork]);
   const listes: Record<CleLiees, Artwork[]> = { artiste: liees.memeArtiste, mouvement: liees.memeMouvement, theme: liees.memeTheme };
-  const premier = (SOUS_ONGLETS_LIEES.find((s) => listes[s.cle].length > 0) ?? SOUS_ONGLETS_LIEES[0]).cle;
-  const [choix, setChoix] = useState<CleLiees>(premier);
+  const premierOnglet = SOUS_ONGLETS_LIEES.find((s) => listes[s.cle].length > 0) ?? SOUS_ONGLETS_LIEES[0];
+  const [choix, setChoix] = useState<CleLiees>(premierOnglet.cle);
   const actif = SOUS_ONGLETS_LIEES.find((s) => s.cle === choix) ?? SOUS_ONGLETS_LIEES[0];
   const liste = listes[actif.cle];
 
   return (
     <View>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} onTouchStart={onToucherRangee} contentContainerStyle={styles.pastilles}>
-        {SOUS_ONGLETS_LIEES.map((s) => {
-          const on = s.cle === actif.cle;
-          return (
-            <Pastille key={s.cle} titre={s.titre} nombre={listes[s.cle].length} active={on} onPress={() => setChoix(s.cle)} />
-          );
-        })}
-      </ScrollView>
+      <OngletsFiche
+        secondaire
+        onglets={SOUS_ONGLETS_LIEES.map((s) => s.titre)}
+        nombres={Object.fromEntries(SOUS_ONGLETS_LIEES.map((s) => [s.titre, listes[s.cle].length])) as Record<TitreLiees, number>}
+        actif={actif.titre}
+        onChange={(titre) => setChoix((SOUS_ONGLETS_LIEES.find((s) => s.titre === titre) ?? premierOnglet).cle)}
+        onToucher={onToucherRangee}
+      />
       {liste.length === 0 ? (
         <Text style={styles.vide}>{actif.vide}</Text>
       ) : (
@@ -61,16 +63,6 @@ export function OeuvresLieesVolet({ artwork, onOuvrir, onToucherRangee }: { artw
         </View>
       )}
     </View>
-  );
-}
-
-/** Un sous-onglet : son titre et le nombre d'éléments qu'il contient. */
-function Pastille({ titre, nombre, active, onPress }: { titre: string; nombre: number; active: boolean; onPress: () => void }) {
-  return (
-    <Pressable onPress={onPress} style={[styles.pastille, active && styles.pastilleActive]} accessibilityRole="tab" accessibilityState={{ selected: active }}>
-      <Text style={[styles.pastilleTexte, active && styles.pastilleTexteActif]}>{titre}</Text>
-      <Text style={[styles.pastilleNombre, active && styles.pastilleTexteActif]}>{nombre}</Text>
-    </Pressable>
   );
 }
 
@@ -88,12 +80,15 @@ function GroupeOeuvres({ titre, liste, largeur, onOuvrir }: { titre: string; lis
 
 // ───────────────────────────── Contenu lié ─────────────────────────────
 
+const ONGLETS_CONTENU = ['Contenu natif', 'Contenu externe'] as const;
+type OngletContenu = (typeof ONGLETS_CONTENU)[number];
+
 /**
  * Deux sous-onglets : « Contenu natif », les publications des utilisateurs de Carnet d'art sur l'œuvre (fictives pour l'instant), et
  * « Contenu externe », les contenus de la Veille qui citent l'œuvre, puis ceux sur son artiste, puis sur son mouvement.
  */
 export function ContenuLieVolet({ artwork, onOuvrir, onOuvrirPublications, onToucherRangee }: { artwork: Artwork; onOuvrir: (contenu: ContenuVeille) => void; onOuvrirPublications: (publications: Publication[]) => void; onToucherRangee?: () => void }) {
-  const [externe, setExterne] = useState(false);
+  const [sousOnglet, setSousOnglet] = useState<OngletContenu>('Contenu natif');
   const natives = useMemo(() => (MODE_DEMO ? publicationsDemo(artwork, indexerOeuvres(ARTWORKS)) : []), [artwork]);
   const lies = useMemo(() => contenusLies(artwork, CONTENUS_VEILLE), [artwork]);
   const groupes = [
@@ -106,11 +101,15 @@ export function ContenuLieVolet({ artwork, onOuvrir, onOuvrirPublications, onTou
 
   return (
     <View>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} onTouchStart={onToucherRangee} contentContainerStyle={styles.pastilles}>
-        <Pastille titre="Contenu natif" nombre={natives.length} active={!externe} onPress={() => setExterne(false)} />
-        <Pastille titre="Contenu externe" nombre={nbExternes} active={externe} onPress={() => setExterne(true)} />
-      </ScrollView>
-      {externe ? (
+      <OngletsFiche
+        secondaire
+        onglets={ONGLETS_CONTENU}
+        nombres={{ 'Contenu natif': natives.length, 'Contenu externe': nbExternes }}
+        actif={sousOnglet}
+        onChange={setSousOnglet}
+        onToucher={onToucherRangee}
+      />
+      {sousOnglet === 'Contenu externe' ? (
         nbExternes === 0 ? (
           <Text style={styles.vide}>Aucun article, podcast ou documentaire lié pour l'instant.</Text>
         ) : (
@@ -171,17 +170,11 @@ export function InvitationBoutique({ description, onOuvrir }: { description: str
 
 const styles = StyleSheet.create({
   volet: { paddingHorizontal: MARGE, paddingTop: 8 },
-  vide: { paddingHorizontal: MARGE, paddingTop: 8, fontFamily: fonts.ui, fontSize: 15, lineHeight: 22, color: colors.textSecondary },
-  natif: { marginTop: 10 },
+  vide: { paddingHorizontal: MARGE, paddingTop: 16, fontFamily: fonts.ui, fontSize: 15, lineHeight: 22, color: colors.textSecondary },
+  natif: { marginTop: 2 },
   mentionDemo: { paddingHorizontal: MARGE, paddingTop: 12, fontFamily: fonts.ui, fontSize: 13, color: colors.textSecondary },
   groupe: { marginTop: 18 },
   groupeLiees: { marginTop: 10 },
-  pastilles: { paddingHorizontal: MARGE, paddingTop: 14, paddingBottom: 6, gap: 8 },
-  pastille: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 14, paddingVertical: 8, borderRadius: 20, backgroundColor: colors.stone },
-  pastilleActive: { backgroundColor: colors.textPrimary },
-  pastilleTexte: { fontFamily: fonts.uiMedium, fontSize: 14, color: colors.textPrimary },
-  pastilleNombre: { fontFamily: fonts.ui, fontSize: 12, color: colors.textSecondary },
-  pastilleTexteActif: { color: colors.surface },
   titreGroupe: { marginBottom: 10, fontFamily: fonts.display, fontSize: 21, color: colors.textPrimary },
   promo: { flexDirection: 'row', gap: 10, marginTop: 14, padding: 14, borderRadius: 14, backgroundColor: colors.accentSoft },
   promoTextes: { flex: 1 },

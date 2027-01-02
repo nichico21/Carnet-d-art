@@ -1,0 +1,14 @@
+{
+ "morceaux": {
+  "gymnopedie-1": {
+   "nom": "Gymnopédie",
+   "titre": "Gymnopédie n° 1",
+   "compositeur": "Erik Satie",
+   "interprete": "Robin Alciatore",
+   "licence": "domaine public",
+   "source": "https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+   "fichier": "musiques/gymnopedie-1.mp3"
+  }
+ },
+ "salles": {}
+}

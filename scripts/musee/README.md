@@ -116,3 +116,12 @@ La salle des moines ne suit pas un plan de `plans/` : ses voûtes sont modelées
 - Les voûtes et les colonnes ont leur lumière par sommet : des points sont placés juste au ras des nervures, sinon leur ombre bave.
 - Le vitrail est une image (`vitrail`, dessinée par `pierre.py`) posée sur toute la baie ; `dessuyer` adoucit la lumière des alcôves.
 - `JOUR` (2,4) règle la force du jour dans le calcul.
+
+## Les ambiances musicales
+
+`docs/musee/reference/ambiances.json` liste les morceaux (œuvre, interprète, licence, page source) et dit lequel accompagne chaque
+salle ou style ; sans indication, c'est le premier. `js/musique.js` choisit et joue (fondus, silence quand la page est cachée).
+Un musée composé garde `musique` : `false`, ou le nom d'un morceau. Le crédit affiché dans les réglages suit le morceau joué.
+
+Ajouter un morceau : vérifier les **deux** droits (œuvre et enregistrement) sur la page source, accepter seulement domaine public,
+CC0, CC BY ou CC BY-SA (jamais NC ni ND), puis `sh scripts/musee/musique.sh ENTREE docs/musee/reference/musiques/NOM.mp3`.

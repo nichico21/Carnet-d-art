@@ -1,6 +1,7 @@
 // Éditeur d'accrochage : ajouter, déplacer, encadrer, repeindre. Tout est enregistré au fur et à mesure sur l'appareil.
 import * as THREE from 'three';
 import { accrocherOu, aimanter, capacite, chercher, lireCarnet, mesurer, reaccrocher, situer, viser } from './collection.js';
+import { choisirAmbiance } from './musique.js';
 import { BANCS, MAX_PIECES, SCULPTURES, STYLES, TAILLES, composer, nomPiece, nouvellePiece } from './pieces.js';
 
 const el = (nom, props = {}, ...enfants) => { const e = document.createElement(nom); Object.assign(e, props); e.append(...enfants); return e; };
@@ -8,7 +9,7 @@ const ESTIMEES = [['Petite', 0.45], ['Moyenne', 0.8], ['Grande', 1.5]];
 
 /** moteur : { salle, cadres, teintes, mur, visite, camera, scene, peindre, decaler, dire, musique, montrer } ; musee : enregistré par boite (voir collection.js) */
 export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
-  const { salle, cadres, teintes, mur, visite, camera, dire } = moteur;
+  const { salle, cadres, teintes, ambiances, mur, visite, camera, dire } = moteur;
   let actif = false, choisie = null, prise = null, vise = null, passe = [], connu = JSON.stringify(musee);
   const ed = { get actif() { return actif; } }, rayon = new THREE.Raycaster();
   const fiche = (id) => catalogue.find((a) => a.id === id);
@@ -47,7 +48,7 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
   async function annuler() {
     if (!passe.length) return; connu = passe.pop(); const avant = JSON.parse(connu);
     for (const k of Object.keys(musee)) delete musee[k]; Object.assign(musee, avant);
-    boite.enregistrer(musee); await accorder(); moteur.musique(musee.musique !== false); if (panneau === 'ambiance') ambiance(); else if (panneau === 'pieces') pieces(Math.min(rang, musee.batiment.pieces.length - 1)); else if (choisie) details(); else fermer();
+    boite.enregistrer(musee); await accorder(); moteur.musique(musee); if (panneau === 'ambiance') ambiance(); else if (panneau === 'pieces') pieces(Math.min(rang, musee.batiment.pieces.length - 1)); else if (choisie) details(); else fermer();
   }
 
   // --- panneau du bas
@@ -100,7 +101,7 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
       ...(origines.length > 1 ? [boutons([['Cette salle', () => { partout = false; ambiance(); }, !partout], ['Toutes les salles', () => { partout = true; ambiance(); }, partout]])] : []),
       sous('Plafond'), pastilles(teintes.plafonds, T.plafond, (k) => refaire(() => { T.plafond = k; })),
       sous('Sol'), boutons(Object.entries(teintes.sols).map(([k, s]) => [s.nom, () => refaire(() => { T.sol = k; }), (T.sol || salle.sol) === k])),
-      sous('Musique'), boutons([['Avec', true], ['Sans', false]].map(([t, v]) => [t, () => { refaire(() => { musee.musique = v; }); moteur.musique(v); }, (musee.musique !== false) === v])),
+      sous('Musique'), boutons([...Object.entries(ambiances.morceaux).map(([k, m]) => [m.nom, k]), ['Sans', false]].map(([t, v]) => [t, () => { refaire(() => { musee.musique = v; }); moteur.musique(musee); }, (musee.musique === false ? false : choisirAmbiance(ambiances, salle.id, musee)) === v])),
       boutons([['Revenir aux couleurs d’origine', () => refaire(() => { musee.teintes = { murs: {} }; })]]));
     $('pan').scrollTop = haut;
   }
@@ -113,7 +114,7 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
       const avant = JSON.parse(JSON.stringify(B)); f(); const r = reaccrocher(musee.oeuvres, composer(B, moteur.modeles), cadres);
       if (r.perdues) { Object.assign(B, avant); dire(`${r.perdues} œuvre${r.perdues > 1 ? 's n’auraient' : ' n’aurait'} plus de place. Retire d’abord des tableaux.`, 4500); pieces(rang); return; }
       for (const k of Object.keys(musee.teintes.murs)) if (!P.some((q) => q.id === k)) delete musee.teintes.murs[k];
-      await changer(() => { musee.oeuvres = r.oeuvres; }); pieces(ou); vers(ou);
+      await changer(() => { musee.oeuvres = r.oeuvres; }); moteur.musique(musee); pieces(ou); vers(ou);
     }
     const un = (liste, cle) => boutons(Object.entries(liste).map(([k, t]) => [t, () => refaire(() => { p[cle] = k; }), (p[cle] || '') === k])), haut = $('pan').scrollTop;
     ouvrir('pieces', 'Pièces', boutons([...P.map((q, k) => [String(k + 1), () => { pieces(k); vers(k); }, k === i]), ...(P.length < MAX_PIECES ? [['Ajouter', () => refaire(() => P.push(nouvellePiece(B.style, 'moyenne', P)), P.length)]] : [])]),

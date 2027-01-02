@@ -119,7 +119,7 @@ const memoireLumiere = (fichier) => { const k = `lumiere ${fichier}`; if (!memoi
 async function demarrer() {
   const gl = new GLTFLoader(avance); gl.setMeshoptDecoder(MeshoptDecoder);
   // l'adresse choisit une salle (?salle=) ou un accrochage précis (?scenographie=), qui nomme sa salle
-  const propre = (v) => (v || '').replace(/[^\w-]/g, ''), visites = await json('visites.json');
+  const propre = (v) => (v || '').replace(/[^\w-]/g, ''), [visites, ambiances] = await Promise.all([json('visites.json'), json('ambiances.json')]);
   recevoirCarnet(); addEventListener('hashchange', () => recevoirCarnet());
   // sans salle demandée, on retrouve son dernier musée
   const boite = collection(), dernierMien = ['salle', 'scenographie', 'mien'].some((k) => Q.has(k)) ? null : boite.liste()[0];
@@ -153,7 +153,7 @@ async function demarrer() {
   scenographie.oeuvres.forEach((o) => mur.accrocher(o)); mur.majLumieres();
   let fiches = {}, editeur = null;
   const visite = creerVisite(salle, $, { prise: { prendre: (x, y) => !!editeur?.prendre(x, y), glisser: (x, y) => editeur.glisser(x, y), lacher: () => editeur.lacher() }, surTape(x, y) { if (editeur?.actif) { editeur.taper(x, y); return; } const r = new THREE.Raycaster(); r.setFromCamera(new THREE.Vector2(x / innerWidth * 2 - 1, 1 - y / innerHeight * 2), camera); const t = r.intersectObjects(scene.children, true)[0]?.object.userData.oeuvre; if (t && t === cible) ui.ouvrir(t, fiches[t.id]); } });
-  const ui = creerInterface($, { visite, qualite, visites, salle, cadres, boite, mien: mien && scenographie, json, editer });
+  const ui = creerInterface($, { visite, qualite, visites, salle, cadres, ambiances, boite, mien: mien && scenographie, json, editer });
   let cible = null; $('voir').addEventListener('click', () => { if (cible) ui.ouvrir(cible, fiches[cible.id]); });
 
   // le catalogue (titres, cartels, fiches) arrive à part : il ne retarde pas l'entrée dans la salle
@@ -192,7 +192,7 @@ async function demarrer() {
       const fournies = {}; // nos copies locales : image, dimensions vérifiées
       await Promise.all(visites.map(async (v) => { for (const o of (await json(`scenographies/${v.scenographie}.json`)).oeuvres) if (o.image) fournies[o.id] = o; }));
       scenographie.teintes ||= {}; scenographie.teintes.murs ||= {};
-      editeur = creerEditeur($, { salle, cadres, teintes, mur, visite, camera, scene, peindre, modeles, rebatir, photographier, decaler, dire: ui.dire, musique: ui.musique, montrer: charge, alentours }, scenographie, boite, Object.values(fiches), fournies);
+      editeur = creerEditeur($, { salle, cadres, teintes, ambiances, mur, visite, camera, scene, peindre, modeles, rebatir, photographier, decaler, dire: ui.dire, musique: ui.musique, montrer: charge, alentours }, scenographie, boite, Object.values(fiches), fournies);
       $('edt').addEventListener('click', () => { editeur.sortir(); const p = new URLSearchParams(location.search); p.delete('editer'); history.replaceState(null, '', `?${p}`); affiche = null; ui.dire('C’est enregistré. Touche « Modifier » pour le retoucher quand tu veux.', 4500); });
     }
     editeur.entrer();

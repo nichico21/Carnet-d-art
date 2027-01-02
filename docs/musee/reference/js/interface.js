@@ -1,11 +1,10 @@
 // Interface : fiche, réglages, musique, messages.
 import { NIVEAUX } from './qualite.js';
 import { nouveau, transferer } from './collection.js';
+import { choisirAmbiance, creerLecteur, mention } from './musique.js';
 import { MAX_PIECES, PRET, STYLES, TAILLES, composer as assembler, nouveauBatiment } from './pieces.js';
 
-const PISTE = 'https://commons.wikimedia.org/wiki/Special:FilePath/Erik%20Satie%20-%20gymnopedies%20-%20la%201%20ere.%20lent%20et%20douloureux.ogg';
-
-export function creerInterface($, { visite, qualite, visites, salle, cadres, boite, mien, json, editer }) {
+export function creerInterface($, { visite, qualite, visites, salle, cadres, ambiances, boite, mien, json, editer }) {
   let minuteur, affichee = null, retour = null;
   const dire = (t, d = 2600) => { $('msg').textContent = t; $('msg').classList.add('vu'); clearTimeout(minuteur); minuteur = setTimeout(() => $('msg').classList.remove('vu'), d); };
   const cm = (m) => String(Math.round(m * 1000) / 10).replace('.', ',');
@@ -25,13 +24,13 @@ export function creerInterface($, { visite, qualite, visites, salle, cadres, boi
   // Dans l'application, ce message ouvrira la fiche complète du Carnet d'art.
   $('fc').addEventListener('click', () => { if (affichee) window.ReactNativeWebView.postMessage(JSON.stringify({ type: 'fiche-oeuvre', id: affichee.id })); });
 
-  const audio = new Audio(); audio.loop = true; audio.volume = 0.35; audio.preload = 'none'; audio.src = PISTE;
+  const lecteur = creerLecteur(ambiances.morceaux);
   let mus = true; try { mus = localStorage.getItem('mus') !== '0'; } catch (e) { /* stockage indisponible */ }
-  if (mien && typeof mien.musique === 'boolean') mus = mien.musique;
-  const lancer = () => { if (mus && audio.paused) audio.play().catch(() => {}); };
-  const etatMus = () => { $('mus').classList.toggle('off', !mus); $('mus').setAttribute('aria-pressed', String(mus)); };
-  addEventListener('pointerdown', lancer, { once: true });
-  $('mus').addEventListener('click', () => { mus = !mus; try { localStorage.setItem('mus', mus ? '1' : '0'); } catch (e) { /* idem */ } if (mus) lancer(); else audio.pause(); etatMus(); }); etatMus();
+  if (mien?.musique !== undefined) mus = mien.musique !== false;
+  const etatMus = () => { $('mus').classList.toggle('off', !mus); $('mus').setAttribute('aria-pressed', String(mus)); lecteur.marche(mus); };
+  const accorderMusique = (m) => { const n = choisirAmbiance(ambiances, salle.id, m), x = ambiances.morceaux[n]; lecteur.choisir(n); const a = document.createElement('a'); a.href = x.source; a.target = '_blank'; a.rel = 'noopener'; a.textContent = mention(x); $('cmus').replaceChildren('Musique : ', a, '.'); };
+  accorderMusique(mien);
+  $('mus').addEventListener('click', () => { mus = !mus; try { localStorage.setItem('mus', mus ? '1' : '0'); } catch (e) { /* idem */ } etatMus(); }); etatMus();
 
   $('rs').replaceChildren(...visites.map((v) => {
     const a = document.createElement('a'), p = new URLSearchParams(location.search); p.delete('scenographie'); p.delete('locale'); p.delete('mien'); p.delete('editer'); p.set('salle', v.salle);
@@ -84,6 +83,6 @@ export function creerInterface($, { visite, qualite, visites, salle, cadres, boi
   }));
   $('rg').addEventListener('click', () => { boutonsQualite(); miens(); visite.fige = true; retour = $('rg'); $('reg').classList.add('vu'); });
   $('sens').addEventListener('click', () => { const d = visite.inverser(); $('sens').textContent = d === 1 ? 'Regard : le doigt tire la salle' : 'Regard : le doigt montre où regarder'; });
-  const musique = (v) => { mus = v; if (v) lancer(); else audio.pause(); etatMus(); };
+  const musique = (m) => { mus = m.musique !== false; accorderMusique(m); etatMus(); }; // m : musée en cours d'édition
   return { dire, ouvrir, fermer, musique };
 }

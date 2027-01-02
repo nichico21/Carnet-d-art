@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "salle": "abbaye",
+  "titre": "Lumières anciennes",
+  "oeuvres": [
+    {
+      "id": "Q570188",
+      "mur": "moines-nord-1",
+      "x": 0,
+      "y": 1.6,
+      "rotation": 0,
+      "hauteur": 1.415,
+      "largeur": 1.14,
+      "cadre": "dore",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q570188.webp"
+    },
+    {
+      "id": "Q220859",
+      "mur": "moines-nord-2",
+      "x": 0,
+      "y": 1.6,
+      "rotation": 0,
+      "hauteur": 0.822,
+      "largeur": 0.6,
+      "cadre": "noir-fin",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q220859.webp"
+    },
+    {
+      "id": "Q1212937",
+      "mur": "moines-nord-3",
+      "x": 0,
+      "y": 1.7,
+      "rotation": 0,
+      "hauteur": 2.07,
+      "largeur": 2.09,
+      "cadre": "noyer",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q1212937.webp"
+    },
+    {
+      "id": "Q1267893",
+      "mur": "moines-nord-4",
+      "x": -0.65,
+      "y": 1.6,
+      "rotation": 0,
+      "hauteur": 0.381,
+      "largeur": 0.37,
+      "cadre": "noir-fin",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q1267893.webp"
+    },
+    {
+      "id": "Q3842403",
+      "mur": "moines-nord-4",
+      "x": 0.65,
+      "y": 1.6,
+      "rotation": 0,
+      "hauteur": 0.524,
+      "largeur": 0.422,
+      "cadre": "gorge",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q3842403.webp"
+    },
+    {
+      "id": "Q1056007",
+      "mur": "moines-sud-1",
+      "x": 0,
+      "y": 1.6,
+      "rotation": 0,
+      "hauteur": 0.68,
+      "largeur": 1.52,
+      "cadre": "dore",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q1056007.webp"
+    },
+    {
+      "id": "Q1516449",
+      "mur": "moines-sud-2",
+      "x": 0,
+      "y": 1.6,
+      "rotation": 0,
+      "hauteur": 0.66,
+      "largeur": 0.654,
+      "cadre": "noir-fin",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q1516449.webp"
+    },
+    {
+      "id": "Q15293656",
+      "mur": "moines-sud-3",
+      "x": 0,
+      "y": 1.6,
+      "rotation": 0,
+      "hauteur": 1.14,
+      "largeur": 1.55,
+      "cadre": "noyer",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q15293656.webp"
+    },
+    {
+      "id": "Q780466",
+      "mur": "moines-sud-4",
+      "x": 0,
+      "y": 1.6,
+      "rotation": 0,
+      "hauteur": 0.57,
+      "largeur": 0.73,
+      "cadre": "gorge",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q780466.webp"
+    },
+    {
+      "id": "Q568847",
+      "mur": "moines-est-sud",
+      "x": 0,
+      "y": 1.72,
+      "rotation": 0,
+      "hauteur": 2.045,
+      "largeur": 2.615,
+      "cadre": "dore",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q568847.webp"
+    },
+    {
+      "id": "Q642198",
+      "mur": "moines-est-nord",
+      "x": 0,
+      "y": 1.7,
+      "rotation": 0,
+      "hauteur": 2.07,
+      "largeur": 1.47,
+      "cadre": "dore",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q642198.webp"
+    },
+    {
+      "id": "Q500985",
+      "mur": "moines-ouest-nord",
+      "x": 0,
+      "y": 1.6,
+      "rotation": 0,
+      "hauteur": 1.17,
+      "largeur": 1.62,
+      "cadre": "noir",
+      "lumiere": 1.5,
+      "image": "oeuvres/Q500985.webp"
+    }
+  ]
+}

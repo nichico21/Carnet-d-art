@@ -104,3 +104,14 @@ une description de salle ordinaire (zones, murs, obstacles), plus la liste des �
 - `regard()` ne fait dessiner que ce que les portes laissent voir. Au-delà de 16 œuvres, les images des pièces lointaines
   sont rendues, puis rechargées en approchant.
 - Les couleurs d'un musée composé sont rangées par pièce (`teintes.murs.<id de la pièce>`).
+
+## L'abbaye
+
+La salle des moines ne suit pas un plan de `plans/` : ses voûtes sont modelées par `abbaye.py`, et tout se calcule avec
+`PYTHON=… sh scripts/musee/abbaye.sh DOSSIER_DE_TRAVAIL`. Aperçu en images fixes : `abbaye.py vue`.
+
+- Un mur par travée, pour qu'aucune œuvre ne passe sous une console. Les projecteurs ne sont pas dessinés (`eclairage.projecteurs: false`).
+- `pierre.py` prépare les images de pierre et de dallage (Poly Haven, CC0 : `sandstone_blocks_08`, `floor_tiles_04`).
+  Une teinte avec `images` est une maçonnerie : l'éditeur en change la couleur, les pierres restent.
+- Les voûtes et les colonnes ont leur lumière par sommet : des points sont placés juste au ras des nervures, sinon leur ombre bave.
+- `JOUR` (2,4) règle la force du jour dans le calcul.

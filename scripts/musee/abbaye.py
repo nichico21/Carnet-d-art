@@ -1,6 +1,7 @@
 """Salle des moines : deux nefs voûtées d'ogives, colonnes au centre, fenêtres en lancette au-dessus des œuvres.
 
   python abbaye.py vue SORTIE PIERRES [échantillons] [n° de vue] [ŒUVRES]     aperçu : images fixes avec les vraies pierres
+  python abbaye.py cuire SORTIE [taille=2048] [échantillons=128]            salle.glb, lumiere.npy, salle.json (voir abbaye.sh)
   python abbaye.py compter                                                  nombre de triangles
 
 PIERRES : dossier des images Poly Haven (CC0) sandstone_blocks_08 et floor_tiles_04. Repère Blender, comme modules.py.
@@ -14,11 +15,13 @@ import modules as M
 
 A = 2.25                          # demi-travée (travées carrées de 4,50 m)
 NX, NY = 4, 2
+ASSISE = 3.0                      # côté de l'image de pierre, en mètres ; voûtes et pierres taillées ont des assises plus petites
 LONG, LARG = 2 * A * NX, 2 * A * NY
 ZS = 3.05                         # naissance des voûtes, dessus des chapiteaux et des consoles
 MONTEE = 2.75                     # de la naissance à la clé
 EXC = (MONTEE ** 2 - A ** 2) / (2 * A)          # brisure de l'arc
 FEN = dict(demi=.52, appui=3.42, naissance=4.40, fond=.62, jour=.34)    # lancette : ébrasement large, jour étroit
+JOUR = float(os.environ.get('JOUR', 1))            # force de la lumière du jour (la page expose moins que l'aperçu)
 PORTE = dict(demi=.62, naissance=1.75)
 MUR, SOL = M.matiere('mur_pierre', (.66, .59, .48), .9), M.matiere('sol', (.5, .44, .36), .6)
 VOUTE, TAILLE = M.matiere('voute', (.72, .66, .56), .9), M.matiere('taille', (.66, .6, .5), .85)
@@ -29,7 +32,7 @@ def arc(t):
     return math.sqrt(max(0, (A + EXC) ** 2 - (abs(t) + EXC) ** 2))
 
 
-PAS = [A * math.sin(q) for q in np.linspace(-math.pi / 2, math.pi / 2, 25)]      # resserrés aux naissances, où la courbe est raide
+PAS = [A * (.65 * math.sin(q) + .35 * q / (math.pi / 2)) for q in np.linspace(-math.pi / 2, math.pi / 2, 33)]      # resserrés aux naissances, où la courbe est raide
 
 
 def lancette(demi, bas, naissance, n=8):
@@ -77,6 +80,7 @@ def fenetre(P, n, soleil):
     if me.polygons[0].normal.dot(Vector((*n, 0))) < 0:
         me.flip_normals()
     me.materials.append(M.VERRE)
+    me.uv_layers.new(name='UVMap')
     o = M.objet('verre', me)
     o.visible_shadow = False                # le soleil passe à travers
     M.verres.append(o)
@@ -87,7 +91,7 @@ def fenetre(P, n, soleil):
     plomb(P(0, (haut + bas) / 2) + d * .985, n, .012, haut - bas)
     l = bpy.data.lights.new('ciel', 'AREA')
     l.shape, l.size, l.size_y = 'RECTANGLE', 2 * f['jour'], haut - bas - .1
-    l.energy, l.color = 40, (.80, .90, 1)
+    l.energy, l.color = 40 * JOUR, (.80, .90, 1)
     o = M.objet('ciel', l)
     o.location = P(0, (haut + bas) / 2) + d * .95
     o.rotation_euler = Vector((*n, -.35)).to_track_quat('-Z', 'Y').to_euler()
@@ -116,6 +120,9 @@ def porte(P, n):
         o = M.detail('planche', V, [(0, 1, 2, 3)], M.BOIS, uv=[(0, x0), (0, x1), (2.4, x1), (2.4, x0)])
         if o.data.polygons[0].normal.dot(Vector((*n, 0))) < 0:
             o.data.flip_normals()
+    o = M.detail('fond', [P(x * 1.06, z * 1.01 - .01) + d * 1.03 for x, z in fond], [list(range(len(fond)))], M.OMBRE)
+    if o.data.polygons[0].normal.dot(Vector((*n, 0))) < 0:
+        o.data.flip_normals()
     for z in (.5, 1.65):                     # pentures
         c = P(0, z) + d * .95
         M.boite('penture', c, (abs(n[1]) * 2 * p['demi'] * .8 + .012, abs(n[0]) * 2 * p['demi'] * .8 + .012, .055), M.FER, .003)
@@ -135,10 +142,11 @@ def voute(cx, cy):
         L.append(L[-1] + math.hypot(b - a, arc(b) - arc(a)))
     for k in range(4):
         co, si = [(1, 0), (0, 1), (-1, 0), (0, -1)][k]
-        V, uv, F, m = [], [], [], 5
+        V, uv, F, m = [], [], [], 7
         for t, s in zip(PAS, L):
-            for j in range(m + 1):
-                y = -A + (A - abs(t)) * j / m
+            w = A - abs(t)                       # des points juste au ras des nervures : elles cachent ceux qui sont dans leur ombre
+            a, b = min(.15, w * .25), min(.19, w * .3)
+            for y in [-A, -A + a] + [-A + a + (w - a - b) * j / 4 for j in range(1, 5)] + [-abs(t) - b * .4, -abs(t)]:
                 V.append((cx + t * co - y * si, cy + t * si + y * co, ZS + arc(t)))
                 uv.append((y + k * 1.3, s))
         for i in range(len(PAS) - 1):
@@ -171,7 +179,11 @@ def tour(nom, profil_, c, mat, n=28, carre=None):
     V = [(c[0] + r * math.cos(2 * math.pi * (i + .5) / n), c[1] + r * math.sin(2 * math.pi * (i + .5) / n), c[2] + z) for r, z in profil_ for i in range(n)]
     F = [(j * n + i, j * n + (i + 1) % n, (j + 1) * n + (i + 1) % n, (j + 1) * n + i) for j in range(len(profil_) - 1) for i in range(n)]
     uv = [(i / n * 1.6, z) for r, z in profil_ for i in range(n)]
-    return M.detail(nom, V, F, mat, uv)
+    o = M.detail(nom, V, F, mat, uv)
+    a = Vector((c[0], c[1], 0))
+    if sum(f.normal.dot(Vector((f.center.x, f.center.y, 0)) - a) * f.area for f in o.data.polygons) < 0:
+        o.data.flip_normals()
+    return o
 
 
 def colonne(x, y):
@@ -179,11 +191,12 @@ def colonne(x, y):
     tour('socle', [(.43, 0), (.43, .16), (.41, .18), (0.3, .18)], (x, y, 0), TAILLE, 8)
     tore = lambda r, z, e: [(r + e * math.cos(q), z + e * math.sin(q)) for q in np.linspace(-math.pi / 2, math.pi / 2, 7)]
     tour('base', tore(.33, .225, .045) + [(.30, .285), (.285, .32)] + tore(.265, .36, .03) + [(.245, .395), (R, .42)], (x, y, 0), TAILLE, 32)
-    tour('fut', [(R, .42 + (ZS - .97) * i / 8) for i in range(9)], (x, y, 0), TAILLE, 32)
+    tour('fut', [(R, .42 + (ZS - .97) * i / 22) for i in range(23)], (x, y, 0), TAILLE, 32)
     b = ZS - .55
     tour('corbeille', [(R, b)] + tore(R + .005, b + .03, .025) + [(R, b + .06)] + [(R + .17 * (q ** 2.2), b + .06 + .31 * q) for q in np.linspace(.12, 1, 9)], (x, y, 0), TAILLE, 32)
     tour('tailloir', [(.30, b + .37), (.44, b + .37), (.465, b + .40), (.465, b + .47), (.49, b + .50), (.49, ZS), (.2, ZS)], (x, y, 0), TAILLE, 8)
     feuilles(x, y, b, R)
+    sommier(x, y, .17)
     M.obstacles.append([x - .43, -y - .43, x + .43, -y + .43])
 
 
@@ -201,7 +214,14 @@ def feuilles(x, y, b, R):
         for i in range(7):
             for j in (0, 1):
                 F.append((i * 3 + j, i * 3 + j + 1, i * 3 + j + 4, i * 3 + j + 3))
-        M.detail('feuille', V, F, TAILLE, [(v[0] + v[1], v[2]) for v in V])
+        o = M.detail('feuille', V, F, TAILLE, [(v[0] + v[1], v[2]) for v in V])
+        if o.data.polygons[6].normal.dot(Vector((math.cos(q), math.sin(q), 0))) < 0:
+            o.data.flip_normals()
+
+
+def sommier(x, y, r):
+    """Départ plein des ogives, au-dessus du chapiteau ou de la console : bouche le vide entre les nervures."""
+    tour('sommier', [(r, ZS - .01), (r * .9, ZS + .2), (r * .6, ZS + .45), (.02, ZS + .8)], (x, y, 0), TAILLE, 16)
 
 
 def console(x, y):
@@ -209,12 +229,13 @@ def console(x, y):
     b = ZS - .62
     tour('console', [(.015, b), (.06, b + .03), (.075, b + .07), (.055, b + .11), (.10, b + .16), (.18, b + .27), (.25, b + .36), (.27, b + .37), (.29, b + .40), (.27, b + .43)], (x, y, 0), TAILLE, 24)
     tour('tailloir', [(.2, b + .43), (.34, b + .43), (.365, b + .46), (.365, b + .53), (.39, b + .56), (.39, ZS), (.1, ZS)], (x, y, 0), TAILLE, 8)
+    sommier(x, y, .2)
 
 
 def construire():
     x0, y0 = -LONG / 2, -LARG / 2
     M.ici = 'moines'
-    M.plan('sol', [(x0, y0, 0), (-x0, y0, 0), (-x0, -y0, 0), (x0, -y0, 0)], SOL, (0, 0, 1), lambda p: (p.x / 4, p.y / 4))
+    M.plan('sol', [(x0, y0, 0), (-x0, y0, 0), (-x0, -y0, 0), (x0, -y0, 0)], SOL, (0, 0, 1), M.UV_SOL)
     for i in range(NX):
         cx = x0 + A + 2 * A * i
         for cy in (-A, A):
@@ -251,11 +272,37 @@ def construire():
     M.banc_bois(A + 0, 0, 1.9)
 
 
+def fiche(ech):
+    """Description lue par la page : un mur par travée, pour qu'aucune œuvre ne passe sous une console."""
+    murs, x0, y0 = {}, -LONG / 2, LARG / 2
+    def pan(nom, x, z, n, trou=None):
+        murs['moines-' + nom] = dict(salle='moines', origine=[x, 0, z], normale=[n[0], 0, n[1]], longueur=2 * A - .3, hauteur=ZS, plafond=3.5, rail=1.6,
+                                     panneaux=[], accroche=[.25, 3.3], ouvertures=[dict(x=0, largeur=2 * trou + .3)] if trou else [])
+    for i in range(NX):
+        pan(f'nord-{i + 1}', x0 + A + 2 * A * i, -y0, (0, 1))
+        pan(f'sud-{i + 1}', x0 + A + 2 * A * i, y0, (0, -1))
+    pan('est-nord', -x0, -A, (-1, 0))
+    pan('est-sud', -x0, A, (-1, 0))
+    pan('ouest-nord', x0, -A, (1, 0))
+    pan('ouest-sud', x0, A, (1, 0), PORTE['demi'])
+    return dict(version=2, id='abbaye', nom='Abbaye', eclairage=dict(marge=.4, projecteurs=False), yeux=1.65, echelleLumiere=ech, sol='dalles', stuc='#f4dfc4',
+                depart=dict(x=x0 + 1.1, z=A, cap=-78), zones=[dict(nom='La salle des moines', x=[x0, -x0], z=[-y0, y0], teinte='pierre')],
+                obstacles=[[round(v, 3) for v in o] for o in M.obstacles], murs=murs)
+
+
 def soleil(force=17):
     l = bpy.data.lights.new('soleil', 'SUN')
-    l.energy, l.color, l.angle = force, (1, .84, .62), math.radians(.9)
+    l.energy, l.color, l.angle = force * JOUR, (1, .84, .62), math.radians(.9)
     o = M.objet('soleil', l)
     o.rotation_euler = Vector((.62, 1, -1.02)).to_track_quat('-Z', 'Y').to_euler()      # vient du sud-ouest, assez haut
+
+
+def echelle_uv():
+    """La page n'a qu'une échelle de pierre : les assises plus petites sont obtenues par les coordonnées."""
+    for o in M.details:
+        k = {TAILLE.name: .21 * ASSISE, VOUTE.name: ASSISE / 2.1}.get(o.data.materials[0].name)
+        for q in o.data.uv_layers['UVMap'].data if k else ():
+            q.uv = q.uv * k
 
 
 # ---------- aperçu ----------
@@ -283,10 +330,10 @@ def habiller(pierres):
         t.links.new(img('_nor_gl', True).outputs[0], no.inputs['Color'])
         t.links.new(no.outputs[0], b.inputs['Normal'])
         t.links.new(img('_rough', True).outputs[0], b.inputs['Roughness'])
-    image(MUR, 'sandstone_blocks_08', 1 / 3, 1.85, .60, 1)
+    image(MUR, 'sandstone_blocks_08', 1 / ASSISE, 1.85, .60, 1)
     image(TAILLE, 'sandstone_blocks_08', .21, 1.95, .56, .5)
     image(VOUTE, 'sandstone_blocks_08', 1 / 2.1, 1.95, .52, .9)
-    image(SOL, 'floor_tiles_04', 1, .72, .42, 1)
+    image(SOL, 'floor_tiles_04', .6, .72, .42, 1)
 
 
 def accrocher(x, y, n, fichier, l, h, z=1.6, cadre=(.05, .035, .02)):
@@ -348,6 +395,14 @@ def main():
     soleil()
     tri = sum(sum(len(f.vertices) - 2 for f in o.data.polygons) for o in M.coque + M.details)
     print(tri, 'triangles', len(M.details), 'détails')
+    if mode == 'cuire':
+        import cuisson
+        sortie = os.path.abspath(sys.argv[2])
+        os.makedirs(sortie, exist_ok=True)
+        M.S.render.threads_mode, M.S.render.threads = ('FIXED', int(os.environ['FILS'])) if 'FILS' in os.environ else ('AUTO', 0)
+        echelle_uv()
+        cuisson.cuire(sortie, int(sys.argv[3]) if len(sys.argv) > 3 else 2048, int(sys.argv[4]) if len(sys.argv) > 4 else 128)
+        json.dump(fiche(cuisson.ECH_LUM), open(os.path.join(sortie, 'salle.json'), 'w'), ensure_ascii=False, indent=1)
     if mode == 'vue':
         arg = lambda i, d: sys.argv[i] if len(sys.argv) > i else d
         sortie = os.path.abspath(sys.argv[2])

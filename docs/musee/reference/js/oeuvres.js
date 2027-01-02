@@ -44,7 +44,7 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
     t.source = m.o.clone().addScaledVector(m.d, s.x).addScaledVector(m.n, m.rail).setY(m.plafond - 0.16);
     t.groupe.position.copy(t.centre).addScaledVector(m.n, recul(salle.murs[s.mur], s, cadres[s.cadre].largeur)); t.groupe.rotation.set(0, Math.atan2(m.n.x, m.n.z), 0); t.pivot.rotation.z = -THREE.MathUtils.degToRad(s.rotation);
     t.cartel.position.set(t.demiL + 0.17, Math.max(-t.demiH + 0.06, 1.18 - s.y), 0.004);
-    t.projecteur.position.copy(t.source); t.projecteur.children[0].lookAt(t.centre); 
+    t.projecteur.position.copy(t.source); t.projecteur.children[0].lookAt(t.centre); t.projecteur.visible = salle.eclairage?.projecteurs !== false;
   }
 
   function accrocher(s) {

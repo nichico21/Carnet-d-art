@@ -48,7 +48,7 @@ function decaler(h) { if (h !== decalage) { decalage = h; dimensionner(); } }
 addEventListener('resize', dimensionner); dimensionner();
 
 const memoire = new Map(); // une image sert à toutes les pièces
-const commune = (url, couleur, n = 1) => { const k = `${url} ${couleur}`; if (!memoire.has(k)) memoire.set(k, repeter(texture(url, couleur), n)); return memoire.get(k); };
+const commune = (url, couleur, n = 1) => { const k = `${url} ${couleur} ${n}`; if (!memoire.has(k)) memoire.set(k, repeter(texture(url, couleur), n)); return memoire.get(k); };
 
 /** Donne leurs matières aux formes d'un élément (salle entière, pièce, passage ou meuble). Note dans `peints` ce que l'éditeur repeint. */
 function habiller(racine, salle, teintes, lumiere, peints, { lot, cle } = {}) {
@@ -62,6 +62,8 @@ function habiller(racine, salle, teintes, lumiere, peints, { lot, cle } = {}) {
   const M = {
     stuc: () => eclairer(carte({ color: stuc, roughness: 0.8 }), { lot }),
     d_stuc: () => eclairer(S({ color: stuc, roughness: 0.58 }), { ...lisse, mur: true }),
+    d_taille: () => eclairer(S({ color: stuc, ...grain(teintes.murs.pierre), normalScale: new THREE.Vector2(0.6, 0.6), roughness: 0.88 }), lisse),
+    d_voute: () => eclairer(S({ color: stuc, ...grain(teintes.murs.pierre), roughness: 0.92 }), lisse),
     d_fer: () => eclairer(S({ color: 0x55524d, roughness: 0.5, metalness: 0.3 }), lisse),
     d_cuir: () => eclairer(S({ color: 0x3a2a22, normalMap: commune('matieres/cuir_normale.webp', false, 1.6), roughnessMap: commune('matieres/cuir_rugosite.webp', false, 1.6), roughness: 0.95 }), lisse),
     d_bronze: () => eclairer(S({ color: 0x4a3d2c, roughness: 0.42, metalness: 0.75 }), lisse),
@@ -74,19 +76,21 @@ function habiller(racine, salle, teintes, lumiere, peints, { lot, cle } = {}) {
     d_sculpture_horse_statue_01: () => eclairer(marbre('horse_statue_01', 0.5), lisse),
     verre: () => new THREE.MeshBasicMaterial({ color: new THREE.Color(2.3, 2.42, 2.55) }),
   };
-  const mur = (t) => eclairer(carte({ color: t.couleur, normalMap: commune('matieres/platre_normale.webp', false, 0.55), normalScale: new THREE.Vector2(t.relief, t.relief), roughness: t.rugosite }), { mur: true, lot });
+  // une teinte avec `images` est une maçonnerie : sa couleur se change, ses pierres restent
+  const grain = (t) => (t.images ? { map: commune(`matieres/${t.images}.webp`, true, t.repetition), normalMap: commune(`matieres/${t.images}_normale.webp`, false, t.repetition) } : { normalMap: commune('matieres/platre_normale.webp', false, 0.55) });
+  const mur = (t) => eclairer(carte({ color: t.couleur, ...grain(t), normalScale: new THREE.Vector2(t.relief, t.relief), roughness: t.rugosite }), { mur: true, lot });
   const faites = {};
   racine.traverse((o) => {
     if (!o.isMesh) return; const nom = o.material.name, teinte = nom.startsWith('mur_') && nom.slice(4);
     if (nom === 'sol') { peints.sols.push({ o, faireSol }); caches.push(o); return; }
     if (teinte && teintes.murs[teinte]) { if (!faites[nom]) peints.murs.push({ m: faites[nom] = mur(teintes.murs[teinte]), cle: cle || teinte, teinte }); } else if (M[nom]) faites[nom] ||= M[nom](); else { console.warn('matière inconnue', nom); return; }
-    o.material = faites[nom]; if (nom === 'stuc') peints.hauts.push(o.material);
+    o.material = faites[nom]; if (nom === 'stuc' || nom === 'd_voute') peints.hauts.push(o.material);
   });
 }
 
 /** teintes choisies : { murs: { <teinte d'origine, ou pièce>: <choisie> }, plafond, sol }, ce qui manque garde la couleur d'origine. */
 function peindreTout(peints, salle, teintes, { murs: choix = {}, plafond, sol: parquet } = {}) {
-  for (const { m, cle, teinte } of peints.murs) { const t = teintes.murs[choix[cle]] || teintes.murs[teinte]; m.color.set(t.couleur); m.normalScale.set(t.relief, t.relief); m.roughness = t.rugosite; }
+  for (const { m, cle, teinte } of peints.murs) { const t = teintes.murs[choix[cle]] || teintes.murs[teinte]; m.color.set(t.couleur); const o = teintes.murs[teinte], r = o.images ? o.relief : t.relief; m.normalScale.set(r, r); m.roughness = o.images ? o.rugosite : t.rugosite; }
   for (const m of peints.hauts) m.color.set(teintes.plafonds[plafond]?.couleur || salle.stuc || 0xf0ece2);
   const nom = teintes.sols[parquet] ? parquet : salle.sol; if (peints.sol === nom) return; peints.sol = nom; sols.length = 0;
   for (const { o, faireSol } of peints.sols) { o.material = faireSol(nom); sols.push(o.material); } refleter();

@@ -43,9 +43,10 @@ test('pas d’œuvre dans une arche, et une œuvre à cheval sur une moulure est
 test('chaque visite a sa salle, son accrochage, son plan et des teintes connues', () => {
   const teintes = lire('teintes.json');
   for (const q of lire('visites.json')) {
-    const s = lire(`salles/${q.salle}/salle.json`), plan = JSON.parse(readFileSync(new URL(`../musee/plans/${q.salle}.json`, import.meta.url), 'utf8'));
-    assert.equal(s.id, q.salle); assert.equal(plan.id, q.salle); assert.equal(lire(`scenographies/${q.scenographie}.json`).salle, q.salle);
-    assert.ok(teintes.sols[s.sol]); for (const e of plan.salles) assert.ok(teintes.murs[e.mur], e.mur);
+    const s = lire(`salles/${q.salle}/salle.json`), plan = q.salle === 'abbaye' ? null : JSON.parse(readFileSync(new URL(`../musee/plans/${q.salle}.json`, import.meta.url), 'utf8')); // l'abbaye a son propre script
+    assert.equal(s.id, q.salle); if (plan) assert.equal(plan.id, q.salle); assert.equal(lire(`scenographies/${q.scenographie}.json`).salle, q.salle);
+    assert.ok(teintes.sols[s.sol]); for (const e of plan?.salles || []) assert.ok(teintes.murs[e.mur], e.mur); for (const z of s.zones) if (!z.passage) assert.ok(teintes.murs[z.teinte], z.teinte);
+    for (const t of [...Object.values(teintes.murs), ...Object.values(teintes.sols)]) if (t.images) for (const f of ['', '_normale']) assert.ok(existsSync(new URL(`matieres/${t.images}${f}.webp`, REF)));
     for (const f of ['salle.glb', 'lumiere.webp']) assert.ok(existsSync(new URL(`salles/${q.salle}/${f}`, REF)));
   }
 });

@@ -27,7 +27,8 @@
    "z": [
     -5.0,
     5.0
-   ]
+   ],
+   "teinte": "nuit"
   },
   {
    "nom": "Passage",
@@ -50,7 +51,8 @@
    "z": [
     -3.5,
     3.5
-   ]
+   ],
+   "teinte": "nuit"
   }
  ],
  "obstacles": [

@@ -73,3 +73,16 @@ Un plan peut porter `eclairage` (voir `plans/nocturne.json`) ; `stuc` devient al
 - `halo` : force de la lueur derrière les cadres ;
 - `objets` : lumière reçue par les cadres, cartels et projecteurs (1 ailleurs) ;
 - `fond` : couleur derrière la salle.
+
+## L'éditeur d'accrochage
+
+`docs/musee/reference/js/editeur.js` (gestes et panneaux) et `js/collection.js` (règles, sans affichage, testées par
+`scripts/tests/musee-collection.test.mjs`). Un musée composé est une scénographie avec en plus `id`, `nom`, `musique` et
+`teintes: { murs: { <teinte d'origine>: <teinte choisie> }, plafond, sol }`. Il est gardé dans le navigateur (`localStorage`,
+clé `musee.miens`) à chaque changement ; `?mien=<id>` le visite, `&editer` l'ouvre en modification.
+
+- Repeindre ne demande aucun calcul : la lumière précalculée ne contient pas la couleur du mur, seulement son léger rebond.
+  Les couleurs proposées sont dans `teintes.json` ; chaque zone de `salle.json` nomme sa teinte d'origine.
+- Le mobilier et la forme des salles ont leurs ombres dans la lumière précalculée : ils ne se changent pas ici.
+- Les reliefs des moulures sont recopiés dans `recul()` (`scenographie.js`) : à mettre à jour avec `CIMAISE` et `PANNEAU`.
+- Une œuvre qui a une copie locale dans `oeuvres/` a aussi sa vignette (260 px) dans `oeuvres/vignettes/`.

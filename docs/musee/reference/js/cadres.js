@@ -5,7 +5,7 @@ import { eclairer } from './lumiere.js';
 const LONGUEUR = 0.25; // mètres couverts par une image de dorure
 
 function matiere(nom, d, texture) {
-  if (d.couleur) return eclairer(new THREE.MeshStandardMaterial({ color: d.couleur, roughness: d.rugosite }), { fixe: 0.62 });
+  if (d.couleur) return eclairer(new THREE.MeshStandardMaterial({ color: d.couleur, roughness: d.rugosite, metalness: d.metal || 0, envMapIntensity: d.metal ? 1.6 : 1 }), { fixe: 0.62 });
   const m = new THREE.MeshStandardMaterial({
     map: texture(`matieres/cadre_${nom}.webp`, true), normalMap: texture(`matieres/cadre_${nom}_normale.webp`), roughness: 1, metalness: 1, envMapIntensity: 1.6,
   });

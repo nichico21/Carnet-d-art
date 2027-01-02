@@ -25,13 +25,27 @@ export function verifier(brut, salle, cadres) {
     if ((mur.ouvertures || []).some((p) => Math.abs(p.x - x) < (p.largeur + l) / 2 + e)) { soucis.push(`${o.id} : devant un passage`); continue; }
     const n = { id: o.id, mur: o.mur, x, y, rotation: nombre(o.rotation, 0), hauteur: h, largeur: l, cadre, lumiere: Math.max(0, Math.min(2, nombre(o.lumiere, 1))) };
     if (o.image) n.image = o.image;
+    if (o.taille) n.taille = o.taille; // « estimee » (dimensions inconnues) ou « reduite » (trop grande pour le mur)
     for (const p of oeuvres) if (p.mur === n.mur && Math.abs(p.x - x) < (p.largeur + l) / 2 + e + cadres[p.cadre].largeur && Math.abs(p.y - y) < (p.hauteur + h) / 2 + e + cadres[p.cadre].largeur) soucis.push(`${n.id} et ${p.id} se chevauchent`);
     const bords = (mur.panneaux || []).flatMap((p) => [p.x - p.largeur / 2, p.x + p.largeur / 2]);
     if (bords.some((b) => Math.abs(b - x) < l / 2 + e)) soucis.push(`${n.id} : à cheval sur une moulure`);
     oeuvres.push(n);
   }
   if (oeuvres.length > MAX_OEUVRES) soucis.push(`${oeuvres.length} œuvres : seules les ${MAX_OEUVRES} premières auront leur projecteur`);
-  return { scenographie: { version: VERSION, salle: salle.id, titre: brut.titre || '', oeuvres }, soucis };
+  const s = { version: VERSION, salle: salle.id, titre: brut.titre || '', oeuvres };
+  for (const k of ['id', 'nom', 'teintes', 'musique']) if (brut[k] !== undefined) s[k] = brut[k]; // musées composés dans l'éditeur, voir collection.js
+  return { scenographie: s, soucis };
+}
+
+/**
+ * Mètres dont une œuvre s'écarte du mur pour passer devant les moulures au lieu d'être traversée par elles.
+ * Reliefs et hauteurs : CIMAISE et PANNEAU dans scripts/musee/modules.py et salle.py.
+ */
+export function recul(mur, o, cadre) {
+  const l = o.largeur / 2 + cadre, h = o.hauteur / 2 + cadre, ancien = mur.accroche[0] > 0.3; // salle classique : cimaise à 0,78 m
+  if (ancien && o.y - h < 0.84) return 0.048;
+  const montants = (mur.panneaux || []).flatMap((p) => [[p.x - p.largeur / 2, p.x - p.largeur / 2 + 0.07], [p.x + p.largeur / 2 - 0.07, p.x + p.largeur / 2]]);
+  return montants.some(([a, b]) => o.x + l > a && o.x - l < b) || (montants.length && (o.y - h < 1.02 || o.y + h > mur.hauteur - 0.95)) ? 0.032 : 0;
 }
 
 export const serialiser = (s) => JSON.stringify({ ...s, oeuvres: s.oeuvres.map((o) => ({ ...o, x: +o.x.toFixed(3), y: +o.y.toFixed(3) })) }, null, 2);

@@ -1,6 +1,7 @@
 // Visite : manette tactile, glissé pour regarder, clavier, obstacles. Mêmes gestes que le musée d'origine.
-export function creerVisite(salle, $, { surTape }) {
+export function creerVisite(salle, $, { surTape, prise }) {
   const v = { x: salle.depart.x, z: salle.depart.z, yaw: salle.depart.cap * Math.PI / 180, pitch: 0.02, fige: false };
+  let tenue = false; // un tableau suit le doigt (éditeur)
   let jx = 0, jy = 0, jid = null, lid = null, lx = 0, ly = 0, bouge = 0, dir = 1, vx = 0, vz = 0, ty = v.yaw, tp = v.pitch;
   const joy = $('joy'), knob = $('knob'), toile = $('c'), touches = {};
   try { if (localStorage.getItem('dir') === '-1') dir = -1; } catch (e) { /* stockage indisponible */ }
@@ -12,13 +13,13 @@ export function creerVisite(salle, $, { surTape }) {
   joy.addEventListener('pointermove', (e) => { if (e.pointerId === jid) jmove(e); });
   const jfin = (e) => { if (e.pointerId === jid) { jid = null; jx = jy = 0; knob.style.transform = ''; } };
   joy.addEventListener('pointerup', jfin); joy.addEventListener('pointercancel', jfin);
-  toile.addEventListener('pointerdown', (e) => { lid = e.pointerId; lx = e.clientX; ly = e.clientY; bouge = 0; toile.setPointerCapture(lid); });
+  toile.addEventListener('pointerdown', (e) => { lid = e.pointerId; lx = e.clientX; ly = e.clientY; bouge = 0; toile.setPointerCapture(lid); tenue = !!prise && !v.fige && prise.prendre(lx, ly); });
   toile.addEventListener('pointermove', (e) => {
-    if (e.pointerId !== lid) return; const dx = e.clientX - lx, dy = e.clientY - ly; bouge += Math.abs(dx) + Math.abs(dy);
+    if (e.pointerId !== lid) return; if (tenue) { prise.glisser(e.clientX, e.clientY); return; } const dx = e.clientX - lx, dy = e.clientY - ly; bouge += Math.abs(dx) + Math.abs(dy);
     ty += dir * dx * 0.0045; tp = Math.max(-1, Math.min(1, tp + dir * dy * 0.0045)); lx = e.clientX; ly = e.clientY;
   });
-  toile.addEventListener('pointerup', (e) => { if (e.pointerId !== lid) return; lid = null; if (bouge < 8 && !v.fige) surTape(e.clientX, e.clientY); });
-  toile.addEventListener('pointercancel', (e) => { if (e.pointerId === lid) lid = null; });
+  toile.addEventListener('pointerup', (e) => { if (e.pointerId !== lid) return; lid = null; if (tenue) { tenue = false; prise.lacher(); return; } if (bouge < 8 && !v.fige) surTape(e.clientX, e.clientY); });
+  toile.addEventListener('pointercancel', (e) => { if (e.pointerId !== lid) return; lid = null; if (tenue) { tenue = false; prise.lacher(); } });
   addEventListener('keydown', (e) => { touches[e.key.toLowerCase()] = 1; }); addEventListener('keyup', (e) => { touches[e.key.toLowerCase()] = 0; });
   addEventListener('blur', () => { for (const k in touches) touches[k] = 0; });
 
@@ -44,6 +45,7 @@ export function creerVisite(salle, $, { surTape }) {
     if (libre(v.x, v.z + vz * dt)) v.z += vz * dt; else vz = 0;
   };
   v.aller = (x, z, yaw, pitch = 0) => { v.x = x; v.z = z; v.yaw = ty = yaw; v.pitch = tp = pitch; vx = vz = 0; };
+  v.tourner = (a) => { ty += a; };
   v.libre = libre;
   v.inverser = () => { dir = -dir; try { localStorage.setItem('dir', String(dir)); } catch (e) { /* idem */ } return dir; };
   /** Œuvre regardée de près, sinon null. */

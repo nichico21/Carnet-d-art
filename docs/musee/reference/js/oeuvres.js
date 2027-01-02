@@ -2,13 +2,15 @@
 import * as THREE from 'three';
 import { geometrieCadre } from './cadres.js';
 import { eclairer, majLumieres } from './lumiere.js';
+import { recul } from './scenographie.js';
 
 export const HORS_REFLET = 1; // calque des petits objets qui ne se voient pas dans le parquet
 const nettoyer = (v) => (v && !/à compléter|non déterminé|^http/i.test(v) ? v : '');
 
-export async function chargerCatalogue(ids) {
-  const j = await (await fetch('../../data/artworks.json')).json(), veut = new Set(ids), r = {};
-  for (const a of j.ARTWORKS) if (veut.has(a.id)) r[a.id] = { ...a, ville: nettoyer(a.ville), pays: nettoyer(a.pays), mouvement: nettoyer(a.mouvement), lieuConservation: nettoyer(a.lieuConservation), technique: nettoyer(a.technique) };
+/** Tout le catalogue, par identifiant. */
+export async function chargerCatalogue() {
+  const j = await (await fetch('../../data/artworks.json')).json(), r = {};
+  for (const a of j.ARTWORKS) r[a.id] = { ...a, ville: nettoyer(a.ville), pays: nettoyer(a.pays), mouvement: nettoyer(a.mouvement), lieuConservation: nettoyer(a.lieuConservation), technique: nettoyer(a.technique) };
   return r;
 }
 
@@ -32,7 +34,7 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
     t.normale = m.n; t.droite = m.d; t.demiL = s.largeur / 2 + cadres[s.cadre].largeur; t.demiH = s.hauteur / 2 + cadres[s.cadre].largeur;
     t.centre = m.o.clone().addScaledVector(m.d, s.x).setY(s.y); t.lumiere = s.lumiere * 1.1;
     t.source = m.o.clone().addScaledVector(m.d, s.x).addScaledVector(m.n, m.rail).setY(m.plafond - 0.16);
-    t.groupe.position.copy(t.centre); t.groupe.rotation.set(0, Math.atan2(m.n.x, m.n.z), 0); t.pivot.rotation.z = -THREE.MathUtils.degToRad(s.rotation);
+    t.groupe.position.copy(t.centre).addScaledVector(m.n, recul(salle.murs[s.mur], s, cadres[s.cadre].largeur)); t.groupe.rotation.set(0, Math.atan2(m.n.x, m.n.z), 0); t.pivot.rotation.z = -THREE.MathUtils.degToRad(s.rotation);
     t.cartel.position.set(t.demiL + 0.17, Math.max(-t.demiH + 0.06, 1.18 - s.y), 0.004);
     t.projecteur.position.copy(t.source); t.projecteur.children[0].lookAt(t.centre); 
   }
@@ -49,8 +51,21 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
     tete.add(new THREE.Mesh(corps, mBlanc), new THREE.Mesh(verre, mVerre)); projecteur.add(tete, b);
     for (const o of [cartel, projecteur]) o.traverse((e) => e.layers.set(HORS_REFLET));
     scene.add(g, projecteur);
-    const t = { id: s.id, scene: s, groupe: g, pivot, toile, cadre, cartel, face, projecteur };
+    const t = { id: s.id, scene: s, forme: forme(s), groupe: g, pivot, toile, cadre, cartel, face, projecteur };
     toile.userData.oeuvre = t; cadre.userData.oeuvre = t; liste.push(t); placer(t); return t;
+  }
+
+  const forme = (s) => `${s.cadre} ${s.hauteur} ${s.largeur}`; // ce qui oblige à refaire toile et cadre
+  /** Après un changement de cadre ou de taille. */
+  function refaire(t) {
+    const s = t.scene, def = cadres[s.cadre]; t.toile.geometry.dispose(); t.cadre.geometry.dispose();
+    t.toile.geometry = new THREE.PlaneGeometry(s.largeur + 0.004, s.hauteur + 0.004); t.toile.position.z = def.section[0][1];
+    t.cadre.geometry = geometrieCadre(def, s.largeur, s.hauteur); t.cadre.material = def.materiau; t.forme = forme(s); placer(t);
+  }
+
+  function decrocher(t) {
+    scene.remove(t.groupe, t.projecteur); liste.splice(liste.indexOf(t), 1);
+    for (const m of [t.toile, t.face]) { m.material.map?.dispose(); m.material.dispose(); m.geometry.dispose(); } t.cadre.geometry.dispose();
   }
 
   function image(t, url) {
@@ -79,5 +94,5 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
     t.face.material.map = tx; t.face.material.color.set(0xffffff); t.face.material.needsUpdate = true;
   }
 
-  return { liste, accrocher, placer, image, ecrireCartel, majLumieres: () => majLumieres(liste, salle.eclairage?.marge) };
+  return { liste, accrocher, decrocher, refaire, forme, placer, image, ecrireCartel, majLumieres: () => majLumieres(liste, salle.eclairage?.marge) };
 }

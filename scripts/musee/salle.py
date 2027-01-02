@@ -197,7 +197,7 @@ def construire(p):
 def fiche(p, murs, obstacles, ech):
     zones = []
     for s in p['salles']:
-        zones.append(dict(nom=s['nom'], x=[s['x0'], s['x1']], z=[-s['largeur'] / 2, s['largeur'] / 2]))
+        zones.append(dict(nom=s['nom'], teinte=s['mur'], x=[s['x0'], s['x1']], z=[-s['largeur'] / 2, s['largeur'] / 2]))
         if s['est']:
             zones.append(dict(nom='Passage', passage=True, x=[s['x1'] - .5, s['x1'] + EPAISSEUR + .5], z=[-s['est']['rayon'], s['est']['rayon']]))
     return dict(version=2, id=p['id'], nom=p['nom'], **({'eclairage': p['eclairage']} if 'eclairage' in p else {}), yeux=1.65, echelleLumiere=ech, sol=p['sol'], stuc=p.get('stuc', '#f0ece2'), depart=p['depart'],

@@ -114,4 +114,5 @@ La salle des moines ne suit pas un plan de `plans/` : ses voûtes sont modelées
 - `pierre.py` prépare les images de pierre et de dallage (Poly Haven, CC0 : `sandstone_blocks_08`, `floor_tiles_04`).
   Une teinte avec `images` est une maçonnerie : l'éditeur en change la couleur, les pierres restent.
 - Les voûtes et les colonnes ont leur lumière par sommet : des points sont placés juste au ras des nervures, sinon leur ombre bave.
+- Le vitrail est une image (`vitrail`, dessinée par `pierre.py`) posée sur toute la baie ; `dessuyer` adoucit la lumière des alcôves.
 - `JOUR` (2,4) règle la force du jour dans le calcul.

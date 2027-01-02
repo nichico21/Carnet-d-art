@@ -74,7 +74,7 @@ function habiller(racine, salle, teintes, lumiere, peints, { lot, cle } = {}) {
     d_socle: () => eclairer(S({ color: 0xded9cc, roughness: 0.62 }), lisse),
     d_sculpture_marble_bust_01: () => eclairer(marbre('marble_bust_01', 0.55), lisse),
     d_sculpture_horse_statue_01: () => eclairer(marbre('horse_statue_01', 0.5), lisse),
-    verre: () => new THREE.MeshBasicMaterial({ color: new THREE.Color(2.3, 2.42, 2.55) }),
+    verre: () => (salle.eclairage?.vitrail ? new THREE.MeshBasicMaterial({ color: new THREE.Color(1.98, 1.88, 1.68), map: commune('matieres/vitrail.webp', true) }) : new THREE.MeshBasicMaterial({ color: new THREE.Color(2.3, 2.42, 2.55) })),
   };
   // une teinte avec `images` est une maçonnerie : sa couleur se change, ses pierres restent
   const grain = (t) => (t.images ? { map: commune(`matieres/${t.images}.webp`, true, t.repetition), normalMap: commune(`matieres/${t.images}_normale.webp`, false, t.repetition) } : { normalMap: commune('matieres/platre_normale.webp', false, 0.55) });

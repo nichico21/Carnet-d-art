@@ -4,7 +4,8 @@
  "nom": "Abbaye",
  "eclairage": {
   "marge": 0.4,
-  "projecteurs": false
+  "projecteurs": false,
+  "vitrail": true
  },
  "yeux": 1.65,
  "echelleLumiere": 8.0,

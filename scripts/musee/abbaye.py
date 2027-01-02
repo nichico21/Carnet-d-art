@@ -59,39 +59,74 @@ def mur(c, n, baie=None, trou_bas=None):
     return P
 
 
-def ebrasement(P, n, bord, fond, prof, mat, bas=True):
-    """Parois d'une ouverture, du bord du mur jusqu'au fond plus étroit."""
-    d = Vector((-n[0], -n[1], 0)) * prof
-    V = [P(x, z) for x, z in bord] + [P(x, z) + d for x, z in fond]
-    k = len(bord)
-    F = [(i, (i + 1) % k, (i + 1) % k + k, i + k) for i in range(k if bas else k - 1)]
-    o = M.detail('ebrasement', V, F, mat, uv=[(v.x + v.y, v.z) for v in V])
-    centre = P(0, sum(z for _, z in bord) / k) + d / 2
+def affiner(c, pas=.14):
+    """Ajoute des points sur les longs côtés d'un contour fermé (la lumière est calculée par sommet)."""
+    r = []
+    for a, b in zip(c, c[1:] + c[:1]):
+        n = max(1, round(math.dist(a, b) / pas))
+        r += [(a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n) for i in range(n)]
+    return r
+
+
+def ebrasement(P, n, bord, fond, prof, mat, bas=True, depart=0, rangs=1, nom='ebrasement'):
+    """Parois d'une ouverture, du bord du mur jusqu'au fond plus étroit. bord et fond : même nombre de points."""
+    N = Vector((-n[0], -n[1], 0))
+    k, V, uv, F = len(bord), [], [], []
+    L = [0]
+    for a, b in zip(bord, bord[1:]):
+        L.append(L[-1] + math.dist(a, b))
+    for q in range(rangs + 1):
+        e = q / rangs
+        for (x, z), (u, w), s in zip(bord, fond, L):
+            V.append(P(x + (u - x) * e, z + (w - z) * e) + N * (depart + (prof - depart) * e))
+            uv.append((prof * e + (bord is fond) * .1, s))
+    for q in range(rangs):
+        F += [(q * k + i, q * k + (i + 1) % k, q * k + (i + 1) % k + k, q * k + i + k) for i in range(k if bas else k - 1)]
+    o = M.detail(nom, V, F, mat, uv=uv)
+    centre = P(0, sum(z for _, z in bord) / k) + N * (depart + prof) / 2
     if sum((centre - f.center).dot(f.normal) for f in o.data.polygons) < 0:
         o.data.flip_normals()
-    return d
+    return N * prof
 
 
 def fenetre(P, n, soleil):
     f = FEN
-    bord, fond = lancette(f['demi'], f['appui'], f['naissance']), lancette(f['jour'], f['appui'] + .3, f['naissance'] + .02)
-    d = ebrasement(P, n, bord, fond, f['fond'], TAILLE)
+    bord = lancette(f['demi'], f['appui'], f['naissance'])
+    bas = f['appui'] + .3
+    fond = lancette(f['jour'], bas, f['naissance'] + .02)
+    # même découpage sur les deux contours : on affine le grand, puis on reporte les mêmes proportions sur le petit
+    grand, petit = [], []
+    for (a, b), (c, e) in zip(zip(bord, bord[1:] + bord[:1]), zip(fond, fond[1:] + fond[:1])):
+        k = max(1, round(math.dist(a, b) / .14))
+        grand += [(a[0] + (b[0] - a[0]) * i / k, a[1] + (b[1] - a[1]) * i / k) for i in range(k)]
+        petit += [(c[0] + (e[0] - c[0]) * i / k, c[1] + (e[1] - c[1]) * i / k) for i in range(k)]
+    p = f['fond']
+    zc = (bas + max(z for _, z in fond)) / 2
+    verre = [(x * .90, zc + (z - zc) * .955) for x, z in petit]
+    ebrasement(P, n, grand, petit, p, TAILLE, rangs=6)
+    ebrasement(P, n, petit, verre, p + .012, TAILLE, depart=p, nom='feuillure')            # tranche de pierre autour du vitrail
+    d = ebrasement(P, n, verre, verre, p + .09, TAILLE, depart=p + .012, rangs=2, nom='feuillure')
     me = bpy.data.meshes.new('verre')
-    me.from_pydata([P(x, z) + d for x, z in fond], [], [list(range(len(fond)))])
+    me.from_pydata([P(x, z) + d for x, z in verre], [], [list(range(len(verre)))])
     if me.polygons[0].normal.dot(Vector((*n, 0))) < 0:
         me.flip_normals()
     me.materials.append(M.VERRE)
-    me.uv_layers.new(name='UVMap')
+    a = me.uv_layers.new(name='UVMap')
+    x0, x1 = min(x for x, _ in verre), max(x for x, _ in verre)
+    z0, z1 = min(z for _, z in verre), max(z for _, z in verre)
+    for l in me.loops:                      # l'image du vitrail couvre toute la baie
+        x, z = verre[l.vertex_index]
+        a.data[l.index].uv = ((x - x0) / (x1 - x0), (z - z0) / (z1 - z0))
     o = M.objet('verre', me)
     o.visible_shadow = False                # le soleil passe à travers
     M.verres.append(o)
-    haut, bas = max(z for _, z in fond), f['appui'] + .3
-    for z in np.arange(bas + .2, haut - .1, .2):                                                      # plombs
-        w = min(f['jour'], max((x for x, q in fond if q >= z), default=0) or .02)
-        plomb(P(0, z) + d * .985, n, 2 * w, .012)
-    plomb(P(0, (haut + bas) / 2) + d * .985, n, .012, haut - bas)
+    haut = max(z for _, z in verre)
+    for z in (z0 + .27, z0 + .67, z0 + 1.07):                    # barlotières : les fers qui tiennent le vitrail
+        w = 2 * x1 * (1 if z < f['naissance'] else .86) + .02
+        o = M.boite('fer', P(0, z) + d * ((p + .055) / (p + .09)), (abs(n[1]) * w + .016, abs(n[0]) * w + .014, .018), M.FER, .003)
+        o.visible_shadow = False
     l = bpy.data.lights.new('ciel', 'AREA')
-    l.shape, l.size, l.size_y = 'RECTANGLE', 2 * f['jour'], haut - bas - .1
+    l.shape, l.size, l.size_y = 'RECTANGLE', 2 * f['jour'] * .9, haut - bas - .1
     l.energy, l.color = 40 * JOUR, (.80, .90, 1)
     o = M.objet('ciel', l)
     o.location = P(0, (haut + bas) / 2) + d * .95
@@ -100,18 +135,10 @@ def fenetre(P, n, soleil):
     return bord
 
 
-def plomb(c, n, l, h):
-    u = Vector((-n[1], n[0], 0))
-    V = [c + u * (sx * l / 2) + Vector((0, 0, sz * h / 2)) for sx, sz in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
-    o = M.detail('plomb', V, [(0, 1, 2, 3)], M.OMBRE)
-    if o.data.polygons[0].normal.dot(Vector((*n, 0))) < 0:
-        o.data.flip_normals()
-
-
 def porte(P, n):
     p = PORTE
     bord = lancette(p['demi'], 0, p['naissance'], 10)
-    d = ebrasement(P, n, bord, lancette(p['demi'] * .88, 0, p['naissance'], 10), .32, TAILLE, False)
+    d = ebrasement(P, n, bord, lancette(p['demi'] * .88, 0, p['naissance'], 10), .32, TAILLE, False, rangs=2, nom='tableau')
     fond, N = lancette(p['demi'] * .88, 0, p['naissance'], 10), 6
     w = 2 * p['demi'] * .88 / N
     haut = lambda x: p['naissance'] + next((z for z in np.arange(2, 0, -.005) if abs(x) <= larg_a(fond, p['naissance'] + z)), 0)
@@ -286,7 +313,7 @@ def fiche(ech):
     pan('est-sud', -x0, A, (-1, 0))
     pan('ouest-nord', x0, -A, (1, 0))
     pan('ouest-sud', x0, A, (1, 0), PORTE['demi'])
-    return dict(version=2, id='abbaye', nom='Abbaye', eclairage=dict(marge=.4, projecteurs=False), yeux=1.65, echelleLumiere=ech, sol='dalles', stuc='#f4dfc4',
+    return dict(version=2, id='abbaye', nom='Abbaye', eclairage=dict(marge=.4, projecteurs=False, vitrail=True), yeux=1.65, echelleLumiere=ech, sol='dalles', stuc='#f4dfc4',
                 depart=dict(x=x0 + 1.1, z=A, cap=-78), zones=[dict(nom='La salle des moines', x=[x0, -x0], z=[-y0, y0], teinte='pierre')],
                 obstacles=[[round(v, 3) for v in o] for o in M.obstacles], murs=murs)
 
@@ -307,6 +334,9 @@ def dessuyer(lum):
             e[:] = clair * .8
         elif o.name.startswith(('nervure', 'tailloir', 'console')):
             e[:] = np.maximum(e, np.median(e, 0) * .5)
+        elif o.name.startswith(('ebrasement', 'feuillure')):          # en plein jour, la pierre serait brûlée : on la ramène là où l'œil la lit encore
+            g = e.mean(1, keepdims=True)
+            e[:] = e / np.maximum(g, 1e-4) * (clair.mean() * 2.7 * g / (g + clair.mean() * 2.6))
     return lum
 
 

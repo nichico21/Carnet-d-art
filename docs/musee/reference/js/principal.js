@@ -180,6 +180,8 @@ async function demarrer() {
   function masquer() { // ce que les portes cachent n'est pas dessiné
     const voit = regard(salle, visite.x, visite.z);
     for (const { o, e, z } of poses) o.visible = z ? voit(Math.max(z.x[0], Math.min(z.x[1], visite.x)), 0, 0.01) || voit(e.x, 0, (z.x[1] - z.x[0]) / 2) : voit(e.x, e.z, e.genre === 'passage' ? 1.8 : e.ombre);
+    // vu exactement par la tranche, le mur d'une autre pièce peut percer devant le nôtre : on le repousse en profondeur
+    for (const { o, z } of poses) if (z) { const ailleurs = visite.x < z.x[0] - 0.3 || visite.x > z.x[1] + 0.3; if (o.userData.ailleurs !== ailleurs) { o.userData.ailleurs = ailleurs; o.traverse((m) => { if (/^mur/.test(m.material?.name || m.name)) { m.material.polygonOffset = ailleurs; m.material.polygonOffsetFactor = m.material.polygonOffsetUnits = 1; } }); } }
     for (const t of mur.liste) { t.groupe.visible = voit(t.centre.x, t.centre.z, Math.max(0.4, t.demiL + 0.35)); t.cartel.visible = Math.abs(t.centre.x - visite.x) < 16; t.projecteur.visible = t.cartel.visible && t.groupe.visible; }
   }
   const images = Promise.all(alentours(true));

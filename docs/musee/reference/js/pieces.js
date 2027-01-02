@@ -3,7 +3,7 @@
 // batiment : { style: 'classique', pieces: [{ id: 'a', taille: 'moyenne', banc: 'banc_cuir', sculpture: 'buste' }] }
 // modeles : pieces/pieces.json, écrit par scripts/musee/pieces.sh
 
-export const PRET = false; // passe à true quand les pièces définitives sont installées dans pieces/
+export const PRET = true; // false masque le choix « pièce par pièce »
 export const MAX_PIECES = 6;
 export const STYLES = { classique: 'Classique', contemporain: 'Contemporain', nocturne: 'Nocturne' };
 export const TAILLES = { petite: 'Petite', moyenne: 'Moyenne', grande: 'Grande' };

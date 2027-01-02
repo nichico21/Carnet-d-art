@@ -9,10 +9,12 @@ const ambiances = lire('ambiances.json'), LIBRES = ['domaine public', 'CC0', 'CC
 
 test('chaque morceau existe, reste léger et porte une licence libre avec sa source', () => {
   for (const [id, m] of Object.entries(ambiances.morceaux)) {
-    for (const k of ['nom', 'titre', 'compositeur', 'interprete', 'licence', 'source', 'fichier']) assert.ok(m[k], `${id} : ${k} manque`);
-    assert.ok(LIBRES.includes(m.licence), `${id} : ${m.licence}`); assert.match(m.source, /^https:/);
-    assert.ok(statSync(new URL(m.fichier, REF)).size < 5e6, `${id} trop lourd`); assert.ok(mention(m).includes(m.interprete));
+    const notre = m.licence === 'création originale';
+    for (const k of ['nom', 'titre', 'compositeur', 'interprete', 'licence', 'fichier', ...(notre ? [] : ['source', 'licenceUrl'])]) assert.ok(m[k], `${id} : ${k} manque`);
+    assert.ok(LIBRES.includes(m.licence), `${id} : ${m.licence}`); if (!notre) { assert.match(m.source, /^https:/); assert.match(m.licenceUrl, /^https:\/\/creativecommons\.org/); }
+    assert.ok(statSync(new URL(m.fichier, REF)).size < 5e6, `${id} trop lourd`); assert.ok(mention(m)[0][0].includes(m.interprete));
   }
+  for (const s of [...lire('visites.json').map((v) => v.salle), ...Object.keys(STYLES)]) assert.ok(ambiances.salles[s], `${s} sans musique`);
   const connues = [...lire('visites.json').map((v) => v.salle), ...Object.keys(STYLES)];
   for (const [s, m] of Object.entries(ambiances.salles)) { assert.ok(connues.includes(s), s); assert.ok(ambiances.morceaux[m], m); }
 });

@@ -28,8 +28,12 @@ export function creerInterface($, { visite, qualite, visites, salle, cadres, amb
   let mus = true; try { mus = localStorage.getItem('mus') !== '0'; } catch (e) { /* stockage indisponible */ }
   if (mien?.musique !== undefined) mus = mien.musique !== false;
   const etatMus = () => { $('mus').classList.toggle('off', !mus); $('mus').setAttribute('aria-pressed', String(mus)); lecteur.marche(mus); };
-  const accorderMusique = (m) => { const n = choisirAmbiance(ambiances, salle.id, m), x = ambiances.morceaux[n]; lecteur.choisir(n); const a = document.createElement('a'); a.href = x.source; a.target = '_blank'; a.rel = 'noopener'; a.textContent = mention(x); $('cmus').replaceChildren('Musique : ', a, '.'); };
-  accorderMusique(mien);
+  const accorderMusique = (m) => { const n = choisirAmbiance(ambiances, salle.id, m), x = ambiances.morceaux[n]; lecteur.choisir(n); const [o, l] = mention(x).map(([t, lien]) => { if (!lien) return t; const a = document.createElement('a'); a.href = lien; a.target = '_blank'; a.rel = 'noopener'; a.textContent = t; return a; }); $('cmus').replaceChildren('Musique : ', o, ' (', l, x.source ? '), volume ajusté.' : ').'); };
+  // dans nos visites, chacun peut préférer un autre morceau : son choix est retenu salle par salle
+  let preferes = {}; try { preferes = JSON.parse(localStorage.getItem('musee.musiques')) || {}; } catch (e) { /* idem */ }
+  const prefere = () => mien || { musique: preferes[salle.id] };
+  const boutonsMusique = () => { $('rmu').hidden = !!mien; $('rmc').replaceChildren(...Object.entries(ambiances.morceaux).map(([k, m]) => { const b = document.createElement('button'), on = choisirAmbiance(ambiances, salle.id, prefere()) === k; b.textContent = m.nom; b.className = on ? 'on' : ''; b.setAttribute('aria-pressed', String(on)); b.addEventListener('click', () => { preferes[salle.id] = k; try { localStorage.setItem('musee.musiques', JSON.stringify(preferes)); } catch (e) { /* idem */ } mus = true; accorderMusique(prefere()); etatMus(); boutonsMusique(); }); return b; })); };
+  accorderMusique(prefere());
   $('mus').addEventListener('click', () => { mus = !mus; try { localStorage.setItem('mus', mus ? '1' : '0'); } catch (e) { /* idem */ } etatMus(); }); etatMus();
 
   $('rs').replaceChildren(...visites.map((v) => {
@@ -81,7 +85,7 @@ export function creerInterface($, { visite, qualite, visites, salle, cadres, amb
   const boutonsQualite = () => $('rq').replaceChildren(...[['auto', 'Automatique'], ...Object.entries(NIVEAUX).map(([k, n]) => [k, n.nom])].map(([k, nom]) => {
     const b = document.createElement('button'); b.textContent = nom; b.className = qualite.choix === k ? 'on' : ''; b.addEventListener('click', () => { qualite.choisir(k); boutonsQualite(); }); return b;
   }));
-  $('rg').addEventListener('click', () => { boutonsQualite(); miens(); visite.fige = true; retour = $('rg'); $('reg').classList.add('vu'); });
+  $('rg').addEventListener('click', () => { boutonsQualite(); boutonsMusique(); miens(); visite.fige = true; retour = $('rg'); $('reg').classList.add('vu'); });
   $('sens').addEventListener('click', () => { const d = visite.inverser(); $('sens').textContent = d === 1 ? 'Regard : le doigt tire la salle' : 'Regard : le doigt montre où regarder'; });
   const musique = (m) => { mus = m.musique !== false; accorderMusique(m); etatMus(); }; // m : musée en cours d'édition
   return { dire, ouvrir, fermer, musique };

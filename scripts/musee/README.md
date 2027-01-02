@@ -121,7 +121,9 @@ La salle des moines ne suit pas un plan de `plans/` : ses voûtes sont modelées
 
 `docs/musee/reference/ambiances.json` liste les morceaux (œuvre, interprète, licence, page source) et dit lequel accompagne chaque
 salle ou style ; sans indication, c'est le premier. `js/musique.js` choisit et joue (fondus, silence quand la page est cachée).
+Dans nos visites, le choix fait dans les réglages est retenu par salle (`musee.musiques`, dans le navigateur).
 Un musée composé garde `musique` : `false`, ou le nom d'un morceau. Le crédit affiché dans les réglages suit le morceau joué.
 
 Ajouter un morceau : vérifier les **deux** droits (œuvre et enregistrement) sur la page source, accepter seulement domaine public,
 CC0, CC BY ou CC BY-SA (jamais NC ni ND), puis `sh scripts/musee/musique.sh ENTREE docs/musee/reference/musiques/NOM.mp3`.
+« Lumière blanche » est originale : `python nappe.py nappe.wav`, puis `musique.sh` avec `boucle`.

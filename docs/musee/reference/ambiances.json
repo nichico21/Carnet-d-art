@@ -1,14 +1,112 @@
 {
  "morceaux": {
+  "clair-de-lune": {
+   "nom": "Clair de lune",
+   "titre": "Clair de lune",
+   "compositeur": "Claude Debussy",
+   "interprete": "Laurens Goedhart",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg",
+   "fichier": "musiques/clair-de-lune.mp3"
+  },
   "gymnopedie-1": {
    "nom": "Gymnopédie",
    "titre": "Gymnopédie n° 1",
    "compositeur": "Erik Satie",
    "interprete": "Robin Alciatore pour Musopen",
    "licence": "domaine public",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
    "source": "https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
    "fichier": "musiques/gymnopedie-1.mp3"
+  },
+  "arabesque-1": {
+   "nom": "Arabesque",
+   "titre": "Première Arabesque",
+   "compositeur": "Claude Debussy",
+   "interprete": "Patrizia Prati",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Première_Arabesque_-_Patrizia_Prati.ogg",
+   "fichier": "musiques/arabesque-1.mp3"
+  },
+  "immersed": {
+   "nom": "Immersed",
+   "titre": "Immersed",
+   "compositeur": "Kevin MacLeod",
+   "interprete": "Kevin MacLeod",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600010",
+   "fichier": "musiques/immersed.mp3"
+  },
+  "clean-soul": {
+   "nom": "Clean Soul",
+   "titre": "Clean Soul",
+   "compositeur": "Kevin MacLeod",
+   "interprete": "Kevin MacLeod",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300033",
+   "fichier": "musiques/clean-soul.mp3"
+  },
+  "lumiere-blanche": {
+   "nom": "Lumière blanche",
+   "titre": "Lumière blanche",
+   "compositeur": "Carnet d’art",
+   "interprete": "nappe de synthèse",
+   "licence": "création originale",
+   "fichier": "musiques/lumiere-blanche.mp3"
+  },
+  "nocturne-15": {
+   "nom": "Nocturne n° 15",
+   "titre": "Nocturne n° 15",
+   "compositeur": "Frédéric Chopin",
+   "interprete": "Luke Faulkner pour Musopen",
+   "licence": "domaine public",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._15_in_F_minor,_Op._55_No._1_(Luke_Faulkner).flac",
+   "fichier": "musiques/nocturne-15.mp3"
+  },
+  "passing-of-time": {
+   "nom": "Passing of Time",
+   "titre": "On the Passing of Time",
+   "compositeur": "Kevin MacLeod",
+   "interprete": "Kevin MacLeod",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100520",
+   "fichier": "musiques/passing-of-time.mp3"
+  },
+  "magnificat": {
+   "nom": "Magnificat",
+   "titre": "Antienne et Magnificat",
+   "compositeur": "Chant grégorien",
+   "interprete": "Schola Gregoriana",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Schola_Gregoriana-Antiphona_et_Magnificat.ogg",
+   "fichier": "musiques/magnificat.mp3"
+  },
+  "heart-of-nowhere": {
+   "nom": "Heart of Nowhere",
+   "titre": "Heart of Nowhere",
+   "compositeur": "Kevin MacLeod",
+   "interprete": "Kevin MacLeod",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400045",
+   "fichier": "musiques/heart-of-nowhere.mp3"
   }
  },
- "salles": {}
+ "salles": {
+  "classique-ivoire": "clair-de-lune",
+  "cabinet-bordeaux": "clair-de-lune",
+  "grande-enfilade": "clair-de-lune",
+  "classique": "clair-de-lune",
+  "galerie-contemporaine": "immersed",
+  "contemporain": "immersed",
+  "nocturne": "nocturne-15",
+  "abbaye": "magnificat"
+ }
 }

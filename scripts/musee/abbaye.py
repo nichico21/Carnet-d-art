@@ -2,6 +2,7 @@
 
   python abbaye.py vue SORTIE PIERRES [échantillons] [n° de vue] [ŒUVRES]     aperçu : images fixes avec les vraies pierres
   python abbaye.py cuire SORTIE [taille=2048] [échantillons=128]            salle.glb, lumiere.npy, salle.json (voir abbaye.sh)
+  python abbaye.py details SORTIE [taille] [échantillons]                   refait tout sauf la lumière des murs et du sol
   python abbaye.py compter                                                  nombre de triangles
 
 PIERRES : dossier des images Poly Haven (CC0) sandstone_blocks_08 et floor_tiles_04. Repère Blender, comme modules.py.
@@ -297,6 +298,18 @@ def soleil(force=17):
     o.rotation_euler = Vector((.62, 1, -1.02)).to_track_quat('-Z', 'Y').to_euler()      # vient du sud-ouest, assez haut
 
 
+def dessuyer(lum):
+    """Départs de voûte : les points cachés dans le mur ou entre les nervures sont noirs et salissent leurs voisins."""
+    clair = np.median([np.percentile(lum[o.name], 60, 0) for o in M.details if o.name.startswith('nervure')], 0)
+    for o in M.details:
+        e = lum[o.name]
+        if o.name.startswith('sommier'):
+            e[:] = clair * .8
+        elif o.name.startswith(('nervure', 'tailloir', 'console')):
+            e[:] = np.maximum(e, np.median(e, 0) * .5)
+    return lum
+
+
 def echelle_uv():
     """La page n'a qu'une échelle de pierre : les assises plus petites sont obtenues par les coordonnées."""
     for o in M.details:
@@ -395,13 +408,15 @@ def main():
     soleil()
     tri = sum(sum(len(f.vertices) - 2 for f in o.data.polygons) for o in M.coque + M.details)
     print(tri, 'triangles', len(M.details), 'détails')
-    if mode == 'cuire':
+    if mode in ('cuire', 'details'):
         import cuisson
+        calcul = cuisson.cuire_details
+        cuisson.cuire_details = lambda n: dessuyer(calcul(n))
         sortie = os.path.abspath(sys.argv[2])
         os.makedirs(sortie, exist_ok=True)
         M.S.render.threads_mode, M.S.render.threads = ('FIXED', int(os.environ['FILS'])) if 'FILS' in os.environ else ('AUTO', 0)
         echelle_uv()
-        cuisson.cuire(sortie, int(sys.argv[3]) if len(sys.argv) > 3 else 2048, int(sys.argv[4]) if len(sys.argv) > 4 else 128)
+        cuisson.cuire(sortie, int(sys.argv[3]) if len(sys.argv) > 3 else 2048, int(sys.argv[4]) if len(sys.argv) > 4 else 128, mode == 'cuire')
         json.dump(fiche(cuisson.ECH_LUM), open(os.path.join(sortie, 'salle.json'), 'w'), ensure_ascii=False, indent=1)
     if mode == 'vue':
         arg = lambda i, d: sys.argv[i] if len(sys.argv) > i else d

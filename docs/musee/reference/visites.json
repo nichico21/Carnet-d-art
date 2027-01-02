@@ -23,5 +23,10 @@
   "salle": "nocturne",
   "nom": "Nocturne",
   "scenographie": "nuits"
+ },
+ {
+  "salle": "abbaye",
+  "nom": "Abbaye",
+  "scenographie": "anciens"
  }
 ]

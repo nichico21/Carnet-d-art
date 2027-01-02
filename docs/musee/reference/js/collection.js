@@ -2,7 +2,7 @@
 //
 // Un musée est une scénographie (voir scenographie.js) avec en plus :
 // { id, nom, teintes: { murs: { <teinte d'origine>: <teinte choisie> }, plafond, sol } }
-import { MAX_OEUVRES, recul, serialiser } from './scenographie.js';
+import { MAX_OEUVRES, MAX_TOTAL, recul, serialiser } from './scenographie.js';
 
 const CLE = 'musee.miens';
 const lireTout = (boite) => { try { return JSON.parse(boite.getItem(CLE)) || {}; } catch (e) { return {}; } };
@@ -97,10 +97,14 @@ export function placeLibre(mur, nom, o, x, oeuvres, cadres, obstacles = []) {
   return null;
 }
 
+/** Nombre d'œuvres que la salle peut recevoir. */
+export const capacite = (salle) => (salle.batie ? Math.min(MAX_TOTAL, MAX_OEUVRES * salle.zones.filter((z) => z.cle).length) : MAX_OEUVRES);
+const pieceLibre = (salle, cle, oeuvres) => !salle.batie || oeuvres.filter((o) => salle.murs[o.mur].salle === cle).length < MAX_OEUVRES;
+
 /** Choisit le mur : celui qu'on regarde d'abord, puis les autres de la même salle, puis le reste. */
 export function accrocherOu(salle, vise, o, oeuvres, cadres) {
-  if (oeuvres.length >= MAX_OEUVRES) return { refus: 'plein' };
-  const noms = Object.keys(salle.murs), ici = salle.murs[vise.mur]?.salle;
+  if (oeuvres.length >= capacite(salle)) return { refus: 'plein' };
+  const noms = Object.keys(salle.murs).filter((n) => pieceLibre(salle, salle.murs[n].salle, oeuvres)), ici = salle.murs[vise.mur]?.salle;
   noms.sort((a, b) => (b === vise.mur) - (a === vise.mur) || (salle.murs[b].salle === ici) - (salle.murs[a].salle === ici) || salle.murs[b].longueur - salle.murs[a].longueur);
   for (const reduire of [false, true]) for (const nom of noms) {
     const mur = salle.murs[nom], t = reduire ? ajuster(o, mur, cadres[o.cadre].largeur) : o, p = placeLibre(mur, nom, t, nom === vise.mur ? vise.x : 0, oeuvres, cadres, salle.obstacles);
@@ -114,6 +118,15 @@ export function transferer(oeuvres, salle, cadres) {
   const r = [], noms = Object.keys(salle.murs); let perdues = 0;
   for (const o of oeuvres) { const p = accrocherOu(salle, { mur: noms[r.length % noms.length], x: 0 }, o, r, cadres); if (p.refus) perdues++; else r.push(p); }
   return { oeuvres: r, perdues };
+}
+
+/** Après un changement de pièces : chaque œuvre reste à sa place si elle le peut, sinon elle va au plus près. */
+export function reaccrocher(oeuvres, salle, cadres) {
+  const r = [], loin = [];
+  for (const o of oeuvres) { const m = salle.murs[o.mur], p = m && situer(m, o.mur, o, o.x, o.y, r, cadres); if (p?.ok && pieceLibre(salle, m.salle, r)) r.push({ ...o, x: p.x, y: p.y }); else loin.push(o); }
+  let perdues = 0;
+  for (const o of loin) { const p = accrocherOu(salle, { mur: salle.murs[o.mur] ? o.mur : Object.keys(salle.murs)[0], x: o.x }, o, r, cadres); if (p.refus) perdues++; else r.push(p); }
+  return { oeuvres: oeuvres.map((o) => r.find((q) => q.id === o.id)).filter(Boolean), perdues };
 }
 
 const plat = (s) => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();

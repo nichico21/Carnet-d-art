@@ -4,13 +4,13 @@ import { eclairer } from './lumiere.js';
 
 const LONGUEUR = 0.25; // mètres couverts par une image de dorure
 
-function matiere(nom, d, texture) {
-  if (d.couleur) return eclairer(new THREE.MeshStandardMaterial({ color: d.couleur, roughness: d.rugosite, metalness: d.metal || 0, envMapIntensity: d.metal ? 1.6 : 1 }), { fixe: 0.62 });
+function matiere(nom, d, texture, lot) {
+  if (d.couleur) return eclairer(new THREE.MeshStandardMaterial({ color: d.couleur, roughness: d.rugosite, metalness: d.metal || 0, envMapIntensity: d.metal ? 1.6 : 1 }), { fixe: 0.62, lot });
   const m = new THREE.MeshStandardMaterial({
     map: texture(`matieres/cadre_${nom}.webp`, true), normalMap: texture(`matieres/cadre_${nom}_normale.webp`), roughness: 1, metalness: 1, envMapIntensity: 1.6,
   });
   m.roughnessMap = m.metalnessMap = texture(`matieres/cadre_${nom}_orm.webp`);
-  return eclairer(m, { fixe: 0.62 });
+  return eclairer(m, { fixe: 0.62, lot });
 }
 
 export async function chargerCadres(texture) {
@@ -18,8 +18,8 @@ export async function chargerCadres(texture) {
   for (const [nom, d] of Object.entries(defs)) {
     d.largeur = d.section[d.section.length - 1][0];
     d.profondeur = Math.max(...d.section.map((p) => p[1]));
-    let m; // créée au premier accrochage : une salle ne charge que les cadres qu'elle montre
-    Object.defineProperty(d, 'materiau', { get: () => m || (m = matiere(nom, d, texture)) });
+    const faites = new Map(); // créées au premier accrochage : une salle ne charge que les cadres qu'elle montre
+    d.materiau = (lot) => { if (!faites.has(lot)) faites.set(lot, matiere(nom, d, texture, lot)); return faites.get(lot); };
   }
   return defs;
 }

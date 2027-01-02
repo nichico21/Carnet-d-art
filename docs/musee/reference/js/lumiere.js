@@ -3,12 +3,16 @@
 import * as THREE from 'three';
 import { MAX_OEUVRES as MAX } from './scenographie.js';
 
-export const uniformes = {
+/** Projecteurs d'une pièce. Une salle entière partage COMMUN ; un musée composé a un lot par pièce, donc MAX œuvres dans chacune. */
+export const creerLot = () => ({
   uNb: { value: 0 },
   uSource: { value: Array.from({ length: MAX }, () => new THREE.Vector4()) },   // position, intensité
   uCentre: { value: Array.from({ length: MAX }, () => new THREE.Vector4()) },   // centre de l'œuvre, cos. du cône
   uDroite: { value: Array.from({ length: MAX }, () => new THREE.Vector4()) },   // axe horizontal, demi-largeur
   uNormale: { value: Array.from({ length: MAX }, () => new THREE.Vector4()) },  // normale du mur, demi-hauteur
+});
+export const COMMUN = creerLot();
+const uniformes = {
   uCouleur: { value: new THREE.Color(1, 0.91, 0.79) },
   uHalo: { value: 0 },   // lueur derrière les cadres, qui détache l'œuvre du mur (salles obscures)
   uFixe: { value: 1 },   // lumière reçue par les objets posés par la page : cadres, cartels, projecteurs
@@ -72,9 +76,9 @@ vec3 haloCadres(vec3 p){
  * brillance (force du reflet, la même dans l'ombre ; sinon il s'éteint là où la lumière n'arrive pas)
  */
 export function eclairer(m, options = {}) {
-  const { sommets = 0, mur = false, fixe = 0, reflet = null, brillance = 0 } = options;
+  const { sommets = 0, mur = false, fixe = 0, reflet = null, brillance = 0, lot = COMMUN } = options;
   m.onBeforeCompile = (s) => {
-    Object.assign(s.uniforms, uniformes, reflet ? reflet.uniformes : {});
+    Object.assign(s.uniforms, uniformes, lot, reflet ? reflet.uniformes : {});
     s.vertexShader = s.vertexShader
       .replace('#include <common>', `#include <common>\nvarying vec3 vMonde;\n${sommets ? 'attribute vec3 _lum; varying vec3 vLum;' : ''}`)
       .replace('#include <project_vertex>', `#include <project_vertex>\nvec4 monde_ = vec4(transformed, 1.0);\n#ifdef USE_INSTANCING\nmonde_ = instanceMatrix * monde_;\n#endif\nvMonde = (modelMatrix * monde_).xyz;\n${sommets ? 'vLum = _lum;' : ''}`);
@@ -124,15 +128,15 @@ export function eclairer(m, options = {}) {
 export function reglerSalle({ halo = 0, objets = 1 } = {}) { uniformes.uHalo.value = halo; uniformes.uFixe.value = objets; }
 
 /** Recopie les œuvres accrochées dans les uniformes. À rappeler dès qu'une œuvre bouge. */
-export function majLumieres(oeuvres, marge = 0.55) {
+export function majLumieres(oeuvres, marge = 0.55, lot = COMMUN) {
   const L = oeuvres.slice(0, MAX);
-  uniformes.uNb.value = L.length;
+  lot.uNb.value = L.length;
   L.forEach((o, i) => {
     const d = o.source.distanceTo(o.centre);
     const portee = Math.hypot(o.demiL, o.demiH) + marge;
-    uniformes.uSource.value[i].set(o.source.x, o.source.y, o.source.z, o.lumiere * d * d);
-    uniformes.uCentre.value[i].set(o.centre.x, o.centre.y, o.centre.z, Math.cos(Math.atan(portee / d)));
-    uniformes.uDroite.value[i].set(o.droite.x, o.droite.y, o.droite.z, o.demiL);
-    uniformes.uNormale.value[i].set(o.normale.x, o.normale.y, o.normale.z, o.demiH);
+    lot.uSource.value[i].set(o.source.x, o.source.y, o.source.z, o.lumiere * d * d);
+    lot.uCentre.value[i].set(o.centre.x, o.centre.y, o.centre.z, Math.cos(Math.atan(portee / d)));
+    lot.uDroite.value[i].set(o.droite.x, o.droite.y, o.droite.z, o.demiL);
+    lot.uNormale.value[i].set(o.normale.x, o.normale.y, o.normale.z, o.demiH);
   });
 }

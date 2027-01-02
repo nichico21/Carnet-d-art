@@ -1,7 +1,7 @@
 // Accrochage : œuvre, cadre, cartel, projecteur. Chaque œuvre est un objet indépendant et déplaçable.
 import * as THREE from 'three';
 import { geometrieCadre } from './cadres.js';
-import { eclairer, majLumieres } from './lumiere.js';
+import { COMMUN, eclairer, majLumieres } from './lumiere.js';
 import { recul } from './scenographie.js';
 
 export const HORS_REFLET = 1; // calque des petits objets qui ne se voient pas dans le parquet
@@ -16,11 +16,16 @@ export async function chargerCatalogue() {
 
 export function creerAccrochage(scene, salle, cadres, anisotropie) {
   const liste = [], repere = new THREE.Matrix4(), chargeur = new THREE.TextureLoader(); chargeur.setCrossOrigin('anonymous');
-  const carte = new THREE.BoxGeometry(1, 1, 0.006), tranche = eclairer(new THREE.MeshStandardMaterial({ color: 0xe9e4d8, roughness: 0.8 }), { fixe: 0.72 });
+  const carte = new THREE.BoxGeometry(1, 1, 0.006), parLot = new Map();
+  const lotDe = (s) => salle.lots?.[salle.murs[s.mur].salle] || COMMUN;
+  const matieres = (lot) => { // cartel et projecteur : mêmes matières pour toutes les œuvres d'une pièce
+    if (!parLot.has(lot)) parLot.set(lot, { tranche: eclairer(new THREE.MeshStandardMaterial({ color: 0xe9e4d8, roughness: 0.8 }), { fixe: 0.72, lot }), blanc: eclairer(new THREE.MeshStandardMaterial({ color: 0xd9d4c9, roughness: 0.55 }), { fixe: 0.5, lot }) });
+    return parLot.get(lot);
+  };
+  const papier = (lot) => eclairer(new THREE.MeshStandardMaterial({ color: 0xf3efe6, roughness: 0.85 }), { fixe: 0.72, lot });
   const corps = new THREE.CylinderGeometry(0.036, 0.036, 0.15, 20); corps.rotateX(Math.PI / 2); corps.translate(0, 0, 0.03);
   const verre = new THREE.CircleGeometry(0.029, 20); verre.translate(0, 0, 0.1055);
   const tige = new THREE.CylinderGeometry(0.009, 0.009, 0.1, 8);
-  const mBlanc = eclairer(new THREE.MeshStandardMaterial({ color: 0xd9d4c9, roughness: 0.55 }), { fixe: 0.5 });
   const mVerre = new THREE.MeshBasicMaterial({ color: new THREE.Color(3.4, 2.9, 2.2) });
 
   function murDe(nom) {
@@ -30,7 +35,10 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
 
   /** Replace une œuvre d'après sa fiche de scénographie : à rappeler après un déplacement. */
   function placer(t) {
-    const s = t.scene, m = murDe(s.mur);
+    const s = t.scene, m = murDe(s.mur), lot = lotDe(s);
+    if (t.lot !== lot) { // l'œuvre change de pièce : ses matières suivent les projecteurs de la nouvelle
+      const p = papier(lot), q = matieres(lot), a = t.face.material; p.map = a.map; p.color.copy(a.color); a.dispose(); t.face.material = p; t.fond.material = q.tranche; t.tete.material = t.tige.material = q.blanc; t.cadre.material = cadres[s.cadre].materiau(lot); t.lot = lot;
+    }
     t.normale = m.n; t.droite = m.d; t.demiL = s.largeur / 2 + cadres[s.cadre].largeur; t.demiH = s.hauteur / 2 + cadres[s.cadre].largeur;
     t.centre = m.o.clone().addScaledVector(m.d, s.x).setY(s.y); t.lumiere = s.lumiere * 1.1;
     t.source = m.o.clone().addScaledVector(m.d, s.x).addScaledVector(m.n, m.rail).setY(m.plafond - 0.16);
@@ -40,18 +48,18 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
   }
 
   function accrocher(s) {
-    const g = new THREE.Group(), pivot = new THREE.Group(), def = cadres[s.cadre];
+    const g = new THREE.Group(), pivot = new THREE.Group(), def = cadres[s.cadre], lot = lotDe(s), { tranche, blanc } = matieres(lot);
     const mat = new THREE.MeshBasicMaterial({ color: 0x8d867a, toneMapped: false });
     const toile = new THREE.Mesh(new THREE.PlaneGeometry(s.largeur + 0.004, s.hauteur + 0.004), mat); toile.position.z = def.section[0][1];
-    const cadre = new THREE.Mesh(geometrieCadre(def, s.largeur, s.hauteur), def.materiau);
+    const cadre = new THREE.Mesh(geometrieCadre(def, s.largeur, s.hauteur), def.materiau(lot));
     pivot.add(toile, cadre); g.add(pivot);
-    const cartel = new THREE.Group(), fond = new THREE.Mesh(carte, tranche), face = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), eclairer(new THREE.MeshStandardMaterial({ color: 0xf3efe6, roughness: 0.85 }), { fixe: 0.72 }));
+    const cartel = new THREE.Group(), fond = new THREE.Mesh(carte, tranche), face = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), papier(lot));
     fond.scale.set(0.17, 0.115, 1); face.scale.set(0.168, 0.113, 1); face.position.z = 0.0034; cartel.add(fond, face); g.add(cartel);
-    const projecteur = new THREE.Group(), tete = new THREE.Group(), b = new THREE.Mesh(tige, mBlanc); b.position.y = 0.09;
-    tete.add(new THREE.Mesh(corps, mBlanc), new THREE.Mesh(verre, mVerre)); projecteur.add(tete, b);
+    const projecteur = new THREE.Group(), tete = new THREE.Group(), b = new THREE.Mesh(tige, blanc), c = new THREE.Mesh(corps, blanc); b.position.y = 0.09;
+    tete.add(c, new THREE.Mesh(verre, mVerre)); projecteur.add(tete, b);
     for (const o of [cartel, projecteur]) o.traverse((e) => e.layers.set(HORS_REFLET));
     scene.add(g, projecteur);
-    const t = { id: s.id, scene: s, forme: forme(s), groupe: g, pivot, toile, cadre, cartel, face, projecteur };
+    const t = { id: s.id, scene: s, forme: forme(s), groupe: g, pivot, toile, cadre, cartel, fond, face, projecteur, tete: c, tige: b, lot };
     toile.userData.oeuvre = t; cadre.userData.oeuvre = t; liste.push(t); placer(t); return t;
   }
 
@@ -60,7 +68,7 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
   function refaire(t) {
     const s = t.scene, def = cadres[s.cadre]; t.toile.geometry.dispose(); t.cadre.geometry.dispose();
     t.toile.geometry = new THREE.PlaneGeometry(s.largeur + 0.004, s.hauteur + 0.004); t.toile.position.z = def.section[0][1];
-    t.cadre.geometry = geometrieCadre(def, s.largeur, s.hauteur); t.cadre.material = def.materiau; t.forme = forme(s); placer(t);
+    t.cadre.geometry = geometrieCadre(def, s.largeur, s.hauteur); t.cadre.material = def.materiau(lotDe(s)); t.forme = forme(s); placer(t);
   }
 
   function decrocher(t) {
@@ -94,5 +102,12 @@ export function creerAccrochage(scene, salle, cadres, anisotropie) {
     t.face.material.map = tx; t.face.material.color.set(0xffffff); t.face.material.needsUpdate = true;
   }
 
-  return { liste, accrocher, decrocher, refaire, forme, placer, image, ecrireCartel, majLumieres: () => majLumieres(liste, salle.eclairage?.marge) };
+  function majToutes() {
+    const marge = salle.eclairage?.marge; if (!salle.lots) { majLumieres(liste, marge); return; }
+    for (const [cle, lot] of Object.entries(salle.lots)) majLumieres(liste.filter((t) => salle.murs[t.scene.mur].salle === cle), marge, lot);
+  }
+  /** Rend la mémoire d'une image ; la toile redevient unie. */
+  function relacher(t) { const m = t.toile.material; if (!m.map) return; m.map.dispose(); m.map = null; m.color.set(0x8d867a); m.needsUpdate = true; t.image = null; }
+
+  return { liste, relacher, accrocher, decrocher, refaire, forme, placer, image, ecrireCartel, majLumieres: majToutes };
 }

@@ -7,6 +7,7 @@
 // hauteur et largeur : mètres, sans le cadre. rotation : degrés. image : facultative (copie locale), sinon celle du catalogue.
 
 export const VERSION = 1;
+export const MAX_TOTAL = 36; // dans un musée composé, toutes pièces confondues
 export const MAX_OEUVRES = 12; // projecteurs calculés en même temps dans les matières
 const nombre = (v, defaut) => (Number.isFinite(Number(v)) && v !== null && v !== '' ? Number(v) : defaut);
 
@@ -31,9 +32,11 @@ export function verifier(brut, salle, cadres) {
     if (bords.some((b) => Math.abs(b - x) < l / 2 + e)) soucis.push(`${n.id} : à cheval sur une moulure`);
     oeuvres.push(n);
   }
-  if (oeuvres.length > MAX_OEUVRES) soucis.push(`${oeuvres.length} œuvres : seules les ${MAX_OEUVRES} premières auront leur projecteur`);
+  for (const q of salle.batie ? salle.zones.filter((z) => z.cle).map((z) => z.cle) : ['']) {
+    const n = oeuvres.filter((o) => !q || salle.murs[o.mur].salle === q).length; if (n > MAX_OEUVRES) soucis.push(`${n} œuvres : seules les ${MAX_OEUVRES} premières auront leur projecteur`);
+  }
   const s = { version: VERSION, salle: salle.id, titre: brut.titre || '', oeuvres };
-  for (const k of ['id', 'nom', 'teintes', 'musique']) if (brut[k] !== undefined) s[k] = brut[k]; // musées composés dans l'éditeur, voir collection.js
+  for (const k of ['id', 'nom', 'teintes', 'musique', 'batiment']) if (brut[k] !== undefined) s[k] = brut[k]; // musées composés dans l'éditeur, voir collection.js
   return { scenographie: s, soucis };
 }
 

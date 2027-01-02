@@ -4,6 +4,7 @@ import numpy as np
 from mathutils import Vector
 from modules import S, coque, details, matiere, objet, ranger, sculptures, verres
 
+DECALAGE = (0, 0, 0)      # déplacement appliqué aux formes à l'écriture (pièces et meubles recentrés)
 ECH_LUM = 8.0             # lumière par sommet : valeur codée = racine(E / ECH_LUM)
 
 
@@ -189,7 +190,7 @@ def tableau(me, lumiere=None, angle=32):
     tri = np.empty(len(me.loop_triangles) * 3, np.int32)
     me.loop_triangles.foreach_get('loops', tri)
     ax = lambda a: np.stack([a[:, 0], a[:, 2], -a[:, 1]], 1)
-    col = [ax(co), ax(no)] + uvs
+    col = [ax(co + np.array(DECALAGE, np.float32)), ax(no)] + uvs
     if lumiere is not None:
         col.append(np.sqrt(np.clip(lumiere / ECH_LUM, 0, 1)))
     return np.concatenate(col, 1), tri
@@ -258,13 +259,19 @@ def cuire(sortie, N, spp, murs=True):
         im.pixels.foreach_get(a)
         np.save(os.path.join(sortie, 'lumiere.npy'), a.reshape(N, N, 4)[::-1, :, :3].astype(np.float16))
     print('coque', round(time.time() - t0), 's')
-    lum = cuire_details(spp * 2)
-    print('détails', round(time.time() - t0), 's')
     G = {}
     for o in coque:
         q, t = tableau(o.data)
         q[:, 9] = 1 - q[:, 9]                        # v de l'image de lumière, origine en haut
         G.setdefault(o.data.materials[0].name, ([], [('POSITION', 3), ('NORMAL', 3), ('TEXCOORD_0', 2), ('TEXCOORD_1', 2)]))[0].append((q, t))
+    ecrire_details(sortie, spp, G)
+    print('détails', round(time.time() - t0), 's')
+
+
+def ecrire_details(sortie, spp, G=None):
+    """Lumière par sommet des détails et des sculptures, puis écriture de salle.glb."""
+    G = {} if G is None else G
+    lum = cuire_details(spp * 2)
     for o in details + sculptures:
         q, t = tableau(o.data, lum[o.name], 60 if 'sculpture' in o else 32)
         if 'sculpture' in o:

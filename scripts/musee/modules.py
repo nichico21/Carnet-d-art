@@ -62,8 +62,12 @@ cartes = []               # rectangles (en mètres) à ranger dans l'image de lu
 obstacles = []            # rectangles au sol, repère de la page
 
 
+ici = ''                  # à quelle salle appartiennent les formes ajoutées (voir pieces.py)
+
+
 def objet(nom, me):
     o = bpy.data.objects.new(nom, me)
+    o['salle'] = ici
     S.collection.objects.link(o)
     return o
 

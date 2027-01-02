@@ -1,6 +1,7 @@
 // Interface : fiche, réglages, musique, messages.
 import { NIVEAUX } from './qualite.js';
 import { nouveau, transferer } from './collection.js';
+import { MAX_PIECES, PRET, STYLES, TAILLES, composer as assembler, nouveauBatiment } from './pieces.js';
 
 const PISTE = 'https://commons.wikimedia.org/wiki/Special:FilePath/Erik%20Satie%20-%20gymnopedies%20-%20la%201%20ere.%20lent%20et%20douloureux.ogg';
 
@@ -46,16 +47,22 @@ export function creerInterface($, { visite, qualite, visites, salle, cadres, boi
   for (const i of ['rmod', 'modif']) $(i).addEventListener('click', () => { fermer(); editer(); }); $('modif').hidden = !mien;
   $('rsup').addEventListener('click', () => { // deux touches : la suppression est définitive
     if (!$('rsup').dataset.sur) { $('rsup').dataset.sur = '1'; $('rsup').textContent = 'Supprimer pour de bon ?'; return; }
-    boite.supprimer(mien.id); const p = new URLSearchParams(location.search); p.delete('mien'); p.delete('editer'); p.set('salle', salle.id); location.search = p;
+    boite.supprimer(mien.id); const p = new URLSearchParams(location.search); p.delete('mien'); p.delete('editer'); p.set('salle', salle.batie ? visites[0].salle : salle.id); location.search = p;
   });
-  let change = false, piece = salle.id, depart = 'propose';
+  let change = false, piece = PRET ? 'classique' : salle.id, tailles = ['moyenne', 'petite'], depart = 'propose';
   const choix = (id, liste, on, f) => $(id).replaceChildren(...liste.map(([k, t]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.className = k === on ? 'on' : ''; b.setAttribute('aria-pressed', String(k === on)); b.addEventListener('click', () => f(k)); return b; }));
   function composer() {
     $('nt').textContent = change ? 'Nom et salle' : 'Mon musée'; $('nok').textContent = change ? 'Appliquer' : 'Commencer l’accrochage'; $('ndt').hidden = $('nd').hidden = change;
-    choix('ns', visites.map((v) => [v.salle, v.nom]), piece, (k) => { piece = k; composer(); });
+    const aMoi = !!STYLES[piece]; $('nmt').hidden = $('nst').hidden = !PRET; if (PRET) $('nsh').textContent = 'Ou l’une de nos salles'; choix('nst', Object.entries(STYLES), piece, (k) => { piece = k; composer(); }); choix('ns', visites.map((v) => [v.salle, v.nom]), piece, (k) => { piece = k; composer(); });
+    $('npt').hidden = $('np').hidden = !aMoi || (change && !!mien.batiment); if (aMoi) $('ndt').hidden = $('nd').hidden = true;
+    const bouton = (t, f, on) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; if (on !== undefined) { b.className = on ? 'on' : ''; b.setAttribute('aria-pressed', String(on)); } b.addEventListener('click', () => { f(); composer(); }); return b; };
+    $('np').replaceChildren(...tailles.map((t, i) => {
+      const l = document.createElement('div'), n = document.createElement('span'); l.className = 'choix piece'; n.textContent = i + 1; l.append(n, ...Object.entries(TAILLES).map(([k, nom]) => bouton(nom, () => { tailles[i] = k; }, t === k)));
+      if (tailles.length > 1) { const x = bouton('×', () => tailles.splice(i, 1)); x.className = 'oter'; x.setAttribute('aria-label', `Retirer la pièce ${i + 1}`); l.append(x); } return l;
+    }), ...(tailles.length < MAX_PIECES ? [bouton('Ajouter une pièce', () => tailles.push('moyenne'))] : []));
     choix('nd', [['propose', 'L’accrochage proposé'], ['vide', 'Des murs vides']], depart, (k) => { depart = k; composer(); });
   }
-  const ouvrirNeuf = (m) => { change = m; piece = salle.id; $('nn').value = m ? mien.nom : ''; composer(); $('reg').classList.remove('vu'); visite.fige = true; $('neuf').classList.add('vu'); };
+  const ouvrirNeuf = (m) => { change = m; piece = m ? (mien.batiment?.style || salle.id) : PRET ? 'classique' : salle.id; $('ni').textContent = ''; $('nn').value = m ? mien.nom : ''; composer(); $('reg').classList.remove('vu'); visite.fige = true; $('neuf').classList.add('vu'); };
   $('rnew').addEventListener('click', () => ouvrirNeuf(false)); $('rren').addEventListener('click', () => ouvrirNeuf(true)); $('nx').addEventListener('click', fermer);
   $('nf').addEventListener('submit', async (e) => {
     e.preventDefault(); const nom = $('nn').value.trim() || (change ? mien.nom : 'Mon musée'); $('nok').disabled = true;
@@ -63,8 +70,11 @@ export function creerInterface($, { visite, qualite, visites, salle, cadres, boi
       let m;
       if (change) {
         m = Object.assign(mien, { nom, titre: nom });
-        if (piece !== salle.id) { const r = transferer(mien.oeuvres, await json(`salles/${piece}/salle.json`), cadres); m = { ...mien, salle: piece, teintes: { murs: {} }, oeuvres: r.oeuvres }; if (r.perdues) { $('ni').textContent = `${r.perdues} œuvre${r.perdues > 1 ? 's' : ''} ne tien${r.perdues > 1 ? 'nent' : 't'} pas dans cette salle. Choisis-en une plus grande, ou retire d’abord des tableaux.`; return; } }
-      } else m = nouveau(piece, nom, depart === 'vide' ? [] : (await json(`scenographies/${visites.find((v) => v.salle === piece).scenographie}.json`)).oeuvres);
+        if (piece !== (mien.batiment?.style || salle.id)) {
+          const batiment = STYLES[piece] ? (mien.batiment ? { ...mien.batiment, style: piece } : nouveauBatiment(piece, tailles)) : undefined;
+          const r = transferer(mien.oeuvres, batiment ? assembler(batiment, await json('pieces/pieces.json')) : await json(`salles/${piece}/salle.json`), cadres); m = { ...mien, salle: batiment ? 'compose' : piece, batiment, teintes: { murs: {} }, oeuvres: r.oeuvres }; if (r.perdues) { $('ni').textContent = `${r.perdues} œuvre${r.perdues > 1 ? 's' : ''} ne tien${r.perdues > 1 ? 'nent' : 't'} pas dans cette salle. Choisis-en une plus grande, ou retire d’abord des tableaux.`; return; } }
+      } else if (STYLES[piece]) m = { ...nouveau('compose', nom), batiment: nouveauBatiment(piece, tailles) };
+      else m = nouveau(piece, nom, depart === 'vide' ? [] : (await json(`scenographies/${visites.find((v) => v.salle === piece).scenographie}.json`)).oeuvres);
       if (!boite.enregistrer(m)) { $('ni').textContent = 'Ce navigateur refuse d’enregistrer. Quitte la navigation privée, puis réessaie.'; return; }
       location.search = adresse(m.id, true);
     } catch (x) { $('ni').textContent = 'La salle n’a pas pu être préparée. Vérifie ta connexion, puis réessaie.'; } finally { $('nok').disabled = false; }

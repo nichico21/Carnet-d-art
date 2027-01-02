@@ -17,8 +17,12 @@ PASSAGE = dict(genre='arche', rayon=1.35, naissance=2.15)
 
 def lire(nom):
     """Lit un plan, complète les valeurs absentes et place les salles d'ouest en est, la première centrée sur l'origine."""
-    p = json.load(open(os.path.join(ICI, 'plans', nom + '.json')))
-    x = None
+    return preparer(json.load(open(os.path.join(ICI, 'plans', nom + '.json'))))
+
+
+def preparer(p, centre=0):
+    """centre : rang de la salle placée sur l'origine."""
+    x = -p['salles'][centre]['longueur'] / 2 - sum(s['longueur'] + EPAISSEUR for s in p['salles'][:centre])
     for i, s in enumerate(p['salles']):
         moderne = s.setdefault('style', 'classique') == 'contemporain'
         s.setdefault('moulures', not moderne)
@@ -33,7 +37,7 @@ def lire(nom):
             for k, v in dict(sens='x', epaisseur=.4, hauteur=s['hauteur'] - 1.4, rail=[1.4, 1.4]).items():
                 c.setdefault(k, v)
         s['rail'] = dict(dict(retrait=1.75, cotes=['nord', 'sud', 'est', 'ouest']), **s.get('rail', {}))
-        s['x0'] = -s['longueur'] / 2 if x is None else x
+        s['x0'] = x
         s['x1'] = s['x0'] + s['longueur']
         s['cx'] = (s['x0'] + s['x1']) / 2
         x = s['x1'] + EPAISSEUR
@@ -121,6 +125,7 @@ def construire(p):
         M.assombrir(p['stuc'])
     murs = {}
     for s in p['salles']:
+        M.ici = s['id']
         x0, x1, cx, l, d, h = s['x0'], s['x1'], s['cx'], s['longueur'], s['largeur'], s['hauteur']
         mur, vers, y0, y1 = M.teinte_mur(s['mur']), (cx, 0, 1.7), -d / 2, d / 2
         M.plan('sol', [(x0, y0, 0), (x1, y0, 0), (x1, y1, 0), (x0, y1, 0)], sol, vers, M.UV_SOL)
@@ -143,7 +148,9 @@ def construire(p):
         else:
             M.plafond(cx, l, d, h, o['genre'], o['longueur'] / 2, o['largeur'] / 2, o.get('intensite', 1))
         if s['est']:
+            M.ici = 'passage'
             M.passage(x1, x1 + EPAISSEUR, sol, mur, **s['est'])
+            M.ici = s['id']
         moderne = s['style'] == 'contemporain'
         if not moderne:
             M.corniche(x0, x1, y0, y1, h, s['denticules'])

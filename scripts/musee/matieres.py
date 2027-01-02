@@ -178,7 +178,18 @@ def lumiere(f, salle):
     print('moyenne', a[a > 0].mean(), 'écrêté', (a > PLAFOND_LUM).mean())
 
 
+def ombre(f, meuble):
+    """Ombre d'un meuble : part de lumière qui reste au sol autour de lui, multipliée au sol par la page."""
+    avec, sans = np.load(f).astype('float32')
+    r = cv2.GaussianBlur(avec, (0, 0), 2.2) / np.maximum(cv2.GaussianBlur(sans, (0, 0), 2.2), 1e-4)
+    n = len(r)
+    d = np.abs(np.linspace(-1, 1, n))
+    bord = np.clip((1 - np.maximum(d[None], d[:, None])) / .18, 0, 1)      # fondu vers « pas d'ombre » au bord du carré
+    r = np.clip(1 + (np.clip(r, 0, 1) - 1) * bord * bord * (3 - 2 * bord), 0, 1) ** (1 / 2.2)
+    ecrire(f'../pieces/{meuble}/ombre.webp', np.repeat(r[..., None], 3, 2), 90)
+
+
 if sys.argv[1] in ('cuir', 'platre', 'chene'):
     polyhaven(sys.argv[1], sys.argv[2])
 else:
-    {'parquet': parquet, 'beton': beton, 'sculptures': sculptures, 'cadres': cadres, 'lumiere': lumiere}[sys.argv[1]](*sys.argv[2:])
+    {'parquet': parquet, 'beton': beton, 'sculptures': sculptures, 'cadres': cadres, 'lumiere': lumiere, 'ombre': ombre}[sys.argv[1]](*sys.argv[2:])

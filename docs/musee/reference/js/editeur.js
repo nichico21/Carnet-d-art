@@ -1,7 +1,7 @@
 // Éditeur d'accrochage : ajouter, déplacer, encadrer, repeindre. Tout est enregistré au fur et à mesure sur l'appareil.
 import * as THREE from 'three';
-import { MAX_OEUVRES } from './scenographie.js';
-import { accrocherOu, aimanter, chercher, lireCarnet, mesurer, situer, viser } from './collection.js';
+import { accrocherOu, aimanter, capacite, chercher, lireCarnet, mesurer, reaccrocher, situer, viser } from './collection.js';
+import { BANCS, MAX_PIECES, SCULPTURES, STYLES, TAILLES, composer, nomPiece, nouvellePiece } from './pieces.js';
 
 const el = (nom, props = {}, ...enfants) => { const e = document.createElement(nom); Object.assign(e, props); e.append(...enfants); return e; };
 const ESTIMEES = [['Petite', 0.45], ['Moyenne', 0.8], ['Grande', 1.5]];
@@ -25,26 +25,29 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
   }
 
   /** Met les murs en accord avec le musée : n'ajoute, ne refait et n'enlève que ce qui a changé. */
-  function accorder() {
+  let suite = Promise.resolve(); // une reconstruction attend la précédente
+  const accorder = () => (suite = suite.then(accorderVraiment).catch((e) => { console.error(e); dire('Une pièce n’a pas pu se charger. Vérifie ta connexion, puis réessaie.', 5000); }));
+  async function accorderVraiment() {
+    const bati = musee.batiment ? await moteur.rebatir(musee.batiment) : false;
     for (const t of [...mur.liste]) if (!musee.oeuvres.some((o) => o.id === t.id)) { if (t === choisie) choisie = null; mur.decrocher(t); }
     for (const o of musee.oeuvres) {
       const t = mur.liste.find((q) => q.id === o.id);
       if (!t) { moteur.montrer(mur.accrocher(o)); continue; }
       t.scene = o; if (t.forme !== mur.forme(o)) mur.refaire(t); else mur.placer(t);
     }
-    mur.majLumieres(); moteur.peindre(musee.teintes); entourer();
-    $('edn').textContent = `${musee.oeuvres.length} / ${MAX_OEUVRES} œuvres`; $('edu').disabled = !passe.length;
+    mur.majLumieres(); moteur.peindre(musee.teintes); entourer(); if (bati) { if (!visite.libre(visite.x, visite.z)) visite.aller(salle.depart.x, salle.depart.z, salle.depart.cap * Math.PI / 180, 0.02); moteur.photographier(); } moteur.alentours(true);
+    $('edn').textContent = `${musee.oeuvres.length} / ${capacite(salle)} œuvres`; $('edu').disabled = !passe.length;
   }
   function noter() {
     const s = JSON.stringify(musee); if (s === connu) return;
     passe.push(connu); if (passe.length > 60) passe.shift(); connu = s; $('edu').disabled = false;
     if (!boite.enregistrer(musee)) dire('Enregistrement impossible : la mémoire du navigateur est pleine ou bloquée.', 6000);
   }
-  const changer = (f) => { f(); accorder(); noter(); };
-  function annuler() {
+  const changer = (f) => { f(); noter(); return accorder(); };
+  async function annuler() {
     if (!passe.length) return; connu = passe.pop(); const avant = JSON.parse(connu);
     for (const k of Object.keys(musee)) delete musee[k]; Object.assign(musee, avant);
-    boite.enregistrer(musee); accorder(); moteur.musique(musee.musique !== false); if (panneau === 'ambiance') ambiance(); else if (choisie) details(); else fermer();
+    boite.enregistrer(musee); await accorder(); moteur.musique(musee.musique !== false); if (panneau === 'ambiance') ambiance(); else if (panneau === 'pieces') pieces(Math.min(rang, musee.batiment.pieces.length - 1)); else if (choisie) details(); else fermer();
   }
 
   // --- panneau du bas
@@ -88,12 +91,12 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
   function retirer() { const o = choisie.scene; changer(() => { musee.oeuvres = musee.oeuvres.filter((q) => q !== o); }); fermer(); dire('Œuvre retirée. « Annuler » la remet en place.'); }
 
   let partout = false;
-  const zones = salle.zones.filter((z) => z.teinte), origines = [...new Set(zones.map((z) => z.teinte))];
-  const zoneIci = () => zones.find((z) => visite.x >= z.x[0] && visite.x <= z.x[1] && visite.z >= z.z[0] && visite.z <= z.z[1]) || zones.reduce((a, b) => (Math.abs((b.x[0] + b.x[1]) / 2 - visite.x) < Math.abs((a.x[0] + a.x[1]) / 2 - visite.x) ? b : a));
+  const cleDe = (z) => z.cle || z.teinte, zonesDe = () => salle.zones.filter((z) => z.teinte);
+  const zoneIci = (zones = zonesDe()) => zones.find((z) => visite.x >= z.x[0] && visite.x <= z.x[1] && visite.z >= z.z[0] && visite.z <= z.z[1]) || zones.reduce((a, b) => (Math.abs((b.x[0] + b.x[1]) / 2 - visite.x) < Math.abs((a.x[0] + a.x[1]) / 2 - visite.x) ? b : a));
   function ambiance() {
-    const z = zoneIci(), T = musee.teintes, refaire = (f) => { changer(f); ambiance(); }, haut = $('pan').scrollTop;
+    const z = zoneIci(), origines = [...new Set(zonesDe().map(cleDe))], T = musee.teintes, refaire = (f) => { changer(f); ambiance(); }, haut = $('pan').scrollTop;
     ouvrir('ambiance', 'Ambiance', sous(origines.length > 1 && !partout ? `Murs : ${z.nom.toLowerCase()}` : 'Murs'),
-      pastilles(teintes.murs, T.murs[z.teinte] || z.teinte, (k) => refaire(() => { for (const o of partout ? origines : [z.teinte]) T.murs[o] = k; })),
+      pastilles(teintes.murs, T.murs[cleDe(z)] || z.teinte, (k) => refaire(() => { for (const o of partout ? origines : [cleDe(z)]) T.murs[o] = k; })),
       ...(origines.length > 1 ? [boutons([['Cette salle', () => { partout = false; ambiance(); }, !partout], ['Toutes les salles', () => { partout = true; ambiance(); }, partout]])] : []),
       sous('Plafond'), pastilles(teintes.plafonds, T.plafond, (k) => refaire(() => { T.plafond = k; })),
       sous('Sol'), boutons(Object.entries(teintes.sols).map(([k, s]) => [s.nom, () => refaire(() => { T.sol = k; }), (T.sol || salle.sol) === k])),
@@ -102,9 +105,27 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
     $('pan').scrollTop = haut;
   }
 
+  // --- pièces du musée composé
+  let rang = 0;
+  function pieces(i = rang) {
+    const B = musee.batiment, P = B.pieces, p = P[rang = i], vers = (k) => { const z = salle.zones.filter((q) => q.cle)[k]; visite.aller((z.x[0] + z.x[1]) / 2 - (z.x[1] - z.x[0]) * 0.38, z.z[1] - 1.5, -1.15, 0.05); };
+    async function refaire(f, ou = rang) {
+      const avant = JSON.parse(JSON.stringify(B)); f(); const r = reaccrocher(musee.oeuvres, composer(B, moteur.modeles), cadres);
+      if (r.perdues) { Object.assign(B, avant); dire(`${r.perdues} œuvre${r.perdues > 1 ? 's n’auraient' : ' n’aurait'} plus de place. Retire d’abord des tableaux.`, 4500); pieces(rang); return; }
+      for (const k of Object.keys(musee.teintes.murs)) if (!P.some((q) => q.id === k)) delete musee.teintes.murs[k];
+      await changer(() => { musee.oeuvres = r.oeuvres; }); pieces(ou); vers(ou);
+    }
+    const un = (liste, cle) => boutons(Object.entries(liste).map(([k, t]) => [t, () => refaire(() => { p[cle] = k; }), (p[cle] || '') === k])), haut = $('pan').scrollTop;
+    ouvrir('pieces', 'Pièces', boutons([...P.map((q, k) => [String(k + 1), () => { pieces(k); vers(k); }, k === i]), ...(P.length < MAX_PIECES ? [['Ajouter', () => refaire(() => P.push(nouvellePiece(B.style, 'moyenne', P)), P.length)]] : [])]),
+      sous(`${nomPiece(i)} : taille`), un(TAILLES, 'taille'), sous('Bancs'), un(BANCS, 'banc'), sous('Sculptures'), un(SCULPTURES, 'sculpture'),
+      ...(P.length > 1 ? [boutons([['Retirer cette pièce', () => refaire(() => P.splice(i, 1), Math.max(0, i - 1))]])] : []),
+      sous('Style du musée'), boutons(Object.entries(STYLES).map(([k, t]) => [t, () => refaire(() => { B.style = k; }), B.style === k])));
+    $('pan').scrollTop = haut;
+  }
+
   // --- choix d'une œuvre
   function choisir(cible) {
-    if (musee.oeuvres.length >= MAX_OEUVRES) { dire(`${MAX_OEUVRES} œuvres, c’est le maximum : retires-en une pour en ajouter une autre.`, 4500); return; }
+    if (musee.oeuvres.length >= capacite(salle)) { dire(`${capacite(salle)} œuvres, c’est le maximum : retires-en une pour en ajouter une autre.`, 4500); return; }
     fermer(); vise = cible; visite.fige = true; $('cat').classList.add('vu'); resultats();
   }
   const fermerCat = () => { $('cat').classList.remove('vu'); $('cq').blur(); visite.fige = false; };
@@ -123,12 +144,12 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
     }));
     $('cat').firstElementChild.scrollTop = 0;
   }
-  function ajouter(a, im) {
+  async function ajouter(a, im) {
     const f = fournies[a.id], t = f ? { hauteur: f.hauteur, largeur: f.largeur, image: f.image } : mesurer(a.dimensions, im.naturalWidth ? im.naturalWidth / im.naturalHeight : 0);
     const cadre = choisie?.scene.cadre || musee.oeuvres.at(-1)?.cadre || f?.cadre || 'gorge';
     const r = accrocherOu(salle, vise, { id: a.id, rotation: 0, lumiere: 1, ...t, cadre }, musee.oeuvres, cadres);
     if (r.refus) { dire('Plus de place pour cette œuvre : retire ou rapproche d’autres tableaux.', 4500); return; }
-    fermerCat(); changer(() => musee.oeuvres.push(r)); choisie = mur.liste.find((q) => q.id === a.id); devant(choisie); details();
+    fermerCat(); await changer(() => musee.oeuvres.push(r)); choisie = mur.liste.find((q) => q.id === a.id); devant(choisie); details();
   }
   /** Se place face à une œuvre, à une distance qui la montre entière au-dessus du panneau. */
   function devant(t) {
@@ -178,6 +199,7 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
   ed.sortir = () => { fermer(); actif = false; entourer(); document.body.classList.remove('edite'); };
   $('edu').onclick = annuler; $('eda').onclick = () => { const p = point(innerWidth / 2, innerHeight / 2); choisir(p || { mur: Object.keys(salle.murs)[0], x: 0 }); };
   $('edb').onclick = () => { choisie = null; entourer(); ambiance(); }; $('cx').onclick = fermerCat;
+  $('edc').hidden = !musee.batiment; $('edc').onclick = () => { choisie = null; entourer(); pieces(Math.max(0, salle.zones.filter((z) => z.cle).indexOf(zoneIci()))); };
   let attente; $('cq').oninput = () => { clearTimeout(attente); attente = setTimeout(resultats, 180); };
   const compte = {}; for (const a of catalogue) if (a.artiste && !/inconnu|anonyme/i.test(a.artiste)) compte[a.artiste] = (compte[a.artiste] || 0) + 1;
   const puce = (t, s) => { const b = el('button', { textContent: t, onclick: () => { source = s; $('cq').value = ''; resultats(); } }); b.dataset.source = s; return b; };

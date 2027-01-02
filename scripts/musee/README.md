@@ -83,6 +83,24 @@ clé `musee.miens`) à chaque changement ; `?mien=<id>` le visite, `&editer` l'o
 
 - Repeindre ne demande aucun calcul : la lumière précalculée ne contient pas la couleur du mur, seulement son léger rebond.
   Les couleurs proposées sont dans `teintes.json` ; chaque zone de `salle.json` nomme sa teinte d'origine.
-- Le mobilier et la forme des salles ont leurs ombres dans la lumière précalculée : ils ne se changent pas ici.
+- Dans nos cinq salles, le mobilier et la forme ont leurs ombres dans la lumière précalculée : ils ne se changent pas. Pour
+  les choisir, il faut un musée composé pièce par pièce (ci-dessous).
 - Les reliefs des moulures sont recopiés dans `recul()` (`scenographie.js`) : à mettre à jour avec `CIMAISE` et `PANNEAU`.
 - Une œuvre qui a une copie locale dans `oeuvres/` a aussi sa vignette (260 px) dans `oeuvres/vignettes/`.
+
+## Le musée pièce par pièce
+
+Un musée composé a `salle: 'compose'` et `batiment: { style, pieces: [{ id, taille, banc, sculpture }] }`. `js/pieces.js` en fait
+une description de salle ordinaire (zones, murs, obstacles), plus la liste des éléments à poser ; `principal.js` les pose
+(`batir`). Règles testées par `scripts/tests/musee-pieces.test.mjs`.
+
+- Éléments dans `docs/musee/reference/pieces/<style>/` : 3 tailles × 0, 1 ou 2 ouvertures, un passage, 4 meubles. Ils sont
+  modelés par `pieces.py` et tous calculés par `PYTHON=… sh scripts/musee/pieces.sh DOSSIER_DE_TRAVAIL`, qui écrit aussi
+  `pieces.json`. Ajouter un filtre (« nocturne », « buste ») n'en recalcule qu'une partie.
+- Les pièces s'alignent d'ouest en est. Une pièce à une ouverture est calculée ouverte à l'est ; en bout de musée, elle est
+  retournée. Le dessin du sol suit la position dans le musée, pas la pièce.
+- Un meuble a sa propre ombre (`ombre.webp`), multipliée sur le sol : il se change sans rien recalculer.
+- Douze œuvres éclairées par pièce (un lot de projecteurs chacune, `creerLot`), 36 en tout, 6 pièces au plus.
+- `regard()` ne fait dessiner que ce que les portes laissent voir. Au-delà de 16 œuvres, les images des pièces lointaines
+  sont rendues, puis rechargées en approchant.
+- Les couleurs d'un musée composé sont rangées par pièce (`teintes.murs.<id de la pièce>`).

@@ -2,9 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { MAX_OEUVRES, recul, verifier } from '../../docs/musee/reference/js/scenographie.js';
-import { accrocherOu, aimanter, chercher, collection, lireCarnet, mesurer, nouveau, recevoirCarnet, situer, transferer, viser } from '../../docs/musee/reference/js/collection.js';
+import { accrocherOu, aimanter, chercher, collection, exporter, importer, lireCarnet, mesurer, nouveau, recevoirCarnet, situer, transferer, viser } from '../../docs/musee/reference/js/collection.js';
 import { LOT, creerAdresses, fichierCommons } from '../../docs/musee/reference/js/images.js';
-import { lienMusee } from '../../src/musee/lien.ts';
+import { carnetPourMusee, lienMusee } from '../../src/musee/lien.ts';
+import { lireMessage } from '../../src/musee/pont.ts';
+import { readdirSync } from 'node:fs';
 
 const REF = new URL('../../docs/musee/reference/', import.meta.url), lire = (f) => JSON.parse(readFileSync(new URL(f, REF), 'utf8'));
 const visites = lire('visites.json'), cadres = lire('cadres.json'), teintes = lire('teintes.json'); for (const d of Object.values(cadres)) d.largeur = d.section.at(-1)[0];
@@ -88,7 +90,23 @@ test('les adresses d’images sont demandées par lots, noms corrigés et fichie
 });
 test('le carnet passe de l’application au musée, et l’adresse est nettoyée', () => {
   const m = {}, boite = { getItem: (k) => m[k] ?? null, setItem: (k, v) => { m[k] = v; } }; let propre; assert.equal(lireCarnet(boite), null);
-  const u = new URL(lienMusee(['Q1', 'Q2', 'x y'], { Q2: 5 })); assert.equal(u.search, ''); assert.ok(recevoirCarnet(boite, u, { replaceState: (a, b, c) => { propre = c; } }));
-  assert.deepEqual(lireCarnet(boite), ['Q2', 'Q1']); assert.equal(propre, '/Carnet-d-art/musee/reference/'); assert.equal(recevoirCarnet(boite, { hash: '' }), false);
-  recevoirCarnet(boite, new URL(lienMusee([])), { replaceState() {} }); assert.deepEqual(lireCarnet(boite), []);
+  const u = new URL(lienMusee(carnetPourMusee(['Q1', 'Q2', 'x y'], { Q2: 5 }), 'abbaye')); assert.equal(u.search, '?salle=abbaye'); assert.ok(recevoirCarnet(boite, u, { replaceState: (a, b, c) => { propre = c; } }));
+  assert.deepEqual(lireCarnet(boite), ['Q2', 'Q1']); assert.equal(propre, '/Carnet-d-art/musee/reference/?salle=abbaye'); assert.equal(recevoirCarnet(boite, { hash: '' }), false);
+  recevoirCarnet(boite, new URL(lienMusee(carnetPourMusee([]))), { replaceState() {} }); assert.deepEqual(lireCarnet(boite), []);
+});
+
+test('un musée copié dans le navigateur se retrouve dans l’application', () => {
+  const memoire = () => { const m = {}; return { getItem: (k) => m[k] ?? null, setItem: (k, v) => { m[k] = v; } }; }, a = collection(memoire()), b = collection(memoire());
+  const x = { ...nouveau('compose', 'À moi', [o({ mur: 'a-nord', x: 1, y: 1.6 })]), batiment: { style: 'nocturne', pieces: ['petite'] }, musique: 'magnificat' }; a.enregistrer(x); a.enregistrer(nouveau('abbaye', 'Autre'));
+  assert.deepEqual(importer(exporter(a.liste()), b), { ajoutes: 2, connus: 0 }); const r = b.lire(x.id); assert.equal(r.nom, 'À moi'); assert.deepEqual(r.batiment, x.batiment); assert.deepEqual(r.oeuvres, x.oeuvres); assert.equal(r.musique, 'magnificat');
+  assert.deepEqual(importer(exporter(a.liste()), b), { ajoutes: 0, connus: 2 }); // rien n'est écrasé ni doublé
+  for (const t of ['', 'bonjour', '[]', '{"musees":[]}']) assert.throws(() => importer(t, b));
+  assert.deepEqual(importer('{"carnet":"musees","musees":[null,{"id":"../x","nom":"n","salle":"abbaye","oeuvres":[]}]}', b), { ajoutes: 0, connus: 0 });
+});
+
+test('l’application ne retient que les messages du musée, et propose chaque visite', () => {
+  assert.deepEqual(lireMessage('{"type":"fiche-oeuvre","id":"Q1","x":1}'), { type: 'fiche-oeuvre', id: 'Q1' }); assert.deepEqual(lireMessage('{"type":"fermer"}'), { type: 'fermer' });
+  for (const t of ['', 'null', '{"type":"fiche-oeuvre"}', '{"type":"autre"}']) assert.equal(lireMessage(t), null);
+  const proposees = [...readFileSync(new URL('../../src/musee/salles.ts', import.meta.url), 'utf8').matchAll(/id: '([\w-]+)'/g)].map((m) => m[1]).sort();
+  assert.deepEqual(proposees, visites.map((v) => v.salle).sort()); assert.deepEqual(readdirSync(new URL('../../assets/musee/', import.meta.url)).sort(), proposees.map((s) => `${s}.jpg`));
 });

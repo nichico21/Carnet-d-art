@@ -1,6 +1,7 @@
 // Interface : fiche, réglages, musique, messages.
 import { NIVEAUX } from './qualite.js';
-import { nouveau, transferer } from './collection.js';
+import { exporter, importer, nouveau, transferer } from './collection.js';
+import { dansApplication, envoyer } from './application.js';
 import { choisirAmbiance, creerLecteur, mention } from './musique.js';
 import { MAX_PIECES, PRET, STYLES, TAILLES, composer as assembler, nouveauBatiment } from './pieces.js';
 
@@ -15,14 +16,13 @@ export function creerInterface($, { visite, qualite, visites, salle, cadres, amb
     $('fimg').src = t.image || a.imageUrl; $('fimg').alt = a.titre; $('ft').textContent = a.titre; $('fa').textContent = a.artiste;
     const L = [['Date', a.annee], ['Technique', a.technique], ['Dimensions', `${cm(t.scene.hauteur)} × ${cm(t.scene.largeur)} cm`], ['Mouvement', a.mouvement], ['Conservée à', [a.lieuConservation, a.ville].filter(Boolean).join(', ')]];
     $('fl').replaceChildren(...L.filter((l) => l[1]).flatMap(([k, v]) => { const d = document.createElement('dt'), e = document.createElement('dd'); d.textContent = k; e.textContent = v; return [d, e]; }));
-    $('fc').hidden = !window.ReactNativeWebView; $('fiche').classList.add('vu'); $('fx').focus({ preventScroll: true });
+    $('fc').hidden = !dansApplication(); $('fiche').classList.add('vu'); $('fx').focus({ preventScroll: true });
   }
   function fermer() { for (const i of ['fiche', 'reg', 'neuf']) $(i).classList.remove('vu'); visite.fige = false; affichee = null; if (retour) retour.focus({ preventScroll: true }); }
   $('fx').addEventListener('click', fermer); $('rx').addEventListener('click', fermer);
   for (const i of ['fiche', 'reg', 'neuf']) $(i).addEventListener('click', (e) => { if (e.target === $(i)) fermer(); });
   addEventListener('keydown', (e) => { if (e.key === 'Escape') fermer(); });
-  // Dans l'application, ce message ouvrira la fiche complète du Carnet d'art.
-  $('fc').addEventListener('click', () => { if (affichee) window.ReactNativeWebView.postMessage(JSON.stringify({ type: 'fiche-oeuvre', id: affichee.id })); });
+  $('fc').addEventListener('click', () => { if (affichee) envoyer({ type: 'fiche-oeuvre', id: affichee.id }); });
 
   const lecteur = creerLecteur(ambiances.morceaux);
   let mus = true; try { mus = localStorage.getItem('mus') !== '0'; } catch (e) { /* stockage indisponible */ }
@@ -82,11 +82,24 @@ export function creerInterface($, { visite, qualite, visites, salle, cadres, amb
       location.search = adresse(m.id, true);
     } catch (x) { $('ni').textContent = 'La salle n’a pas pu être préparée. Vérifie ta connexion, puis réessaie.'; } finally { $('nok').disabled = false; }
   });
+  // --- passer ses musées d'un appareil à l'autre : un texte à copier ici, à coller là-bas
+  $('trt').textContent = dansApplication() ? 'Tu as créé un musée dans ton navigateur ? Copie-le là-bas, dans ces mêmes réglages, puis colle-le ici.' : 'Tes musées sont enregistrés dans ce navigateur. Pour les retrouver dans l’application, copie-les ici, puis colle-les dans ces mêmes réglages, là-bas.';
+  const transfert = () => { const n = boite.liste().length; $('trc').hidden = !n; $('trc').textContent = n > 1 ? `Copier mes ${n} musées` : 'Copier mon musée'; $('trz').value = ''; $('trm').textContent = ''; };
+  $('trc').addEventListener('click', async () => {
+    const t = exporter(boite.liste());
+    try { await navigator.clipboard.writeText(t); $('trm').textContent = 'Copié. Il ne reste plus qu’à coller.'; } catch (e) { $('trz').value = t; $('trz').select(); $('trm').textContent = 'Copie le texte sélectionné.'; }
+  });
+  $('tri').addEventListener('click', () => {
+    try { const r = importer($('trz').value.trim(), boite); miens(); transfert(); $('trm').textContent = r.ajoutes ? (r.ajoutes > 1 ? `${r.ajoutes} musées ajoutés. Ils sont en haut des réglages.` : 'Musée ajouté. Il est en haut des réglages.') : r.connus ? 'Tes musées sont déjà ici.' : 'Ce texte ne contient aucun musée.'; } catch (e) { $('trm').textContent = 'Ce texte n’est pas un musée copié. Recommence la copie, puis colle le texte en entier.'; }
+  });
   const boutonsQualite = () => $('rq').replaceChildren(...[['auto', 'Automatique'], ...Object.entries(NIVEAUX).map(([k, n]) => [k, n.nom])].map(([k, nom]) => {
     const b = document.createElement('button'); b.textContent = nom; b.className = qualite.choix === k ? 'on' : ''; b.addEventListener('click', () => { qualite.choisir(k); boutonsQualite(); }); return b;
   }));
-  $('rg').addEventListener('click', () => { boutonsQualite(); boutonsMusique(); miens(); visite.fige = true; retour = $('rg'); $('reg').classList.add('vu'); });
+  $('rg').addEventListener('click', () => { boutonsQualite(); boutonsMusique(); miens(); transfert(); visite.fige = true; retour = $('rg'); $('reg').classList.add('vu'); });
   $('sens').addEventListener('click', () => { const d = visite.inverser(); $('sens').textContent = d === 1 ? 'Regard : le doigt tire la salle' : 'Regard : le doigt montre où regarder'; });
   const musique = (m) => { mus = m.musique !== false; accorderMusique(m); etatMus(); }; // m : musée en cours d'édition
-  return { dire, ouvrir, fermer, musique };
+  /** Ferme le volet ouvert ; faux s'il n'y en avait pas. */
+  const retourner = () => { const vu = ['fiche', 'reg', 'neuf'].some((i) => $(i).classList.contains('vu')); if (vu) fermer(); return vu; };
+  const creer = () => ouvrirNeuf(false);
+  return { dire, ouvrir, fermer, musique, retourner, creer };
 }

@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useCallback, useMemo, useState } from 'react';
 import { ScrollView, StatusBar, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useIsFocused, useNavigation } from '@react-navigation/native';
@@ -13,6 +13,8 @@ import { BandeauDuJour, RECOUVREMENT_FEUILLE } from '../components/accueil/Bande
 import { CarteOeuvre } from '../components/accueil/CarteOeuvre';
 import { CarteVeille } from '../components/accueil/CarteVeille';
 import { EnteteSection } from '../components/accueil/EnteteSection';
+import { CarteSalle } from '../components/musee/CarteSalle';
+import { EntreeMusee, MuseeVirtuel } from '../components/musee/MuseeVirtuel';
 import { ContenuDetail } from '../components/veille/ContenuDetail';
 import { ARTISTES } from '../data/artistes.generated';
 import { ARTWORKS } from '../data/artworks.generated';
@@ -21,6 +23,7 @@ import { JEUX } from '../data/jeux';
 import { DERNIERS_AJOUTS } from '../data/veille.generated';
 import { expositionALaUne } from '../expositions/alaune';
 import { jourISO } from '../games/progression';
+import { SALLES } from '../musee/salles';
 import { useCarnet } from '../store/CarnetContext';
 import { Artiste } from '../types/artiste';
 import { Artwork } from '../types/artwork';
@@ -38,6 +41,8 @@ export function AccueilScreen() {
   const [oeuvreOuverte, setOeuvreOuverte] = useState<Artwork | null>(null);
   const [artisteOuvert, setArtisteOuvert] = useState<Artiste | null>(null);
   const [contenuOuvert, setContenuOuvert] = useState<ContenuVeille | null>(null);
+  const [musee, setMusee] = useState<EntreeMusee | null>(null);
+  const fermerMusee = useCallback(() => setMusee(null), []);
   const [bandeauPasse, setBandeauPasse] = useState(false);
 
   const aller = navigation.navigate as (nom: string, params?: object) => void;
@@ -105,6 +110,15 @@ export function AccueilScreen() {
             </View>
           ) : null}
 
+          <View collapsable={false}>
+            <EnteteSection titre="Le musée virtuel" action="Mon musée" onVoirTout={() => setMusee({})} />
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.rangeeFixe} contentContainerStyle={styles.rangee}>
+              {SALLES.map((s) => (
+                <CarteSalle key={s.id} salle={s} onPress={() => setMusee({ salle: s.id })} />
+              ))}
+            </ScrollView>
+          </View>
+
           {veille.length > 0 ? (
             <View collapsable={false}>
               <EnteteSection titre="Derniers ajouts de la Veille culturelle" onVoirTout={() => aller('Explorer')} />
@@ -136,6 +150,8 @@ export function AccueilScreen() {
       {bandeauPasse ? <View pointerEvents="none" style={[styles.fondBarreEtat, { height: haut }]} /> : null}
 
             <ContenuDetail contenu={contenuOuvert} onClose={() => setContenuOuvert(null)} />
+
+      <MuseeVirtuel entree={musee} onFermer={fermerMusee} />
 
       <ArtworkDetail
         artwork={oeuvreOuverte}

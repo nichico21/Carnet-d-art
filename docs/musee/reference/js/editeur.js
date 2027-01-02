@@ -206,5 +206,7 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
   const puce = (t, s) => { const b = el('button', { textContent: t, onclick: () => { source = s; $('cq').value = ''; resultats(); } }); b.dataset.source = s; return b; };
   $('ca').replaceChildren(puce('Mon carnet', 'carnet'), puce('Nos visites', 'visites'), ...Object.entries(compte).sort((a, b) => b[1] - a[1]).slice(0, 14).map(([n]) => el('button', { textContent: n, onclick: () => { $('cq').value = n; resultats(); } })));
   addEventListener('keydown', (e) => { if (e.key !== 'Escape' || !actif) return; if ($('cat').classList.contains('vu')) fermerCat(); else fermer(); });
+  /** Ferme ce qui est ouvert, sinon termine l'accrochage ; faux si l'éditeur n'est pas ouvert. */
+  ed.retourner = () => { if (!actif) return false; if ($('cat').classList.contains('vu')) fermerCat(); else if (panneau) fermer(); else $('edt').click(); return true; };
   return ed;
 }

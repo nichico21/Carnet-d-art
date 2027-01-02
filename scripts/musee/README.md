@@ -127,3 +127,9 @@ Un musée composé garde `musique` : `false`, ou le nom d'un morceau. Le crédit
 Ajouter un morceau : vérifier les **deux** droits (œuvre et enregistrement) sur la page source, accepter seulement domaine public,
 CC0, CC BY ou CC BY-SA (jamais NC ni ND), puis `sh scripts/musee/musique.sh ENTREE docs/musee/reference/musiques/NOM.mp3`.
 « Lumière blanche » est originale : `python nappe.py nappe.wav`, puis `musique.sh` avec `boucle`.
+
+## Le musée dans l'application
+
+`src/components/musee/MuseeVirtuel.tsx` affiche la page du musée en plein écran (react-native-webview) et ouvre la fiche complète d'une œuvre par-dessus. Les échanges entre l'application et la page sont décrits dans `src/musee/pont.ts` et `docs/musee/reference/js/application.js`. Une application installée avant l'ajout de react-native-webview n'en a pas la partie native : le musée s'y ouvre dans le navigateur.
+
+Les vues de l'accueil sont dans `assets/musee/`, une par salle de `visites.json` (un test le vérifie) ; une nouvelle salle s'ajoute aussi dans `src/musee/salles.ts`. Les musées créés sont propres à chaque navigateur ou application : « Changer d'appareil », dans les réglages, permet de les copier de l'un à l'autre.

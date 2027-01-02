@@ -1,9 +1,9 @@
-import React, { useMemo, useState } from 'react';
-import { Linking, Modal, Pressable, ScrollView, StatusBar, StyleSheet, Text, View } from 'react-native';
+import React, { useCallback, useMemo, useState } from 'react';
+import { Modal, Pressable, ScrollView, StatusBar, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { ajoutsParJour, jourLocal, resumerAjouts } from '../../gouts/ajouts';
-import { lienMusee } from '../../musee/lien';
+import { EntreeMusee, MuseeVirtuel } from '../musee/MuseeVirtuel';
 import { Artwork } from '../../types/artwork';
 import { JOURS_SEMAINE, NOMS_MOIS, grilleDuMois, isoDe } from '../../visites/calendrier';
 import { dateEnToutesLettres } from '../../visites/visites';
@@ -18,6 +18,8 @@ const pluriel = (n: number, un: string, plusieurs: string) => `${n} ${n > 1 ? pl
  */
 export function ResumeCarnet({ oeuvres, datesAjout, onOuvrirOeuvre }: { oeuvres: readonly Artwork[]; datesAjout: Readonly<Record<string, number>>; onOuvrirOeuvre: (o: Artwork) => void }) {
   const [detail, setDetail] = useState(false);
+  const [musee, setMusee] = useState<EntreeMusee | null>(null);
+  const fermerMusee = useCallback(() => setMusee(null), []);
   const ids = useMemo(() => oeuvres.map((o) => o.id), [oeuvres]);
   const r = useMemo(() => resumerAjouts(ids, datesAjout), [ids, datesAjout]);
 
@@ -38,10 +40,11 @@ export function ResumeCarnet({ oeuvres, datesAjout, onOuvrirOeuvre }: { oeuvres:
           <Text style={styles.lienTexte}>Voir le détail</Text>
         </Pressable>
       ) : null}
-      <Pressable style={[styles.lien, styles.lienMusee]} onPress={() => void Linking.openURL(lienMusee(ids, datesAjout)).catch(() => {})} accessibilityRole="link" accessibilityLabel="Ouvrir mon musée virtuel">
+      <Pressable style={[styles.lien, styles.lienMusee]} onPress={() => setMusee({})} accessibilityRole="button" accessibilityLabel="Ouvrir mon musée virtuel">
         <Ionicons name="business-outline" size={16} color={colors.accent} />
         <Text style={styles.lienTexte}>Mon musée</Text>
       </Pressable>
+      <MuseeVirtuel entree={musee} onFermer={fermerMusee} />
       <DetailCalendrier visible={detail} oeuvres={oeuvres} datesAjout={datesAjout} sansDate={r.sansDate} onFermer={() => setDetail(false)} onOuvrirOeuvre={onOuvrirOeuvre} />
     </View>
   );

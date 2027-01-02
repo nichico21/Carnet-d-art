@@ -8,10 +8,12 @@ interface Props {
   titre: string;
   /** Sans destination, « Voir tout » n'est pas affiché. */
   onVoirTout?: () => void;
+  /** Le texte du lien de droite, s'il mène ailleurs qu'à une liste complète. */
+  action?: string;
 }
 
 /** Titre d'une rubrique de l'accueil, avec « Voir tout → » à droite quand la rubrique mène quelque part. */
-export function EnteteSection({ titre, onVoirTout }: Props) {
+export function EnteteSection({ titre, onVoirTout, action = 'Voir tout' }: Props) {
   return (
     <View style={styles.ligne}>
       <Text style={styles.titre} numberOfLines={2}>
@@ -19,7 +21,7 @@ export function EnteteSection({ titre, onVoirTout }: Props) {
       </Text>
       {onVoirTout ? (
         <Pressable onPress={onVoirTout} hitSlop={8} style={styles.action} accessibilityRole="button">
-          <Text style={styles.actionTexte}>Voir tout</Text>
+          <Text style={styles.actionTexte}>{action}</Text>
           <Ionicons name="arrow-forward" size={14} color={colors.accent} />
         </Pressable>
       ) : null}

@@ -3,22 +3,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
 <title>Musée – Carnet d'art</title><meta name="theme-color" content="#171513">
 <style>
-:root{--fond:#F7F5F0;--encre:#171513;--gris:#716E6A;--trait:#E4E0D9;--bordeaux:#9E2345;--serif:'Cormorant Garamond','Iowan Old Style',Palatino,Georgia,serif}
+:root{--haut:max(env(safe-area-inset-top),var(--app-haut,0px));--bas:max(env(safe-area-inset-bottom),var(--app-bas,0px));--fond:#F7F5F0;--encre:#171513;--gris:#716E6A;--trait:#E4E0D9;--bordeaux:#9E2345;--serif:'Cormorant Garamond','Iowan Old Style',Palatino,Georgia,serif}
 html,body{margin:0;height:100%;background:#171513;overflow:hidden;touch-action:none;font-family:system-ui,sans-serif;color:var(--encre);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--bordeaux);outline-offset:2px}
 #c{display:block;width:100%;height:100%;outline:0}
 .verre{background:rgba(23,21,19,.42);color:#fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-#joy{position:fixed;left:calc(20px + env(safe-area-inset-left));bottom:calc(28px + env(safe-area-inset-bottom));width:116px;height:116px;border-radius:50%;background:rgba(23,21,19,.2);border:1px solid rgba(255,255,255,.55);touch-action:none}
+#joy{position:fixed;left:calc(20px + env(safe-area-inset-left));bottom:calc(28px + var(--bas));width:116px;height:116px;border-radius:50%;background:rgba(23,21,19,.2);border:1px solid rgba(255,255,255,.55);touch-action:none}
 #knob{position:absolute;inset:32px;border-radius:50%;background:rgba(255,255,255,.82)}
 @media (pointer:fine){#joy{opacity:.55;transform:scale(.8);transform-origin:left bottom}}
-#outils{position:fixed;right:calc(14px + env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));display:flex;gap:8px}
+#outils{position:fixed;right:calc(14px + env(safe-area-inset-right));top:calc(14px + var(--haut));display:flex;gap:8px}
+#quitter{position:fixed;left:calc(14px + env(safe-area-inset-left));top:calc(14px + var(--haut));width:44px;height:44px;border:0;border-radius:50%;padding:0;place-items:center}#quitter:not([hidden]){display:grid}#quitter svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
 #outils button{width:44px;height:44px;border:0;border-radius:50%;padding:0;display:grid;place-items:center}#outils #modif{width:auto;padding:0 18px;border-radius:22px;font-size:15px;font-weight:600}#outils svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 #mus.off{opacity:.55}#mus .barre{display:none}#mus.off .barre{display:block}
-#msg{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));transform:translateX(-50%);padding:9px 16px;border-radius:20px;font-size:14px;max-width:80vw;text-align:center;opacity:0;transition:opacity .4s;pointer-events:none}#msg.vu{opacity:1}
-#voir{position:fixed;right:calc(18px + env(safe-area-inset-right));bottom:calc(40px + env(safe-area-inset-bottom));max-width:min(56vw,320px);padding:12px 16px;border:0;border-radius:4px;background:var(--fond);text-align:left;opacity:0;transform:translateY(8px);pointer-events:none;transition:.25s;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+#msg{position:fixed;left:50%;top:calc(70px + var(--haut));transform:translateX(-50%);padding:9px 16px;border-radius:20px;font-size:14px;max-width:80vw;text-align:center;opacity:0;transition:opacity .4s;pointer-events:none}#msg.vu{opacity:1}
+#voir{position:fixed;right:calc(18px + env(safe-area-inset-right));bottom:calc(40px + var(--bas));max-width:min(56vw,320px);padding:12px 16px;border:0;border-radius:4px;background:var(--fond);text-align:left;opacity:0;transform:translateY(8px);pointer-events:none;transition:.25s;box-shadow:0 6px 24px rgba(0,0,0,.25)}
 #voir.vu{opacity:1;transform:none;pointer-events:auto}#vt{display:block;font:italic 19px/1.15 var(--serif)}#va{display:block;font-size:13px;color:var(--gris);margin-top:2px}#voir b{display:block;margin-top:8px;font-size:13px;font-weight:600;color:var(--bordeaux)}
 .volet{position:fixed;inset:0;display:flex;align-items:flex-end;justify-content:center;background:rgba(23,21,19,.5);opacity:0;visibility:hidden;transition:.25s}.volet.vu{opacity:1;visibility:visible}
-.volet>div{background:var(--fond);width:100%;max-height:88%;overflow:auto;touch-action:pan-y;box-sizing:border-box;padding:22px 22px calc(24px + env(safe-area-inset-bottom));position:relative}
+.volet>div{background:var(--fond);width:100%;max-height:88%;overflow:auto;touch-action:pan-y;box-sizing:border-box;padding:22px 22px calc(24px + var(--bas));position:relative}
 .volet h2{font:500 30px/1.1 var(--serif);margin:16px 0 4px;text-wrap:balance}.volet h3{font-size:14px;font-weight:600;margin:20px 0 8px}
 .ferme{position:sticky;float:right;top:0;width:44px;height:44px;margin:-12px -12px 8px 0;border:0;border-radius:50%;background:var(--fond);font-size:24px;line-height:1;z-index:1}
 #fimg{display:block;max-width:100%;max-height:46vh;margin:0 auto;clear:both}#fa{margin:0;color:var(--gris);font-size:16px}
@@ -29,15 +30,16 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:18px 0 0;padd
 @media (min-width:760px){.volet{align-items:stretch;justify-content:flex-end}.volet>div{width:420px;max-height:none;padding:28px}}
 #accueil{position:fixed;inset:0;background:var(--fond);display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;transition:opacity .9s,visibility .9s}#accueil.fini{opacity:0;visibility:hidden}
 #accueil h1{font:500 40px/1.05 var(--serif);margin:0;max-width:12em;text-wrap:balance}#etat{color:var(--gris);margin:12px 0 24px;font-size:15px}#jauge{width:180px;height:2px;background:var(--trait)}#barre{height:100%;background:var(--bordeaux);transform:scaleX(0);transform-origin:left;transition:transform .2s}
-#mesure{position:fixed;left:14px;top:calc(14px + env(safe-area-inset-top));max-width:44vw;padding:8px 12px;font-size:11px;line-height:1.45;font-variant-numeric:tabular-nums;border-radius:4px}#mesure[hidden]{display:none}
+#mesure{position:fixed;left:14px;top:calc(14px + var(--haut));max-width:44vw;padding:8px 12px;font-size:11px;line-height:1.45;font-variant-numeric:tabular-nums;border-radius:4px}#mesure[hidden]{display:none}
 [hidden]{display:none!important}
 input{font:inherit;font-size:16px;color:inherit;width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid var(--trait);border-radius:4px;background:#fff;-webkit-user-select:text;user-select:text}input:focus{outline:2px solid var(--bordeaux);outline-offset:-1px}
+#tr p{margin:0 0 10px;color:var(--gris);font-size:14px}#trz{display:block;box-sizing:border-box;width:100%;margin:14px 0 10px;padding:12px;border:1px solid var(--trait);border-radius:4px;background:#fff;color:var(--encre);font-family:inherit;font-size:16px;line-height:1.4;resize:none}#trm{margin-top:10px!important}
 .choix button:disabled,#edh button:disabled{opacity:.45}.alerte{color:var(--bordeaux);font-size:14px;margin:12px 0 0}.alerte:empty{display:none}
-.editeur{visibility:hidden}.edite .editeur{visibility:visible}.edite #outils,.edite #mesure,.edite #voir,.panneau #joy,.panneau #edp{visibility:hidden}
-#edh{position:fixed;top:calc(14px + env(safe-area-inset-top));left:calc(14px + env(safe-area-inset-left));right:calc(14px + env(safe-area-inset-right));display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+.editeur{visibility:hidden}.edite .editeur{visibility:visible}.edite #outils,.edite #quitter,.edite #mesure,.edite #voir,.panneau #joy,.panneau #edp{visibility:hidden}
+#edh{position:fixed;top:calc(14px + var(--haut));left:calc(14px + env(safe-area-inset-left));right:calc(14px + env(safe-area-inset-right));display:flex;justify-content:space-between;align-items:center;pointer-events:none}
 #edh button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--fond);font-size:15px;pointer-events:auto}#edh #edt{background:var(--bordeaux);color:#fff;font-weight:600}#edn{padding:6px 12px;border-radius:14px;font-size:13px;font-variant-numeric:tabular-nums}
-#edp{position:fixed;right:calc(18px + env(safe-area-inset-right));bottom:calc(34px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;align-items:stretch}#edp button{min-height:48px;padding:0 20px;border:0;border-radius:24px;background:var(--fond);font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.2)}
-#pan{position:fixed;left:0;right:0;bottom:0;max-height:52%;overflow:auto;touch-action:pan-y;box-sizing:border-box;padding:16px 20px calc(18px + env(safe-area-inset-bottom));background:var(--fond);border-radius:16px 16px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.22);transform:translateY(105%);visibility:hidden;transition:transform .25s,visibility .25s}#pan.vu{transform:none;visibility:visible}
+#edp{position:fixed;right:calc(18px + env(safe-area-inset-right));bottom:calc(34px + var(--bas));display:flex;flex-direction:column;gap:10px;align-items:stretch}#edp button{min-height:48px;padding:0 20px;border:0;border-radius:24px;background:var(--fond);font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.2)}
+#pan{position:fixed;left:0;right:0;bottom:0;max-height:52%;overflow:auto;touch-action:pan-y;box-sizing:border-box;padding:16px 20px calc(18px + var(--bas));background:var(--fond);border-radius:16px 16px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.22);transform:translateY(105%);visibility:hidden;transition:transform .25s,visibility .25s}#pan.vu{transform:none;visibility:visible}
 #pan h2{font:500 26px/1.1 var(--serif);margin:2px 0 0;text-wrap:balance}#pan h3{font-size:13px;font-weight:600;margin:16px 0 8px}#pan .ferme{margin:-6px -8px 0 8px}#pan h2+.choix{margin-top:14px;clear:both}#pan .choix button{padding:10px 11px}#pan .choix+.choix,#pan .pastilles+.choix{margin-top:12px}.sous{margin:4px 0 0;color:var(--gris);font-size:14px}.choix+.sous{margin-top:12px}
 #np>button{min-height:44px;padding:0 14px;border:1px solid var(--trait);border-radius:4px;background:none;font-size:15px}.piece{align-items:center;flex-wrap:nowrap;margin-bottom:8px}.piece span{width:14px;color:var(--gris);font-size:14px}.piece button{padding:10px 12px}.piece .oter{margin-left:auto;border:0;font-size:20px;color:var(--gris)}
 .pastilles{display:flex;flex-wrap:wrap;gap:7px 6px}.pastilles button{width:44px;height:44px;padding:0;border:0;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(23,21,19,.18)}.pastilles .on,.cadres .on{outline:2px solid var(--bordeaux);outline-offset:2px}
@@ -53,6 +55,7 @@ input{font:inherit;font-size:16px;color:inherit;width:100%;box-sizing:border-box
 </head><body>
 <canvas id="c" tabindex="0" aria-label="Visite de la salle en trois dimensions"></canvas>
 <div id="joy"><div id="knob"></div></div>
+<button id="quitter" class="verre" aria-label="Quitter le musée" hidden><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <div id="outils">
   <button id="modif" class="verre" hidden>Modifier</button>
   <button id="mus" class="verre" aria-label="Musique" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path class="barre" d="M3 3l18 18"/></svg></button>
@@ -66,6 +69,7 @@ input{font:inherit;font-size:16px;color:inherit;width:100%;box-sizing:border-box
   <div id="rmo"><h3>Ce musée</h3><div class="choix"><button id="rmod">Modifier l’accrochage</button><button id="rren">Nom et salle</button><button id="rsup">Supprimer</button></div></div>
   <button id="rnew" class="plein">Créer mon musée</button>
   <h3>Visites</h3><nav class="choix" id="rs"></nav><div id="rmu"><h3>Musique</h3><div class="choix" id="rmc"></div></div><h3>Qualité de l'image</h3><div class="choix" id="rq"></div><h3>Commandes</h3><button id="sens">Inverser le sens du regard</button>
+  <div id="tr"><h3>Changer d’appareil</h3><p id="trt"></p><div class="choix"><button id="trc">Copier mes musées</button></div><textarea id="trz" rows="3" aria-label="Musées copiés" placeholder="Colle ici les musées copiés" autocomplete="off" spellcheck="false"></textarea><div class="choix"><button id="tri">Ajouter ces musées</button></div><p id="trm" role="status"></p></div>
   <p class="credits">Images des œuvres : Wikimedia Commons, domaine public. Sculptures, cuir et plâtre : <a href="https://polyhaven.com">Poly Haven</a> (CC0). <span id="cmus"></span></p></div></div>
 <div id="neuf" class="volet" role="dialog" aria-labelledby="nt"><div><button class="ferme" id="nx" aria-label="Fermer">×</button><h2 id="nt"></h2><form id="nf">
   <h3><label for="nn">Nom</label></h3><input id="nn" maxlength="60" autocomplete="off" placeholder="Mon musée">

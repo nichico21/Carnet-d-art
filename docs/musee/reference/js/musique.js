@@ -12,19 +12,21 @@ export const mention = (m) => [[[m.titre, m.compositeur, m.interprete].filter((t
 
 export function creerLecteur(morceaux) {
   const audio = new Audio(); audio.loop = true; audio.preload = 'none';
-  let id = null, charge = null, marche = false, pret = false, fondu = 0; // id : morceau voulu ; charge : morceau dans le lecteur
+  let id = null, charge = null, marche = false, pret = false, veille = false, fondu = 0; // id : morceau voulu ; charge : morceau dans le lecteur
+  const cache = () => document.hidden || veille; // veille : l'application est passée à l'arrière-plan
   function vers(v, fin) {
     cancelAnimationFrame(fondu); const de = audio.volume, t0 = performance.now();
     (function pas() { const k = Math.min(1, (performance.now() - t0) / FONDU); audio.volume = de + (v - de) * k; if (k < 1) fondu = requestAnimationFrame(pas); else fin?.(); })();
   }
   function charger() { if (charge !== id) { charge = id; audio.src = morceaux[id].fichier; } }
   function jouer() {
-    if (!pret || !marche || !id || document.hidden) return;
+    if (!pret || !marche || !id || cache()) return;
     if (!audio.paused && charge !== id) { vers(0, () => { audio.pause(); jouer(); }); return; } // l'ancien morceau s'éteint avant le nouveau
-    charger(); if (audio.paused) { audio.volume = 0; audio.play().then(() => (marche && !document.hidden ? jouer() : audio.pause())).catch(() => {}); } else vers(VOLUME);
+    charger(); if (audio.paused) { audio.volume = 0; audio.play().then(() => (marche && !cache() ? jouer() : audio.pause())).catch(() => {}); } else vers(VOLUME);
   }
   addEventListener('pointerdown', () => { pret = true; jouer(); }, { once: true }); // les navigateurs attendent un geste avant tout son
-  document.addEventListener('visibilitychange', () => { if (document.hidden) { cancelAnimationFrame(fondu); audio.pause(); } else jouer(); });
+  const suivre = () => { if (cache()) { cancelAnimationFrame(fondu); audio.pause(); } else jouer(); };
+  document.addEventListener('visibilitychange', suivre); addEventListener('musee:veille', (e) => { veille = e.detail; suivre(); });
   return {
     get morceau() { return id; }, audio,
     choisir(n) { if (n === id || !morceaux[n]) return; id = n; if (audio.paused) charger(); jouer(); },

@@ -17,6 +17,16 @@ export function collection(boite = globalThis.localStorage) {
   };
 }
 
+/** Mes musées sous forme de texte, pour passer du navigateur à l'application ou d'un téléphone à l'autre. */
+export const exporter = (liste) => JSON.stringify({ carnet: 'musees', version: 1, musees: liste });
+/** Les musées d'un texte copié ; lève une erreur si ce n'en est pas un. Un musée déjà présent n'est repris que s'il est plus récent. */
+export function importer(texte, boite) {
+  const d = JSON.parse(texte); if (d?.carnet !== 'musees' || !Array.isArray(d.musees)) throw new Error('format');
+  const bons = d.musees.filter((m) => m && /^m[\da-z]+$/.test(m.id) && typeof m.nom === 'string' && /^[\w-]+$/.test(m.salle) && Array.isArray(m.oeuvres));
+  const neufs = bons.filter((m) => !((boite.lire(m.id)?.modifie || 0) >= (m.modifie || 0) && boite.lire(m.id)));
+  return { ajoutes: neufs.filter((m) => boite.enregistrer(m)).length, connus: bons.length - neufs.length };
+}
+
 const CARNET = 'musee.carnet';
 /** L'application ouvre le musée avec #carnet=Q1,Q2… : ses œuvres enregistrées. Ce qui suit le # n'est jamais envoyé au serveur. */
 export function recevoirCarnet(boite = globalThis.localStorage, lieu = globalThis.location, histoire = globalThis.history) {

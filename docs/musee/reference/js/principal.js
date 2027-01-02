@@ -11,6 +11,7 @@ import { creerVisite } from './visite.js';
 import { creerInterface } from './interface.js';
 import { collection, recevoirCarnet } from './collection.js';
 import { creerAdresses } from './images.js';
+import { relierApplication } from './application.js';
 import { creerEditeur } from './editeur.js';
 import { composer, regard, signature } from './pieces.js';
 
@@ -214,6 +215,8 @@ async function demarrer() {
     requestAnimationFrame(image);
   }
   requestAnimationFrame(image); $('accueil').classList.add('fini'); ui.dire(matchMedia('(pointer: coarse)').matches ? 'Manette pour avancer, glisse pour regarder' : 'Flèches ou ZQSD pour avancer, glisse pour regarder', 5000);
+  relierApplication($, () => editeur?.retourner() || ui.retourner());
+  if (Q.has('creer')) { Q.delete('creer'); history.replaceState(null, '', `?${Q}`); if (!mien) ui.creer(); } // l'application ouvre « Mon musée » alors qu'il n'y en a pas encore
   window.musee = { visite, mur, scene, renderer, qualite, scenographie, images, catalogue, THREE, camera, get editeur() { return editeur; } };
   if (Q.has('mien') && !mien) ui.dire('Ce musée n’est pas enregistré sur cet appareil.', 6000); else if (mien && Q.has('editer')) await editer();
 }

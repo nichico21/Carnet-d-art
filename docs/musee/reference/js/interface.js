@@ -43,7 +43,7 @@ export function creerInterface($, { visite, qualite, visites, salle, cadres, boi
     $('rm').replaceChildren(...L.map((m) => { const a = document.createElement('a'); a.href = adresse(m.id); a.textContent = m.nom; if (mien?.id === m.id) { a.className = 'on'; a.setAttribute('aria-current', 'page'); } return a; }));
     $('rsup').textContent = 'Supprimer'; $('rsup').dataset.sur = '';
   }
-  $('rmod').addEventListener('click', () => { fermer(); editer(); });
+  for (const i of ['rmod', 'modif']) $(i).addEventListener('click', () => { fermer(); editer(); }); $('modif').hidden = !mien;
   $('rsup').addEventListener('click', () => { // deux touches : la suppression est définitive
     if (!$('rsup').dataset.sur) { $('rsup').dataset.sur = '1'; $('rsup').textContent = 'Supprimer pour de bon ?'; return; }
     boite.supprimer(mien.id); const p = new URLSearchParams(location.search); p.delete('mien'); p.delete('editer'); p.set('salle', salle.id); location.search = p;

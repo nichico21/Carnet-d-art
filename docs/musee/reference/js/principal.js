@@ -9,7 +9,8 @@ import { chargerCatalogue, creerAccrochage, HORS_REFLET } from './oeuvres.js';
 import { creerQualite } from './qualite.js';
 import { creerVisite } from './visite.js';
 import { creerInterface } from './interface.js';
-import { collection } from './collection.js';
+import { collection, recevoirCarnet } from './collection.js';
+import { creerAdresses } from './images.js';
 import { creerEditeur } from './editeur.js';
 
 const $ = (i) => document.getElementById(i), Q = new URLSearchParams(location.search);
@@ -91,7 +92,11 @@ async function demarrer() {
   const gl = new GLTFLoader(avance); gl.setMeshoptDecoder(MeshoptDecoder);
   // l'adresse choisit une salle (?salle=) ou un accrochage précis (?scenographie=), qui nomme sa salle
   const propre = (v) => (v || '').replace(/[^\w-]/g, ''), visites = await json('visites.json');
-  const boite = collection(), mien = Q.has('mien') ? boite.lire(propre(Q.get('mien'))) : null;
+  recevoirCarnet(); addEventListener('hashchange', () => recevoirCarnet());
+  // sans salle demandée, on retrouve son dernier musée
+  const boite = collection(), dernierMien = ['salle', 'scenographie', 'mien'].some((k) => Q.has(k)) ? null : boite.liste()[0];
+  const mien = Q.has('mien') ? boite.lire(propre(Q.get('mien'))) : dernierMien || null;
+  if (dernierMien) { Q.set('mien', mien.id); history.replaceState(null, '', `?${Q}`); }
   const voulue = visites.find((v) => v.salle === propre(Q.get('salle'))) || visites[0];
   const fournie = mien || await json(`scenographies/${propre(Q.get('scenographie')) || voulue.scenographie}.json`), ici = `salles/${propre(fournie.salle)}`;
   $('titre').textContent = fournie.titre;
@@ -110,11 +115,15 @@ async function demarrer() {
 
   // le catalogue (titres, cartels, fiches) arrive à part : il ne retarde pas l'entrée dans la salle
   const catalogue = chargerCatalogue().then((f) => { fiches = f; for (const t of mur.liste) if (f[t.id]) mur.ecrireCartel(t, f[t.id]); affiche = null; }).catch(() => ui.dire('Catalogue indisponible : les fiches ne s’ouvriront pas.', 5000));
+  const adresse = creerAdresses();
   async function montrer(t) { // image et cartel : la copie locale d'abord, sinon Wikimedia, de moins en moins grande
     if (fiches[t.id]) mur.ecrireCartel(t, fiches[t.id]);
     if (t.scene.image && await mur.image(t, t.scene.image)) return true;
-    await catalogue; const url = fiches[t.id]?.imageUrl.split('?')[0]; if (!url) return false;
-    for (const l of [1280, 960, 500]) { if (!mur.liste.includes(t)) return false; if (await mur.image(t, `${url}?width=${l}`)) return true; await new Promise((ok) => setTimeout(ok, 900)); }
+    await catalogue; const url = fiches[t.id]?.imageUrl; if (!url) return false;
+    for (const [l, pause] of [[1280, 1000], [960, 3000], [500, 0]]) {
+      if (!mur.liste.includes(t)) return false; const a = await adresse(url);
+      if (a && await mur.image(t, a.replace('/1280px-', `/${l}px-`))) return true; await new Promise((ok) => setTimeout(ok, pause));
+    }
     ui.dire(`L’image de « ${fiches[t.id].titre} » n’a pas pu être chargée.`, 4500); return false;
   }
   const images = Promise.all(mur.liste.map(montrer));
@@ -125,7 +134,7 @@ async function demarrer() {
       await Promise.all(visites.map(async (v) => { for (const o of (await json(`scenographies/${v.scenographie}.json`)).oeuvres) if (o.image) fournies[o.id] = o; }));
       scenographie.teintes ||= {}; scenographie.teintes.murs ||= {};
       editeur = creerEditeur($, { salle, cadres, teintes, mur, visite, camera, scene, peindre, decaler, dire: ui.dire, musique: ui.musique, montrer }, scenographie, boite, Object.values(fiches), fournies);
-      $('edt').addEventListener('click', () => { editeur.sortir(); const p = new URLSearchParams(location.search); p.delete('editer'); history.replaceState(null, '', `?${p}`); affiche = null; ui.dire('Ton musée est enregistré sur cet appareil'); });
+      $('edt').addEventListener('click', () => { editeur.sortir(); const p = new URLSearchParams(location.search); p.delete('editer'); history.replaceState(null, '', `?${p}`); affiche = null; ui.dire('C’est enregistré. Touche « Modifier » pour le retoucher quand tu veux.', 4500); });
     }
     editeur.entrer();
   }

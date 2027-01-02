@@ -1,7 +1,7 @@
 // Éditeur d'accrochage : ajouter, déplacer, encadrer, repeindre. Tout est enregistré au fur et à mesure sur l'appareil.
 import * as THREE from 'three';
 import { MAX_OEUVRES } from './scenographie.js';
-import { accrocherOu, aimanter, chercher, mesurer, situer, viser } from './collection.js';
+import { accrocherOu, aimanter, chercher, lireCarnet, mesurer, situer, viser } from './collection.js';
 
 const el = (nom, props = {}, ...enfants) => { const e = document.createElement(nom); Object.assign(e, props); e.append(...enfants); return e; };
 const ESTIMEES = [['Petite', 0.45], ['Moyenne', 0.8], ['Grande', 1.5]];
@@ -109,9 +109,14 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
   }
   const fermerCat = () => { $('cat').classList.remove('vu'); $('cq').blur(); visite.fige = false; };
   const vignette = (a) => (fournies[a.id] ? `oeuvres/vignettes/${a.id}.webp` : `${a.imageUrl.split('?')[0]}?width=250`);
+  let source = null; // ce que montre la liste sans recherche : carnet ou visites
   function resultats() {
-    const q = $('cq').value.trim(), R = q ? chercher(catalogue, q) : catalogue.filter((a) => fournies[a.id]);
-    $('ci').textContent = q ? (R.length ? '' : 'Aucune œuvre trouvée. Essaie un autre mot.') : 'Nos visites, pour commencer. Cherche dans tout le catalogue pour en trouver d’autres.';
+    const q = $('cq').value.trim(), carnet = lireCarnet(); source ||= carnet?.length ? 'carnet' : 'visites';
+    const R = q ? chercher(catalogue, q) : source === 'carnet' ? (carnet || []).map(fiche).filter(Boolean) : catalogue.filter((a) => fournies[a.id]);
+    for (const b of $('ca').children) { const on = q ? b.textContent === q : b.dataset.source === source; b.className = on ? 'on' : ''; b.ariaPressed = String(on); }
+    $('ci').textContent = q ? (R.length ? '' : 'Aucune œuvre trouvée. Essaie un autre mot.')
+      : source === 'visites' ? 'Les œuvres de nos visites. Cherche plus haut dans tout le catalogue pour en trouver d’autres.'
+        : R.length ? `${R.length} œuvre${R.length > 1 ? 's' : ''} enregistrée${R.length > 1 ? 's' : ''} dans ton carnet` : 'Pour retrouver ici tes œuvres enregistrées, ouvre le musée depuis l’appli : Profil, Mes goûts, puis « Mon musée ».';
     $('cl').replaceChildren(...R.map((a) => {
       const la = musee.oeuvres.some((o) => o.id === a.id), im = el('img', { loading: 'lazy', alt: '', src: vignette(a) }); im.onerror = () => { im.style.visibility = 'hidden'; };
       return el('button', { disabled: la, onclick: () => ajouter(a, im) }, im, el('b', { textContent: a.titre }), el('span', { textContent: la ? 'Déjà accrochée' : a.artiste }));
@@ -175,7 +180,8 @@ export function creerEditeur($, moteur, musee, boite, catalogue, fournies) {
   $('edb').onclick = () => { choisie = null; entourer(); ambiance(); }; $('cx').onclick = fermerCat;
   let attente; $('cq').oninput = () => { clearTimeout(attente); attente = setTimeout(resultats, 180); };
   const compte = {}; for (const a of catalogue) if (a.artiste && !/inconnu|anonyme/i.test(a.artiste)) compte[a.artiste] = (compte[a.artiste] || 0) + 1;
-  $('ca').replaceChildren(...Object.entries(compte).sort((a, b) => b[1] - a[1]).slice(0, 14).map(([n]) => el('button', { textContent: n, onclick: () => { $('cq').value = n; resultats(); } })));
+  const puce = (t, s) => { const b = el('button', { textContent: t, onclick: () => { source = s; $('cq').value = ''; resultats(); } }); b.dataset.source = s; return b; };
+  $('ca').replaceChildren(puce('Mon carnet', 'carnet'), puce('Nos visites', 'visites'), ...Object.entries(compte).sort((a, b) => b[1] - a[1]).slice(0, 14).map(([n]) => el('button', { textContent: n, onclick: () => { $('cq').value = n; resultats(); } })));
   addEventListener('keydown', (e) => { if (e.key !== 'Escape' || !actif) return; if ($('cat').classList.contains('vu')) fermerCat(); else fermer(); });
   return ed;
 }

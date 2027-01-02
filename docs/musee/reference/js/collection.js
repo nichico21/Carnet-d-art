@@ -17,6 +17,16 @@ export function collection(boite = globalThis.localStorage) {
   };
 }
 
+const CARNET = 'musee.carnet';
+/** L'application ouvre le musée avec #carnet=Q1,Q2… : ses œuvres enregistrées. Ce qui suit le # n'est jamais envoyé au serveur. */
+export function recevoirCarnet(boite = globalThis.localStorage, lieu = globalThis.location, histoire = globalThis.history) {
+  const m = /^#carnet=([\w,-]*)$/.exec(lieu.hash || ''); if (!m) return false;
+  try { boite.setItem(CARNET, JSON.stringify(m[1].split(',').filter(Boolean))); } catch (e) { return false; }
+  histoire.replaceState(null, '', lieu.pathname + lieu.search); return true;
+}
+/** Identifiants des œuvres du carnet, ou null si l'application ne les a jamais transmis. */
+export function lireCarnet(boite = globalThis.localStorage) { try { return JSON.parse(boite.getItem(CARNET)); } catch (e) { return null; } }
+
 export const nouveau = (salle, nom, oeuvres = []) => ({ version: 1, id: `m${Date.now().toString(36)}${Math.floor(Math.random() * 1296).toString(36)}`, nom, titre: nom, salle, teintes: { murs: {} }, oeuvres });
 
 /**

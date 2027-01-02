@@ -2,7 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { MAX_OEUVRES, recul, verifier } from '../../docs/musee/reference/js/scenographie.js';
-import { accrocherOu, aimanter, chercher, collection, mesurer, nouveau, situer, transferer, viser } from '../../docs/musee/reference/js/collection.js';
+import { accrocherOu, aimanter, chercher, collection, lireCarnet, mesurer, nouveau, recevoirCarnet, situer, transferer, viser } from '../../docs/musee/reference/js/collection.js';
+import { LOT, creerAdresses, fichierCommons } from '../../docs/musee/reference/js/images.js';
+import { lienMusee } from '../../src/musee/lien.ts';
 
 const REF = new URL('../../docs/musee/reference/', import.meta.url), lire = (f) => JSON.parse(readFileSync(new URL(f, REF), 'utf8'));
 const visites = lire('visites.json'), cadres = lire('cadres.json'), teintes = lire('teintes.json'); for (const d of Object.values(cadres)) d.largeur = d.section.at(-1)[0];
@@ -71,4 +73,22 @@ test('une œuvre passe devant les moulures, sans s’écarter du mur ailleurs', 
   const m = ivoire.murs['ivoire-nord']; assert.equal(recul(m, o({ x: 1.725, y: 1.6 }), 0.1), 0); assert.ok(recul(m, o({ x: 0, y: 1.6 }), 0.1) > 0.03); assert.ok(recul(m, o({ x: 1.725, y: 1 }), 0.1) > 0.046);
   assert.equal(recul(salles.nocturne.murs['nef-nord'], o({ x: 0, y: 0.6 }), 0.1), 0);
   const r = accrocherOu(ivoire, { mur: 'ivoire-nord', x: 0.2 }, o(), [], cadres); assert.equal(Math.abs(r.x), 1.725);
+});
+test('les adresses d’images sont demandées par lots, noms corrigés et fichiers renommés compris', async () => {
+  const F = 'https://commons.wikimedia.org/wiki/Special:FilePath/'; assert.equal(fichierCommons(`${F}a%20%C3%A9_b.jpg?width=2`), 'a é b.jpg');
+  for (const a of catalogue) assert.ok(!/FilePath/.test(a.imageUrl) || fichierCommons(a.imageUrl), a.id);
+  const vues = []; let panne = true;
+  const adresse = creerAdresses(async (u) => {
+    if (panne) { panne = false; throw new Error('429'); } const T = new URL(u).searchParams.get('titles').split('|'); vues.push(T.length);
+    return { query: { normalized: [{ from: 'File:a.jpg', to: 'File:A.jpg' }], redirects: [{ from: 'File:A.jpg', to: 'File:B.jpg' }], pages: [{ title: 'File:B.jpg', imageinfo: [{ thumburl: 'u/B' }] }, { title: 'File:C.jpg', imageinfo: [{ url: 'u/C' }] }, { title: 'File:D.jpg', missing: true }] } };
+  });
+  assert.equal(await adresse(`${F}a.jpg`), null); // une panne n'est pas retenue
+  assert.deepEqual(await Promise.all(['a', 'C', 'D'].map((n) => adresse(`${F}${n}.jpg`))), ['u/B', 'u/C', null]); assert.equal(await adresse('https://ailleurs/x.jpg'), 'https://ailleurs/x.jpg');
+  await Promise.all(Array.from({ length: LOT + 5 }, (_, i) => adresse(`${F}${i}.jpg`))); assert.deepEqual(vues, [3, LOT, 5]);
+});
+test('le carnet passe de l’application au musée, et l’adresse est nettoyée', () => {
+  const m = {}, boite = { getItem: (k) => m[k] ?? null, setItem: (k, v) => { m[k] = v; } }; let propre; assert.equal(lireCarnet(boite), null);
+  const u = new URL(lienMusee(['Q1', 'Q2', 'x y'], { Q2: 5 })); assert.equal(u.search, ''); assert.ok(recevoirCarnet(boite, u, { replaceState: (a, b, c) => { propre = c; } }));
+  assert.deepEqual(lireCarnet(boite), ['Q2', 'Q1']); assert.equal(propre, '/Carnet-d-art/musee/reference/'); assert.equal(recevoirCarnet(boite, { hash: '' }), false);
+  recevoirCarnet(boite, new URL(lienMusee([])), { replaceState() {} }); assert.deepEqual(lireCarnet(boite), []);
 });

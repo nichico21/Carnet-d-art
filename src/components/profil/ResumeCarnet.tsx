@@ -1,8 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { Modal, Pressable, ScrollView, StatusBar, StyleSheet, Text, View } from 'react-native';
+import { Linking, Modal, Pressable, ScrollView, StatusBar, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { ajoutsParJour, jourLocal, resumerAjouts } from '../../gouts/ajouts';
+import { lienMusee } from '../../musee/lien';
 import { Artwork } from '../../types/artwork';
 import { JOURS_SEMAINE, NOMS_MOIS, grilleDuMois, isoDe } from '../../visites/calendrier';
 import { dateEnToutesLettres } from '../../visites/visites';
@@ -37,6 +38,10 @@ export function ResumeCarnet({ oeuvres, datesAjout, onOuvrirOeuvre }: { oeuvres:
           <Text style={styles.lienTexte}>Voir le détail</Text>
         </Pressable>
       ) : null}
+      <Pressable style={[styles.lien, styles.lienMusee]} onPress={() => void Linking.openURL(lienMusee(ids, datesAjout)).catch(() => {})} accessibilityRole="link" accessibilityLabel="Ouvrir mon musée virtuel">
+        <Ionicons name="business-outline" size={16} color={colors.accent} />
+        <Text style={styles.lienTexte}>Mon musée</Text>
+      </Pressable>
       <DetailCalendrier visible={detail} oeuvres={oeuvres} datesAjout={datesAjout} sansDate={r.sansDate} onFermer={() => setDetail(false)} onOuvrirOeuvre={onOuvrirOeuvre} />
     </View>
   );
@@ -150,6 +155,7 @@ const styles = StyleSheet.create({
     puces: { marginTop: 6, gap: 2 },
   detail: { fontFamily: fonts.ui, fontSize: 14, lineHeight: 20, color: colors.textSecondary },
   lien: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', marginTop: 10, paddingVertical: 6 },
+  lienMusee: { marginTop: 2 },
   lienTexte: { fontFamily: fonts.uiSemiBold, fontSize: 14, color: colors.accent },
 
   fond: { flex: 1, backgroundColor: colors.background },

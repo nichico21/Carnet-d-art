@@ -1,10 +1,10 @@
 #!/bin/sh
 # Calcule toutes les pièces à assembler et les installe dans docs/musee/reference/pieces. Voir README.md.
-# usage : scripts/musee/pieces.sh DOSSIER_DE_TRAVAIL [échantillons=256] [filtre, ex. « nocturne » ou « buste »] [échelle des images=1]
+# usage : scripts/musee/pieces.sh DOSSIER_DE_TRAVAIL [échantillons=128] [filtre, ex. « nocturne » ou « buste »] [échelle des images=1]
 # Un élément déjà calculé dans DOSSIER_DE_TRAVAIL n'est pas refait : effacer son dossier pour le recalculer.
 # Variables : PYTHON (avec bpy), GLTF (gltf-transform), PARALLELE (calculs en même temps, 1 par défaut).
 set -e
-ICI=$(cd "$(dirname "$0")" && pwd); T=$1; E=${2:-256}; F=${3:-.}; K=${4:-1}; PY=${PYTHON:-python3}; D="$ICI/../../docs/musee/reference/pieces"
+ICI=$(cd "$(dirname "$0")" && pwd); T=$1; E=${2:-128}; F=${3:-.}; K=${4:-1}; PY=${PYTHON:-python3}; D="$ICI/../../docs/musee/reference/pieces"
 export ICI T E K PY D GLTF
 mkdir -p "$T"
 for s in contemporain nocturne classique; do
